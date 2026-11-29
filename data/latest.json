@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:29:31.771934+00:00",
+  "updated_at": "2026-11-29T01:38:55.709936+00:00",
   "deals": [
     {
       "product": {
@@ -339,15 +339,15 @@
       },
       "signal": "deal",
       "drop_pct": 23,
-      "fair_discount": 16.7,
-      "base_price": 119609,
+      "fair_discount": 16.6,
+      "base_price": 119533,
       "pump_price": null,
       "value_score": 58,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 6.3
+      "inflated_gap": 6.4
     },
     {
       "product": {
@@ -2728,7 +2728,7 @@
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 223090,
+      "base_price": 223890,
       "pump_price": null,
       "value_score": 41,
       "is_pick": false,
@@ -2999,7 +2999,7 @@
         "shop": "sulpak",
         "sku": "633168",
         "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 165955,
+        "price": 165941,
         "old_price": 341990,
         "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
         "brand": "HUAWEI",
@@ -3367,37 +3367,6 @@
       "base_price": 22990,
       "pump_price": null,
       "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "44854",
-        "title": "Электрический чайник Tefal KI840830",
-        "price": 23990,
-        "old_price": 47990,
-        "url": "https://evrika.com/catalog/elektricheskiy-chaynik-tefal-ki840830/p44854",
-        "brand": "Tefal",
-        "category": "Электрические чайники",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/ZNMhb8M2344qiQK5RD7jfTjWMG7R9febmXUfSk5c.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 23990,
-      "pump_price": null,
-      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4563,6 +4532,37 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1657972",
+        "title": "Кофеварка Kitfort KT-7190, Beige",
+        "price": 14590,
+        "old_price": 28490,
+        "url": "https://shop.kz/offer/kofevarka-kitfort-kt-7190-beige/",
+        "brand": "Kitfort",
+        "category": "Кофеварки, кофемашины",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 49,
+        "image": "https://static.shop.kz/upload/iblock/740/6lvtiup2cbgzwj4gcd709yb5ebvb9ux2/181923s200jpg.jpg",
+        "mpn": "KT-7190",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": 0.0,
+      "base_price": 14590,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1469038",
         "title": "Ноутбук Lenovo 83Y9001RK LOQ 15IRH11E 15.3\" WUXGA (1920x1200) IPS 165Hz/Intel Core 5 205H up to 4.8GHz (P), 3.6GHz (E) (8C)/8GB/512GB/",
@@ -5133,38 +5133,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1744022",
-        "title": "Кофеварка рожковая Kitfort КТ-743",
-        "price": 69900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/kofevarka-rozhkovaya-kitfort-kt-743/",
-        "brand": null,
-        "category": "Кофеварки, кофемашины",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/878/pufr60kewco3wid5z4hmrityvb51c988/57252_1.jpg",
-        "mpn": "КТ-743",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-20T13:16:38+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 36.0,
-      "base_price": 109200,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1657345",
         "title": "Вафельница Kitfort KT1611-4, Black",
         "price": 11790,
@@ -5320,38 +5288,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1515789",
-        "title": "Фен Rowenta Volumizer CV6130F0, White",
-        "price": 28490,
-        "old_price": 42990,
-        "url": "https://shop.kz/offer/fen-rowenta-volumizer-cv6130f0-white/",
-        "brand": "Rowenta",
-        "category": "Фены, электрощипцы",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 34,
-        "image": "https://static.shop.kz/upload/iblock/68a/eljz3u7a8x4g65x6yrxq2w55fqhiof9w/166559x1.JPG",
-        "mpn": "CV6130F0",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 34,
-      "fair_discount": 33.7,
-      "base_price": 42990,
-      "pump_price": null,
-      "value_score": 81,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -5708,68 +5644,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "287543",
-        "title": "Стиральная машина Hansa WHG7120W",
-        "price": 139990,
-        "old_price": 189990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hansa-whg7120w-287543",
-        "brand": "Hansa",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 26,
-        "image": "https://api.technodom.kz/f3/api/v1/images/287543_1.webp",
-        "mpn": null,
-        "rating": 4.8,
-        "reviews_count": 18,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 30.0,
-      "base_price": 199990,
-      "pump_price": null,
-      "value_score": 76,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -4.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "287545",
-        "title": "Стиральная машина Hansa WHG9140W",
-        "price": 189990,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hansa-whg9140w-287545",
-        "brand": "Hansa",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/287545_1.webp",
-        "mpn": null,
-        "rating": 4.3,
-        "reviews_count": 6,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 29.6,
-      "base_price": 269990,
-      "pump_price": null,
-      "value_score": 75,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "295801",
         "title": "Стиральная машина с сушкой Gressel UBS603",
         "price": 199990,
@@ -5987,37 +5861,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "287547",
-        "title": "Стиральная машина Hansa WHB9140G",
-        "price": 199990,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hansa-whb9140g-287547",
-        "brand": "Hansa",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/287547_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 5,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 28.6,
-      "base_price": 279990,
-      "pump_price": null,
-      "value_score": 67,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "295802",
         "title": "Стиральная машина с сушкой Gressel USS602",
         "price": 199990,
@@ -6138,37 +5981,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "49458",
-        "title": "Варочная панель Hansa BHC60022",
-        "price": 79990,
-        "old_price": 119990,
-        "url": "https://evrika.com/catalog/varochnaya-panel-hansa-bhc60022/p49458",
-        "brand": null,
-        "category": "Варочные панели",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 33,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/giu7Bnl8ECdo010pW0A0WwA4pQ8yuYr0xqskejW5.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-24T06:22:58+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 27.3,
-      "base_price": 109990,
-      "pump_price": null,
-      "value_score": 71,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 5.7
     },
     {
       "product": {
@@ -7090,35 +6902,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "650449",
-        "title": "Встраиваемая посудомоечная машина Hansa ZID645KH",
-        "price": 131590,
-        "old_price": 169990,
-        "url": "https://www.sulpak.kz/g/vstraivaemiye-posudomoechniye-mashiniy-hansa-zid645kh",
-        "brand": "Hansa",
-        "category": "vstraivaemiye_posudomoechniye_mashiniy",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 23,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_40_926_0_1_mCgFSk_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 22.6,
-      "base_price": 169990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 10.5
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "287591",
         "title": "Кондиционер LG A09GA2",
@@ -7813,7 +7596,7 @@
         "shop": "sulpak",
         "sku": "630784",
         "title": "Комбинированная плита Artel Milagro 50 10-E",
-        "price": 92990,
+        "price": 92890,
         "old_price": 115990,
         "url": "https://www.sulpak.kz/g/gazoviye-i-elektricheskie-plitiy-artel-milagro-50-10-e",
         "brand": "Artel",
@@ -7829,7 +7612,7 @@
       },
       "signal": "drop",
       "drop_pct": 20,
-      "fair_discount": 19.8,
+      "fair_discount": 19.9,
       "base_price": 115990,
       "pump_price": null,
       "value_score": 64,
@@ -7837,7 +7620,7 @@
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 0.2
+      "inflated_gap": 0.1
     },
     {
       "product": {
@@ -8217,6 +8000,70 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "653482",
+        "title": "Ноутбук Acer e10 ETBook E14P Ryzen 3 3100U 8 GB / SSD 256GB / Встроенная графика / Windows 11 Home / ZL.OTH11.088",
+        "price": 194990,
+        "old_price": 239990,
+        "url": "https://www.sulpak.kz/g/noutbuki-acer-e10-etbook-e14p-zloth11088-r382suw11",
+        "brand": "Acer",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 19,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9822_0_1_Sc4Y8G_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-02T16:29:23+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 19,
+      "fair_discount": 18.8,
+      "base_price": 239990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "640245",
+        "title": "Neo QLED телевизор Samsung QE55QN70FAUXCE",
+        "price": 389990,
+        "old_price": 599990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe55qn70fauxce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "discount_pct": 35,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20467_0_1_3AeBBs_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 35,
+      "fair_discount": 18.8,
+      "base_price": 479990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 16.2
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "44272",
         "title": "Стирально-сушильная машина Samsung BESPOKE AI WD90DG5G34BELD",
@@ -8246,6 +8093,37 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "636601",
+        "title": "Стиральная машина с сушкой Samsung WD90DG5G34BELD",
+        "price": 349990,
+        "old_price": 429990,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-samsung-wd90dg5g34beld",
+        "brand": "Samsung",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 19,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1664_0_1_aEHcvk_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-10-23T23:32:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 19,
+      "fair_discount": 18.6,
+      "base_price": 429990,
+      "pump_price": null,
+      "value_score": 51,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 9.7
     },
     {
       "product": {
@@ -8585,10 +8463,10 @@
       "fair_discount": 17.6,
       "base_price": 169990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 40,
       "is_pick": false,
       "badges": [],
-      "inflated_gap": 10.5
+      "inflated_gap": 9.2
     },
     {
       "product": {
@@ -8907,6 +8785,101 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "276005",
+        "title": "Кондиционер AVA AFT-36FH (+инст. комплект)",
+        "price": 499990,
+        "old_price": 599990,
+        "url": "https://www.technodom.kz/p/kondiczioner-ava-aft-36fh-276005",
+        "brand": "Ava",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 17,
+        "image": "https://api.technodom.kz/f3/api/v1/images/kondiczioner_ava_aft_36fh_276005_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 5,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 16.7,
+      "base_price": 599990,
+      "pump_price": null,
+      "value_score": 42,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "287579",
+        "title": "Кондиционер LG H18S1D",
+        "price": 391990,
+        "old_price": 469990,
+        "url": "https://www.technodom.kz/p/konditsioner-lg-h18s1d-287579",
+        "brand": "LG",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 17,
+        "image": "https://api.technodom.kz/f3/api/v1/images/konditsioner_lg_h18s1d_287579_01.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 16.6,
+      "base_price": 469990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "269452",
+        "title": "Кондиционер LG AC18BK",
+        "price": 387990,
+        "old_price": 464990,
+        "url": "https://www.technodom.kz/p/kondicioner-lg-ac18bk-269452",
+        "brand": "LG",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 17,
+        "image": "https://api.technodom.kz/f3/api/v1/images/kondicioner_lg_ac18bk_269452_1.webp",
+        "mpn": null,
+        "rating": 4.95,
+        "reviews_count": 12,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 16.6,
+      "base_price": 464990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "46265",
         "title": "Телевизор Dreame 65\" Vivid QLED 4K Q100 65Q100",
@@ -8970,6 +8943,37 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "33463",
+        "title": "Утюг Weber EC-2096",
+        "price": 10990,
+        "old_price": 12990,
+        "url": "https://evrika.com/catalog/utyug-weber-ec-2096/p33463",
+        "brand": null,
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 15,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/t5hrVGbn4i93bXhqQIAR2DX8PzgTT6hPrCEIk8t7.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 15,
+      "fair_discount": 15.4,
+      "base_price": 12990,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "3000049135",
         "title": "Кофеварка капельная Centek CT-1149",
@@ -8998,99 +9002,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "650358",
-        "title": "Mini LED телевизор Dreame 55\" Aura 55S100",
-        "price": 299900,
-        "old_price": 499990,
-        "url": "https://www.sulpak.kz/g/televizoriy-dreame-55-aura-mini-led-4k-tv-55s100",
-        "brand": "Dreame",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "discount_pct": 40,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20791_0_6_nnq0PC_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 40,
-      "fair_discount": 11.8,
-      "base_price": 339990,
-      "pump_price": null,
-      "value_score": 38,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 28.2
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1446037",
-        "title": "Смартфон Apple iPhone 16 128GB Black",
-        "price": 489990,
-        "old_price": 560990,
-        "url": "https://alser.kz/p/smartfon-apple-iphone-16-128gb-black",
-        "brand": "Apple",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 13,
-        "image": "https://s3s.alser.kz/uploads/products/smartfony-apple/X8eyPSpnK/smartfon-apple-iphone-16-128gb-black-w160.webp",
-        "mpn": null,
-        "rating": 4.97,
-        "reviews_count": 1095,
-        "first_seen": "2026-11-12T18:42:51+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 13,
-      "fair_discount": 9.9,
-      "base_price": 543690,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 9.4
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1446038",
-        "title": "Смартфон Apple iPhone 16 128GB White",
-        "price": 489990,
-        "old_price": 560990,
-        "url": "https://alser.kz/p/smartfon-apple-iphone-16-128gb-white",
-        "brand": "Apple",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 13,
-        "image": "https://s3s.alser.kz/uploads/products/smartfony-apple/59y59tykm9/smartfon-apple-iphone-16-128gb-white-w160.webp",
-        "mpn": null,
-        "rating": 4.98,
-        "reviews_count": 551,
-        "first_seen": "2026-11-12T18:42:51+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 13,
-      "fair_discount": 9.9,
-      "base_price": 543690,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 9.4
     },
     {
       "product": {
@@ -9125,32 +9036,32 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "636182",
-        "title": "Ноутбук Machcreator One i3 G2 Intel Core i3 1215U 8 GB / SSD 512GB / Intel Graphics / Windows 11 Pro / JJ00G100HRU / I385SUW1P",
-        "price": 199990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/noutbuki-machcreator-one-i3-g2-jj00g100hru-i385suw1p",
-        "brand": "Machcreator",
-        "category": "noutbuki",
-        "group": "computers",
+        "shop": "alser",
+        "sku": "1464219",
+        "title": "Наушники беспроводные Huawei FreeClip2, белый",
+        "price": 69816,
+        "old_price": 79890,
+        "url": "https://alser.kz/p/nausniki-besprovodnye-huawei-freeclip2-belyj",
+        "brand": "Huawei",
+        "category": "Huawei",
+        "group": "phones",
         "in_stock": true,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_3640_0_6_ispOD2_160.webp",
+        "discount_pct": 13,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-naushniki/bxONeuNx0/nausniki-besprovodnye-huawei-freeclip2-belyj-w160.webp",
         "mpn": null,
         "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "reviews_count": 0,
+        "first_seen": "2026-11-11T18:14:24+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 9.1,
-      "base_price": 219990,
+      "drop_pct": 13,
+      "fair_discount": 9.3,
+      "base_price": 76990,
       "pump_price": null,
-      "value_score": 41,
+      "value_score": 47,
       "is_pick": false,
       "badges": [],
-      "inflated_gap": null
+      "inflated_gap": 3.7
     },
     {
       "product": {
@@ -9180,35 +9091,6 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": 4.9
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1464219",
-        "title": "Наушники беспроводные Huawei FreeClip2, белый",
-        "price": 70008,
-        "old_price": 79890,
-        "url": "https://alser.kz/p/nausniki-besprovodnye-huawei-freeclip2-belyj",
-        "brand": "Huawei",
-        "category": "Huawei",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 12,
-        "image": "https://s3s.alser.kz/uploads/products/huawei-naushniki/bxONeuNx0/nausniki-besprovodnye-huawei-freeclip2-belyj-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-11T18:14:24+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 12,
-      "fair_discount": 9.1,
-      "base_price": 76990,
-      "pump_price": null,
-      "value_score": 47,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 2.9
     },
     {
       "product": {
@@ -9251,42 +9133,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-11-28T20:29:07+00:00",
-      "item_count": 2808,
+      "last_crawl": "2026-11-29T01:38:31+00:00",
+      "item_count": 2801,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-11-28T20:29:07+00:00",
+      "last_crawl": "2026-11-29T01:38:31+00:00",
       "item_count": 13001,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-11-28T20:29:07+00:00",
-      "item_count": 3837,
+      "last_crawl": "2026-11-29T01:38:31+00:00",
+      "item_count": 3868,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-11-28T20:29:07+00:00",
+      "last_crawl": "2026-11-29T01:38:31+00:00",
       "item_count": 10232,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-11-28T20:29:07+00:00",
-      "item_count": 2365,
+      "last_crawl": "2026-11-29T01:38:31+00:00",
+      "item_count": 2364,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 32243,
-    "total_deals": 294,
+    "total_products": 32266,
+    "total_deals": 290,
     "avg_discount": 31.6
   }
 }
