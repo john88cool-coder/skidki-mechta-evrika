@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-11-30T11:22:31.328272+00:00",
+  "updated_at": "2026-11-30T13:22:03.875145+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000003094",
+        "title": "Морозильник ларь HISENSE FC-53DD4SA (420л)",
+        "price": 69990,
+        "old_price": 324990,
+        "url": "https://www.mechta.kz/product/morozilnik-lar-hisense-fc-53dd4sa-420l/",
+        "brand": "Hisense",
+        "category": "Морозильные лари",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 78,
+        "image": "https://pi.mdev.kz/364eb04d-2251-44c9-80f4-7d76b9454f3c?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 78,
+      "fair_discount": 70.8,
+      "base_price": 239990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 7.2
+    },
     {
       "product": {
         "shop": "technodom",
@@ -29,6 +61,70 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200019794",
+        "title": "Холодильник HISENSE RQ5P605NSVE",
+        "price": 334990,
+        "old_price": 1264990,
+        "url": "https://www.mechta.kz/product/holodilnik-hisense-rq5p605nsve/",
+        "brand": "Hisense",
+        "category": "Холодильники",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 74,
+        "image": "https://pi.mdev.kz/f1c7adf6-2bfb-407f-8242-be7ab8d1d038?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 74,
+      "fair_discount": 62.8,
+      "base_price": 899990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 11.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200025188",
+        "title": "Холодильник HISENSE RB3N300NAW1",
+        "price": 74990,
+        "old_price": 249990,
+        "url": "https://www.mechta.kz/product/holodilnik-hisense-rb3n300naw1/",
+        "brand": "Hisense",
+        "category": "Холодильники",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 70,
+        "image": "https://pi.mdev.kz/bb99b374-22a2-4d7c-bcc8-fcf5c545f693?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-10-16T10:59:41+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 70,
+      "fair_discount": 68.8,
+      "base_price": 239990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 1.2
     },
     {
       "product": {
@@ -4335,101 +4431,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011001",
-        "title": "Клавиатура Varmilo VEM108 Dreams On Board EC V2 Violet",
-        "price": 25990,
-        "old_price": 87990,
-        "url": "https://www.mechta.kz/product/klaviatura-varmilo-vem108-dreams-on-board-ec-v2-violet/",
-        "brand": "Varmilo",
-        "category": "Клавиатуры",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/6f6e0d98-edb3-11ee-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 0.0,
-      "base_price": 25990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 70.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "30000002306",
-        "title": "Клавиатура STEELSERIES Apex 3 RU 64805",
-        "price": 12990,
-        "old_price": 43900,
-        "url": "https://www.mechta.kz/product/klaviatura-steelseries-apex-3-ru-64805/",
-        "brand": "SteelSeries",
-        "category": "Клавиатуры",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/5cc5cf02-3902-11eb-a238-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 23.5,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 46.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200003998",
-        "title": "Мышка игровая ZOWIE EC3-C 9H.N3MBB.A2E",
-        "price": 12990,
-        "old_price": 42990,
-        "url": "https://www.mechta.kz/product/myshka-igrovaya-zowie-ec3-c-9hdotn3mbbdota2e/",
-        "brand": "Zowie",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/528ed1ca-859f-11ed-a251-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 43.5,
-      "base_price": 22990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 26.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200023627",
         "title": "Монитор ACER EK241YP0bi (UM.QE0EE.005) 23.8 FHD/VA/1ms/144Hz",
         "price": 19990,
@@ -4457,6 +4458,38 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200016323",
+        "title": "Холодильник HISENSE RQ760N4IF1",
+        "price": 899990,
+        "old_price": 2069990,
+        "url": "https://www.mechta.kz/product/holodilnik-hisense-rq760n4if1/",
+        "brand": "Hisense",
+        "category": "Холодильники",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 57,
+        "image": "https://pi.mdev.kz/115c332e-9e6d-42f9-b1ae-f375795214a5?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 57,
+      "fair_discount": 50.0,
+      "base_price": 1799990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 7.0
     },
     {
       "product": {
@@ -4489,6 +4522,38 @@
         "Честная скидка"
       ],
       "inflated_gap": 5.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200003998",
+        "title": "Мышка игровая ZOWIE EC3-C 9H.N3MBB.A2E",
+        "price": 12990,
+        "old_price": 42990,
+        "url": "https://www.mechta.kz/product/myshka-igrovaya-zowie-ec3-c-9hdotn3mbbdota2e/",
+        "brand": "Zowie",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 70,
+        "image": "https://pi.mdev.kz/528ed1ca-859f-11ed-a251-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 70,
+      "fair_discount": 43.5,
+      "base_price": 22990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 26.5
     },
     {
       "product": {
@@ -4674,7 +4739,7 @@
       "fair_discount": 43.0,
       "base_price": 89990,
       "pump_price": null,
-      "value_score": 90,
+      "value_score": 84,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -5313,6 +5378,37 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200023834",
+        "title": "Морозильник ларь HISENSE FT426N1AW1 (421 л)",
+        "price": 169990,
+        "old_price": 324990,
+        "url": "https://www.mechta.kz/product/morozilnik-lar-hisense-ft426n1aw1-421-l/",
+        "brand": "Hisense",
+        "category": "Морозильные лари",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 48,
+        "image": "https://pi.mdev.kz/b710a1b5-2dbd-469e-b95c-288b3d37817a?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 48,
+      "fair_discount": 33.3,
+      "base_price": 254990,
+      "pump_price": null,
+      "value_score": 75,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 14.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200003560",
         "title": "Стационарный блендер MOULINEX LM 81G810",
         "price": 49990,
@@ -5606,111 +5702,14 @@
         "Рисованная?"
       ],
       "inflated_gap": 51.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200026044",
-        "title": "Ручной отпариватель BRAUN GS 3024 BL",
-        "price": 22990,
-        "old_price": 40990,
-        "url": "https://www.mechta.kz/product/ruchnoy-otparivatel-braun-gs-3024-bl/",
-        "brand": "Braun",
-        "category": "Отпариватели для одежды",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 44,
-        "image": "https://pi.mdev.kz/9fbc644b-1c6b-4698-918c-8fd25338f2a3?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-15T05:22:46+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 30.3,
-      "base_price": 32990,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 13.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018098",
-        "title": "Телевизор Samsung Neo QLED QE65QN85FAUXCE UHD SMART",
-        "price": 579990,
-        "old_price": 1249990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe65qn85fauxce-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "discount_pct": 54,
-        "image": "https://pi.mdev.kz/6fdc0332-69f7-47e5-a0b8-f00ebe0b620d?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 5,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 54,
-      "fair_discount": 30.1,
-      "base_price": 829990,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 23.9
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200025981",
-        "title": "Планшет HUAWEI MatePad Air PaperMatte Edition WIFI 8GB/256GB/Keyboard (Wooki-W09DK) Airy Blue",
-        "price": 349855,
-        "old_price": 499890,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-air-papermatte-edition-wifi-8gb256gbkeyboard-wooki-w09dk-airy-blue/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://pi.mdev.kz/ae5601a2-6c14-4ab7-97df-cae6b295cc48?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-19T04:35:34+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 30.0,
-      "base_price": 499855,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.5
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-11-30T11:22:23+00:00",
-      "item_count": 8060,
+      "last_crawl": "2026-11-30T13:21:45+00:00",
+      "item_count": 8061,
       "status": "ok"
     },
     {
@@ -5750,7 +5749,7 @@
     }
   ],
   "stats": {
-    "total_products": 39170,
+    "total_products": 39171,
     "total_deals": 190,
     "avg_discount": 51.0
   }
