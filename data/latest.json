@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-11-30T03:47:26.467484+00:00",
+  "updated_at": "2026-11-30T15:52:20.037987+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "10954",
-        "title": "Вытяжка Hansa OTP6233BH",
-        "price": 24990,
-        "old_price": 54990,
-        "url": "https://evrika.com/catalog/vytyazhka-hansa-otp6233bh/p10954",
-        "brand": null,
-        "category": "Вытяжки",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 55,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/tx92iGqm6rFrhqQeNaZmassodgPlyLnY5lbme75c.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 55,
-      "fair_discount": 50.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 5.0
-    },
     {
       "product": {
         "shop": "evrika",
@@ -225,34 +193,33 @@
     {
       "product": {
         "shop": "evrika",
-        "sku": "45683",
-        "title": "Вытяжка Hansa OMP6555BGH",
-        "price": 59990,
-        "old_price": 109990,
-        "url": "https://evrika.com/catalog/vytyazhka-hansa-omp6555bgh/p45683",
-        "brand": null,
-        "category": "Вытяжки",
-        "group": "kitchen",
+        "sku": "44625",
+        "title": "Телевизор LG 55\" OLED 4K UHD Smart OLED55B5RLA",
+        "price": 549990,
+        "old_price": 979990,
+        "url": "https://evrika.com/catalog/televizor-55-lg-oled55b5rla-oled-4k-uhd-smart/p44625",
+        "brand": "LG",
+        "category": "Телевизоры",
+        "group": "tv",
         "in_stock": true,
-        "discount_pct": 45,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/2jClIV7tQUZwTTn84z1x0J07MPKtwmbM8kSvAcCM.jpg.webp",
+        "discount_pct": 44,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/N0EdYWZ5kKjbD2YLjf4kH3kwuHF7TpHyOwp9bpbg.jpg.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "deal",
-      "drop_pct": 45,
-      "fair_discount": 45.5,
-      "base_price": 109990,
+      "drop_pct": 44,
+      "fair_discount": null,
+      "base_price": null,
       "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
+      "value_score": 45,
+      "is_pick": false,
       "badges": [
-        "Выбор ИС",
-        "Честная скидка"
+        "Топ-Бренд"
       ],
-      "inflated_gap": -0.5
+      "inflated_gap": null
     },
     {
       "product": {
@@ -308,7 +275,7 @@
       "signal": "deal",
       "drop_pct": 23,
       "fair_discount": 16.3,
-      "base_price": 119169,
+      "base_price": 119125,
       "pump_price": null,
       "value_score": 57,
       "is_pick": false,
@@ -664,6 +631,37 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "25284",
+        "title": "Вентилятор Tefal VF3910F0",
+        "price": 20990,
+        "old_price": 56990,
+        "url": "https://evrika.com/catalog/ventilyator-tefal-vf3910f0/p25284",
+        "brand": "Tefal",
+        "category": "Вентиляторы",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 63,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/ih84D6KOuahgBM6nL2yvrPROQky6ccyyNZskovw3.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-11T09:48:28+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 20990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "623239",
         "title": "Гарнитура HyperX Cirro Buds Pro Blue 727A6AA",
@@ -718,6 +716,37 @@
       "base_price": 19990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "624166",
+        "title": "Кухонная машина Tefal I-Coach Touch QB951DF0",
+        "price": 259990,
+        "old_price": 682990,
+        "url": "https://www.sulpak.kz/g/kuhonniye-kombajniy-tefal-qb951df0",
+        "brand": "Tefal",
+        "category": "kuhonniye_kombajniy",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 62,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_33_228_0_1_jesKul_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1549,6 +1578,37 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "15197",
+        "title": "Насадка к кухонному комбайну Moulinex XF634BB1 стационарный блендер",
+        "price": 10990,
+        "old_price": 24990,
+        "url": "https://evrika.com/catalog/nasadka-k-kuhonnomu-kombaynu-moulinex-xf634bb1-stacionarnyy-blender/p15197",
+        "brand": null,
+        "category": "Кухонные комбайны и машины",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 56,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/8gB6EXqT6nXEWPoc6QzrBFIDu5yeHdXjF2rjrouO.jpeg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 56,
+      "fair_discount": 0.0,
+      "base_price": 10990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 56.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1522689",
         "title": "Чайник Scarlett SC-EK21S77, Red",
@@ -2072,12 +2132,12 @@
       "fair_discount": 33.3,
       "base_price": 269990,
       "pump_price": null,
-      "value_score": 38,
+      "value_score": 42,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 46.4
+      "inflated_gap": 43.0
     },
     {
       "product": {
@@ -2747,6 +2807,37 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "42364",
+        "title": "Вертикальный пылесос Tefal TY1129WO",
+        "price": 72990,
+        "old_price": 148990,
+        "url": "https://evrika.com/catalog/vertikalnyy-pylesos-tefal-ty1129wo/p42364",
+        "brand": "Tefal",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 51,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/lQnUVoQBTVeyQ6JxxcCwNBLmKTAD83L7wS8KRj2Q.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 51,
+      "fair_discount": 0.0,
+      "base_price": 72990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 51.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "30120",
         "title": "Гарнитура игровая Logitech G432 Gaming Headset Leatherette, Black/Blue (981-000770)",
         "price": 24990,
@@ -2774,37 +2865,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 51.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "630583",
-        "title": "Электрическая плита Gorenje GEC6A41WC",
-        "price": 179990,
-        "old_price": 369990,
-        "url": "https://www.sulpak.kz/g/gazoviye-i-elektricheskie-plitiy-gorenje-gec6a41wc",
-        "brand": "Gorenje",
-        "category": "plitiy",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 51,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_16_962_0_6_AHtOmg_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 51,
-      "fair_discount": 33.3,
-      "base_price": 269990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 43.4
     },
     {
       "product": {
@@ -3086,6 +3146,130 @@
       "base_price": 129950,
       "pump_price": null,
       "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44460",
+        "title": "Ручной отпариватель Tefal DT1R04F1",
+        "price": 16990,
+        "old_price": 33990,
+        "url": "https://evrika.com/catalog/ruchnoy-otparivatel-tefal-dt1r04f1/p44460",
+        "brand": "Tefal",
+        "category": "Отпариватели",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/Xcb4Ck55VITSwCujSpTQmI4hujww0LCn2YKfTFW0.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 16990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "7184",
+        "title": "Блендер Moulinex LM420110",
+        "price": 22990,
+        "old_price": 45990,
+        "url": "https://evrika.com/catalog/blender-moulinex-lm420110/p7184",
+        "brand": null,
+        "category": "Блендеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/jrg8xMJ4HLkbx4qRM3xg56WNDV6cLI4HFpZtYLmv.jpeg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 22990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44449",
+        "title": "Тостер Tefal TT533811",
+        "price": 26990,
+        "old_price": 53990,
+        "url": "https://evrika.com/catalog/toster-tefal-tt533811/p44449",
+        "brand": "Tefal",
+        "category": "Тостеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/PwW9wPpOAgg3N6D3mSG0LI7Kj5DI4z8NwIw4LoWU.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-06T21:53:16+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "42883",
+        "title": "Пылесос с контейнером Tefal Swift Power Cyclonic TW2922EA",
+        "price": 45990,
+        "old_price": 91990,
+        "url": "https://evrika.com/catalog/pylesos-tefal-tw2922ea/p42883",
+        "brand": "Tefal",
+        "category": "Пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/kQWn71e9UbLRFrJvcXnPxGk1BSc369oefGGNKDcf.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 45990,
+      "pump_price": null,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3534,6 +3718,37 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "630933",
+        "title": "Cтационарный блендер Moulinex BlendForce LM420110",
+        "price": 22990,
+        "old_price": 45990,
+        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-moulinex-lm420110",
+        "brand": "Moulinex",
+        "category": "stacionarniye_blenderiy",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_216_0_1_BMGXmB_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 22990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "626607",
         "title": "Электрический чайник Tefal KI840830",
         "price": 23990,
@@ -3556,37 +3771,6 @@
       "base_price": 23990,
       "pump_price": null,
       "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "640156",
-        "title": "Вытяжка Gorenje TH60E7XB",
-        "price": 39990,
-        "old_price": 79990,
-        "url": "https://www.sulpak.kz/g/viytyazhki-gorenje-th60e7xb",
-        "brand": "Gorenje",
-        "category": "viytyazhki",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_12_3024_0_6_7sJijY_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4126,6 +4310,37 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "45421",
+        "title": "Вертикальный пылесос Tefal TY1R17F1",
+        "price": 19990,
+        "old_price": 38990,
+        "url": "https://evrika.com/catalog/vertikalnyy-pylesos-tefal-ty1r17f1/p45421",
+        "brand": "Tefal",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 49,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/yy9XRDCVxVc4AngSf80RhbqJ8i2vtTbYL0gycglE.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": 0.0,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1232736",
         "title": "Колонки Sven SPS-820 (2.1), Wood",
@@ -4344,192 +4559,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "47049",
-        "title": "Смарт-часы HUAWEI WATCH 5 (46mm) Purple (Rates-L39L) (55020EVL)",
-        "price": 129890,
-        "old_price": 248990,
-        "url": "https://evrika.com/catalog/smart-chasy-huawei-watch-5-46mm-purple-rates-l39l-55020evl/p47049",
-        "brand": "HUAWEI",
-        "category": "Смарт-часы",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 48,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/CrsnibSCGJK5Yyi2Qhuya7eYQPjDNNUKObrdvY2i.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 129890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47050",
-        "title": "Смарт-часы HUAWEI WATCH 5 (42mm) White (Soc-L19L) (55020EVR)",
-        "price": 129890,
-        "old_price": 248990,
-        "url": "https://evrika.com/catalog/smart-chasy-huawei-watch-5-42mm-white-soc-l19l-55020evr/p47050",
-        "brand": "HUAWEI",
-        "category": "Смарт-часы",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 48,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/XMA8rT8AHTTaTaNFbyW4Lc5dTM7cKBfSKwRrty9o.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 129890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1570452",
-        "title": "Гриль Redmond SteakMaster RGM-M822",
-        "price": 37990,
-        "old_price": 72990,
-        "url": "https://shop.kz/offer/gril-redmond-steakmaster-rgm-m822/",
-        "brand": "REDMOND",
-        "category": "Тостеры, гриль",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 48,
-        "image": "https://static.shop.kz/upload/iblock/bdc/g836tv0lesxlm8k0rvekqawtmna4r9g5/169780_1.JPG",
-        "mpn": "RGM-M822",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 37990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "642294",
-        "title": "Электробритва мужская Braun 300BT",
-        "price": 33990,
-        "old_price": 65890,
-        "url": "https://www.sulpak.kz/g/elektrobritviy-braun-300bt",
-        "brand": "Braun",
-        "category": "britviy_i_epilyatoriy",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 48,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_27_466_0_1_SnGAVE_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 34990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "633300",
-        "title": "Чайник Moulinex BY6R5130",
-        "price": 22990,
-        "old_price": 43990,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-moulinex-by6r5130",
-        "brand": "Moulinex",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 48,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_952_0_1_4LmCZT_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 22990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47047",
-        "title": "Смарт-часы HUAWEI WATCH 5 (42mm) Green (Soc-L19F) (55020EVS)",
-        "price": 119890,
-        "old_price": 227990,
-        "url": "https://evrika.com/catalog/smart-chasy-huawei-watch-5-42mm-green-soc-l19f-55020evs/p47047",
-        "brand": "HUAWEI",
-        "category": "Смарт-часы",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/qI9OrtCbyxigJejHuhTjcSw2SFQ2gYaKHfabn0lo.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 119890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1469038",
         "title": "Ноутбук Lenovo 83Y9001RK LOQ 15IRH11E 15.3\" WUXGA (1920x1200) IPS 165Hz/Intel Core 5 205H up to 4.8GHz (P), 3.6GHz (E) (8C)/8GB/512GB/",
@@ -4590,38 +4619,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 29.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1469037",
-        "title": "Ноутбук Lenovo 82XQ01SJRK IdeaPad Slim 3 15AMN8 15.6\" FHD(1920x1080) IPS/AMD Ryzen 5 40 up to 4.3GHz (4Core)/8GB/512GB/AMD Radeon 610M",
-        "price": 289990,
-        "old_price": 399990,
-        "url": "https://alser.kz/p/noutbuk-lenovo-82xq01sjrk-ideapad-slim-3-15amn8-156-fhd1920x1080-ipsamd-ryzen-5-40-up-to-43ghz-4core8gb512gbamd-radeon-610m",
-        "brand": "Lenovo",
-        "category": "Ноутбуки для учебы, офиса и работы",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 28,
-        "image": "https://s3s.alser.kz/uploads/products/noutbuki-ucheba-rabota-dom/L1MnRuQX7/noutbuk-lenovo-82xq01sjrk-ideapad-slim-3-15amn8-156-fhd1920x1080-ipsamd-ryzen-5-40-up-to-43ghz-4core8gb512gbamd-radeon-610m-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-23T08:40:55+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 28,
-      "fair_discount": 0.0,
-      "base_price": 289990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 28.0
     },
     {
       "product": {
@@ -4718,35 +4715,97 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "637327",
-        "title": "Вытяжка Hansa OMP6555BGH",
-        "price": 59990,
-        "old_price": 109990,
-        "url": "https://www.sulpak.kz/g/viytyazhki-hansa-omp6555bgh",
-        "brand": "Hansa",
-        "category": "viytyazhki",
+        "shop": "technodom",
+        "sku": "233370",
+        "title": "Пресс для чеснока PROFI PLUS 17,5см WMF 1871636030",
+        "price": 19990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/press-dlya-chesnoka-profi-plus-175sm-wmf-233370",
+        "brand": "WMF",
+        "category": "Техника для кухни",
         "group": "kitchen",
         "in_stock": true,
-        "discount_pct": 45,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_12_2955_0_1_t0RqJJ_160.webp",
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233370_1.webp",
         "mpn": null,
-        "rating": null,
-        "reviews_count": null,
+        "rating": 5.0,
+        "reviews_count": 2,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 45,
-      "fair_discount": 45.5,
-      "base_price": 109990,
+      "drop_pct": null,
+      "fair_discount": 44.5,
+      "base_price": 35990,
       "pump_price": null,
-      "value_score": 90,
+      "value_score": 86,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233371",
+        "title": "Молоток для мяса PROFI PLUS 25см WMF 1872946030",
+        "price": 19990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/molotok-dlya-myasa-profi-plus-25sm-wmf-1872946030-233371",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233371_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 44.5,
+      "base_price": 35990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233365",
+        "title": "Набор столовых приборов с собой My2go WMF 1295036040",
+        "price": 39990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/nabor-stolovyh-priborov-s-soboj-my2go-wmf-233365",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233365_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 42.0,
+      "base_price": 68990,
+      "pump_price": null,
+      "value_score": 79,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
         "Честная скидка"
       ],
-      "inflated_gap": -0.5
+      "inflated_gap": null
     },
     {
       "product": {
@@ -4979,7 +5038,7 @@
         "price": 11300,
         "old_price": null,
         "url": "https://shop.kz/offer/kofevarka-kapelnaya-centek-ct-1149/",
-        "brand": null,
+        "brand": "Centek",
         "category": "Кофеварки, кофемашины",
         "group": "kitchen",
         "in_stock": true,
@@ -5064,38 +5123,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "42377",
-        "title": "Варочная панель Hansa BHGI611839",
-        "price": 99990,
-        "old_price": 149990,
-        "url": "https://evrika.com/catalog/varochnaya-panel-hansa-bhgi611839/p42377",
-        "brand": null,
-        "category": "Варочные панели",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 33,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/guVzVqmNWMbrxNajw3r08dBo1f4annzpttiRb80X.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 37.5,
-      "base_price": 159990,
-      "pump_price": null,
-      "value_score": 86,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -4.5
     },
     {
       "product": {
@@ -5225,6 +5252,37 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000049135",
+        "title": "Кофеварка капельная Centek CT-1149",
+        "price": 12382,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/kofevarki-centek-ct-1149",
+        "brand": "Centek",
+        "category": "kofevarki_espresso",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_932_291_0_1_1E6roi_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-10-21T14:09:58+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 34.8,
+      "base_price": 18990,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "43037",
         "title": "Ручной блендер Braun MultiQuick 2 MQ20236MWH",
@@ -5283,6 +5341,68 @@
       "is_pick": true,
       "badges": [
         "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233377",
+        "title": "Ножницы кухонные с открывалкой WMF 1883216030",
+        "price": 19990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/nozhnicy-kuhonnye-s-otkryvalkoj-wmf-1883216030-233377",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233377_1a.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 33.3,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233458",
+        "title": "Половник д/супа PROFI PLUS 30см WMF 1871016030",
+        "price": 19990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/polovnik-profi-plus-30sm-wmf-1871016030-233458",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233458_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 33.3,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
         "Честная скидка"
       ],
       "inflated_gap": null
@@ -5413,6 +5533,37 @@
         "Честная скидка"
       ],
       "inflated_gap": -15.3
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233403",
+        "title": "Набор мисок GOURMET KUECHE 4пр WMF 645709990",
+        "price": 39990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/nabor-misok-gourmet-4pr-wmf-645709990-233403",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233403_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 32.2,
+      "base_price": 58990,
+      "pump_price": null,
+      "value_score": 69,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -5576,6 +5727,37 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "233357",
+        "title": "Салатная пара NUOVA 25см WMF 1291426040",
+        "price": 15990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/salatnaya-para-nuova-25sm-wmf-1291426040-233357",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233357_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 30.4,
+      "base_price": 22990,
+      "pump_price": null,
+      "value_score": 72,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "652386",
         "title": "Ручной отпариватель Braun GS3024 BL",
@@ -5670,6 +5852,37 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "38812",
+        "title": "Принтер струйный Epson L132 для фото СНПЧ А4",
+        "price": 76990,
+        "old_price": 109990,
+        "url": "https://www.technodom.kz/p/printer-strujnyj-epson-l-snpc-a-38812",
+        "brand": "Epson",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 30,
+        "image": "https://api.technodom.kz/f3/api/v1/images/38812_1q.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 13,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 30,
+      "fair_discount": 30.0,
+      "base_price": 109990,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1623478",
         "title": "Фен Dreame Hair dryer Gleam, Pink",
@@ -5698,6 +5911,69 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "650039",
+        "title": "Планшет Huawei MatePad Pro 12.2'' 2025 (PaperMatte inbox keyboard) 512G Black Morandi-W09DK",
+        "price": 351406,
+        "old_price": 499890,
+        "url": "https://www.sulpak.kz/g/planshetiy-huawei-matepad-pro-122-2025-papermatte-inbox-keyboard-512g-black-morandi-w09dk",
+        "brand": "HUAWEI",
+        "category": "planshetiy",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 30,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1816_0_1_OsFdVW_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 30,
+      "fair_discount": 29.7,
+      "base_price": 499890,
+      "pump_price": null,
+      "value_score": 81,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233356",
+        "title": "Ложки Long Drink набор NUOVA 6пр WMF 1291406046",
+        "price": 18990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/lozhki-long-drink-nabor-nuova-6pr-wmf-233356",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233356_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 29.6,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -5765,7 +6041,7 @@
       "product": {
         "shop": "sulpak",
         "sku": "3000039163",
-        "title": "Микроволновая печь Centek CT-1552 Серый CT-1552 Gray",
+        "title": "Микроволновая печь Centek CT-1552 Gray",
         "price": 36048,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/mikrovolnoviye-pechi-centek-21-3108",
@@ -5825,34 +6101,34 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "47318",
-        "title": "Электрическая плита Hansa FCCW53103",
-        "price": 149990,
-        "old_price": 210990,
-        "url": "https://evrika.com/catalog/elektricheskaya-plita-hansa-fccw53103/p47318",
-        "brand": null,
-        "category": "Плиты",
+        "shop": "shopkz",
+        "sku": "1698761",
+        "title": "Чайник Kitfort КТ-6701, Black",
+        "price": 13990,
+        "old_price": 19690,
+        "url": "https://shop.kz/offer/chaynik-kitfort-kt-6701-black/",
+        "brand": "Kitfort",
+        "category": "Чайники, термопоты",
         "group": "kitchen",
         "in_stock": true,
         "discount_pct": 29,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/06cY8wx6fNBYCWUIVlJNux8KGfwHlIleu3XLvvVa.jpg.webp",
-        "mpn": null,
+        "image": "https://static.shop.kz/upload/iblock/5f7/v1hd4ft5ho9nhlajrb0zj8lxd0g9nc24/188037o200.JPG",
+        "mpn": "KT-6701",
         "rating": null,
         "reviews_count": null,
-        "first_seen": "2026-11-21T20:50:58+00:00"
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
       "drop_pct": 29,
-      "fair_discount": 28.6,
-      "base_price": 209990,
+      "fair_discount": 28.9,
+      "base_price": 19690,
       "pump_price": null,
-      "value_score": 73,
+      "value_score": 74,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 0.4
+      "inflated_gap": 0.1
     },
     {
       "product": {
@@ -6136,6 +6412,37 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "263780",
+        "title": "Набор чайных ложек 6пр. Nuova WMF 1291656046",
+        "price": 15990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/nabor-chajnyh-lozhek-6pr-nuova-wmf-1291656046-263780",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/263780_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 27.3,
+      "base_price": 21990,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "286886",
         "title": "Ноутбук Apple MacBook Pro Silver 2024 M4 / 512SSD / 16.2 / Mac OS Sequoia / (MX2T3RU/A)",
         "price": 1355990,
@@ -6164,37 +6471,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 8.3
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "629537",
-        "title": "Смартфон Huawei Nova 13 Pro 12/512GB Black",
-        "price": 249890,
-        "old_price": 341890,
-        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-13-pro-black",
-        "brand": "HUAWEI",
-        "category": "smartfoniy",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 27,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_6298_0_6_0zI6qB_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 26.9,
-      "base_price": 341990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.8
     },
     {
       "product": {
@@ -6331,6 +6607,37 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "233412",
+        "title": "Крышка для сковороды 28см WMF 728399902",
+        "price": 27990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/kryshka-dlya-skovorody-28sm-wmf-728399902-233412",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233412_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 26.3,
+      "base_price": 37990,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "290592",
         "title": "Сушильный автомат Hotpoint TDH 99V W",
         "price": 279990,
@@ -6423,6 +6730,37 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "233459",
+        "title": "Лопатка пластиковая PROFI PLUS 32см WMF 1871596030",
+        "price": 19990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/lopatka-profi-plus-32sm-wmf-1871596030-233459",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233459_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 25.9,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "625243",
         "title": "Утюг Centek CT-2350 Синий",
@@ -6482,6 +6820,37 @@
         "Честная скидка"
       ],
       "inflated_gap": 4.5
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "253044",
+        "title": "Принтер струйный Epson L121 для фото СНПЧ А4",
+        "price": 69990,
+        "old_price": 93990,
+        "url": "https://www.technodom.kz/p/printer-strujnyj-epson-l-121-snpch-a4-c11cd76414-253044",
+        "brand": "Epson",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 26,
+        "image": "https://api.technodom.kz/f3/api/v1/images/253044_1.webp",
+        "mpn": null,
+        "rating": 4.95,
+        "reviews_count": 20,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 25.5,
+      "base_price": 93990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -6803,6 +7172,38 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "654010",
+        "title": "LED телевизор Samsung UE50U8000HUXCE",
+        "price": 239990,
+        "old_price": 299990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-ue50u8000huxce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "discount_pct": 20,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_21188_0_1_O6tqDv_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-19T00:44:36+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 24.6,
+      "base_price": 318287,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -4.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "640244",
         "title": "Neo QLED телевизор Samsung QE65QN70FAUXCE",
         "price": 529990,
@@ -6863,6 +7264,37 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 13.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233441",
+        "title": "Кофейник KULT WMF 630796030",
+        "price": 69990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/kofejnik-kult-wmf-630796030-233441",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233441_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.9,
+      "base_price": 91990,
+      "pump_price": null,
+      "value_score": 61,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -6957,6 +7389,161 @@
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44783",
+        "title": "Беспроводная колонка JBL JBLGO4BLK",
+        "price": 19990,
+        "old_price": 25990,
+        "url": "https://evrika.com/catalog/besprovodnaya-kolonka-jblgo4blk/p44783",
+        "brand": "JBL",
+        "category": "Беспроводные колонки",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 23,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/P4Vrrol7VXwnl8NSnKrwTNfWRTW9xpyYZDtGKel0.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 23.1,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44784",
+        "title": "Беспроводная колонка JBL JBLGO4BLU",
+        "price": 19990,
+        "old_price": 25990,
+        "url": "https://evrika.com/catalog/besprovodnaya-kolonka-jblgo4blu/p44784",
+        "brand": "JBL",
+        "category": "Беспроводные колонки",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 23,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/4G2kakVFmOGxj0phUvAXY1I6gtmPr4vhlc4i92iT.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 23.1,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44785",
+        "title": "Беспроводная колонка JBL JBLGO4PUR",
+        "price": 19990,
+        "old_price": 25990,
+        "url": "https://evrika.com/catalog/besprovodnaya-kolonka-jblgo4pur/p44785",
+        "brand": "JBL",
+        "category": "Беспроводные колонки",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 23,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/mSh7O8AVkEs6WY6yyRwcPxWbYACaWWCctbB1JLQZ.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 23.1,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44788",
+        "title": "Беспроводная колонка JBL JBLGO4PINK",
+        "price": 19990,
+        "old_price": 25990,
+        "url": "https://evrika.com/catalog/besprovodnaya-kolonka-jblgo4pink/p44788",
+        "brand": "JBL",
+        "category": "Беспроводные колонки",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 23,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/HOm49Y38RB0arM1THX1oqeGEo28nYYtXDW7AUn9h.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 23.1,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "46342",
+        "title": "Беспроводная колонка JBLGO4WHT",
+        "price": 19990,
+        "old_price": 25990,
+        "url": "https://evrika.com/catalog/besprovodnaya-kolonka-jblgo4wht/p46342",
+        "brand": null,
+        "category": "Беспроводные колонки",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 23,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/k8ojt1wi3kcNNuXMLM4oK1L7kmjsMLxbyFI1vdWR.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 23.1,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -7082,6 +7669,99 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233449",
+        "title": "Графин для воды 1 л BASIC WMF",
+        "price": 39990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/grafin-dlya-vody-15l-basic-wmf-617726040-233449",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233449_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-11-04T16:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.1,
+      "base_price": 51990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233409",
+        "title": "Мельница для специй на батарейках CERAMILL WMF 667346030",
+        "price": 49990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/melnicza-na-batarejkakh-ceramill-wmf-667346030-233409",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233409_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.1,
+      "base_price": 64990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "263086",
+        "title": "Сотейник Haxagon Profi Resist 28см WMF 1756386411",
+        "price": 99990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/sotejnik-haxagon-profi-resist-28sm-wmf-1756386411-263086",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/263086_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.1,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -7335,6 +8015,68 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "263124",
+        "title": "Кисточка силиконовая Profi Plus WMF 1874986030",
+        "price": 13990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/kistochka-silikonovaya-profi-plus-wmf-1874986030-263124",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/263124_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 22.2,
+      "base_price": 17990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "263101",
+        "title": "Доска разделочная из акации 40х32х4см Acacia WMF 1879984500",
+        "price": 59990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/doska-razdelochnaya-acacia-wmf-1879984500-263101",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/263101_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 22.1,
+      "base_price": 76990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "287549",
         "title": "Стиральная машина Beko B3WFR56H2WWB",
         "price": 159990,
@@ -7457,6 +8199,37 @@
         "Честная скидка"
       ],
       "inflated_gap": 6.3
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "286030",
+        "title": "Доска разделочная со сливом 26х20см WMF 1886869990",
+        "price": 17990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/doska-razdelochnaya-so-slivom-26h20sm-wmf-1886869990-286030",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/286030_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 21.7,
+      "base_price": 22990,
+      "pump_price": null,
+      "value_score": 51,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -7586,37 +8359,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "40052",
-        "title": "Комбинированная плита Hansa FCMX68123",
-        "price": 269990,
-        "old_price": 309990,
-        "url": "https://evrika.com/catalog/kombinirovannaya-plita-hansa-fcmx68123/p40052",
-        "brand": null,
-        "category": "Плиты",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 13,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/9S5TbSpOpTLwFvaYcEFVcSbcP9b3XFwEDNzHiXTa.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-21T20:50:58+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 13,
-      "fair_discount": 20.6,
-      "base_price": 339990,
-      "pump_price": null,
-      "value_score": 59,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -7.6
     },
     {
       "product": {
@@ -7777,6 +8519,37 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "233433",
+        "title": "Штопор VINO WMF 658257920",
+        "price": 34990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/shtopor-vino-wmf-658257920-233433",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233433_1y.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.5,
+      "base_price": 43990,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1633816",
         "title": "Фен Remington Style Edition D3171GP, Black-Silver",
@@ -7836,99 +8609,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1621441",
-        "title": "Электробритва Remington F4000, Black-Blue",
-        "price": 43790,
-        "old_price": 54990,
-        "url": "https://shop.kz/offer/elektrobritva-remington-f4000-black-blue/",
-        "brand": "Remington",
-        "category": "Электробритвы, эпиляторы",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 20,
-        "image": "https://static.shop.kz/upload/iblock/cae/o6bq5smvqevzncb42teifc1ef3po356r/174463s1.jpg",
-        "mpn": "F4000",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 20.4,
-      "base_price": 54990,
-      "pump_price": null,
-      "value_score": 59,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "33360",
-        "title": "Мясорубка KENWOOD MG 510",
-        "price": 79990,
-        "old_price": 114990,
-        "url": "https://evrika.com/catalog/myasorubka-kenwood-mg-510/p33360",
-        "brand": null,
-        "category": "Мясорубки",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/rzxgPXuOKtooRDk9RwIlSi3qFtfWIK19rePAJ3SR.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 20.0,
-      "base_price": 99990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 10.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "656348",
-        "title": "Смарт часы Amazfit Active Max Black A2557",
-        "price": 71990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-amazfit-a2557",
-        "brand": "Amazfit",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6378_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-13T18:05:43+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 20.0,
-      "base_price": 89990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -7996,31 +8676,33 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "650448",
-        "title": "Встраиваемая посудомоечная машина Hansa ZID445KH",
-        "price": 119990,
-        "old_price": 149990,
-        "url": "https://www.sulpak.kz/g/vstraivaemiye-posudomoechniye-mashiniy-hansa-zid445kh",
-        "brand": "Hansa",
-        "category": "vstraivaemiye_posudomoechniye_mashiniy",
-        "group": "kitchen",
+        "sku": "656348",
+        "title": "Смарт часы Amazfit Active Max Black A2557",
+        "price": 71990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-amazfit-a2557",
+        "brand": "Amazfit",
+        "category": "smart_chasiy",
+        "group": "phones",
         "in_stock": true,
-        "discount_pct": 20,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_40_925_0_1_gDIubh_160.webp",
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6378_0_2_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": null,
-        "first_seen": "2026-10-12T15:53:08+00:00"
+        "first_seen": "2026-11-13T18:05:43+00:00"
       },
       "signal": "drop",
-      "drop_pct": 20,
+      "drop_pct": null,
       "fair_discount": 20.0,
-      "base_price": 149990,
+      "base_price": 89990,
       "pump_price": null,
-      "value_score": 36,
+      "value_score": 58,
       "is_pick": false,
-      "badges": [],
-      "inflated_gap": 10.0
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8086,6 +8768,68 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "233402",
+        "title": "Солонка-перечница 2шт WMF 634546040",
+        "price": 19990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/solonka-perechnicza-2sht-wmf-634546040-233402",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233402_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.0,
+      "base_price": 24990,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "233378",
+        "title": "Доска разделочная со сливом 38х25см WMF 1886879990",
+        "price": 23990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/doska-razdelochnaya-so-slivom-38h25sm-wmf-1886879990-233378",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233378_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.0,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "630784",
         "title": "Комбинированная плита Artel Milagro 50 10-E",
@@ -8109,193 +8853,6 @@
       "base_price": 115990,
       "pump_price": null,
       "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47962",
-        "title": "Термопот Kitfort КТ-2517",
-        "price": 50990,
-        "old_price": 63390,
-        "url": "https://evrika.com/catalog/termopot-kitfort-kt-2517/p47962",
-        "brand": null,
-        "category": "Термопоты",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 20,
-        "image": null,
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 19.6,
-      "base_price": 63390,
-      "pump_price": null,
-      "value_score": 57,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "628407",
-        "title": "Кофеварка рожковая Centek CT-1171",
-        "price": 54214,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/kofevarki-centek-ct-1171",
-        "brand": "Centek",
-        "category": "kofevarki_espresso",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_932_294_0_1_fGC3ps_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-10-27T14:54:01+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 19.1,
-      "base_price": 66990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "44528",
-        "title": "Духовой шкаф Hansa BOES686611",
-        "price": 169990,
-        "old_price": 189990,
-        "url": "https://evrika.com/catalog/duhovoy-shkaf-hansa-boes686611/p44528",
-        "brand": null,
-        "category": "Духовые шкафы",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 11,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/Y4XHeyP1G8vEMYUkRrCztMcyCCsQTfWyYv4iXk6x.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-21T20:50:58+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 11,
-      "fair_discount": 19.0,
-      "base_price": 209990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -8.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "649305",
-        "title": "Электрическая плита Gorenje GEC5A20WG",
-        "price": 169990,
-        "old_price": 309990,
-        "url": "https://www.sulpak.kz/g/gazoviye-i-elektricheskie-plitiy-gorenje-gec5a20wg",
-        "brand": "Gorenje",
-        "category": "plitiy",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 45,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_16_2377_0_1_y3kFHS_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 45,
-      "fair_discount": 19.0,
-      "base_price": 209990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 26.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48023",
-        "title": "Наушники беспроводные JBLT730BTBLK черный",
-        "price": 29990,
-        "old_price": 36990,
-        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt730btblk-chernyy/p48023",
-        "brand": null,
-        "category": "Наушники",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 19,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/kUMDhfN3R82tL7j8TZHccME3uhca8ptltAN6sgoA.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 19,
-      "fair_discount": 18.9,
-      "base_price": 36990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48024",
-        "title": "Наушники беспроводные JBLT730BTWHT белый",
-        "price": 29990,
-        "old_price": 36990,
-        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt730btwht-belyy/p48024",
-        "brand": null,
-        "category": "Наушники",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 19,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/zanh2Z0W6eRKHQ8QCicLCBfbi6R1ZSr99l9Zfl9c.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 19,
-      "fair_discount": 18.9,
-      "base_price": 36990,
-      "pump_price": null,
-      "value_score": 56,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -8399,6 +8956,37 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "653687",
+        "title": "Кофемашина Krups EA402HE0",
+        "price": 299990,
+        "old_price": 369990,
+        "url": "https://www.sulpak.kz/g/kofemashiniy-krups-ea402he0",
+        "brand": "Krups",
+        "category": "kofemashiniy",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 19,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_931_257_0_6_gMfkJz_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-02T16:29:23+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 19,
+      "fair_discount": 18.9,
+      "base_price": 369990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.1
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "653482",
         "title": "Ноутбук Acer e10 ETBook E14P Ryzen 3 3100U 8 GB / SSD 256GB / Встроенная графика / Windows 11 Home / ZL.OTH11.088",
         "price": 194990,
@@ -8462,35 +9050,34 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "44272",
-        "title": "Стирально-сушильная машина Samsung BESPOKE AI WD90DG5G34BELD",
-        "price": 349990,
-        "old_price": 429990,
-        "url": "https://evrika.com/catalog/stiralnaya-mashina-samsung-wd90dg5g34beld/p44272",
-        "brand": "Samsung",
-        "category": "Стиральные машины",
-        "group": "home",
+        "shop": "technodom",
+        "sku": "233360",
+        "title": "Ложка для подачи овощей NUOVA WMF 1291586040",
+        "price": 12990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/lozhka-dlya-podachi-ovoshej-nuova-wmf-1291586040-233360",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
         "in_stock": true,
-        "discount_pct": 19,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/jxENxFF6TeBDydtdxP2BryLfsMsnhNotSXMOjc4c.png.webp",
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233360_1.webp",
         "mpn": null,
         "rating": null,
-        "reviews_count": null,
+        "reviews_count": 0,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 19,
-      "fair_discount": 18.6,
-      "base_price": 429990,
+      "drop_pct": null,
+      "fair_discount": 18.8,
+      "base_price": 15990,
       "pump_price": null,
-      "value_score": 65,
+      "value_score": 46,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
+        "Честная скидка"
       ],
-      "inflated_gap": 0.4
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8553,99 +9140,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 9.7
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48019",
-        "title": "Наушники беспроводные JBLT530BTBLKEU черные",
-        "price": 21990,
-        "old_price": 26990,
-        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt530btblkeu-chernye/p48019",
-        "brand": null,
-        "category": "Наушники",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 19,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/GTYbIeASXOvhgT1UwxIm194sJXcQUdit2tnvbWf1.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 19,
-      "fair_discount": 18.5,
-      "base_price": 26990,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48021",
-        "title": "Наушники беспроводные JBLT530BTBLUEU синий",
-        "price": 21990,
-        "old_price": 26990,
-        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt530btblueu-siniy/p48021",
-        "brand": null,
-        "category": "Наушники",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 19,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/moQ6csBMchnviPm0Pk3HFTdDkNpmOIJ7X3fOkCeo.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 19,
-      "fair_discount": 18.5,
-      "base_price": 26990,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48022",
-        "title": "Наушники беспроводные JBLT530BTWHTEU белые",
-        "price": 21990,
-        "old_price": 26990,
-        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt530btwhteu-belye/p48022",
-        "brand": null,
-        "category": "Наушники",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 19,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/qxA14OVGgQm5HGLZTcz4Pp8NVWUKRyD3Js0ZZ4y3.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 19,
-      "fair_discount": 18.5,
-      "base_price": 26990,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -8742,677 +9236,123 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "48371",
-        "title": "Аэрогриль Braun TD3030IBK",
-        "price": 89990,
-        "old_price": 144990,
-        "url": "https://evrika.com/catalog/aerogril-braun-td3030ibk/p48371",
-        "brand": "Braun",
-        "category": "Грили",
-        "group": "kitchen",
+        "shop": "sulpak",
+        "sku": "653180",
+        "title": "Беспроводные наушники JBL Tune 530BT Lavender",
+        "price": 21990,
+        "old_price": 26990,
+        "url": "https://www.sulpak.kz/g/naushniki-jbl-jbl-tune-530bt-fioletoviyj",
+        "brand": "JBL",
+        "category": "naushniki",
+        "group": "phones",
         "in_stock": true,
-        "discount_pct": 38,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/K6gLgMFtJ2SCE2TmModrpUbtcnKPBs902nYiqgd1.webp.webp",
+        "discount_pct": 19,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4280_0_1_1LhBhf_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 18.2,
-      "base_price": 109990,
+      "drop_pct": 19,
+      "fair_discount": 18.5,
+      "base_price": 26990,
       "pump_price": null,
       "value_score": 61,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 19.8
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47019",
-        "title": "Кофемашина Delonghi ECAM22.110.SB",
-        "price": 179990,
-        "old_price": 259990,
-        "url": "https://evrika.com/catalog/kofemashina-delonghi-ecam22-110-sb/p47019",
-        "brand": "DeLonghi",
-        "category": "Кофеварки и кофемашины",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 31,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/VzUSDal553KN6OApJMUuDmO2ozvbqB64MQcd9Gmw.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 18.2,
-      "base_price": 219990,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 12.8
+      "inflated_gap": 0.5
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "303168",
-        "title": "Кофемашина Delonghi ECAM-22.110.SB-1",
-        "price": 179990,
-        "old_price": 219990,
-        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-22-110-sb-1-303168",
-        "brand": "Delonghi",
-        "category": "Техника для кухни",
-        "group": "kitchen",
+        "shop": "alser",
+        "sku": "1458810",
+        "title": "Смартфон Apple iPhone 17 Pro 12/512GB, Cosmic Orange (MG8M4HX/A)",
+        "price": 829990,
+        "old_price": null,
+        "url": "https://alser.kz/p/smartfon-apple-iphone-17-pro-512gb-cosmic-orange-mg8m4hxa",
+        "brand": "Apple",
+        "category": "Смартфоны",
+        "group": "phones",
         "in_stock": true,
-        "discount_pct": 18,
-        "image": "https://api.technodom.kz/f3/api/v1/images/303168_1.webp",
+        "discount_pct": null,
+        "image": "https://s3s.alser.kz/uploads/products/smartfony-apple/KmYaxu5We/smartfon-apple-iphone-17-pro-512gb-cosmic-orange-mg8m4hxa-w160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "first_seen": "2026-11-10T13:01:06+00:00"
+        "first_seen": "2026-11-12T18:42:51+00:00"
       },
       "signal": "drop",
-      "drop_pct": 18,
-      "fair_discount": 18.2,
-      "base_price": 219990,
+      "drop_pct": null,
+      "fair_discount": 9.9,
+      "base_price": 920990,
       "pump_price": null,
-      "value_score": 55,
+      "value_score": 52,
       "is_pick": false,
       "badges": [
-        "Честная скидка"
+        "Топ-Бренд"
       ],
-      "inflated_gap": -0.2
+      "inflated_gap": null
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "286161",
-        "title": "Стиральная машина с сушкой Samsung WD18DB8995BZLD",
-        "price": 899990,
-        "old_price": 1299990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-samsung-wd18db8995bzld-286161",
-        "brand": "Samsung",
-        "category": "Бытовая техника",
-        "group": "home",
+        "shop": "alser",
+        "sku": "1459348",
+        "title": "Смарт часы HUAWEI WATCH GT 6 Pro (46mm), Titanium",
+        "price": 189290,
+        "old_price": 219890,
+        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-6-pro-46mm-titanium",
+        "brand": "Huawei",
+        "category": "Все Smart часы",
+        "group": "other",
         "in_stock": true,
-        "discount_pct": 31,
-        "image": "https://api.technodom.kz/f3/api/v1/images/286161_1.webp",
+        "discount_pct": 14,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/NZGK4UQNR/smart-casy-huawei-watch-gt-6-pro-46mm-titanium-w160.webp",
         "mpn": null,
         "rating": 5.0,
-        "reviews_count": 1,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "reviews_count": 18,
+        "first_seen": "2026-11-12T18:42:51+00:00"
       },
       "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 18.2,
-      "base_price": 1099990,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 28.2
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "297020",
-        "title": "Встраиваемая посудомоечная машина Hansa ZID645KH",
-        "price": 139990,
-        "old_price": 169990,
-        "url": "https://www.technodom.kz/p/vstraivaemaya-posudomoechnaya-mashina-hansa-zid645kh-297020",
-        "brand": "Hansa",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 18,
-        "image": "https://api.technodom.kz/f3/api/v1/images/297020_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-17T13:50:54+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 18,
-      "fair_discount": 17.6,
-      "base_price": 169990,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 9.2
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "42341",
-        "title": "Кофемашина DeLonghi ECAM220.22.GB",
-        "price": 189990,
-        "old_price": 259990,
-        "url": "https://evrika.com/catalog/kofemashina-delonghi-ecam220-22-gb/p42341",
-        "brand": "DeLonghi",
-        "category": "Кофеварки и кофемашины",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 27,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/pdrd6NcC6XqvnbNHr20OfhWipWRBKsrOF0aYhG2i.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 17.4,
-      "base_price": 229990,
-      "pump_price": null,
-      "value_score": 53,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 9.6
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "288872",
-        "title": "Стиральная машина Hotpoint WSH7291VBX",
-        "price": 189990,
-        "old_price": 229990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hotpoint-wsh7291vbx-288872",
-        "brand": "Hotpoint",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 17,
-        "image": "https://api.technodom.kz/f3/api/v1/images/288872_1a.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 17.4,
-      "base_price": 229990,
+      "drop_pct": 14,
+      "fair_discount": 9.1,
+      "base_price": 208275,
       "pump_price": null,
       "value_score": 47,
       "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
+      "badges": [],
+      "inflated_gap": 4.9
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "303169",
-        "title": "Кофемашина Delonghi ECAM-220.22.GB, Magnifica Start-1",
-        "price": 189990,
-        "old_price": 229990,
-        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-220-22-gb-magnifica-start-1-303169",
-        "brand": "Delonghi",
-        "category": "Техника для кухни",
-        "group": "kitchen",
+        "shop": "alser",
+        "sku": "1464219",
+        "title": "Наушники беспроводные Huawei FreeClip2, белый",
+        "price": 69758,
+        "old_price": 79890,
+        "url": "https://alser.kz/p/nausniki-besprovodnye-huawei-freeclip2-belyj",
+        "brand": "Huawei",
+        "category": "Huawei",
+        "group": "phones",
         "in_stock": true,
-        "discount_pct": 17,
-        "image": "https://api.technodom.kz/f3/api/v1/images/303169_5.webp",
+        "discount_pct": 13,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-naushniki/bxONeuNx0/nausniki-besprovodnye-huawei-freeclip2-belyj-w160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "first_seen": "2026-11-10T13:01:06+00:00"
+        "first_seen": "2026-11-11T18:14:24+00:00"
       },
       "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 17.4,
-      "base_price": 229990,
-      "pump_price": null,
-      "value_score": 53,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48262",
-        "title": "Встраиваемая посудомоечная машина Gorenje GV520E11",
-        "price": 149990,
-        "old_price": 225990,
-        "url": "https://evrika.com/catalog/vstraivaemaya-posudomoechnaya-mashina-gorenje-gv520e11/p48262",
-        "brand": "Gorenje",
-        "category": "Встраиваемые посудомоечные машины",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 34,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/MdpXNcU2cc4sGKuIxCZjUl9GIllYTuIgJKVLB7tq.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 34,
-      "fair_discount": 16.7,
-      "base_price": 179990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 34.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "295805",
-        "title": "Стиральная машина с сушкой Gressel UWS603",
-        "price": 199990,
-        "old_price": 319990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-gressel-uws603-295805",
-        "brand": "Gressel",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 38,
-        "image": "https://api.technodom.kz/f3/api/v1/images/295805_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-12T15:53:08+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 16.7,
-      "base_price": 239990,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.3
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "46265",
-        "title": "Телевизор Dreame 65\" Vivid QLED 4K Q100 65Q100",
-        "price": 334990,
-        "old_price": 459990,
-        "url": "https://evrika.com/catalog/televizor-dreame-vista-4k-q100-65-65q100/p46265",
-        "brand": null,
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "discount_pct": 27,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/kjrcjMcXhAOyVCA0dkt5uwaAWcNbQzWIdtuM3xKG.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 16.3,
-      "base_price": 399990,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 10.7
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "46738",
-        "title": "Телевизор Samsung 43\" QLED HD Smart QE43Q8FAAUXKZ",
-        "price": 259990,
-        "old_price": 349990,
-        "url": "https://evrika.com/catalog/televizor-43-samsung-qe43q8faauxkz-qled-hd-smart/p46738",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "discount_pct": 26,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/Ybt0rrzeU2YhDctPUGkDVbV9zqdVT04qtax3dRvJ.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 16.1,
-      "base_price": 309990,
-      "pump_price": null,
-      "value_score": 61,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 9.9
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "283797",
-        "title": "Стиральная машина Midea MFK03W80BS-C",
-        "price": 159990,
-        "old_price": 224990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-midea-mfk03w80bs-c-283797",
-        "brand": "Midea",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 29,
-        "image": "https://api.technodom.kz/f3/api/v1/images/283797_1a.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 15.8,
-      "base_price": 189990,
+      "drop_pct": 13,
+      "fair_discount": 7.8,
+      "base_price": 75644,
       "pump_price": null,
       "value_score": 45,
       "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 13.2
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "33463",
-        "title": "Утюг Weber EC-2096",
-        "price": 10990,
-        "old_price": 12990,
-        "url": "https://evrika.com/catalog/utyug-weber-ec-2096/p33463",
-        "brand": null,
-        "category": "Утюги",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 15,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/t5hrVGbn4i93bXhqQIAR2DX8PzgTT6hPrCEIk8t7.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 15,
-      "fair_discount": 15.4,
-      "base_price": 12990,
-      "pump_price": null,
-      "value_score": 50,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "44357",
-        "title": "Многофункциональный духовой шкаф Gorenje BOS6737E06B",
-        "price": 229990,
-        "old_price": 369990,
-        "url": "https://evrika.com/catalog/vstr-duhovoy-shkaf-gorenje-bos6737e06b/p44357",
-        "brand": "Gorenje",
-        "category": "Духовые шкафы",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 38,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/VfIFhsd6pvrzd3MGmljk2OVUC3hAHjV5VGkrbM6W.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 14.8,
-      "base_price": 269990,
-      "pump_price": null,
-      "value_score": 49,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 23.2
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "287556",
-        "title": "Стиральная машина Beko B3WFR57H2A",
-        "price": 199990,
-        "old_price": 259990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-beko-b3wfr57h2a-287556",
-        "brand": "Beko",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 23,
-        "image": "https://api.technodom.kz/f3/api/v1/images/287556_1.webp",
-        "mpn": null,
-        "rating": 4.5,
-        "reviews_count": 2,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 13.0,
-      "base_price": 229990,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
       "badges": [],
-      "inflated_gap": 10.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "288870",
-        "title": "Стиральная машина Hotpoint WSH7290VWB",
-        "price": 139990,
-        "old_price": 214990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hotpoint-wsh7290vwb-288870",
-        "brand": "Hotpoint",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 35,
-        "image": "https://api.technodom.kz/f3/api/v1/images/288870_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 3,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 12.5,
-      "base_price": 159990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 22.5
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "288873",
-        "title": "Стиральная машина Hotpoint WSH8291VWX",
-        "price": 149990,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hotpoint-wsh8291vwx-288873",
-        "brand": "Hotpoint",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/288873_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 11.8,
-      "base_price": 169990,
-      "pump_price": null,
-      "value_score": 38,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "304635",
-        "title": "Мультипортовый адаптер Baseus UltraJoy 7-in-1 Space Grey (B00052805813-00)",
-        "price": 17990,
-        "old_price": 25990,
-        "url": "https://www.technodom.kz/p/multiportovyy-adapter-baseus-ultrajoy-7-in-1-space-grey-b00052805813-00-304635",
-        "brand": "Baseus",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 31,
-        "image": "https://api.technodom.kz/f3/api/v1/images/304635_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-08T13:56:04+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 10.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "297953",
-        "title": "Смарт Часы Amazfit Bip 6 A2435 Black",
-        "price": 44990,
-        "old_price": 49990,
-        "url": "https://www.technodom.kz/p/smart-chasy-amazfit-bip-6-a2435-black-297953",
-        "brand": "Amazfit",
-        "category": "Смартфоны и гаджеты",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 10,
-        "image": "https://api.technodom.kz/f3/api/v1/images/297953_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-01T13:42:26+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 10,
-      "fair_discount": 10.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "297778",
-        "title": "Морозильник Hansa FS2959.5W",
-        "price": 179990,
-        "old_price": 199990,
-        "url": "https://www.technodom.kz/p/morozilnik-hansa-fs2959-5w-297778",
-        "brand": "Hansa",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 10,
-        "image": "https://api.technodom.kz/f3/api/v1/images/297778_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-21T13:16:13+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 10,
-      "fair_discount": 10.0,
-      "base_price": 199990,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "287532",
-        "title": "Смарт-часы Garmin Fenix 8 51mm сапфир темный силикон 010-02905-21",
-        "price": 611990,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/smart-chasy-garmin-fenix-8-51mm-sapfir-temnyy-silikon-010-02905-21-287532",
-        "brand": "Garmin",
-        "category": "Смартфоны и гаджеты",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/287532_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 10.0,
-      "base_price": 679990,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
+      "inflated_gap": 5.2
     }
   ],
   "shops": [
@@ -9426,42 +9366,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-11-30T03:47:01+00:00",
-      "item_count": 2791,
+      "last_crawl": "2026-11-30T15:51:55+00:00",
+      "item_count": 2827,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-11-30T03:47:01+00:00",
-      "item_count": 13002,
+      "last_crawl": "2026-11-30T15:51:55+00:00",
+      "item_count": 13003,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-11-30T03:47:01+00:00",
-      "item_count": 3870,
+      "last_crawl": "2026-11-30T15:51:55+00:00",
+      "item_count": 3911,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-11-30T03:47:01+00:00",
-      "item_count": 10200,
+      "last_crawl": "2026-11-30T15:51:55+00:00",
+      "item_count": 10209,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-11-30T03:47:01+00:00",
-      "item_count": 2356,
+      "last_crawl": "2026-11-30T15:51:55+00:00",
+      "item_count": 2359,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 32219,
-    "total_deals": 300,
-    "avg_discount": 31.4
+    "total_products": 32309,
+    "total_deals": 298,
+    "avg_discount": 32.0
   }
 }
