@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:20:53.958711+00:00",
+  "updated_at": "2026-11-30T07:03:16.099223+00:00",
   "deals": [
     {
       "product": {
@@ -4461,6 +4461,38 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17000000123",
+        "title": "Мультистайлер ROWENTA CF 4230 F0",
+        "price": 26990,
+        "old_price": 53990,
+        "url": "https://www.mechta.kz/product/multistayler-rowenta-cf-4230-f0/",
+        "brand": "Rowenta",
+        "category": "Мультистайлеры",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/8e187e7c-16b0-11ec-a23f-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 44.9,
+      "base_price": 48990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 5.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200003999",
         "title": "Мышка игровая ZOWIE ZA13-C 9H.N3HBB.A2E",
         "price": 12990,
@@ -4653,6 +4685,37 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "12000068087",
+        "title": "Электрочайник TEFAL KO 120B30",
+        "price": 11490,
+        "old_price": 22990,
+        "url": "https://www.mechta.kz/product/elektrochaynik-tefal-ko-120b30/",
+        "brand": "Tefal",
+        "category": "Электрические чайники",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/6ff0c522-36ee-11e7-80c9-2c768a5d3553?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 42.5,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 7.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200017261",
         "title": "Наушники HUAWEI FreeBuds Pro 4 (Белый)(MCHN05)(T0022)(Piano-T180)",
         "price": 59990,
@@ -4749,6 +4812,68 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "30000000504",
+        "title": "Плойка ROWENTA CF 4102FO",
+        "price": 10490,
+        "old_price": 20990,
+        "url": "https://www.mechta.kz/product/ployka-rowenta-cf-4102fo/",
+        "brand": "Rowenta",
+        "category": "Плойки",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/6e29fbd1-1803-11eb-a235-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 41.7,
+      "base_price": 17990,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 8.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200003563",
+        "title": "Мультитриммер ROWENTA TN 8931 F4",
+        "price": 13990,
+        "old_price": 27990,
+        "url": "https://www.mechta.kz/product/multitrimmer-rowenta-tn-8931-f4/",
+        "brand": "Rowenta",
+        "category": "Триммеры",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/3828a055-7127-11ed-a250-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 41.7,
+      "base_price": 23990,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 8.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200015462",
         "title": "Соковыжималка Nutribullet NBJ 100G",
         "price": 69990,
@@ -4777,6 +4902,68 @@
         "Честная скидка"
       ],
       "inflated_gap": 10.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200000308",
+        "title": "Фен ROWENTA CV 6135 F0",
+        "price": 18990,
+        "old_price": 37990,
+        "url": "https://www.mechta.kz/product/fen-rowenta-cv-6135-f0/",
+        "brand": "Rowenta",
+        "category": "Фены",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/5b252bc3-e08e-11ec-a24a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 40.6,
+      "base_price": 31990,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 9.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200002144",
+        "title": "Фен ROWENTA CV 5623 F0",
+        "price": 12490,
+        "old_price": 24990,
+        "url": "https://www.mechta.kz/product/fen-rowenta-cv-5623-f0/",
+        "brand": "Rowenta",
+        "category": "Фены",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/06134f0c-3fa8-11ed-a24a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 40.5,
+      "base_price": 20990,
+      "pump_price": null,
+      "value_score": 82,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 9.5
     },
     {
       "product": {
@@ -4876,98 +5063,284 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "30000006407",
-        "title": "Водонагреватель ARISTON ABSE VLS PRO PW 30",
-        "price": 77890,
-        "old_price": 125990,
-        "url": "https://www.mechta.kz/product/vodonagrevatel-ariston-abse-vls-pro-pw-30/",
-        "brand": "Ariston",
-        "category": "Накопительные водонагреватели",
-        "group": "home",
+        "sku": "17200010937",
+        "title": "Триммер для бороды ROWENTA TN 9118 F0",
+        "price": 19490,
+        "old_price": 38990,
+        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-rowenta-tn-9118-f0/",
+        "brand": "Rowenta",
+        "category": "Триммеры",
+        "group": "beauty",
         "in_stock": true,
-        "discount_pct": 38,
-        "image": "https://pi.mdev.kz/8bdbead4-de51-429d-9830-0fc4dbaf2d1c?w=400",
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/40ccc419-ecb9-11ee-a265-005056b6e990?w=400",
         "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
+        "rating": null,
+        "reviews_count": 0,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 38.2,
-      "base_price": 125990,
+      "drop_pct": 50,
+      "fair_discount": 39.1,
+      "base_price": 31990,
       "pump_price": null,
-      "value_score": 56,
+      "value_score": 81,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 10.9
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17000001288",
+        "title": "Ручной отпариватель TEFAL DT 6131E0",
+        "price": 18990,
+        "old_price": 37990,
+        "url": "https://www.mechta.kz/product/ruchnoy-otparivatel-tefal-dt-6131e0/",
+        "brand": "Tefal",
+        "category": "Отпариватели для одежды",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/5f101f2b-42c1-11ec-a240-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 38.7,
+      "base_price": 30990,
+      "pump_price": null,
+      "value_score": 87,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 11.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000006725",
+        "title": "Триммер для бороды ROWENTA TN 3800F4",
+        "price": 15990,
+        "old_price": 31990,
+        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-rowenta-tn-3800f4/",
+        "brand": "Rowenta",
+        "category": "Триммеры",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/4b49199f-f372-11eb-a23f-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 38.5,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 81,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 11.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200000311",
+        "title": "Электрочайник TEFAL KO 150130 белый",
+        "price": 12990,
+        "old_price": 25990,
+        "url": "https://www.mechta.kz/product/elektrochaynik-tefal-ko-150130-belyy/",
+        "brand": "Tefal",
+        "category": "Электрические чайники",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/b8022fe7-e877-11ec-a24a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 38.1,
+      "base_price": 20990,
+      "pump_price": null,
+      "value_score": 87,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 11.9
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000047094",
+        "title": "Кофеварка MOULINEX FG 360830",
+        "price": 17990,
+        "old_price": 35990,
+        "url": "https://www.mechta.kz/product/kofevarka-moulinex-fg-360830/",
+        "brand": "Moulinex",
+        "category": "Кофеварки капельные",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/5a918dd5-60dd-48e8-9fb1-21bdceacad8b?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 37.9,
+      "base_price": 28990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 12.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000045095",
+        "title": "Сушилка для овощей и фруктов Tefal Fruit Air DF100830",
+        "price": 43490,
+        "old_price": 86990,
+        "url": "https://www.mechta.kz/product/sushilka-dlya-ovoshchey-i-fruktov-tefal-fruit-air-df100830/",
+        "brand": "Tefal",
+        "category": "Сушилки для овощей и фруктов",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/4523f7ef-837e-11e9-a221-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 37.0,
+      "base_price": 68990,
+      "pump_price": null,
+      "value_score": 85,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 13.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000069034",
+        "title": "Соковыжималка MOULINEX JU 610D10",
+        "price": 45990,
+        "old_price": 91990,
+        "url": "https://www.mechta.kz/product/sokovyjimalka-moulinex-ju-610d10/",
+        "brand": "Moulinex",
+        "category": "Соковыжималки",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/c5cf0d2b-4cea-11e7-80c0-704d7bb5791d?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 35.2,
+      "base_price": 70990,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 14.8
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200010940",
+        "title": "Триммер для волос ROWENTA TN 6040 F4",
+        "price": 22990,
+        "old_price": 45990,
+        "url": "https://www.mechta.kz/product/trimmer-dlya-volos-rowenta-tn-6040-f4/",
+        "brand": "Rowenta",
+        "category": "Машинки для стрижки волос",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/2b13b15d-ebef-11ee-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 34.3,
+      "base_price": 34990,
+      "pump_price": null,
+      "value_score": 76,
       "is_pick": false,
       "badges": [
         "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 18.9
+      "inflated_gap": 15.7
     },
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200016579",
-        "title": "Комбинированная плита HANSA FCMW 68143",
-        "price": 199990,
-        "old_price": 339990,
-        "url": "https://www.mechta.kz/product/kombinirovannaya-plita-hansa-fcmw-68143/",
-        "brand": "Hansa",
-        "category": "Комбинированные плиты",
+        "sku": "17200003560",
+        "title": "Стационарный блендер MOULINEX LM 81G810",
+        "price": 49990,
+        "old_price": 99990,
+        "url": "https://www.mechta.kz/product/stacionarnyy-blender-moulinex-lm-81g810/",
+        "brand": "Moulinex",
+        "category": "Блендеры стационарные",
         "group": "kitchen",
         "in_stock": true,
-        "discount_pct": 41,
-        "image": "https://pi.mdev.kz/7ffa2d51-986e-451d-87c6-06b393620613?w=400",
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/9ab3dc9d-71f0-11ed-a250-005056b6dbd7?w=400",
         "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
+        "rating": null,
+        "reviews_count": 0,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "drop",
-      "drop_pct": 41,
-      "fair_discount": 37.5,
-      "base_price": 319990,
+      "drop_pct": 50,
+      "fair_discount": 33.3,
+      "base_price": 74990,
       "pump_price": null,
-      "value_score": 86,
-      "is_pick": true,
+      "value_score": 75,
+      "is_pick": false,
       "badges": [
-        "Выбор ИС",
-        "Честная скидка"
+        "Честная скидка",
+        "Рисованная?"
       ],
-      "inflated_gap": 3.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200015964",
-        "title": "Комбинированная плита HANSA FCMX 68243",
-        "price": 229990,
-        "old_price": 389990,
-        "url": "https://www.mechta.kz/product/kombinirovannaya-plita-hansa-fcmx-68243/",
-        "brand": "Hansa",
-        "category": "Комбинированные плиты",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 41,
-        "image": "https://pi.mdev.kz/f9515a0f-1af8-4d9e-a512-db719b1a8771?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 41,
-      "fair_discount": 36.1,
-      "base_price": 359990,
-      "pump_price": null,
-      "value_score": 78,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 4.9
+      "inflated_gap": 16.7
     },
     {
       "product": {
@@ -5169,38 +5542,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200017931",
-        "title": "Мышка игровая HyperX Pulsefire Fuse, чёрный",
-        "price": 25990,
-        "old_price": 37990,
-        "url": "https://www.mechta.kz/product/myshka-igrovaya-hyperx-pulsefire-fuse-chernyy/",
-        "brand": "HyperX",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 32,
-        "image": "https://pi.mdev.kz/d21dc949-6c89-4155-817f-32f40ecec1a1?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 31.6,
-      "base_price": 37990,
-      "pump_price": null,
-      "value_score": 78,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200018078",
         "title": "Телевизор Samsung QLED QE85LS03FAUXCE The Frame UHD SMART",
         "price": 1299990,
@@ -5363,359 +5704,14 @@
         "Рисованная?"
       ],
       "inflated_gap": 23.9
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200025981",
-        "title": "Планшет HUAWEI MatePad Air PaperMatte Edition WIFI 8GB/256GB/Keyboard (Wooki-W09DK) Airy Blue",
-        "price": 349855,
-        "old_price": 499890,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-air-papermatte-edition-wifi-8gb256gbkeyboard-wooki-w09dk-airy-blue/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://pi.mdev.kz/ae5601a2-6c14-4ab7-97df-cae6b295cc48?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-19T04:35:34+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 30.0,
-      "base_price": 499855,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200025982",
-        "title": "Планшет HUAWEI MatePad Air PaperMatte Edition WIFI 8GB/256GB/Keyboard (Wooki-W09DK) White",
-        "price": 349855,
-        "old_price": 499890,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-air-papermatte-edition-wifi-8gb256gbkeyboard-wooki-w09dk-white/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://pi.mdev.kz/1a85cff9-1c15-4826-a2b6-606da201a25e?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-19T04:35:34+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 30.0,
-      "base_price": 499855,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200016277",
-        "title": "Мышка игровая HyperX Pulsefire Haste 2 Core Wireless, черный",
-        "price": 27990,
-        "old_price": 39990,
-        "url": "https://www.mechta.kz/product/myshka-igrovaya-hyperx-pulsefire-haste-2-core-wireless-chernyy/",
-        "brand": "HyperX",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://pi.mdev.kz/7ba2d0a1-090b-4386-a965-d6682f1ff03a?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 30.0,
-      "base_price": 39990,
-      "pump_price": null,
-      "value_score": 70,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018107",
-        "title": "Телевизор Samsung Neo QLED QE65QN90FAUXCE UHD SMART",
-        "price": 769990,
-        "old_price": 1779990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe65qn90fauxce-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "discount_pct": 57,
-        "image": "https://pi.mdev.kz/64461c52-8499-4505-8676-c5e154cadbbd?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 57,
-      "fair_discount": 30.0,
-      "base_price": 1099990,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 27.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200022189",
-        "title": "Планшет HUAWEI MatePad Pro 12.2'' PaperMatte Edition WIFI 12GB/512GB/Keyboard (Morandi-W09DK) Green",
-        "price": 349955,
-        "old_price": 499990,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-pro-12dot2-papermatte-edition-wifi-12gb512gbkeyboard-morandi-w09dk-green/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://pi.mdev.kz/6287c179-e4d0-47cd-ba48-92bcc01b1647?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 30.0,
-      "base_price": 499850,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200022190",
-        "title": "Планшет HUAWEI MatePad Pro 12.2'' PaperMatte Edition WIFI 12GB/512GB/Keyboard (Morandi-W09DK) Black",
-        "price": 349955,
-        "old_price": 499990,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-pro-12dot2-papermatte-edition-wifi-12gb512gbkeyboard-morandi-w09dk-black/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://pi.mdev.kz/578bff8d-e657-4f35-9716-c2aaf2f1c238?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 30.0,
-      "base_price": 499850,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018887",
-        "title": "Стиральная машина HANSA WHG 9140 W",
-        "price": 189990,
-        "old_price": 269990,
-        "url": "https://www.mechta.kz/product/stiralnaya-mashina-hansa-whg-9140-w/",
-        "brand": "Hansa",
-        "category": "Стиральные машины",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://pi.mdev.kz/d48cc611-6ec3-4d9e-9e9d-2d898190fcc0?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 29.6,
-      "base_price": 269990,
-      "pump_price": null,
-      "value_score": 69,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200010025",
-        "title": "Коврик для мышки KINGSTON HyperX Pulsefire Mat (Extra Large) 4Z7X5AA",
-        "price": 14990,
-        "old_price": 20990,
-        "url": "https://www.mechta.kz/product/kovrik-dlya-myshki-kingston-hyperx-pulsefire-mat-extra-large-4z7x5aa/",
-        "brand": "Kingston",
-        "category": "Коврики для мыши",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 29,
-        "image": "https://pi.mdev.kz/558068fc-c4a4-11ee-a264-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 28.6,
-      "base_price": 20990,
-      "pump_price": null,
-      "value_score": 67,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200023626",
-        "title": "Монитор ACER Nitro KG240YW3bmiipx (UM.QX0EE.329) 23.8 FHD/IPS/1ms/240Hz",
-        "price": 49990,
-        "old_price": 69990,
-        "url": "https://www.mechta.kz/product/monitor-acer-nitro-kg240yw3bmiipx-umdotqx0eedot329-23dot8-fhdips1ms240hz/",
-        "brand": "Acer",
-        "category": "Мониторы",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 29,
-        "image": "https://pi.mdev.kz/fcd29ba5-0d8c-4b36-b647-46860e9d58d9?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 28.6,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200007213",
-        "title": "Стеклокерамическая плита HANSA FCCW 53103",
-        "price": 149990,
-        "old_price": 209990,
-        "url": "https://www.mechta.kz/product/steklokeramicheskaya-plita-hansa-fccw-53103/",
-        "brand": "Hansa",
-        "category": "Электрические плиты",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 29,
-        "image": "https://pi.mdev.kz/509d1ef9-3fda-11ee-a25e-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 8,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 28.6,
-      "base_price": 209990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013581",
-        "title": "Холодильник MIDEA MDRF 692MIE28",
-        "price": 399990,
-        "old_price": 759990,
-        "url": "https://www.mechta.kz/product/holodilnik-midea-mdrf-692mie28/",
-        "brand": "Midea",
-        "category": "Холодильники",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://pi.mdev.kz/93d0b951-717e-11ef-a269-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 47,
-      "fair_discount": 26.3,
-      "base_price": 542990,
-      "pump_price": null,
-      "value_score": 63,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 20.7
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-11-29T15:20:47+00:00",
-      "item_count": 8049,
+      "last_crawl": "2026-11-30T07:03:00+00:00",
+      "item_count": 8068,
       "status": "ok"
     },
     {
@@ -5755,7 +5751,7 @@
     }
   ],
   "stats": {
-    "total_products": 39159,
+    "total_products": 39178,
     "total_deals": 190,
     "avg_discount": 51.0
   }
