@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:21:37.807727+00:00",
+  "updated_at": "2026-12-01T14:54:56.584057+00:00",
   "deals": [
     {
       "product": {
@@ -593,6 +593,37 @@
       "base_price": 99990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 67.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200008065",
+        "title": "Кухонная машина GORENJE MMC 1000XE",
+        "price": 99990,
+        "old_price": 299990,
+        "url": "https://www.mechta.kz/product/kuhonnaya-mashina-gorenje-mmc-1000xe/",
+        "brand": "Gorenje",
+        "category": "Кухонные машины",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 67,
+        "image": "https://pi.mdev.kz/8b385d5f-6653-11ee-a262-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 67,
+      "fair_discount": 0.0,
+      "base_price": 99990,
+      "pump_price": null,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2355,6 +2386,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200018108",
+        "title": "Телевизор Samsung Neo QLED QE75QN90FAUXCE UHD SMART",
+        "price": 1199990,
+        "old_price": 2879990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe75qn90fauxce-uhd-smart/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "discount_pct": 58,
+        "image": "https://pi.mdev.kz/db689e9b-bab6-459c-869e-5b30d727936d?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 58,
+      "fair_discount": 31.4,
+      "base_price": 1749990,
+      "pump_price": null,
+      "value_score": 88,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 26.6
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200000770",
         "title": "Вертикальный пылесос Tefal X-Force Flex 15.60 Pro TY99F1WO",
         "price": 219990,
@@ -2624,69 +2689,6 @@
       "drop_pct": 57,
       "fair_discount": 0.0,
       "base_price": 29990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 57.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200019022",
-        "title": "Портативная колонка LG GRAB",
-        "price": 29990,
-        "old_price": 69990,
-        "url": "https://www.mechta.kz/product/portativnaya-kolonka-lg-grab/",
-        "brand": "LG",
-        "category": "Портативные колонки",
-        "group": "tv",
-        "in_stock": true,
-        "discount_pct": 57,
-        "image": "https://pi.mdev.kz/b3070042-620d-46ce-a675-2995d044bf19?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 4,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 57,
-      "fair_discount": 14.3,
-      "base_price": 34990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 42.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200016905",
-        "title": "Вертикальный пылесос MIDEA P7 Flex",
-        "price": 59990,
-        "old_price": 139990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-midea-p7-flex/",
-        "brand": "Midea",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 57,
-        "image": "https://pi.mdev.kz/4609d732-61bf-4b45-812b-ef3e2f8186a2?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 57,
-      "fair_discount": 0.0,
-      "base_price": 59990,
       "pump_price": null,
       "value_score": 29,
       "is_pick": false,
@@ -4694,6 +4696,37 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200015965",
+        "title": "Блендер погружной MIDEA MC-BL502",
+        "price": 13990,
+        "old_price": 27990,
+        "url": "https://www.mechta.kz/product/blender-pogrujnoy-midea-mc-bl502/",
+        "brand": "Midea",
+        "category": "Блендеры погружные",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/f9c69eaf-9d94-40ca-9713-e0700ee1105d?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 53.4,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -3.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200023627",
         "title": "Монитор ACER EK241YP0bi (UM.QE0EE.005) 23.8 FHD/VA/1ms/144Hz",
         "price": 19990,
@@ -5481,37 +5514,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "12000069034",
-        "title": "Соковыжималка MOULINEX JU 610D10",
-        "price": 45990,
-        "old_price": 91990,
-        "url": "https://www.mechta.kz/product/sokovyjimalka-moulinex-ju-610d10/",
-        "brand": "Moulinex",
-        "category": "Соковыжималки",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 50,
-        "image": "https://pi.mdev.kz/c5cf0d2b-4cea-11e7-80c0-704d7bb5791d?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 50,
-      "fair_discount": 35.2,
-      "base_price": 70990,
-      "pump_price": null,
-      "value_score": 77,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 14.8
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200020475",
         "title": "Мышка игровая LOGITECH PRO X SUPERLIGHT 2 SE, BLACK",
         "price": 50890,
@@ -5797,6 +5799,38 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200019719",
+        "title": "Монитор Samsung Odyssey G5 LS32FG512EIXCI 32 WQHD/VA/1ms/180Hz",
+        "price": 89980,
+        "old_price": 154990,
+        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g5-ls32fg512eixci-32-wqhdva1ms180hz/",
+        "brand": "Samsung",
+        "category": "Мониторы",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 42,
+        "image": "https://pi.mdev.kz/736a7984-9b37-4f94-8cf8-22a632be481a?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 42,
+      "fair_discount": 10.0,
+      "base_price": 99980,
+      "pump_price": null,
+      "value_score": 46,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 32.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200009419",
         "title": "Кофеварка VITEK VT 8489",
         "price": 59990,
@@ -5824,14 +5858,46 @@
         "Рисованная?"
       ],
       "inflated_gap": 37.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200002166",
+        "title": "Монитор Samsung Odyssey G4 LS25BG400EIXCI 25 FHD/IPS/1ms/240Hz",
+        "price": 64980,
+        "old_price": 119990,
+        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g4-ls25bg400eixci-25-fhdips1ms240hz/",
+        "brand": "Samsung",
+        "category": "Мониторы",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 46,
+        "image": "https://pi.mdev.kz/4f47a89e-3f03-11ed-a24a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 46,
+      "fair_discount": 7.1,
+      "base_price": 69980,
+      "pump_price": null,
+      "value_score": 43,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 38.9
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-01T11:21:21+00:00",
-      "item_count": 8064,
+      "last_crawl": "2026-12-01T14:54:41+00:00",
+      "item_count": 8063,
       "status": "ok"
     },
     {
@@ -5871,8 +5937,8 @@
     }
   ],
   "stats": {
-    "total_products": 39174,
-    "total_deals": 186,
+    "total_products": 39173,
+    "total_deals": 188,
     "avg_discount": 54.0
   }
 }
