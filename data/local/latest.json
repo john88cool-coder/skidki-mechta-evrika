@@ -1,69 +1,6 @@
 {
-  "updated_at": "2026-12-01T21:20:36.769714+00:00",
+  "updated_at": "2026-12-01T23:20:30.611500+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013345",
-        "title": "Триммер для бороды BRAUN BT 5420",
-        "price": 19990,
-        "old_price": 62990,
-        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-braun-bt-5420/",
-        "brand": "Braun",
-        "category": "Триммеры",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 68,
-        "image": "https://pi.mdev.kz/c1c5605f-5ea9-11ef-a269-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 68,
-      "fair_discount": 68.3,
-      "base_price": 62990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013536",
-        "title": "Триммер для бороды BRAUN BT 7420",
-        "price": 29990,
-        "old_price": 83590,
-        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-braun-bt-7420/",
-        "brand": "Braun",
-        "category": "Триммеры",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 64,
-        "image": "https://pi.mdev.kz/0e84e0f8-7bbc-11ef-a269-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 64,
-      "fair_discount": 64.1,
-      "base_price": 83590,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.1
-    },
     {
       "product": {
         "shop": "mechta",
@@ -350,37 +287,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "233318",
-        "title": "Пароварка WMF 415360711 (Lono Sous-Vide)",
-        "price": 99990,
-        "old_price": 329990,
-        "url": "https://www.technodom.kz/p/parovarka-wmf-415360711-lono-sous-vide-233318",
-        "brand": "WMF",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 70,
-        "image": "https://api.technodom.kz/f3/api/v1/images/233318_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 0.0,
-      "base_price": 99990,
-      "pump_price": null,
-      "value_score": 23,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 70.0
-    },
-    {
-      "product": {
         "shop": "mechta",
         "sku": "30000002309",
         "title": "Мышка игровая ZOWIE ZA12-B",
@@ -446,6 +352,37 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "233318",
+        "title": "Пароварка WMF 415360711 (Lono Sous-Vide)",
+        "price": 99990,
+        "old_price": 329990,
+        "url": "https://www.technodom.kz/p/parovarka-wmf-415360711-lono-sous-vide-233318",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 70,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233318_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 70,
+      "fair_discount": 0.0,
+      "base_price": 99990,
+      "pump_price": null,
+      "value_score": 23,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 70.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "281025",
         "title": "Кухонная машина Tefal Bake Partner QB-525838",
         "price": 99990,
@@ -473,6 +410,37 @@
         "Рисованная?"
       ],
       "inflated_gap": 69.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200013345",
+        "title": "Триммер для бороды BRAUN BT 5420",
+        "price": 19990,
+        "old_price": 62990,
+        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-braun-bt-5420/",
+        "brand": "Braun",
+        "category": "Триммеры",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 68,
+        "image": "https://pi.mdev.kz/c1c5605f-5ea9-11ef-a269-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 68,
+      "fair_discount": 0.0,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 68.0
     },
     {
       "product": {
@@ -1002,6 +970,37 @@
       "drop_pct": 64,
       "fair_discount": 0.0,
       "base_price": 19990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 64.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200013536",
+        "title": "Триммер для бороды BRAUN BT 7420",
+        "price": 29990,
+        "old_price": 83590,
+        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-braun-bt-7420/",
+        "brand": "Braun",
+        "category": "Триммеры",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 64,
+        "image": "https://pi.mdev.kz/0e84e0f8-7bbc-11ef-a269-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 64,
+      "fair_discount": 0.0,
+      "base_price": 29990,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -5171,37 +5170,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200014146",
-        "title": "Триммер для бороды BRAUN BT 3411",
-        "price": 19990,
-        "old_price": 33590,
-        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-braun-bt-3411/",
-        "brand": "Braun",
-        "category": "Триммеры",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 40,
-        "image": "https://pi.mdev.kz/fbe9bcbc-89e4-11ef-a269-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 40,
-      "fair_discount": 40.5,
-      "base_price": 33590,
-      "pump_price": null,
-      "value_score": 88,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200023702",
         "title": "Кухонный комбайн KENWOOD FDP23.140GY",
         "price": 29990,
@@ -5803,8 +5771,8 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-01T21:20:30+00:00",
-      "item_count": 8061,
+      "last_crawl": "2026-12-01T23:20:24+00:00",
+      "item_count": 8062,
       "status": "ok"
     },
     {
@@ -5844,8 +5812,8 @@
     }
   ],
   "stats": {
-    "total_products": 39171,
-    "total_deals": 185,
+    "total_products": 39172,
+    "total_deals": 184,
     "avg_discount": 54.0
   }
 }
