@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:07:33.276130+00:00",
+  "updated_at": "2026-12-03T07:51:16.214179+00:00",
   "deals": [
     {
       "product": {
@@ -32,6 +32,70 @@
         "Честная скидка"
       ],
       "inflated_gap": 10.3
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "48236",
+        "title": "Клавиатура игровая Logitech G515 Rapid Black (920-013861)",
+        "price": 59990,
+        "old_price": 119990,
+        "url": "https://evrika.com/catalog/klaviatura-igrovaya-logitech-g515-rapid-black-920-013861/p48236",
+        "brand": "Logitech",
+        "category": "Клавиатуры",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/4OMA9vnjUcPvB3pvCVSH2Phek5hmzzo6w1qvcZby.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 50.0,
+      "base_price": 119990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1570737",
+        "title": "Стиральная машина Centek CT-1910, White",
+        "price": 99990,
+        "old_price": 189990,
+        "url": "https://shop.kz/offer/stiralnaya-mashina-centek-ct-1910-white/",
+        "brand": "Centek",
+        "category": "Стиральные машины",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 47,
+        "image": "https://static.shop.kz/upload/iblock/caf/hfgqfdowflbtbl5sv9g0uy06l3vzczb9/169873_01.jpg",
+        "mpn": "CT-1910",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 47.4,
+      "base_price": 189990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
     },
     {
       "product": {
@@ -99,17 +163,235 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "637439",
+        "title": "Смартфон Huawei Pura 80 White",
+        "price": 248130,
+        "old_price": 465890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-pura-80-white",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 47,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7162_0_1_94hSaQ_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 34.7,
+      "base_price": 379890,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 12.3
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1447892",
+        "title": "Мышка игровая Logitech G PRO X Superlight 2 DEX Черный",
+        "price": 63290,
+        "old_price": 89990,
+        "url": "https://alser.kz/p/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-cernyj",
+        "brand": "Logitech",
+        "category": "Игровые мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 30,
+        "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/njbQnf4kl7/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-cernyj-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 32,
+        "first_seen": "2026-11-11T18:14:24+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 30,
+      "fair_discount": 29.7,
+      "base_price": 89990,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1447894",
+        "title": "Мышка игровая Logitech G PRO X Superlight 2 DEX Розовый",
+        "price": 65390,
+        "old_price": 89990,
+        "url": "https://alser.kz/p/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-rozovyj",
+        "brand": "Logitech",
+        "category": "Игровые мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 27,
+        "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/Q1ZoKfgd0/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-rozovyj-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 8,
+        "first_seen": "2026-11-11T18:14:24+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 27,
+      "fair_discount": 27.3,
+      "base_price": 89990,
+      "pump_price": null,
+      "value_score": 71,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.3
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1447893",
+        "title": "Мышка игровая Logitech G PRO X Superlight 2 DEX Белый",
+        "price": 65390,
+        "old_price": 89990,
+        "url": "https://alser.kz/p/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-belyj",
+        "brand": "Logitech",
+        "category": "Игровые мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 27,
+        "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/oeQLmSmPY/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-belyj-w160.webp",
+        "mpn": null,
+        "rating": 4.96,
+        "reviews_count": 28,
+        "first_seen": "2026-11-11T18:14:24+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 27,
+      "fair_discount": 27.3,
+      "base_price": 89990,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.3
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1395577",
+        "title": "Мышка беспроводная Logitech M650 ROSE (910-006254)",
+        "price": 21390,
+        "old_price": 27790,
+        "url": "https://alser.kz/p/myska-besprovodnaa-logitech-m650-rose-910-006254",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 23,
+        "image": "https://s3s.alser.kz/uploads/products/EavPXhM4B/myska-besprovodnaa-logitech-m650-rose-910-006254-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 21,
+        "first_seen": "2026-11-11T18:14:24+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 23,
+      "fair_discount": 23.0,
+      "base_price": 27790,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1426920",
+        "title": "Мышка беспроводная Logitech Pebble 2 M350S Graphite (910-007015)",
+        "price": 13490,
+        "old_price": 17290,
+        "url": "https://alser.kz/p/myska-besprovodnaa-logitech-pebble-2-m350s-graphite-910-007015",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 22,
+        "image": "https://s3s.alser.kz/uploads/products/myshi/JAEP0IEbk/myska-besprovodnaa-logitech-pebble-2-m350s-graphite-910-007015-w160.webp",
+        "mpn": null,
+        "rating": 4.96,
+        "reviews_count": 68,
+        "first_seen": "2026-11-11T18:14:24+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 22,
+      "fair_discount": 22.0,
+      "base_price": 17290,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1426921",
+        "title": "Мышка беспроводная Logitech Pebble 2 M350S White (910-007013)",
+        "price": 13490,
+        "old_price": 17290,
+        "url": "https://alser.kz/p/myska-besprovodnaa-logitech-pebble-2-m350s-white-910-007013",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 22,
+        "image": "https://s3s.alser.kz/uploads/products/myshi/E4EYxspEM/myska-besprovodnaa-logitech-pebble-2-m350s-white-910-007013-w160.webp",
+        "mpn": null,
+        "rating": 4.98,
+        "reviews_count": 55,
+        "first_seen": "2026-11-11T18:14:24+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 22,
+      "fair_discount": 22.0,
+      "base_price": 17290,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1459355",
         "title": "Смарт часы HUAWEI WATCH GT 6 (41mm), White",
         "price": 99690,
-        "old_price": 129828,
+        "old_price": 120267,
         "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-6-41mm-white",
         "brand": "Huawei",
         "category": "Все Smart часы",
         "group": "other",
         "in_stock": true,
-        "discount_pct": 23,
+        "discount_pct": 17,
         "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/x8Z95TAow/smart-casy-huawei-watch-gt-6-41mm-white-w160.webp",
         "mpn": null,
         "rating": 4.94,
@@ -117,78 +399,14 @@
         "first_seen": "2026-11-12T18:42:51+00:00"
       },
       "signal": "deal",
-      "drop_pct": 23,
-      "fair_discount": 16.2,
-      "base_price": 118894,
+      "drop_pct": 17,
+      "fair_discount": 9.3,
+      "base_price": 109889,
       "pump_price": null,
-      "value_score": 57,
+      "value_score": 47,
       "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.8
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1468993",
-        "title": "Смарт часы Huawei Watch GT 7 TUM-B39 46mm Black Fluoroelastomer Strap",
-        "price": 113990,
-        "old_price": 144890,
-        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-7-tum-b39-46mm-black-fluoroelastomer-strap",
-        "brand": "Huawei",
-        "category": "Все Smart часы",
-        "group": "other",
-        "in_stock": true,
-        "discount_pct": 21,
-        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/Q1YVDuPY9/smart-casy-huawei-watch-gt-7-tum-b39-46mm-black-fluoroelastomer-strap-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-18T17:38:36+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 21,
-      "fair_discount": 21.3,
-      "base_price": 144890,
-      "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1468994",
-        "title": "Смарт часы Huawei Watch GT 7 TUM-B39 46mm Blue Fluoroelastomer Strap",
-        "price": 113990,
-        "old_price": 144890,
-        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-7-tum-b39-46mm-blue-fluoroelastomer-strap",
-        "brand": "Huawei",
-        "category": "Все Smart часы",
-        "group": "other",
-        "in_stock": true,
-        "discount_pct": 21,
-        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/OBvoDCovm/smart-casy-huawei-watch-gt-7-tum-b39-46mm-blue-fluoroelastomer-strap-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-18T17:38:36+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 21,
-      "fair_discount": 21.3,
-      "base_price": 144890,
-      "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
+      "badges": [],
+      "inflated_gap": 7.7
     },
     {
       "product": {
@@ -1717,6 +1935,37 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1728590",
+        "title": "Кофеварка Scarlett SC-CM33017, Black-Red (SN:2c48508a-1e1e-44d8-a19a-58aa9edfa329)",
+        "price": 30990,
+        "old_price": 67690,
+        "url": "https://shop.kz/offer/kofevarka-scarlett-sc-cm33017-black-red-sn-2c48508a-1e1e-44d8-a19a-58aa9edfa329/",
+        "brand": "Scarlett",
+        "category": "Кофеварки, кофемашины",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 54,
+        "image": "https://static.shop.kz/upload/iblock/b3b/rdtlnw1aqjel4u8akiwxvowrckto6y3v/158725o1.jpg",
+        "mpn": "SC-CM33017",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-10-24T11:28:06+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 54,
+      "fair_discount": 0.0,
+      "base_price": 30990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 54.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "1739954",
         "title": "Кофеварка Scarlett SC-CM33017, Black-Red (SN:HE05157001472)",
         "price": 30990,
@@ -1995,37 +2244,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "633168",
-        "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 164743,
-        "old_price": 341890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 52,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1661_0_1_HD2fgs_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
-      "fair_discount": 0.0,
-      "base_price": 165990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 52.0
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1728362",
         "title": "Утюг Centek CT-2346, Black-Gold (SN:924122346012073)",
@@ -2215,7 +2433,7 @@
         "shop": "sulpak",
         "sku": "624411",
         "title": "Встраиваемый духовой шкаф Haier HOQ-K5AAN3GW",
-        "price": 226490,
+        "price": 225290,
         "old_price": 469990,
         "url": "https://www.sulpak.kz/g/vstraivaemiye-duhoviye-shkafiy-haier-hoq-k5aan3gw",
         "brand": "Haier",
@@ -2235,6 +2453,69 @@
       "base_price": 223890,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "635731",
+        "title": "Стиральная машина Haier HW105-BP14406S",
+        "price": 234990,
+        "old_price": 489990,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-haier-hw105-bp14406s",
+        "brand": "Haier",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 52,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1625_0_1_gBtL5N_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 24.2,
+      "base_price": 309990,
+      "pump_price": null,
+      "value_score": 66,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 27.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "633168",
+        "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
+        "price": 164740,
+        "old_price": 341890,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
+        "brand": "HUAWEI",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 52,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1661_0_1_HD2fgs_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 0.0,
+      "base_price": 165990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2703,6 +2984,38 @@
       "value_score": 41,
       "is_pick": false,
       "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "45067",
+        "title": "Смартфон Samsung Galaxy A17 128GB Black (SM-A175FZKCSKZ)",
+        "price": 69990,
+        "old_price": 139990,
+        "url": "https://evrika.com/catalog/smartfon-samsung-galaxy-a17-128gb-black-sm-a175fzkcskz/p45067",
+        "brand": "Samsung",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/4JA8TscCxqjeoeJ2TVUx3o9fENRc7yRpVZPIT5Ru.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-25T15:24:01+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 69990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 50.0
@@ -3238,17 +3551,17 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "640209",
-        "title": "Neo QLED телевизор Samsung 8K QE85QN900FUXCE",
-        "price": 2499990,
-        "old_price": 4999990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85qn900fuxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
+        "sku": "640157",
+        "title": "Вытяжка Gorenje TH60E7GB",
+        "price": 50390,
+        "old_price": 99990,
+        "url": "https://www.sulpak.kz/g/viytyazhki-gorenje-th60e7gb",
+        "brand": "Gorenje",
+        "category": "viytyazhki",
+        "group": "kitchen",
         "in_stock": true,
         "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20431_0_1_wWOC0p_160.webp",
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_12_3025_0_6_DHUI0J_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": null,
@@ -3256,16 +3569,15 @@
       },
       "signal": "deal",
       "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 2499990,
+      "fair_discount": 28.0,
+      "base_price": 69990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 40,
       "is_pick": false,
       "badges": [
-        "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 50.0
+      "inflated_gap": 41.9
     },
     {
       "product": {
@@ -3673,6 +3985,37 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "43365",
+        "title": "Стайлер волос Dreame AirStyle Gold Titanium AMF17A",
+        "price": 74990,
+        "old_price": 147990,
+        "url": "https://evrika.com/catalog/stayler-volos-dreame-airstyle-gold-titanium-amf17a/p43365",
+        "brand": null,
+        "category": "Фен-щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 49,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/NcLHyQOkuyRSawK9WeWFI2jUF2O2XPygD60oQhxo.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": 0.0,
+      "base_price": 74990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "45421",
         "title": "Вертикальный пылесос Tefal TY1R17F1",
         "price": 19990,
@@ -3891,37 +4234,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "633170",
-        "title": "Смарт-часы Huawei WATCH 5 42mm White",
-        "price": 125990,
-        "old_price": 248890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-white",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 49,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1663_0_1_o3RAVa_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 49,
-      "fair_discount": 0.0,
-      "base_price": 116787,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 49.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "642291",
         "title": "Электробритва мужская Braun 52-A1000s",
         "price": 43990,
@@ -3949,37 +4261,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 49.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "640157",
-        "title": "Вытяжка Gorenje TH60E7GB",
-        "price": 50690,
-        "old_price": 99990,
-        "url": "https://www.sulpak.kz/g/viytyazhki-gorenje-th60e7gb",
-        "brand": "Gorenje",
-        "category": "viytyazhki",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 49,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_12_3025_0_6_DHUI0J_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 49,
-      "fair_discount": 27.6,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 41.2
     },
     {
       "product": {
@@ -4012,6 +4293,37 @@
         "Рисованная?"
       ],
       "inflated_gap": 36.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "40668",
+        "title": "Электрический утюг Weber EI-9506",
+        "price": 10990,
+        "old_price": 20990,
+        "url": "https://evrika.com/catalog/utyug-weber-ei-9506/p40668",
+        "brand": null,
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 48,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/59r5GGjIJXhBl2mcRbsXSSJjByVwUVcjf7yJzMNE.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 10500,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
     },
     {
       "product": {
@@ -4069,6 +4381,37 @@
       "base_price": 34990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "633170",
+        "title": "Смарт-часы Huawei WATCH 5 42mm White",
+        "price": 129890,
+        "old_price": 248890,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-white",
+        "brand": "HUAWEI",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": 48,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1663_0_1_o3RAVa_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 116786,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4234,224 +4577,65 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "45508",
-        "title": "Портативный внешний аккумулятор Xiaomi 33W Power Bank 10000mAh (Integrated Cable) Tan GL PB1033MI/BHR9333GL",
-        "price": 11990,
-        "old_price": 22490,
-        "url": "https://evrika.com/catalog/portativnyy-vneshniy-akkumulyator-xiaomi-33w-power-bank-10000mah-integrated-cable-tan-gl-pb1033mi-bhr9333gl/p45508",
-        "brand": "Xiaomi",
-        "category": "Внешние аккумуляторы",
-        "group": "phones",
+        "shop": "alser",
+        "sku": "1468987",
+        "title": "Смарт часы Huawei Watch GT 7 NSU-B39 41mm Blue Fluoroelastomer Strap",
+        "price": 109390,
+        "old_price": 166655,
+        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-7-nsu-b39-41mm-blue-fluoroelastomer-strap",
+        "brand": "Huawei",
+        "category": "Все Smart часы",
+        "group": "other",
         "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/7gJMYQ5s3uf29jhNJmO2vvQflsW6aH5LCZQvGZKZ.jpg.webp",
+        "discount_pct": 34,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/rBWxjt94A/smart-casy-huawei-watch-gt-7-nsu-b39-41mm-blue-fluoroelastomer-strap-w160.webp",
         "mpn": null,
         "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "reviews_count": 0,
+        "first_seen": "2026-11-18T17:38:36+00:00"
       },
       "signal": "deal",
-      "drop_pct": 47,
+      "drop_pct": 34,
       "fair_discount": 0.0,
-      "base_price": 11990,
+      "base_price": 111190,
       "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1739951",
-        "title": "Кофеварка Kitfort КТ-7139, White (SN:103300502)",
-        "price": 30990,
-        "old_price": 58290,
-        "url": "https://shop.kz/offer/kofevarka-kitfort-kt-7139-white-sn-103300502/",
-        "brand": "Kitfort",
-        "category": "Кофеварки, кофемашины",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://static.shop.kz/upload/iblock/b45/5l82koiiedgc17davn63fosu7j8v7aew/179166L200.jpg",
-        "mpn": "KT-7139",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-12T10:12:30+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 30990,
-      "pump_price": null,
-      "value_score": 35,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 47.0
+      "inflated_gap": 34.0
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1617790",
-        "title": "Отпариватель Tefal Pro Style One IT2460E0, White-Turquoise",
-        "price": 49990,
-        "old_price": 94000,
-        "url": "https://shop.kz/offer/otparivatel-tefal-pro-style-one-it2460e0-white-turquoise/",
-        "brand": "Tefal",
-        "category": "Утюги, отпариватели",
-        "group": "home",
+        "shop": "alser",
+        "sku": "1468988",
+        "title": "Смарт часы Huawei Watch GT 7 NSU-B39 41mm Grey Composite Leather Strap",
+        "price": 109390,
+        "old_price": 166655,
+        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-7-nsu-b39-41mm-grey-composite-leather-strap",
+        "brand": "Huawei",
+        "category": "Все Smart часы",
+        "group": "other",
         "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://static.shop.kz/upload/iblock/1d9/e1vbmnpvwsfm277dxfi44zdolkgizynq/173762o200.jpg",
-        "mpn": "IT2460E0",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 33,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1197183",
-        "title": "Смартфон Samsung Galaxy Z Flip3 5G, 128GB, Phantom Black (SM-F711B)",
-        "price": 249990,
-        "old_price": 469900,
-        "url": "https://shop.kz/offer/smartfon-samsung-galaxy-z-flip3-5g-128gb-phantom-black-sm-f711b/",
-        "brand": "Samsung",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://static.shop.kz/upload/iblock/2e0/660yiwh2iyj3fqc3wu5s238ak108jlz0/157678s1.jpg",
-        "mpn": "SM-F711BZKASKZ",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 249990,
-      "pump_price": null,
-      "value_score": 37,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1196877",
-        "title": "Смартфон Samsung Galaxy Z Flip3 5G, 128GB, Cream (SM-F711B)",
-        "price": 249990,
-        "old_price": 469900,
-        "url": "https://shop.kz/offer/smartfon-samsung-galaxy-z-flip3-5g-128gb-cream-sm-f711b/",
-        "brand": "Samsung",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://static.shop.kz/upload/iblock/b70/qad8ntb3wi1kdpqh0ozmp1zl20lhhl6z/157676s1.jpg",
-        "mpn": "SM-F711BZEASKZ",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 249990,
-      "pump_price": null,
-      "value_score": 37,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1728689",
-        "title": "Очиститель воздуха Xiaomi Smart Pet Care Air Purifier AC-M30-SC, White (SN:63068/BQAN1F5TJ01425)",
-        "price": 31990,
-        "old_price": 59990,
-        "url": "https://shop.kz/offer/ochistitel-vozdukha-xiaomi-smart-pet-care-air-purifier-ac-m30-sc-white-sn-63068-bqan1f5tj01425/",
-        "brand": "Xiaomi",
-        "category": "Увлажнители и очистители воздуха",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://static.shop.kz/upload/iblock/89d/z8hl8lifde40467nzf01wy36xgb62hz0/189247s2.jpg",
-        "mpn": "BHR9969EU",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-10-28T08:58:00+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 31990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "634856",
-        "title": "Фен-щетка Rowenta Brush Activ UB9520F0",
-        "price": 29990,
-        "old_price": 56990,
-        "url": "https://www.sulpak.kz/g/fen-shchetki-rowenta-ub9520f0",
-        "brand": "Rowenta",
-        "category": "fen_shchetki",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 47,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_851_179_0_1_dwjJiF_160.webp",
+        "discount_pct": 34,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/B4e8KcJJP/smart-casy-huawei-watch-gt-7-nsu-b39-41mm-grey-composite-leather-strap-w160.webp",
         "mpn": null,
         "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "reviews_count": 0,
+        "first_seen": "2026-11-18T17:38:36+00:00"
       },
       "signal": "deal",
-      "drop_pct": 47,
+      "drop_pct": 34,
       "fair_discount": 0.0,
-      "base_price": 29990,
+      "base_price": 111381,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 47.0
+      "inflated_gap": 34.0
     },
     {
       "product": {
@@ -4475,7 +4659,7 @@
       "signal": "deal",
       "drop_pct": 31,
       "fair_discount": 0.0,
-      "base_price": 17890,
+      "base_price": 18090,
       "pump_price": null,
       "value_score": 46,
       "is_pick": false,
@@ -4483,194 +4667,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 31.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1469038",
-        "title": "Ноутбук Lenovo 83Y9001RK LOQ 15IRH11E 15.3\" WUXGA (1920x1200) IPS 165Hz/Intel Core 5 205H up to 4.8GHz (P), 3.6GHz (E) (8C)/8GB/512GB/",
-        "price": 459990,
-        "old_price": 655990,
-        "url": "https://alser.kz/p/noutbuk-lenovo-83y9001rk-loq-15irh11e-153-wuxga-1920x1200-ips-165hzintel-core-5-205h-up-to-48ghz-p-36ghz-e-8c8gb512gb",
-        "brand": "Lenovo",
-        "category": "Игровые консоли",
-        "group": "other",
-        "in_stock": true,
-        "discount_pct": 30,
-        "image": "https://s3s.alser.kz/uploads/products/igrovye/JAPN7hXOY/noutbuk-lenovo-83y9001rk-loq-15irh11e-153-wuxga-1920x1200-ips-165hzintel-core-5-205h-up-to-48ghz-p-36ghz-e-8c8gb512gb-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-23T20:34:11+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 30,
-      "fair_discount": 0.0,
-      "base_price": 459990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 30.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1464230",
-        "title": "Детский планшет HUAWEI MatePad SE 11\" 4GB/128GB Nebula Gray (Agassi6-W19BE)",
-        "price": 113890,
-        "old_price": 159990,
-        "url": "https://alser.kz/p/detskij-planset-huawei-matepad-se-11-4gb128gb-nebula-gray-agassi6-w19be",
-        "brand": "Huawei",
-        "category": "Все планшеты",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 29,
-        "image": "https://s3s.alser.kz/uploads/products/vse-planshety/jeMNKc7Lm/detskij-planset-huawei-matepad-se-11-4gb128gb-nebula-gray-agassi6-w19be-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-12T18:42:51+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 29,
-      "fair_discount": 0.0,
-      "base_price": 113890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 29.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1469037",
-        "title": "Ноутбук Lenovo 82XQ01SJRK IdeaPad Slim 3 15AMN8 15.6\" FHD(1920x1080) IPS/AMD Ryzen 5 40 up to 4.3GHz (4Core)/8GB/512GB/AMD Radeon 610M",
-        "price": 289990,
-        "old_price": 399990,
-        "url": "https://alser.kz/p/noutbuk-lenovo-82xq01sjrk-ideapad-slim-3-15amn8-156-fhd1920x1080-ipsamd-ryzen-5-40-up-to-43ghz-4core8gb512gbamd-radeon-610m",
-        "brand": "Lenovo",
-        "category": "Ноутбуки для учебы, офиса и работы",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 28,
-        "image": "https://s3s.alser.kz/uploads/products/noutbuki-ucheba-rabota-dom/L1MnRuQX7/noutbuk-lenovo-82xq01sjrk-ideapad-slim-3-15amn8-156-fhd1920x1080-ipsamd-ryzen-5-40-up-to-43ghz-4core8gb512gbamd-radeon-610m-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-23T08:40:55+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 28,
-      "fair_discount": 0.0,
-      "base_price": 289990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 28.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1153808",
-        "title": "Клавиатура+мышь Logitech Wireless Combo MK220 (920-003169)",
-        "price": 11500,
-        "old_price": 15690,
-        "url": "https://alser.kz/p/klaviatura-mysh-logitech-wireless-combo-mk220-920-003169",
-        "brand": "Logitech",
-        "category": "Клавиатуры",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 27,
-        "image": "https://s3s.alser.kz/uploads/products/klaviatury/M1EMmIWmq/klaviatura-mysh-logitech-wireless-combo-mk220-920-003169-w160.webp",
-        "mpn": null,
-        "rating": 4.95,
-        "reviews_count": 94,
-        "first_seen": "2026-11-11T18:14:24+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 27,
-      "fair_discount": 0.0,
-      "base_price": 11500,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 27.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1468995",
-        "title": "Смарт часы Huawei Watch GT 7 TUM-B39 46mm Grey Composite Leather Strap",
-        "price": 113990,
-        "old_price": 144890,
-        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-7-tum-b39-46mm-grey-composite-leather-strap",
-        "brand": "Huawei",
-        "category": "Все Smart часы",
-        "group": "other",
-        "in_stock": true,
-        "discount_pct": 21,
-        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/18bPVi4w7/smart-casy-huawei-watch-gt-7-tum-b39-46mm-grey-composite-leather-strap-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-18T17:38:36+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 21,
-      "fair_discount": 0.0,
-      "base_price": 115890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1469082",
-        "title": "Мышка игровая Logitech G PRO X Superlight 2 Белый (910-006638)",
-        "price": 70990,
-        "old_price": 89990,
-        "url": "https://alser.kz/p/myska-igrovaa-logitech-g-pro-x-superlight-2-belyj-910-006638",
-        "brand": "Logitech",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "discount_pct": 21,
-        "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/mjo7ktKya/myska-igrovaa-logitech-g-pro-x-superlight-2-belyj-910-006638-w160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 12,
-        "first_seen": "2026-11-25T15:24:01+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 21,
-      "fair_discount": 0.0,
-      "base_price": 70990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.0
     },
     {
       "product": {
@@ -5083,6 +5079,38 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1695812",
+        "title": "Стайлер Dreame AirStyle Pro, Brown-Gold",
+        "price": 159990,
+        "old_price": 239990,
+        "url": "https://shop.kz/offer/stayler-dreame-airstyle-pro-brown-gold/",
+        "brand": "Dreame",
+        "category": "Фены, электрощипцы",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 33,
+        "image": "https://static.shop.kz/upload/iblock/cae/10p27k1m92mdjc0sz4fz3bbpk39gevcx/186689e1.jpg",
+        "mpn": "AMF18A",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 33,
+      "fair_discount": 33.3,
+      "base_price": 239990,
+      "pump_price": null,
+      "value_score": 81,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.3
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "233377",
         "title": "Ножницы кухонные с открывалкой WMF 1883216030",
@@ -5271,6 +5299,37 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1615618",
+        "title": "Массажер Centek CT-2198, Beige",
+        "price": 17790,
+        "old_price": 28990,
+        "url": "https://shop.kz/offer/massazher-centek-ct-2198-beige/",
+        "brand": "Centek",
+        "category": "Массажеры",
+        "group": "beauty",
+        "in_stock": true,
+        "discount_pct": 39,
+        "image": "https://static.shop.kz/upload/iblock/8a0/0wgtx6wnls16p4zh408xvm7m7k00g1nu/173975_Centek-CT_2198_01_1.jpg",
+        "mpn": "CT-2198",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 39,
+      "fair_discount": 31.0,
+      "base_price": 25800,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 8.0
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "233357",
         "title": "Салатная пара NUOVA 25см WMF 1291426040",
@@ -5299,38 +5358,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "652386",
-        "title": "Ручной отпариватель Braun GS3024 BL",
-        "price": 22990,
-        "old_price": 33990,
-        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-braun-gs3024-bl",
-        "brand": "Braun",
-        "category": "otparivateli",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 32,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_303_0_6_0EapF7_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 30.3,
-      "base_price": 32990,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 1.7
     },
     {
       "product": {
@@ -5614,6 +5641,37 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "48237",
+        "title": "Клавиатура игровая Logitech G Pro TKL Lightspeed (920-012148)",
+        "price": 84990,
+        "old_price": 119990,
+        "url": "https://evrika.com/catalog/klaviatura-igrovaya-logitech-g-pro-tkl-lightspeed-920-012148/p48237",
+        "brand": "Logitech",
+        "category": "Клавиатуры",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 29,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/jyJMvXO5iXYdiw1QPw3OUL3SyQxuUf4xA05JFvaw.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 29.2,
+      "base_price": 119990,
+      "pump_price": null,
+      "value_score": 74,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.2
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1698761",
         "title": "Чайник Kitfort КТ-6701, Black",
@@ -5673,6 +5731,37 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "296361",
+        "title": "Система жидкостного охлаждения для CPU ARCTIC Liquid Freezer III Pro 420 Black [ACFRE00181A]",
+        "price": 60990,
+        "old_price": 76990,
+        "url": "https://www.technodom.kz/p/sistema-zhidkostnogo-ohlazhdeniya-dlya-cpu-arctic-liquid-freezer-iii-pro-420-black-acfre00181a-296361",
+        "brand": "Arctic",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 21,
+        "image": "https://api.technodom.kz/f3/api/v1/images/296361_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 28.2,
+      "base_price": 84990,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -7.2
     },
     {
       "product": {
@@ -5769,6 +5858,99 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "40076",
+        "title": "Мышь Logitech M350S Pebble 2 Rose (910-007014)",
+        "price": 12990,
+        "old_price": 17990,
+        "url": "https://evrika.com/catalog/mysh-logitech-m350s-pebble-2-rose-910-007014/p40076",
+        "brand": "Logitech",
+        "category": "Компьютерные мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 28,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/HG6GpebFQzhj37rj9AlUMlWL5RgQJfFmdOCn3GJZ.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 27.8,
+      "base_price": 17990,
+      "pump_price": null,
+      "value_score": 72,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "40077",
+        "title": "Мышь Logitech M350S Pebble 2 White (910-007013)",
+        "price": 12990,
+        "old_price": 17990,
+        "url": "https://evrika.com/catalog/mysh-logitech-m350s-pebble-2-white-910-007013/p40077",
+        "brand": "Logitech",
+        "category": "Компьютерные мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 28,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/izCiiLnyY5BkeNE8DxVMyDbk8YT2MBWk8YZFjvDT.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 27.8,
+      "base_price": 17990,
+      "pump_price": null,
+      "value_score": 72,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "40078",
+        "title": "Мышь Logitech M350S Pebble 2 Graphite (910-007015)",
+        "price": 12990,
+        "old_price": 17990,
+        "url": "https://evrika.com/catalog/mysh-logitech-m350s-pebble-2-graphite-910-007015/p40078",
+        "brand": "Logitech",
+        "category": "Компьютерные мыши",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 28,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/SdO3MeW6rvLxX7IjeJow8XOWlKGjWdw7A8ulIfGj.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 27.8,
+      "base_price": 17990,
+      "pump_price": null,
+      "value_score": 72,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1621645",
         "title": "Фен-щетка Remington AS7580, Black-Gold",
@@ -5860,39 +6042,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "632614",
-        "title": "Холодильник Samsung RS90F65D1FWT",
-        "price": 826490,
-        "old_price": 1124990,
-        "url": "https://www.sulpak.kz/g/holodilniki-samsung-rs90f65d1fwt",
-        "brand": "Samsung",
-        "category": "holodilniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 27,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1671_0_1_JXeIet_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 26.5,
-      "base_price": 1124990,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "233412",
         "title": "Крышка для сковороды 28см WMF 728399902",
@@ -5952,6 +6101,68 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "48698",
+        "title": "Гарнитура Logitech G PRO X2 Lightspeed Headset Black (981-001263)",
+        "price": 99990,
+        "old_price": 159990,
+        "url": "https://evrika.com/catalog/garnitura-logitech-g-pro-x2-lightspeed-headset-black-981-001263/p48698",
+        "brand": "Logitech",
+        "category": "Наушники с микрофоном",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 38,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/0AZxmtBFAXNmKtLkg4ycxHzp2UicIfILOTNjUghj.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-10-03T20:14:33+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 38,
+      "fair_discount": 25.9,
+      "base_price": 134990,
+      "pump_price": null,
+      "value_score": 69,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 12.1
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "48699",
+        "title": "Гарнитура Logitech G PRO X2 Lightspeed Headset Magenta (981-001275)",
+        "price": 99990,
+        "old_price": 159990,
+        "url": "https://evrika.com/catalog/garnitura-logitech-g-pro-x2-lightspeed-headset-magenta-981-001275/p48699",
+        "brand": "Logitech",
+        "category": "Наушники с микрофоном",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 38,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/yaMXHrkwXpIzkMfcnQVaSkPxaCNslKv1a0W2ktOq.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-10-03T20:14:33+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 38,
+      "fair_discount": 25.9,
+      "base_price": 134990,
+      "pump_price": null,
+      "value_score": 69,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 12.1
     },
     {
       "product": {
@@ -6668,39 +6879,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "640233",
-        "title": "Neo QLED телевизор Samsung QE85QN85FAUXCE",
-        "price": 1499990,
-        "old_price": 2649990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85qn85fauxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "discount_pct": 43,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20455_0_1_CgoJsC_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 43,
-      "fair_discount": 25.0,
-      "base_price": 1999990,
-      "pump_price": null,
-      "value_score": 71,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 18.0
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "295804",
         "title": "Стиральная машина с сушкой Gressel UWS602",
@@ -6795,6 +6973,37 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1615399",
+        "title": "Вытяжка Centek CT-1801-60, White",
+        "price": 27690,
+        "old_price": 36890,
+        "url": "https://shop.kz/offer/vytyazhka-centek-ct-1801-60-white/",
+        "brand": "Centek",
+        "category": "Вытяжки",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 25,
+        "image": "https://static.shop.kz/upload/iblock/ce9/rye8szhi1eozli059n58hl26vmishht8/173993o200.jpg",
+        "mpn": "CT-1801-60 WHITE",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 25,
+      "fair_discount": 24.9,
+      "base_price": 36890,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.1
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "654010",
         "title": "LED телевизор Samsung UE50U8000HUXCE",
@@ -6827,6 +7036,37 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1694057",
+        "title": "Утюг Scarlett SC-SI30K67, Black",
+        "price": 17390,
+        "old_price": 22990,
+        "url": "https://shop.kz/offer/utyug-scarlett-sc-si30k67-black/",
+        "brand": "Scarlett",
+        "category": "Утюги, отпариватели",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 24,
+        "image": "https://static.shop.kz/upload/iblock/4d8/pq6zgoq66ifkomv3fc27vhep4it9hx8k/186000n200.jpg",
+        "mpn": "SC-SI30K67",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 24,
+      "fair_discount": 24.4,
+      "base_price": 22990,
+      "pump_price": null,
+      "value_score": 66,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "650355",
         "title": "Mini LED телевизор Dreame 65\" Aura 65S100",
@@ -6855,6 +7095,68 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.2
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "296453",
+        "title": "Телевизор TCL 55\" 55V6C/ LED TV UHD TCL",
+        "price": 219990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/televizor-tcl-55-55v6c-led-tv-uhd-tcl-296453",
+        "brand": "TCL",
+        "category": "ТВ, аудио, фото, видео",
+        "group": "tv",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/296453_1a.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 6,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 24.1,
+      "base_price": 289990,
+      "pump_price": null,
+      "value_score": 61,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1570692",
+        "title": "Стиральная машина Centek CT-1901, White",
+        "price": 135490,
+        "old_price": 177990,
+        "url": "https://shop.kz/offer/stiralnaya-mashina-centek-ct-1901-white/",
+        "brand": "Centek",
+        "category": "Стиральные машины",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 24,
+        "image": "https://static.shop.kz/upload/iblock/d0a/di7ifgx810d0ki70yjzxpy4lbubcog3k/169874_01.jpg",
+        "mpn": "CT-1901",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 24,
+      "fair_discount": 23.9,
+      "base_price": 177990,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.1
     },
     {
       "product": {
@@ -6914,6 +7216,39 @@
       "value_score": 75,
       "is_pick": false,
       "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "254832",
+        "title": "Пылесос Samsung VC-C8835V37/XEV",
+        "price": 79990,
+        "old_price": 104990,
+        "url": "https://www.technodom.kz/p/pylesos-samsung-vc-c8835v37xev-254832",
+        "brand": "Samsung",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 24,
+        "image": "https://api.technodom.kz/f3/api/v1/images/254832_1.webp",
+        "mpn": null,
+        "rating": 4.65,
+        "reviews_count": 123,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 24,
+      "fair_discount": 23.8,
+      "base_price": 104990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
         "Честная скидка",
         "Топ-Бренд"
       ],
@@ -6983,35 +7318,34 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "46612",
-        "title": "Наушники Samsung Galaxy Buds4 Pro White (SM-R640NZWACIS)",
-        "price": 85890,
-        "old_price": 139990,
-        "url": "https://evrika.com/catalog/naushniki-samsung-galaxy-buds4-pro-white-sm-r640nzwacis/p46612",
-        "brand": "Samsung",
-        "category": "Наушники",
-        "group": "phones",
+        "shop": "sulpak",
+        "sku": "653237",
+        "title": "Кухонный комбайн ARG KM1009",
+        "price": 45990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/kuhonniye-kombajniy-arg-km1009",
+        "brand": "ARG",
+        "category": "kuhonniye_kombajniy",
+        "group": "kitchen",
         "in_stock": true,
-        "discount_pct": 39,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/VBueGcDWUMErAJPhItDhdThkMGUoUv5n9Q63FlXG.jpg.webp",
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_33_288_0_1_DJfnxy_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "first_seen": "2026-11-16T18:56:32+00:00"
       },
       "signal": "drop",
-      "drop_pct": 39,
-      "fair_discount": 23.2,
-      "base_price": 111890,
+      "drop_pct": null,
+      "fair_discount": 23.3,
+      "base_price": 59990,
       "pump_price": null,
-      "value_score": 57,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
+        "Честная скидка"
       ],
-      "inflated_gap": 25.5
+      "inflated_gap": null
     },
     {
       "product": {
@@ -7544,6 +7878,68 @@
     },
     {
       "product": {
+        "shop": "alser",
+        "sku": "1468993",
+        "title": "Смарт часы Huawei Watch GT 7 TUM-B39 46mm Black Fluoroelastomer Strap",
+        "price": 113990,
+        "old_price": null,
+        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-7-tum-b39-46mm-black-fluoroelastomer-strap",
+        "brand": "Huawei",
+        "category": "Все Smart часы",
+        "group": "other",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/Q1YVDuPY9/smart-casy-huawei-watch-gt-7-tum-b39-46mm-black-fluoroelastomer-strap-w160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-11-18T17:38:36+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 21.3,
+      "base_price": 144890,
+      "pump_price": null,
+      "value_score": 66,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1468994",
+        "title": "Смарт часы Huawei Watch GT 7 TUM-B39 46mm Blue Fluoroelastomer Strap",
+        "price": 113990,
+        "old_price": null,
+        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-7-tum-b39-46mm-blue-fluoroelastomer-strap",
+        "brand": "Huawei",
+        "category": "Все Smart часы",
+        "group": "other",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/OBvoDCovm/smart-casy-huawei-watch-gt-7-tum-b39-46mm-blue-fluoroelastomer-strap-w160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "first_seen": "2026-11-18T17:38:36+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 21.3,
+      "base_price": 144890,
+      "pump_price": null,
+      "value_score": 66,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "301721",
         "title": "Кофемашина Delonghi ECAM-330.80.BXB-1",
@@ -7635,6 +8031,37 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "641525",
+        "title": "Планшет HUAWEI MatePad 11.5\" 2025 Taoxingzhi-W09F 8/256GB (PaperMatte without keyboard) Grey",
+        "price": 199890,
+        "old_price": 269890,
+        "url": "https://www.sulpak.kz/g/planshetiy-huawei-taoxingzhi-w09f-matepad-115-papermatte-without-keyboard-8gb-256gb-grey",
+        "brand": "HUAWEI",
+        "category": "planshetiy",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1729_0_1_PRCdKT_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 20.0,
+      "base_price": 249890,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 6.0
     },
     {
       "product": {
@@ -7824,66 +8251,34 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "628407",
-        "title": "Кофеварка рожковая Centek CT-1171",
-        "price": 54214,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/kofevarki-centek-ct-1171",
-        "brand": "Centek",
-        "category": "kofevarki_espresso",
-        "group": "kitchen",
+        "shop": "shopkz",
+        "sku": "1694042",
+        "title": "Эпилятор Timberk T-EP01N3, White-Violet",
+        "price": 10990,
+        "old_price": 13590,
+        "url": "https://shop.kz/offer/epilyator-timberk-t-ep01n3-white-violet/",
+        "brand": "Timberk",
+        "category": "Электробритвы, эпиляторы",
+        "group": "beauty",
         "in_stock": true,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_932_294_0_1_fGC3ps_160.webp",
-        "mpn": null,
+        "discount_pct": 19,
+        "image": "https://static.shop.kz/upload/iblock/96d/2hnh81oy11k8wr9g395vjz1crudyomwh/186003e1.jpg",
+        "mpn": "T-EP01N3",
         "rating": null,
         "reviews_count": null,
-        "first_seen": "2026-10-27T14:54:01+00:00"
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
+      "drop_pct": 19,
       "fair_discount": 19.1,
-      "base_price": 66990,
+      "base_price": 13590,
       "pump_price": null,
       "value_score": 56,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "637137",
-        "title": "СВЧ-печь ARG EM720C2GO Black",
-        "price": 29990,
-        "old_price": 48990,
-        "url": "https://www.sulpak.kz/g/mikrovolnoviye-pechi-arg-em720c2go-black",
-        "brand": "ARG",
-        "category": "mikrovolnoviye_pechi",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": 39,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_21_1983_0_1_RaFxV6_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 39,
-      "fair_discount": 18.9,
-      "base_price": 36990,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 20.1
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -7918,6 +8313,37 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "653482",
+        "title": "Ноутбук Acer e10 ETBook E14P Ryzen 3 3100U 8 GB / SSD 256GB / Встроенная графика / Windows 11 Home / ZL.OTH11.088",
+        "price": 194990,
+        "old_price": 239990,
+        "url": "https://www.sulpak.kz/g/noutbuki-acer-e10-etbook-e14p-zloth11088-r382suw11",
+        "brand": "Acer",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 19,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9822_0_1_Sc4Y8G_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-02T16:29:23+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 19,
+      "fair_discount": 18.8,
+      "base_price": 239990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "233360",
         "title": "Ложка для подачи овощей NUOVA WMF 1291586040",
@@ -7949,6 +8375,37 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "636601",
+        "title": "Стиральная машина с сушкой Samsung WD90DG5G34BELD",
+        "price": 349990,
+        "old_price": 429990,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-samsung-wd90dg5g34beld",
+        "brand": "Samsung",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": 19,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1664_0_1_aEHcvk_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-10-23T23:32:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 19,
+      "fair_discount": 18.6,
+      "base_price": 429990,
+      "pump_price": null,
+      "value_score": 51,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 9.7
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "289882",
         "title": "Стиральная машина с сушкой Samsung WD90DG5G34BELD",
@@ -7977,6 +8434,37 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 9.7
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1711085",
+        "title": "Морозильная камера Centek CT-1785, White",
+        "price": 114490,
+        "old_price": 140490,
+        "url": "https://shop.kz/offer/morozilnaya-kamera-centek-ct-1785-white/",
+        "brand": "Centek",
+        "category": "Морозильники",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 19,
+        "image": "https://static.shop.kz/upload/iblock/d4a/fsbc68qjrcem2frv2mpeqfuo2dfr6lzu/192638o1.jpg",
+        "mpn": "CT-1785",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 19,
+      "fair_discount": 18.5,
+      "base_price": 140490,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -8012,6 +8500,37 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1514964",
+        "title": "Кофемолка Krups Fast Touch F2034232, Black",
+        "price": 19990,
+        "old_price": 24490,
+        "url": "https://shop.kz/offer/kofemolka-krups-fast-touch-f2034232-black/",
+        "brand": "Krups",
+        "category": "Кофемолки",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 18,
+        "image": "https://static.shop.kz/upload/iblock/4fc/j303bogqtey8i3xkh2zkvbbacg5xy4c2/166599_01.jpg",
+        "mpn": "8010000601",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 18,
+      "fair_discount": 18.4,
+      "base_price": 24490,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "579188",
         "title": "Электробритва Panasonic ES-LL41-K520, Black",
         "price": 79990,
@@ -8043,33 +8562,65 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "303168",
-        "title": "Кофемашина Delonghi ECAM-22.110.SB-1",
-        "price": 179990,
-        "old_price": 219990,
-        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-22-110-sb-1-303168",
-        "brand": "Delonghi",
-        "category": "Техника для кухни",
-        "group": "kitchen",
+        "sku": "288285",
+        "title": "Ноутбук Asus Vivobook 16X Ci5 13420H / 16GB / SSD512 / RTX3050 / 16 / DOS / (K3605VC-RP435)",
+        "price": 383990,
+        "old_price": 469990,
+        "url": "https://www.technodom.kz/p/noutbuk-16-asus-vivobook-16x-ci5-13420h-16-512-rtx3050-dk3605vc-rp435-288285",
+        "brand": "Asus",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
         "in_stock": true,
         "discount_pct": 18,
-        "image": "https://api.technodom.kz/f3/api/v1/images/303168_1.webp",
+        "image": "https://api.technodom.kz/f3/api/v1/images/288285_1a.webp",
         "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-10T13:01:06+00:00"
+        "rating": 4.9,
+        "reviews_count": 10,
+        "first_seen": "2026-09-18T12:04:05+00:00"
       },
       "signal": "drop",
       "drop_pct": 18,
-      "fair_discount": 18.2,
-      "base_price": 219990,
+      "fair_discount": 18.3,
+      "base_price": 469990,
+      "pump_price": null,
+      "value_score": 59,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.3
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "630614",
+        "title": "Холодильник Hansa FK3356.5DFX",
+        "price": 204823,
+        "old_price": 249990,
+        "url": "https://www.sulpak.kz/g/holodilniki-hansa-fk33565dfx",
+        "brand": "Hansa",
+        "category": "holodilniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 18,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1645_0_1_uftP6C_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 18,
+      "fair_discount": 18.1,
+      "base_price": 249990,
       "pump_price": null,
       "value_score": 55,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": -0.2
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -8101,6 +8652,37 @@
         "Честная скидка"
       ],
       "inflated_gap": 5.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1741925",
+        "title": "Беспроводной вертикальный пылесос Xiaomi Vacuum Cleaner G30 Max",
+        "price": 179900,
+        "old_price": null,
+        "url": "https://shop.kz/offer/besprovodnoy-vertikalnyy-pylesos-xiaomi-vacuum-cleaner-g30-max/",
+        "brand": null,
+        "category": "Пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/70d/e6hpurpdvqn56m5tchiyzgfg2yy0qo3c/88050_1.jpg",
+        "mpn": "E203",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-11-16T18:56:32+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 18.0,
+      "base_price": 219500,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8228,27 +8810,27 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "303169",
-        "title": "Кофемашина Delonghi ECAM-220.22.GB, Magnifica Start-1",
-        "price": 189990,
-        "old_price": 229990,
-        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-220-22-gb-magnifica-start-1-303169",
-        "brand": "Delonghi",
-        "category": "Техника для кухни",
-        "group": "kitchen",
+        "shop": "shopkz",
+        "sku": "1694030",
+        "title": "Отпариватель Scarlett SC-GS130S10, Black",
+        "price": 28890,
+        "old_price": 34990,
+        "url": "https://shop.kz/offer/otparivatel-scarlett-sc-gs130s10-black/",
+        "brand": "Scarlett",
+        "category": "Утюги, отпариватели",
+        "group": "home",
         "in_stock": true,
         "discount_pct": 17,
-        "image": "https://api.technodom.kz/f3/api/v1/images/303169_5.webp",
-        "mpn": null,
+        "image": "https://static.shop.kz/upload/iblock/a96/6igrdtws3wxykvr76sf19a5kju8uvbxd/185993s200.jpg",
+        "mpn": "SC-GS130S10",
         "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-11-10T13:01:06+00:00"
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
       "drop_pct": 17,
       "fair_discount": 17.4,
-      "base_price": 229990,
+      "base_price": 34990,
       "pump_price": null,
       "value_score": 53,
       "is_pick": false,
@@ -8256,37 +8838,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "274362",
-        "title": "Набор посуды 9пр Comfort Line WMF 732556040",
-        "price": 204990,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/nabor-posudy-9pr-comfort-line-wmf-732556040-274362",
-        "brand": "WMF",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/nabor_posudy_9pr_comfort_line_wmf_732556040_274362_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 17.3,
-      "base_price": 247990,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -8352,38 +8903,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "295805",
-        "title": "Стиральная машина с сушкой Gressel UWS603",
-        "price": 199990,
-        "old_price": 319990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-gressel-uws603-295805",
-        "brand": "Gressel",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "discount_pct": 38,
-        "image": "https://api.technodom.kz/f3/api/v1/images/295805_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "first_seen": "2026-10-12T15:53:08+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 16.7,
-      "base_price": 239990,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.3
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1615393",
         "title": "Вытяжка Centek CT-1801-50, White",
@@ -8443,6 +8962,37 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1614907",
+        "title": "Микроволновая печь Centek CT-1571, Beige",
+        "price": 49990,
+        "old_price": 58990,
+        "url": "https://shop.kz/offer/mikrovolnovaya-pech-centek-ct-1571-beige/",
+        "brand": "Centek",
+        "category": "Микроволновые печи",
+        "group": "kitchen",
+        "in_stock": true,
+        "discount_pct": 15,
+        "image": "https://static.shop.kz/upload/iblock/9c7/lu0sca2hvbomh5m3rl3krbuxbdsqphpr/174021o200.jpg",
+        "mpn": "CT-1571 BEIGE",
+        "rating": null,
+        "reviews_count": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 15,
+      "fair_discount": 15.3,
+      "base_price": 58990,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.3
     },
     {
       "product": {
@@ -8562,237 +9112,63 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1745276",
-        "title": "Абонентский терминал Huawei Nova 15 Max CHZ-LX1 8GB RAM 256GB ROM Lake Cyan",
-        "price": 164800,
-        "old_price": null,
-        "url": "https://shop.kz/offer/abonentskiy-terminal-huawei-nova-15-max-chz-lx1-8gb-ram-256gb-rom-lake-cyan/",
-        "brand": null,
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/969/663d5lbpw5nddwuzx3htpa0p6ev3fhxb/90048_1.jpg",
-        "mpn": "51098UBA",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-23T20:34:11+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 13.2,
-      "base_price": 189800,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1738265",
-        "title": "Мобильный телефон TECNO SPARK 50 Pro (KO5) 128+8 GB Dynamic Orange",
-        "price": 149900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/mobilnyy-telefon-tecno-spark-50-pro-ko5-128-8-gb-dynamic-orange/",
-        "brand": "Tecno Mobile",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/1fc/phck842nn73m6qt1tsrx0gmwpffttdbz/92514_1.jpg",
-        "mpn": "KO5",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-10T13:01:06+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 11.8,
-      "base_price": 169900,
-      "pump_price": null,
-      "value_score": 44,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1738268",
-        "title": "Мобильный телефон TECNO SPARK 50 Pro (KO5) 128+8 GB Ink Black",
-        "price": 149900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/mobilnyy-telefon-tecno-spark-50-pro-ko5-128-8-gb-ink-black/",
-        "brand": "Tecno Mobile",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/4c9/vh6jtjx704eit5wfdwkm90fwoqx9oqdj/92505_1.jpg",
-        "mpn": "KO5",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-10T13:01:06+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 11.8,
-      "base_price": 169900,
-      "pump_price": null,
-      "value_score": 44,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1738271",
-        "title": "Мобильный телефон TECNO SPARK 50 Pro (KO5) 128+8 GB Titanium Grey",
-        "price": 149900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/mobilnyy-telefon-tecno-spark-50-pro-ko5-128-8-gb-titanium-grey/",
-        "brand": "Tecno Mobile",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/5ae/tbwvhd556g6xxazpm9zt8grcp2tf848e/92513_1.jpg",
-        "mpn": "KO5",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-10T13:01:06+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 11.8,
-      "base_price": 169900,
-      "pump_price": null,
-      "value_score": 44,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1738274",
-        "title": "Мобильный телефон TECNO SPARK 50 Pro (KO5) 256+8 GB Dynamic Orange",
-        "price": 159900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/mobilnyy-telefon-tecno-spark-50-pro-ko5-256-8-gb-dynamic-orange/",
-        "brand": "Tecno Mobile",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/f11/6wegsq0fh9ve6yna34ql71qdtenl9brt/92517_1.jpg",
-        "mpn": "KO5",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-10T13:01:06+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 11.1,
-      "base_price": 179900,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1738277",
-        "title": "Мобильный телефон TECNO SPARK 50 Pro (KO5) 256+8 GB Ink Black",
-        "price": 159900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/mobilnyy-telefon-tecno-spark-50-pro-ko5-256-8-gb-ink-black/",
-        "brand": "Tecno Mobile",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/e6c/6g2hx7m1xr66hxb4u072fzjhla6i43ev/92515_1.jpg",
-        "mpn": "KO5",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-10T13:01:06+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 11.1,
-      "base_price": 179900,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1741667",
-        "title": "Ноутбук ASUS Vivobook Go 15 E1504FA (90NB0ZR1-M080L0)",
-        "price": 288990,
-        "old_price": 299990,
-        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-go-15-e1504fa-90nb0zr1-m080l0/",
-        "brand": "ASUS",
-        "category": "Ноутбуки",
+        "shop": "alser",
+        "sku": "1382398",
+        "title": "Клавитаура беспроводная Logitech МX Keys Mini GRAPHITE RUS/2.4GHZ/BT (920-010501)",
+        "price": 55390,
+        "old_price": 63990,
+        "url": "https://alser.kz/p/klavitaura-besprovodnaa-logitech-mx-keys-mini-graphite-rus24ghzbt-920-010501",
+        "brand": "Logitech",
+        "category": "Клавиатуры",
         "group": "computers",
         "in_stock": true,
-        "discount_pct": 4,
-        "image": "https://static.shop.kz/upload/iblock/f2b/xx9vci1ar8uz3g1plwzn2g32qjx9bj59/199191o1.jpg",
-        "mpn": "90NB0ZR1-M080L0",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-11-14T15:28:11+00:00"
+        "discount_pct": 13,
+        "image": "https://s3s.alser.kz/uploads/products/klaviatury/9AqxRIOXr/klavitaura-besprovodnaa-logitech-mx-keys-mini-graphite-rus24ghzbt-920-010501-w160.webp",
+        "mpn": null,
+        "rating": 4.94,
+        "reviews_count": 54,
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 4,
-      "fair_discount": 9.7,
-      "base_price": 319990,
+      "drop_pct": 13,
+      "fair_discount": 12.1,
+      "base_price": 62990,
       "pump_price": null,
-      "value_score": 52,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 0.9
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1458810",
+        "title": "Смартфон Apple iPhone 17 Pro 12/512GB, Cosmic Orange (MG8M4HX/A)",
+        "price": 829990,
+        "old_price": null,
+        "url": "https://alser.kz/p/smartfon-apple-iphone-17-pro-512gb-cosmic-orange-mg8m4hxa",
+        "brand": "Apple",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "discount_pct": null,
+        "image": "https://s3s.alser.kz/uploads/products/smartfony-apple/KmYaxu5We/smartfon-apple-iphone-17-pro-512gb-cosmic-orange-mg8m4hxa-w160.webp",
+        "mpn": null,
+        "rating": 4.98,
+        "reviews_count": 44,
+        "first_seen": "2026-11-12T18:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 9.9,
+      "base_price": 920990,
+      "pump_price": null,
+      "value_score": 54,
       "is_pick": false,
       "badges": [
         "Топ-Бренд"
       ],
-      "inflated_gap": -5.7
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1503429",
-        "title": "Массажер Kitfort КТ-2929",
-        "price": 33200,
-        "old_price": 36490,
-        "url": "https://shop.kz/offer/massazher-kitfort-kt-2929/",
-        "brand": "Kitfort",
-        "category": "Массажеры",
-        "group": "beauty",
-        "in_stock": true,
-        "discount_pct": 9,
-        "image": "https://static.shop.kz/upload/iblock/743/8ke2vv51q84i1w4xx168v9np00qwszk6/00000166404_12.jpg",
-        "mpn": "KT-2929",
-        "rating": null,
-        "reviews_count": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 9,
-      "fair_discount": 9.0,
-      "base_price": 36490,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 0.0
+      "inflated_gap": null
     }
   ],
   "shops": [
@@ -8806,8 +9182,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-02T06:07:10+00:00",
-      "item_count": 2830,
+      "last_crawl": "2026-12-03T07:50:54+00:00",
+      "item_count": 2818,
       "status": "ok"
     },
     {
@@ -8820,28 +9196,28 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-02T06:07:10+00:00",
-      "item_count": 3955,
+      "last_crawl": "2026-12-03T07:50:54+00:00",
+      "item_count": 3991,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-02T06:07:10+00:00",
-      "item_count": 10215,
+      "last_crawl": "2026-12-03T07:50:54+00:00",
+      "item_count": 10229,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-02T06:07:10+00:00",
-      "item_count": 2396,
+      "last_crawl": "2026-12-03T07:50:54+00:00",
+      "item_count": 2373,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 32399,
-    "total_deals": 283,
-    "avg_discount": 38.9
+    "total_products": 32414,
+    "total_deals": 295,
+    "avg_discount": 33.9
   }
 }
