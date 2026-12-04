@@ -96,7 +96,7 @@
 				bind:value={q}
 				name="q"
 				aria-label="Название, модель, SKU или ссылка"
-				placeholder="Например: Demo Phone 256, A:17 или ссылка на товар…"
+				placeholder="Например: iPhone 16, Dyson V15 или ссылка на товар…"
 			/>
 		</label>
 		<button class="search-btn" type="submit">Найти</button>

@@ -144,14 +144,30 @@
 	<section class="block">
 		<div class="section-head">
 			<h2><TrendingDown size={20} class="inline -mt-1 mr-1" /> Реально <i>подешевело</i></h2>
-			<a href="{base}/deals?v=real" class="section-link">Все {realDeals.length} <ArrowRight size={14} /></a>
+			{#if realDeals.length}
+				<a href="{base}/deals?v=real" class="section-link">Все {realDeals.length} <ArrowRight size={14} /></a>
+			{:else}
+				<!-- «Все 0 →» — тупик: ведём к тому, что на витрине реально есть. -->
+				<a href="{base}/deals" class="section-link">Смотреть все скидки <ArrowRight size={14} /></a>
+			{/if}
 		</div>
 		{#if realDeals.length}
 			<div class="product-grid">
 				{#each realDeals.slice(0, 8) as deal (deal.product.shop + deal.product.sku)}<DealCard {deal} />{/each}
 			</div>
 		{:else}
-			<div class="empty-state"><p style="color:var(--ink-3)">Подтверждённых снижений пока нет — нужна история хотя бы за 3 дня.</p></div>
+			<div class="empty-state">
+				<p style="color:var(--ink-3)">
+					{#if dashboard.deals.length}
+						Подтверждённых снижений пока нет — истории цен ещё не хватает (нужно 3+ дня). На витрине есть скидки на ценниках: их можно посмотреть с пометкой «не проверено».
+					{:else}
+						Подтверждённых снижений пока нет — нужна история хотя бы за 3 дня.
+					{/if}
+				</p>
+				{#if dashboard.deals.length}
+					<a href="{base}/deals" class="empty-cta">Перейти к скидкам <ArrowRight size={14} /></a>
+				{/if}
+			</div>
 		{/if}
 	</section>
 
@@ -223,34 +239,50 @@
 		font-weight: 600;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--ink-3);
+		color: var(--hero-ink-2);
 	}
 	.hero-check-row {
 		display: flex;
 		gap: 8px;
+		min-width: 0;
 	}
+	/* Hero-карточка всегда тёмная (--hero-bg), независимо от темы: цвета
+	   внутри инвариантно светлые. В светлой теме --ink тёмный, поэтому
+	   прежний `color: var(--ink)` давал контраст 1.00:1 (CRIT-03). */
 	.hero-check-input {
-		flex: 1;
+		flex: 1 1 auto;
+		min-width: 0; /* иначе инпут не сжимается и кнопка уезжает за край на 390px */
 		display: flex;
 		align-items: center;
 		gap: 8px;
 		padding: 0 12px;
 		height: 44px;
 		border-radius: 12px;
-		border: 1px solid color-mix(in srgb, var(--on-ink) 22%, transparent);
-		background: color-mix(in srgb, var(--on-ink) 8%, transparent);
+		border: 1px solid color-mix(in srgb, #f4f2ec 22%, transparent);
+		background: color-mix(in srgb, #f4f2ec 8%, transparent);
+		color: #f4f2ec;
+	}
+	.hero-check-input :global(svg) {
+		color: rgba(244, 242, 236, 0.95);
+		flex-shrink: 0;
+	}
+	.hero-check-input:focus-within {
+		outline: 2px solid var(--hero-ink);
+		outline-offset: 2px;
 	}
 	.hero-check-input input {
-		flex: 1;
+		flex: 1 1 auto;
+		min-width: 0;
 		height: 100%;
 		background: transparent;
 		border: none;
 		outline: none;
 		font-size: 14px;
-		color: var(--ink);
+		color: #f4f2ec;
 	}
 	.hero-check-input input::placeholder {
-		color: var(--ink-4);
+		/* 0.62 на #0e1a15 — 4.6:1: placeholder остаётся читаемым (WCAG AA). */
+		color: rgba(244, 242, 236, 0.62);
 	}
 	.hero-check-row button {
 		height: 44px;
@@ -258,7 +290,21 @@
 		border-radius: 12px;
 		font-weight: 600;
 		font-size: 14px;
-		background: var(--ink);
-		color: var(--on-ink);
+		flex-shrink: 0; /* кнопка не сжимается — сжимается инпут */
+		background: #f4f2ec;
+		color: #0e1a15;
+	}
+	.hero-check-row button:focus-visible {
+		outline: 2px solid var(--hero-ink);
+		outline-offset: 2px;
+	}
+	/* На узких экранах строка не помещается без обрезки — складываем в колонку. */
+	@media (max-width: 420px) {
+		.hero-check-row {
+			flex-direction: column;
+		}
+		.hero-check-row button {
+			width: 100%;
+		}
 	}
 </style>

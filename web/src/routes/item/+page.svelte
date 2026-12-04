@@ -192,14 +192,42 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 
 	/* ===== Точная ценовая цель владельцу бота (задача 8) ===== */
 
-	/** Личная настройка владельца в этом браузере: по умолчанию выключена. */
-	let owner = $state(loadOwnerSetting(safeStorage()));
+	/** Сохранённая настройка владельца в этом браузере: по умолчанию выключена. */
+	const initialOwner = loadOwnerSetting(safeStorage());
+	let owner = $state(initialOwner);
+	/**
+	 * Черновик формы отделён от `owner`: связанные напрямую `bind:value` /
+	 * `bind:checked` включали CTA ещё до нажатия «Сохранить» — форма
+	 * размонтировалась, и настройка не попадала в localStorage (CRIT-04).
+	 */
+	let draftUsername = $state(initialOwner.username);
+	let draftEnabled = $state(initialOwner.enabled);
 	let watchSetupOpen = $state(false);
 	let watchPriceRaw = $state('');
 	let watchCopied = $state(false);
 	let watchCopyFallback = $state(false);
 
+	/** Владелец уже настроен (из localStorage) — секция и CTA показываются. */
+	let ownerConfigured = $derived(ownerWatchReady(owner));
+	/** Режим владельца открыт явно: `?owner=1` или кнопка «Настроить» на странице. */
+	let ownerMode = $state(page.url.searchParams.get('owner') === '1');
+	/**
+	 * Публичный посетитель на GitHub Pages не должен видеть приглашение
+	 * настраивать личного бота: `bot.py` отвечает только владельцу
+	 * (TELEGRAM_CHAT_ID). Секция видна настроенному владельцу и тому, кто
+	 * открыл режим владельца явно.
+	 */
+	let watchSectionVisible = $derived(watchShopAllowed(card?.product.shop ?? '') && (ownerConfigured || ownerMode));
+
+	function openWatchSetup() {
+		draftUsername = owner.username;
+		draftEnabled = owner.enabled;
+		watchSetupOpen = true;
+	}
+
 	function saveWatchSettings() {
+		// Запись только по клику: до него CTA-состояние не меняется.
+		owner = { username: draftUsername.trim(), enabled: draftEnabled };
 		saveOwnerSetting(safeStorage(), owner);
 		watchSetupOpen = false;
 	}
@@ -242,9 +270,13 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 {#if loading}
 	<div class="flex h-64 items-center justify-center"><span class="h-8 w-8 animate-spin rounded-full border-[3px] border-[var(--line)] border-t-[var(--accent)]"></span></div>
 {:else if failed?.kind === 'missing'}
-	<div class="rounded-2xl p-12 text-center" style="background:var(--surface); border:1px solid var(--line); color:var(--ink-3)">Товар не найден в каталоге этого магазина.</div>
+	<div class="rounded-2xl p-12 text-center" style="background:var(--surface); border:1px solid var(--line); color:var(--ink-3)">
+		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">Товар не найден</h1>
+		<p>Товар не найден в каталоге этого магазина.</p>
+	</div>
 {:else if failed?.kind === 'unavailable'}
 	<div class="rounded-2xl p-12 text-center" style="background:var(--surface); border:1px solid var(--line); color:var(--ink-3)">
+		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">Не удалось загрузить товар</h1>
 		<p>Не удалось загрузить данные о товаре{failed.reason ? ` — ${failed.reason}` : ''}.</p>
 		<button class="item-btn" style="margin-top:14px" onclick={() => (retryTick += 1)}>Повторить</button>
 	</div>
@@ -313,20 +345,20 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 		</section>
 	{/if}
 
-	{#if card && watchShopAllowed(card.product.shop)}
+	{#if card && watchSectionVisible}
 		<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
 			<h2 class="font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><BellRing size={14} /> Следить за ценой</h2>
 			<p class="text-xs mt-1" style="color:var(--ink-4)">Уведомление придёт в личном боте после подтверждения цели в Telegram.</p>
-			{#if !ownerWatchReady(owner)}
-				<button class="item-btn" style="margin-top:12px" onclick={() => (watchSetupOpen = !watchSetupOpen)}>Настроить личного бота</button>
+			{#if !ownerConfigured}
+				<button class="item-btn" style="margin-top:12px" onclick={openWatchSetup}>Настроить личного бота</button>
 				{#if watchSetupOpen}
 					<div class="mt-3 grid gap-2" style="max-width:440px">
-						<input class="watch-input" type="text" bind:value={owner.username} placeholder="username бота, например ivan_bot" autocomplete="off" spellcheck="false" />
-						{#if owner.username && !validBotUsername(owner.username)}
+						<input class="watch-input" type="text" bind:value={draftUsername} placeholder="username бота, например ivan_bot" autocomplete="off" spellcheck="false" aria-label="Username бота" />
+						{#if draftUsername && !validBotUsername(draftUsername)}
 							<p class="text-xs" style="color:var(--bad)">Username бота: 5–32 символа — буквы, цифры, «_», заканчивается на «bot».</p>
 						{/if}
 						<label class="flex items-center gap-2 text-sm" style="color:var(--ink-2)">
-							<input type="checkbox" bind:checked={owner.enabled} /> Включить цели по товарам в этом браузере
+							<input type="checkbox" bind:checked={draftEnabled} /> Включить цели по товарам в этом браузере
 						</label>
 						<div><button class="item-btn" onclick={saveWatchSettings}>Сохранить</button></div>
 					</div>
@@ -431,8 +463,15 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 			{#each related as r (r.product.shop + r.product.sku)}<a href="{base}/item?shop={encodeURIComponent(r.product.shop)}&sku={encodeURIComponent(r.product.sku)}" class="related-row"><span class="text-sm font-medium truncate" style="color:var(--ink)">{r.product.title}</span><VerdictChip verdict={verdictOf(r)} /><span class="font-mono text-sm font-bold shrink-0" style="color:var(--ink)">{formatPrice(r.product.price)}</span></a>{/each}
 		</div>
 	</section>
+		{/if}
 	{/if}
-	{/if}
+{:else}
+	<!-- Ссылка без shop/sku: страница без <h1> ломает структуру документа. -->
+	<div class="rounded-2xl p-12 text-center" style="background:var(--surface); border:1px solid var(--line); color:var(--ink-3)">
+		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">Товар не выбран</h1>
+		<p>Откройте карточку из каталога — история цены показывается по точной паре магазина и артикула.</p>
+		<a href="{base}/deals" class="item-btn" style="margin-top:14px">В каталог</a>
+	</div>
 {/if}
 
 <style>

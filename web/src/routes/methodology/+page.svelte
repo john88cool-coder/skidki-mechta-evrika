@@ -101,7 +101,7 @@
 	<section class="m-card">
 		<h2>{VERDICT_LABELS.unknown} — это не оценка магазина</h2>
 		<p>
-			«{VERDICT_LABELS.unknown}» значит лишь одно: историй меньше {ruDays(MIN_HISTORY_DAYS)}, судить
+			«{VERDICT_LABELS.unknown}» значит лишь одно: истории меньше {ruDays(MIN_HISTORY_DAYS)}, судить
 			рано — ни «хорошо», ни «плохо». Ноль оценок покупателей и пустая история — тоже
 			диагностический показатель, а не вывод о качестве магазина. Скидка без подтверждения
 			не попадает в «реально подешевело», пока история не накопится.
@@ -125,7 +125,7 @@
 			<li><b>{VERDICT_LABELS.inflated}</b> — цена правда упала, но заявленный процент выше подтверждённого на {INFLATION_GAP}+ п.п.</li>
 			<li><b>{VERDICT_LABELS.pumped}</b> — цену подняли перед скидкой; падение считаем от прежнего уровня.</li>
 			<li><b>{VERDICT_LABELS.painted}</b> — по истории цена не двигалась: скидка нарисована от старой цены.</li>
-			<li><b>{VERDICT_LABELS.unknown}</b> — историй меньше {ruDays(MIN_HISTORY_DAYS)}, судить рано.</li>
+			<li><b>{VERDICT_LABELS.unknown}</b> — истории меньше {ruDays(MIN_HISTORY_DAYS)}, судить рано.</li>
 		</ul>
 	</section>
 </div>

@@ -987,6 +987,9 @@ html[data-theme='dark'] {
 	--line-2: #2a3d34;
 	--accent: #ff5a36;
 	--accent-2: #2a1a16;
+	/* Текст на подложке --accent-2: #7a1a0a давал 1.57:1. Светлый акцент
+	   из hero-палитры — 7.2:1, при этом остаётся «красным» (CRIT-03). */
+	--accent-ink: #ff8a6b;
 	--success: #34d399;
 	--success-bg: #132a20;
 	--photo: #e9e5de;
@@ -1062,6 +1065,14 @@ html[data-theme='dark'] .chip.verdict-filter.honest[aria-pressed='true'] { color
 	border-radius: var(--radius); padding: 48px 24px; text-align: center;
 	background: var(--surface); border: 1px solid var(--line);
 }
+/* CTA внутри пустого состояния: уводит к тому, что на витрине есть. */
+.empty-cta {
+	display: inline-flex; align-items: center; gap: 6px;
+	margin-top: 18px; padding: 10px 18px; border-radius: 999px;
+	font-size: 13px; font-weight: 600; text-decoration: none;
+	background: var(--ink); color: var(--on-ink);
+}
+.empty-cta:hover { background: var(--ink-2); }
 
 /* ── Главная: шкала правды, лучшее снижение, блоки ── */
 .truth { margin-top: 22px; }

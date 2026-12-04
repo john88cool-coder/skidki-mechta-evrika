@@ -29,7 +29,7 @@
 	});
 </script>
 
-<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-[var(--ink)] focus:text-white focus:px-4 focus:py-2 focus:text-sm">К содержимому</a>
+	<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-[var(--ink)] focus:text-[var(--on-ink)] focus:px-4 focus:py-2 focus:text-sm">К содержимому</a>
 <div class="min-h-screen flex flex-col">
 	<Header onsearch={() => (paletteOpen = true)} />
 	<main class="app-main flex-1 w-full" id="main-content">

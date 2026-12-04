@@ -52,7 +52,10 @@
 		{#if verdict.real}
 			<span class="dc-pill real" title={verdict.hint}>-{Math.round(verdict.real)}%<small>реально</small></span>
 		{:else if discount !== null}
-			<span class="dc-pill" class:painted={verdict.kind === 'painted'} title={verdict.hint}>{formatPct(discount)}<small>{verdict.kind === 'painted' ? 'на ценнике' : 'скидка'}</small></span>
+			<!-- Без подтверждения истории ярко-красный «−82% СКИДКА» перекрикивал
+			     честный вердикт: painted и unknown приглушены (QW-09). Зачёркивание —
+			     только для painted: у unknown цена настоящая, её просто не с чем сверить. -->
+			<span class="dc-pill" class:painted={verdict.kind === 'painted'} class:muted={verdict.kind === 'unknown'} title={verdict.hint}>{formatPct(discount)}<small>{verdict.kind === 'painted' ? 'на ценнике' : verdict.kind === 'unknown' ? 'не проверено' : 'скидка'}</small></span>
 		{/if}
 		<button
 			class="dc-fav"
@@ -133,6 +136,10 @@
 	:global(html[data-theme='dark']) .dc-pill.real { color: #06130d; }
 	.dc-pill.painted { background: #6f6a63; text-decoration: line-through; }
 	.dc-pill.painted small { text-decoration: none; }
+	/* «Без истории»: скидка на ценнике не подтверждена, но и не опровергнута —
+	   нейтральный серый вместо яркого красного (контраст с текстом ≥4.5:1). */
+	.dc-pill.muted { background: #5b6b64; }
+	.dc-pill.muted small { opacity: 0.85; }
 	.dc-fav {
 		position: absolute; top: 6px; right: 6px; z-index: 2;
 		width: 40px; height: 40px; border-radius: 999px;

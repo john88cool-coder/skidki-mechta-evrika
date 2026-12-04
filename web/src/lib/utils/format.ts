@@ -11,6 +11,25 @@ export function formatPctValue(pct: number, digits = 1): string {
 	return pct.toLocaleString('ru-RU', { maximumFractionDigits: digits, minimumFractionDigits: 0 });
 }
 
+/**
+ * Русское склонение по числу: 1 товар / 2 товара / 5 товаров.
+ * Формы — [одна, две, пять]; 11–14 всегда «пять» (11 товаров, не 11 товар).
+ */
+export function plural(n: number, one: string, few: string, many: string): string {
+	const abs = Math.abs(Math.trunc(n));
+	const mod100 = abs % 100;
+	if (mod100 >= 11 && mod100 <= 14) return many;
+	const mod10 = abs % 10;
+	if (mod10 === 1) return one;
+	if (mod10 >= 2 && mod10 <= 4) return few;
+	return many;
+}
+
+/** «5 товаров», «1 товар», «22 товара». */
+export function pluralize(n: number, one: string, few: string, many: string): string {
+	return `${n} ${plural(n, one, few, many)}`;
+}
+
 export function formatDate(dateStr: string): string {
 	const date = new Date(dateStr);
 	return date.toLocaleDateString('ru-RU', { day: 'numeric', month: 'short' });
