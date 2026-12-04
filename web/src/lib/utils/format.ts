@@ -68,6 +68,30 @@ export function shopLabel(shop: string): string {
 	return SHOP_LABELS[shop] ?? shop;
 }
 
+/**
+ * Внешняя ссылка только по http(s): `javascript:`, `data:`, `#` и мусор
+ * отбрасываются. URL приходит из экспорта магазинов, но экспорт — не повод
+ * доверять: подменённый `latest.json` иначе выполнял бы скрипт на странице.
+ */
+export function safeExternalUrl(url: string | null | undefined): string | null {
+	if (!url) return null;
+	const trimmed = url.trim();
+	if (!trimmed) return null;
+	let parsed: URL;
+	try {
+		parsed = new URL(trimmed);
+	} catch {
+		return null;
+	}
+	if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return null;
+	return parsed.href;
+}
+
+/** Поиск товара на Kaspi.kz: сверка цены «на стороне рынка» без своего парсера. */
+export function kaspiSearchUrl(title: string): string {
+	return `https://kaspi.kz/shop/search/?text=${encodeURIComponent(title)}`;
+}
+
 export function groupLabel(group: string): string {
 	const labels: Record<string, string> = {
 		phones: '📱 Смартфоны',

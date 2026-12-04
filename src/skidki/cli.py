@@ -4,7 +4,10 @@ from __future__ import annotations
 
 import argparse
 import logging
+import logging.handlers
+import os
 import sys
+from pathlib import Path
 
 from .config import settings
 from .crawler import run_once, send_sample, send_watchdog
@@ -23,15 +26,55 @@ def _build_notifier(force_console: bool) -> Notifier:
     return TelegramNotifier(settings.telegram_token, settings.telegram_chat_id)
 
 
+BOT_LOG_MAX_BYTES = 2 * 1024 * 1024
+BOT_LOG_BACKUPS = 3
+BOT_LOG_ENV = "SKIDKI_BOT_LOG"
+
+
+def _quiet_noisy_loggers() -> None:
+    # httpx на INFO пишет полный URL запроса, а в URL Bot API — токен бота
+    # (так токен попал в вывод первого `skidki sample`, 2026-09-13).
+    for name in ("httpx", "httpcore"):
+        logging.getLogger(name).setLevel(logging.WARNING)
+
+
 def _configure_logging(verbose: bool) -> None:
     logging.basicConfig(
         level=logging.DEBUG if verbose else logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",
     )
-    # httpx на INFO пишет полный URL запроса, а в URL Bot API — токен бота
-    # (так токен попал в вывод первого `skidki sample`, 2026-09-13).
-    for name in ("httpx", "httpcore"):
-        logging.getLogger(name).setLevel(logging.WARNING)
+    _quiet_noisy_loggers()
+
+
+def _log_file_path(explicit: str | None) -> Path | None:
+    """Файл лога бота: --log-file, затем SKIDKI_BOT_LOG; иначе stderr."""
+    raw = explicit or os.environ.get(BOT_LOG_ENV)
+    return Path(raw).expanduser() if raw else None
+
+
+def _configure_bot_logging(verbose: bool, log_file: str | None) -> None:
+    """Лог слушателя: в файл — с ротацией, иначе в stderr как раньше.
+
+    Бот работает месяцами (задача Планировщика), а `logs/bot.log` рос без
+    границ: к 2026-12-02 в нём было 150 КБ только за сентябрь. RotatingFileHandler
+    держит 2 МБ × 3 бэкапа; stderr остаётся для ручного запуска.
+    """
+    target = _log_file_path(log_file)
+    level = logging.DEBUG if verbose else logging.INFO
+    if target is None:
+        logging.basicConfig(level=level, format="%(asctime)s %(levelname)s %(message)s")
+        _quiet_noisy_loggers()
+        return
+    target.parent.mkdir(parents=True, exist_ok=True)
+    handler = logging.handlers.RotatingFileHandler(
+        target, maxBytes=BOT_LOG_MAX_BYTES, backupCount=BOT_LOG_BACKUPS, encoding="utf-8"
+    )
+    handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
+    root = logging.getLogger()
+    root.handlers.clear()
+    root.addHandler(handler)
+    root.setLevel(level)
+    _quiet_noisy_loggers()
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -53,6 +96,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--shop", action="append", choices=sorted(REGISTRY), help="только эти магазины")
     parser.add_argument("--console", action="store_true", help="печатать вместо отправки в Telegram")
     parser.add_argument("--verbose", action="store_true")
+    parser.add_argument(
+        "--log-file",
+        metavar="PATH",
+        help="журнал с ротацией (2 МБ × 3); по умолчанию SKIDKI_BOT_LOG или stderr",
+    )
     parser.add_argument(
         "--max-age-hours",
         type=float,
@@ -80,7 +128,12 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         from .bot import run
 
-        run(settings.telegram_token, settings.telegram_chat_id)
+        _configure_bot_logging(args.verbose, args.log_file)
+        try:
+            run(settings.telegram_token, settings.telegram_chat_id)
+        except RuntimeError as exc:  # второй экземпляр: занят lock-файл
+            logging.getLogger("skidki").error("%s", exc)
+            return 1
         return 0
 
     notifier = _build_notifier(args.console)

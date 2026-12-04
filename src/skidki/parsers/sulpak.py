@@ -26,6 +26,7 @@ from typing import TYPE_CHECKING
 from urllib.parse import urlencode
 
 from ..config import SULPAK_CATEGORIES
+from ..browser import goto_with_retry
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -217,7 +218,9 @@ async def fetch(context: BrowserContext, config: Settings) -> list[Product]:
     # Cookies города: первая страница категории ставит cookies (город Алматы).
     page = await context.new_page()
     try:
-        await page.goto(BASE, wait_until="domcontentloaded", timeout=config.page_timeout_ms)
+        await goto_with_retry(
+            page, BASE, wait_until="domcontentloaded", timeout=config.page_timeout_ms
+        )
     finally:
         await page.close()
 

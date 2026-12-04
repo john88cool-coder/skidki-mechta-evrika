@@ -41,7 +41,10 @@ jobs:
           cache-dependency-path: web/package-lock.json
 
       - name: Зависимости фронтенда
-        run: npm ci --no-audit --no-fund
+        run: npm ci --no-fund
+      - name: Аудит уязвимостей (high и выше)
+        # Только high/critical: moderate в dev-зависимостях не блокирует релиз.
+        run: npm audit --audit-level=high
 
       - name: Юнит-тесты и проверка типов Svelte/TS
         run: |

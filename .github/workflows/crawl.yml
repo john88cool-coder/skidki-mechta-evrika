@@ -85,16 +85,16 @@ jobs:
           SKIDKI_WEB_DATA: ${{ github.workspace }}/web/static/data
         run: python -m skidki.export
 
-      - name: Публикация данных на Pages
-        # keep_files сохраняет сборку фронтенда (её кладёт workflow dashboard).
+
+      - name: Срез данных для публикации
+        # Выгрузка уезжает артефактом в отдельную job: gh-pages пишет только
+        # она, под собственной concurrency-группой (гонка с dashboard.yml).
         if: success()
-        uses: peaceiris/actions-gh-pages@v4
+        uses: actions/upload-artifact@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: web/static/data
-          destination_dir: data
-          keep_files: true
-          commit_message: "data: срез после обхода ${{ github.run_id }}"
+          name: pages-data
+          path: web/static/data
+          retention-days: 3
 
       - name: Сохранить базу
         # Наблюдения и недоставленные алерты переживают отказ Telegram.
@@ -113,3 +113,32 @@ jobs:
           path: data/skidki.sqlite3
           retention-days: 7
           if-no-files-found: ignore
+
+  # Публикация вынесена из crawl: gh-pages пишут два workflow (этот и
+  # dashboard.yml), и без общей группы их коммиты перетирали друг друга
+  # («push отклонён» и потерянные срезы). Группа gh-pages та же, что в
+  # dashboard.yml, поэтому публикации идут строго по очереди. База при этом
+  # остаётся на job crawl (db-writer): порядок восстановления кэша не меняется.
+  publish:
+    needs: crawl
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Срез из артефакта
+        uses: actions/download-artifact@v4
+        with:
+          name: pages-data
+          path: web/static/data
+      - name: Публикация данных на Pages
+        # keep_files сохраняет сборку фронтенда (её кладёт workflow dashboard).
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: web/static/data
+          destination_dir: data
+          keep_files: true
+          commit_message: "data: срез после обхода ${{ github.run_id }}"

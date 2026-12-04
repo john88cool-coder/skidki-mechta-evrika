@@ -8,7 +8,7 @@ from skidki.config import Rules, Thresholds
 from skidki.evaluate import Signal
 from skidki.models import Product
 
-OWNER = "366256716"
+OWNER = "123456789"
 
 
 class FakeApi:

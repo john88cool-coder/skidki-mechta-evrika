@@ -9,16 +9,19 @@
 from __future__ import annotations
 
 import logging
+import os
 import re
 import sqlite3
 import threading
 import time
+from collections.abc import Iterator
+from contextlib import contextmanager
 from html import escape
 from pathlib import Path
 
 import httpx
 
-from .config import GROUPS
+from .config import DB_PATH, GROUPS
 from .item_watch import (
     ItemLookup,
     NoLookup,
@@ -70,30 +73,74 @@ COMMANDS = [
     {"command": "watches", "description": "Активные подписки"},
 ]
 
-_PRICE_TOKEN_RE = re.compile(r"^(\d[\d_\s]*)(к|k|тыс)?$", re.I)
+# Один разряд цены: группа цифр и, опционально, суффикс «к»/«тыс» и «₸».
+_TOKEN_RE = re.compile(r"^(?P<digits>\d+)(?:(?P<suffix>к|k|тыс\.?))?(?:₸|тг|тенге)?$", re.I)
+# Отдельным словом после числа: валюта (к запросу не относится) и суффикс.
+_CURRENCY_WORDS = frozenset({"₸", "тг", "тенге"})
+_SUFFIX_WORDS = frozenset({"к", "k", "тыс", "тыс.", "тысяч", "тысячи"})
+_STANDALONE_SUFFIXES = _CURRENCY_WORDS | _SUFFIX_WORDS
 
 
 def _parse_watch_args(raw_arg: str) -> tuple[str, int] | None:
-    # tenge() печатает «450 000 ₸» — с пробелом перед ₸ и внутри числа.
-    # Хвостовые ₸ снимаем до rsplit, иначе парсер отвергает собственный формат
-    # бота. Граница split рвёт число («…450 | 000»): если цена — ровно
-    # последний разряд «000», присоединяем предыдущую трёхзначную группу.
-    raw_arg = raw_arg.strip().rstrip("₸").strip()
-    parts = raw_arg.rsplit(maxsplit=1)
-    if len(parts) != 2:
+    """`/watch <запрос> <макс_цена>` — цена собирается с конца строки.
+
+    Хвост из групп ровно по три цифры — разряды тысячи: «450 500»,
+    «1 200 000». Ведущая короткая группа приклеивается только в форме
+    «1 200 000», поэтому цифры модели остаются в запросе:
+    «iPhone 16 450 500» → («iPhone 16», 450500), а не («iPhone 16 450», 500).
+    """
+    tokens = raw_arg.split()
+    if len(tokens) < 2:
         return None
-    query, raw_price = parts[0].strip(), parts[1].strip()
-    m = _PRICE_TOKEN_RE.match(raw_price)
-    if query and m:
-        value = int(re.sub(r"[\s_]", "", m.group(1)))
-        if m.group(2):
-            value *= 1_000
-        if value > 0:
-            return (query, value)
-    head, _, tail = query.rpartition(" ")
-    if head and raw_price == "000" and len(tail) == 3 and tail.isdigit() and int(tail):
-        return (head, int(tail) * 1000)
-    return None
+
+    # Хвостовая валюта/суффикс отдельным словом: «… 000 ₸», «… 450 тыс».
+    # Снимаем до разбора цены — «₸» и «тенге» к запросу не относятся.
+    suffix_word = False
+    while len(tokens) > 2 and tokens[-1].lower() in _STANDALONE_SUFFIXES:
+        token = tokens.pop().lower()
+        if token in _SUFFIX_WORDS:
+            suffix_word = True
+    if len(tokens) < 2:
+        return None
+
+    def parse_token(token: str) -> tuple[int, bool] | None:
+        m = _TOKEN_RE.match(token)
+        if not m:
+            return None
+        return (int(m.group("digits")), bool(m.group("suffix")))
+
+    # Цена всегда начинается с последнего токена: суффикс «к» умножает на 1000.
+    last = parse_token(tokens[-1])
+    if last is None:
+        return None
+    value, has_suffix = last
+    has_suffix = has_suffix or suffix_word
+    if has_suffix:
+        value *= 1_000
+    consumed = 1
+    leading_index: int | None = None
+
+    if not has_suffix:
+        # Разряды тысячи идут подряд справа налево: только группы из 3 цифр.
+        grouped = 0
+        idx = len(tokens) - 2
+        while idx >= 1 and len(tokens[idx]) == 3 and tokens[idx].isdigit():
+            grouped += 1
+            value += int(tokens[idx]) * 1000 ** grouped
+            consumed += 1
+            idx -= 1
+        # Ведущий разряд: «1 200 000» — но «16 450 500» не должен съесть 16.
+        if grouped and idx >= 1 and tokens[idx].isdigit() and len(tokens[idx]) == 1:
+            leading_index = idx
+
+    if leading_index is not None:
+        value += int(tokens[leading_index]) * 1000 ** consumed
+        consumed += 1
+
+    query = " ".join(tokens[: len(tokens) - consumed]).strip()
+    if not query or value <= 0:
+        return None
+    return (query, value)
 
 
 def _format_watches_view(
@@ -472,8 +519,76 @@ def _item_watch_loop(
         stop.wait(interval)
 
 
+# Ретраи длинного опроса: пауза растёт экспоненциально, чтобы лежащий Telegram
+# или сеть не превращались в очередь запросов раз в 10 секунд.
+BACKOFF_START_S = 10.0
+BACKOFF_MAX_S = 300.0
+
+
+def _next_backoff(current: float) -> float:
+    """10 → 20 → 40 → 80 → … → 300 с."""
+    return min(max(current * 2, BACKOFF_START_S), BACKOFF_MAX_S)
+
+
+@contextmanager
+def _single_instance_lock(db_path: Path | None) -> Iterator[None]:
+    """Эксклюзивная неблокирующая блокировка: второй слушатель не стартует.
+
+    Два процесса с одним токеном получают от Telegram 409 Conflict, и опрос
+    начинает «пинать» друг друга. Lock-файл рядом с базой; на Windows —
+    msvcrt, на POSIX — fcntl. Занятая блокировка — понятная ошибка в лог и
+    выход без запуска getUpdates.
+    """
+    target = (db_path or DB_PATH).resolve()
+    # Lock рядом с базой и с её именем: две разные базы (рабочая и тестовая) в
+    # одном каталоге не должны блокировать друг друга.
+    lock_path = target.with_name(f"{target.stem}.bot.lock")
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    handle = lock_path.open("a+b")
+    try:
+        try:
+            if os.name == "nt":
+                import msvcrt
+
+                handle.seek(0)
+                msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+
+                fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            raise RuntimeError(
+                f"слушатель уже запущен (занят {lock_path.name}) — второй не стартуем"
+            ) from None
+        yield
+    finally:
+        try:
+            if os.name == "nt":
+                import msvcrt
+
+                handle.seek(0)
+                msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
+            else:
+                import fcntl
+
+                fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
+        except OSError:
+            pass
+        handle.close()
+
+
 def run(token: str, owner_chat_id: str, db_path: Path | None = None, poll_timeout: int = 50) -> None:
-    """Длинный опрос getUpdates без конца; сбои сети — пауза и повтор."""
+    """Длинный опрос getUpdates без конца; сбои сети — пауза и повтор.
+
+    Один процесс на машину: lock-файл рядом с базой не даёт второму слушателю
+    полезть в getUpdates (409 Conflict). Пауза при сбоях растёт экспоненциально
+    и сбрасывается после первого успешного опроса.
+    """
+    with _single_instance_lock(db_path):
+        _run(token, owner_chat_id, db_path, poll_timeout)
+
+
+def _run(token: str, owner_chat_id: str, db_path: Path | None, poll_timeout: int) -> None:
     api = Api(token)
     reader = PublicationReader(panel_url())
     stop = threading.Event()
@@ -489,6 +604,7 @@ def run(token: str, owner_chat_id: str, db_path: Path | None = None, poll_timeou
         log.warning("setMyCommands: %s", type(exc).__name__)
     log.info("слушатель запущен")
     offset: int | None = None
+    backoff = BACKOFF_START_S
     try:
         while True:
             params: dict = {"timeout": poll_timeout, "allowed_updates": ["message", "callback_query"]}
@@ -496,11 +612,21 @@ def run(token: str, owner_chat_id: str, db_path: Path | None = None, poll_timeou
                 params["offset"] = offset
             try:
                 data = api.call("getUpdates", http_timeout=poll_timeout + 15, **params)
-            except (httpx.HTTPError, ValueError) as exc:
+            except (httpx.HTTPError, ValueError, OSError) as exc:
                 # Не str(exc): в сообщениях httpx — URL с токеном.
-                log.warning("getUpdates: %s", type(exc).__name__)
-                time.sleep(10)
+                log.warning("getUpdates: %s — пауза %.0f с", type(exc).__name__, backoff)
+                time.sleep(backoff)
+                backoff = _next_backoff(backoff)
                 continue
+            if not data.get("ok"):
+                # ok=false — тоже неудачный опрос: паузу увеличиваем, а не
+                # сбрасываем; сброс только после настоящего успеха.
+                log.warning("getUpdates: ok=false — пауза %.0f с", backoff)
+                time.sleep(backoff)
+                backoff = _next_backoff(backoff)
+                continue
+            # Опрос удался — возвращаемся к короткой паузе.
+            backoff = BACKOFF_START_S
             for update in data.get("result") or []:
                 offset = update["update_id"] + 1
                 try:
@@ -511,7 +637,5 @@ def run(token: str, owner_chat_id: str, db_path: Path | None = None, poll_timeou
                     log.warning("Telegram: %s", type(exc).__name__)
                 except Exception:  # noqa: BLE001 — одно обновление не должно ронять слушателя
                     log.exception("обновление %s", update.get("update_id"))
-            if not data.get("ok"):
-                time.sleep(10)
     finally:
         stop.set()

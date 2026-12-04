@@ -4,7 +4,7 @@
 	import type { Deal } from '$lib/types';
 	import { dashboard, priceHistory } from '$lib/stores/data.svelte';
 	import { favorites, favId } from '$lib/stores/favorites.svelte';
-	import { formatPrice, formatPct, shopLabel } from '$lib/utils/format';
+	import { formatPrice, formatPct, shopLabel, safeExternalUrl } from '$lib/utils/format';
 	import { verdictOf } from '$lib/utils/verdict';
 	import { ExternalLink, ImageOff, Clock3, Heart } from '@lucide/svelte';
 	import VerdictChip from './VerdictChip.svelte';
@@ -18,6 +18,8 @@
 	interface Props { deal: Deal; returnTo?: string }
 	let { deal, returnTo }: Props = $props();
 	let product = $derived(deal.product);
+	/** Ссылка в магазин — только http(s): javascript:/data: из среза не исполняем. */
+	let storeUrl = $derived(safeExternalUrl(product.url));
 	let hasDiscount = $derived(!!product.old_price && product.old_price > product.price);
 	let discount = $derived(hasDiscount ? (1 - product.price / product.old_price!) * 100 : null);
 	let verdict = $derived(verdictOf(deal));

@@ -201,7 +201,7 @@ test('payload не содержит title, chat ID или токен — тол�
 	const payload = encodeWatchPayload('mechta', 'A:17', 470000)!;
 	const link = watchStartLink('john8_bot', payload)!;
 	assert.ok(!link.includes('iPhone')); // title не входит
-	assert.ok(!link.includes('366256716')); // chat ID
+	assert.ok(!link.includes('123456789')); // chat ID (плейсхолдер, не реальный)
 	assert.ok(!/:\d{20,}/.test(link)); // токен бота
 	const decoded = decodeWatchPayload(payload)!;
 	assert.deepEqual(decoded, { shop: 'mechta', sku: 'A:17', maxPrice: 470000 });

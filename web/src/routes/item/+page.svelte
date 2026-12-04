@@ -3,7 +3,7 @@
 	import { dashboard, loadCatalogItem } from '$lib/stores/data.svelte';
 	import { itemBackHref, priceViewOf, baseDelta, recentPrices, formatChange, type ItemCard } from '$lib/utils/history';
 	import PriceChart from '$lib/components/PriceChart.svelte';
-	import { formatPrice, formatDate, shopLabel } from '$lib/utils/format';
+	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl } from '$lib/utils/format';
 	import { verdictOf } from '$lib/utils/verdict';
 	import { relatedDeals } from '$lib/utils/related';
 import { partialOffers, offersVisibleFor, type OffersState } from '$lib/utils/catalog-offers';
@@ -32,8 +32,12 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	/** Возврат — только явные пути приложения (/ , /deals, /search под base); внешние ссылки ведут к каталогу. */
 	let backHref = $derived(itemBackHref(page.url.searchParams.get('from'), base, page.url.origin));
 
-	/** Карточка товара: catalog-v2, старый срез или снимок избранного. */
+		/** Карточка товара: catalog-v2, старый срез или снимок избранного. */
 	let card = $state<ItemCard | null>(null);
+	/** Внешние ссылки — только http(s); javascript:/data: из среза не исполняем. */
+	let storeUrl = $derived(safeExternalUrl(card?.product.url));
+	let kaspiUrl = $derived(card ? kaspiSearchUrl(card.product.title) : null);
+
 	let failed = $state<{ kind: 'missing' } | { kind: 'unavailable'; reason: string | null } | null>(null);
 	let loading = $state(true);
 	let retryTick = $state(0);
@@ -322,8 +326,11 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 				{/if}
 			</div>
 			<div class="item-actions mt-4 flex flex-wrap gap-2">
-				{#if view?.kind !== 'delisted' && card.product.url && card.product.url !== '#'}
-					<a href={card.product.url} target="_blank" rel="noopener" class="item-btn primary"><ExternalLink size={14} /> В магазин</a>
+				{#if view?.kind !== 'delisted' && storeUrl}
+					<a href={storeUrl} target="_blank" rel="noopener noreferrer" class="item-btn primary"><ExternalLink size={14} /> В магазин</a>
+				{/if}
+				{#if kaspiUrl}
+					<a href={kaspiUrl} target="_blank" rel="noopener noreferrer" class="item-btn">Kaspi.kz · сверить</a>
 				{/if}
 				{#if card.source === 'catalog-v2'}
 					<button onclick={comparePrices} class="item-btn" disabled={offersLoading}>
@@ -406,7 +413,9 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 				{/if}
 				<div class="grid gap-2 mt-3">
 					{#each offersState!.state.offers as o (o.product.shop + ':' + o.product.sku)}
-						<a href={o.product.url} target="_blank" rel="noopener" class="related-row">
+						{@const offerUrl = safeExternalUrl(o.product.url)}
+						{#if offerUrl}
+						<a href={offerUrl} target="_blank" rel="noopener noreferrer" class="related-row">
 							<span class="min-w-0">
 								<span class="text-sm font-medium" style="color:var(--ink)">{shopLabel(o.product.shop)}</span>
 								{#if o.exact_model}<span class="text-xs ml-2" style="color:var(--ink-4)">· {o.exact_model}</span>{/if}
@@ -417,6 +426,7 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 							{/if}
 							<span class="font-mono text-sm font-bold shrink-0" style="color:var(--ink)">{formatPrice(o.product.price)}</span>
 						</a>
+						{/if}
 					{/each}
 				</div>
 			{/if}

@@ -19,7 +19,7 @@ import pytest
 
 from skidki import bot, item_watch, storage
 
-OWNER = "366256716"
+OWNER = "123456789"
 PANEL = "https://panel.example/"
 SKU = "A:17"
 T0 = datetime(2026, 11, 21, 8, 0, tzinfo=UTC)

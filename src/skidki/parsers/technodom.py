@@ -26,6 +26,7 @@ from typing import TYPE_CHECKING
 from urllib.parse import quote
 
 from ..config import TECHNODOM_ROOTS
+from ..browser import goto_with_retry
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -124,7 +125,9 @@ async def fetch(context: BrowserContext, config: Settings) -> list[Product]:
     # отвечать 404 на /katalog/.
     page = await context.new_page()
     try:
-        await page.goto(BASE, wait_until="domcontentloaded", timeout=config.page_timeout_ms)
+        await goto_with_retry(
+            page, BASE, wait_until="domcontentloaded", timeout=config.page_timeout_ms
+        )
     finally:
         await page.close()
 

@@ -22,9 +22,15 @@ echo ===== %DATE% %TIME% start shops=%~1 >> "%LOG%"
 %PY% -m skidki.cli crawl %SHOP_ARGS% >> "%LOG%" 2>&1
 set "CRAWL_RC=%ERRORLEVEL%"
 echo ===== %DATE% %TIME% exit %CRAWL_RC% >> "%LOG%"
-if %CRAWL_RC% EQU 0 (
-    %PY% -m skidki.cli publish-local >> "%LOG%" 2>&1
-)
+rem Обход удался — публикуем срез. Код возврата публикации важен: раньше
+rem падение publish-local маскировалось под успех (LastTaskResult = 0), хотя
+rem сайт оставался без свежих данных. Без блока в скобках: внутри него
+rem %ERRORLEVEL% раскрывается при разборе строки, то есть до вызова.
+if not %CRAWL_RC% EQU 0 goto :after_publish
+%PY% -m skidki.cli publish-local >> "%LOG%" 2>&1
+set "CRAWL_RC=%ERRORLEVEL%"
+echo ===== %DATE% %TIME% publish-local exit %CRAWL_RC% >> "%LOG%"
+:after_publish
 forfiles /p logs /m crawl-*.log /d -14 /c "cmd /c del @path" >nul 2>&1
 exit /b %CRAWL_RC%
 

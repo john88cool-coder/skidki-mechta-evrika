@@ -17,6 +17,7 @@ from typing import TYPE_CHECKING
 from urllib.parse import urlencode
 
 from ..config import MECHTA_GROUPS, MECHTA_SECTIONS
+from ..browser import goto_with_retry
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -128,7 +129,8 @@ async def fetch(context: BrowserContext, config: Settings) -> list[Product]:
     errors: list[str] = []
     page = await context.new_page()
     try:
-        await page.goto(
+        await goto_with_retry(
+            page,
             f"{BASE}/section/{MECHTA_SECTIONS[0]}/",
             wait_until="domcontentloaded",
             timeout=config.page_timeout_ms,

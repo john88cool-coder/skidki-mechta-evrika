@@ -10,15 +10,54 @@ HeadlessChrome в Client Hints, navigator.webdriver = true) получал 200 �
 
 from __future__ import annotations
 
+import asyncio
+import logging
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from typing import Any
 
-from playwright.async_api import Browser, BrowserContext, Route, async_playwright
+from playwright.async_api import Browser, BrowserContext, Page, Route, async_playwright
+
+log = logging.getLogger("skidki.browser")
 
 # Картинки, шрифты и медиа данных не несут — не грузим их.
 _BLOCKED_RESOURCES = frozenset({"image", "font", "media"})
 _LAUNCH_ARGS = ["--disable-blink-features=AutomationControlled"]
 _HIDE_WEBDRIVER = "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
+
+
+async def goto_with_retry(
+    page: Page,
+    url: str,
+    *,
+    attempts: int = 3,
+    base_delay: float = 2.0,
+    **kwargs: Any,
+) -> Any:
+    """`page.goto` с повтором при сетевых/таймаут-ошибках Playwright.
+
+    Стартовый переход ставит cookies (Cloudflare, город, сессия), без которых
+    API магазина отвечает 403/404 — один сетевой сбой стоил всего обхода.
+    Пауза растёт: base_delay, 2×base_delay, … Последняя попытка пробрасывает
+    исходное исключение: глотать его значило бы отдать пустой каталог как
+    успешный обход.
+    """
+    last_error: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            return await page.goto(url, **kwargs)
+        except Exception as exc:  # noqa: BLE001 — таймаут, обрыв, net::ERR: повторяем
+            last_error = exc
+            if attempt >= attempts:
+                break
+            delay = base_delay * 2 ** (attempt - 1)
+            log.warning(
+                "goto %s: %s — повтор %d/%d через %.1f с",
+                url, type(exc).__name__, attempt, attempts - 1, delay,
+            )
+            await asyncio.sleep(delay)
+    assert last_error is not None
+    raise last_error
 
 
 async def _block_heavy(route: Route) -> None:

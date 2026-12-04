@@ -27,6 +27,7 @@ import re
 from typing import TYPE_CHECKING
 
 from ..config import ALSER_GROUPS
+from ..browser import goto_with_retry
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -151,7 +152,9 @@ async def fetch(context: BrowserContext, config: Settings) -> list[Product]:
     # Cookies сайта: без них POST на /api/v2/... отдаёт 404 Nitro-роута.
     page = await context.new_page()
     try:
-        await page.goto(BASE, wait_until="domcontentloaded", timeout=config.page_timeout_ms)
+        await goto_with_retry(
+            page, BASE, wait_until="domcontentloaded", timeout=config.page_timeout_ms
+        )
     finally:
         await page.close()
 

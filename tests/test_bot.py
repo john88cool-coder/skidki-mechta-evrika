@@ -5,7 +5,7 @@ import pytest
 from skidki import bot, storage
 from skidki.config import GROUPS
 
-OWNER = "366256716"
+OWNER = "123456789"
 
 
 class FakeApi:

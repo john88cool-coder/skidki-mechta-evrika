@@ -38,6 +38,13 @@ jobs:
         working-directory: web
         run: npm ci --no-audit --no-fund
 
+      - name: Тесты и проверка типов
+        # Сломанный код не должен попасть на GitHub Pages: сборка ниже
+        # публикует то, что здесь не упало.
+        working-directory: web
+        run: |
+          npm test
+          npm run check
       - name: Сборка
         working-directory: web
         env:
