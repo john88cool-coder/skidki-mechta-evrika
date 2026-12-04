@@ -7,13 +7,15 @@ import type {
 	HistoryRow,
 	ShopSource
 } from '../types';
+import { crawlMillis, pickFresherSide } from './merge.ts';
 
 /** Функция загрузки подменяется в тестах — подсчёт обращений по URL. */
 export type FetchLike = (input: string, init?: { cache?: 'no-cache' }) => Promise<Response>;
 
 /**
- * Привязка магазина к источнику: та же сторона, что выбрал бы mergeSnapshots —
- * магазины из local.shops с last_crawl обслуживает local, остальные cloud.
+ * Привязка магазина к источнику — та же сторона, что выбрал бы mergeSnapshots:
+ * для каждого магазина побеждает более свежий last_crawl (при равенстве —
+ * local, см. pickFresherSide).
  */
 export interface ShopSourceBinding {
 	side: ShopSource;
@@ -27,7 +29,8 @@ export interface ShopSourceBinding {
 
 /**
  * Выбирает источник для каждого магазина. Обновлённый `updated_at` дашборда
- * версией магазина не является: у каждого магазина своя метка last_crawl.
+ * версией магазина не является: у каждого магазина своя метка last_crawl,
+ * и устаревший локальный срез не должен отбирать магазин у свежего облака.
  */
 export function selectShopSources(
 	cloudLatest: DashboardData | null,
@@ -36,10 +39,15 @@ export function selectShopSources(
 	localManifest: CatalogManifest | null
 ): Map<string, ShopSourceBinding> {
 	const sources = new Map<string, ShopSourceBinding>();
-	const localShops = new Set((localLatest?.shops ?? []).filter((s) => s.last_crawl).map((s) => s.name));
+	const sideOf = (shop: string): ShopSource =>
+		pickFresherSide(
+			cloudLatest?.shops.find((s) => s.name === shop)?.last_crawl,
+			localLatest?.shops.find((s) => s.name === shop)?.last_crawl
+		);
 	const bind = (shop: string, side: ShopSource, latest: DashboardData | null, manifest: CatalogManifest | null) => {
 		const status = latest?.shops.find((s) => s.name === shop);
-		if (!status?.last_crawl) return; // сторона магазин не обходила — источника нет
+		// Сторона магазин не обходила (или метка невалидна) — источника нет.
+		if (!status?.last_crawl || crawlMillis(status.last_crawl) === null) return;
 		const entry = manifest?.shops?.[shop] ?? null;
 		sources.set(shop, {
 			side,
@@ -48,8 +56,16 @@ export function selectShopSources(
 			mismatch: !!entry && entry.last_crawl !== status.last_crawl
 		});
 	};
-	for (const s of localLatest?.shops ?? []) if (localShops.has(s.name)) bind(s.name, 'local', localLatest, localManifest);
-	for (const s of cloudLatest?.shops ?? []) if (!sources.has(s.name)) bind(s.name, 'cloud', cloudLatest, cloudManifest);
+	// Объединение имён магазинов обеих сторон: порядок обхода — сначала local
+	// (исторический приоритет), затем cloud-only, но выбор стороны — по свежести.
+	const names = [
+		...(localLatest?.shops ?? []).map((s) => s.name),
+		...(cloudLatest?.shops ?? []).map((s) => s.name)
+	].filter((name, i, all) => all.indexOf(name) === i);
+	for (const shop of names) {
+		if (sideOf(shop) === 'local') bind(shop, 'local', localLatest, localManifest);
+		else bind(shop, 'cloud', cloudLatest, cloudManifest);
+	}
 	return sources;
 }
 

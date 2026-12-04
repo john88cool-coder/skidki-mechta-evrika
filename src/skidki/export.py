@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import sqlite3
+from collections.abc import Sequence
 from statistics import median
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
@@ -211,9 +212,25 @@ def _shop_label(shop: str) -> str:
     return labels.get(shop, shop)
 
 
-def export_dashboard(conn: sqlite3.Connection, out_dir: Path) -> list[Product]:
-    """Главный JSON: топ-скидки по всем магазинам и состояние обходов."""
+def _selected_shops(shops: Sequence[str] | None) -> tuple[str, ...]:
+    """Магазины выпуска в стабильном порядке SHOPS; None — все.
+
+    Домашний ПК публикует только те сети, которые реально обходит
+    (publish_local): разовый локальный обход чужих магазинов оставлял в
+    data/local/ 4-дневный срез, перекрывавший свежее облако (CRIT-01).
+    """
+    if shops is None:
+        return SHOPS
+    wanted = set(shops)
+    return tuple(shop for shop in SHOPS if shop in wanted)
+
+
+def export_dashboard(
+    conn: sqlite3.Connection, out_dir: Path, *, shops: Sequence[str] | None = None
+) -> list[Product]:
+    """Главный JSON: топ-скидки по выбранным магазинам и состояние обходов."""
     out_dir.mkdir(parents=True, exist_ok=True)
+    selected = _selected_shops(shops)
 
     # Порог «давно не было обхода»: расписание — раз в 2 часа.
     now = datetime.now(UTC)
@@ -225,7 +242,7 @@ def export_dashboard(conn: sqlite3.Connection, out_dir: Path) -> list[Product]:
     deals = []
     picked: dict[str, Product] = {}
     candidates: list[Product] = []
-    for shop in SHOPS:
+    for shop in selected:
         candidates.extend(
             current_deals(
                 conn,
@@ -256,7 +273,7 @@ def export_dashboard(conn: sqlite3.Connection, out_dir: Path) -> list[Product]:
     # Каждому магазину — минимум DASHBOARD_PER_SHOP_MIN мест, иначе магазины
     # со скромными, но честными скидками (Алсер: до −48%) вытеснялись целиком.
     guaranteed: list[dict] = []
-    for shop in SHOPS:
+    for shop in selected:
         guaranteed += [d for d in deals if d["product"]["shop"] == shop][:DASHBOARD_PER_SHOP_MIN]
     taken = {id(d) for d in guaranteed}
     rest = [d for d in deals if id(d) not in taken]
@@ -267,7 +284,7 @@ def export_dashboard(conn: sqlite3.Connection, out_dir: Path) -> list[Product]:
     # Реальные снижения по собственной истории — независимо от зачёркнутой цены.
     real: list[dict] = []
     since = now - timedelta(days=Thresholds().trend_window_days)
-    for shop in SHOPS:
+    for shop in selected:
         per_shop: list[dict] = []
         for product in price_drop_candidates(
             conn, since, REAL_DROP_PREFILTER_PCT, DASHBOARD_MIN_PRICE, REAL_DROP_PER_SHOP * 3, shop
@@ -294,7 +311,7 @@ def export_dashboard(conn: sqlite3.Connection, out_dir: Path) -> list[Product]:
     deals = [*deals, *real]
 
     shops: list[dict] = []
-    for shop in SHOPS:
+    for shop in selected:
         last = last_successful_crawl(conn, shop)
         count = previous_item_count(conn, shop) or 0
 
@@ -349,7 +366,12 @@ def export_dashboard(conn: sqlite3.Connection, out_dir: Path) -> list[Product]:
 
 
 def export_history(
-    conn: sqlite3.Connection, out_dir: Path, limit: int = 300, shown: list[Product] | None = None
+    conn: sqlite3.Connection,
+    out_dir: Path,
+    limit: int = 300,
+    shown: list[Product] | None = None,
+    *,
+    shops: Sequence[str] | None = None,
 ) -> None:
     """История цен одним файлом — только по самым интересным позициям.
 
@@ -359,7 +381,7 @@ def export_history(
     history.json (ключ — identity). Фронтенд грузит файл один раз и кэширует.
     """
     deals = []
-    for shop in SHOPS:
+    for shop in _selected_shops(shops):
         deals.extend(current_deals(conn, min_pct=15, min_price=10000, max_pct=90, limit=limit, shop=shop))
     deals.sort(key=lambda p: p.shop_discount_pct or 0, reverse=True)
     # Сначала — позиции витрины (их карточкам история нужна обязательно),
@@ -444,8 +466,18 @@ def export_history(
         json.dump({"updated_at": datetime.now(UTC).isoformat(timespec="seconds"), "history": history}, f, ensure_ascii=False)
 
 
-def export_for_web(db_path: Path | None = None, out_dir: Path | None = None) -> Path:
-    """Генерирует все JSON для веб-панели."""
+def export_for_web(
+    db_path: Path | None = None,
+    out_dir: Path | None = None,
+    *,
+    shops: Sequence[str] | None = None,
+) -> Path:
+    """Генерирует все JSON для веб-панели.
+
+    `shops` ограничивает выпуск указанными магазинами (порядок — как в SHOPS);
+    None — все магазины реестра, как раньше. Данные других магазинов в
+    latest.json, history.json и catalog-v2 не попадают вовсе.
+    """
     out = out_dir or WEB_DATA
     out.mkdir(parents=True, exist_ok=True)
 
@@ -455,13 +487,13 @@ def export_for_web(db_path: Path | None = None, out_dir: Path | None = None) -> 
         # а catalog-v2 «после». Импорт локальный: catalog_export использует
         # хелперы этого модуля (_product_to_dict, fair_reference_from_spans, SHOPS).
         conn.execute("BEGIN")
-        shown = export_dashboard(conn, out)
-        export_history(conn, out, shown=shown)
+        shown = export_dashboard(conn, out, shops=shops)
+        export_history(conn, out, shown=shown, shops=shops)
         from .catalog_export import export_catalog, export_moment
 
         # Момент каталога — из данных (последний успешный обход): пока новых
         # наблюдений нет, хеши catalog-v2 не меняются между запусками.
-        export_catalog(conn, out, at=export_moment(conn))
+        export_catalog(conn, out, at=export_moment(conn, shops=shops), shops=shops)
 
     return out
 

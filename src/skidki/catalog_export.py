@@ -20,12 +20,13 @@ import hashlib
 import json
 import os
 import sqlite3
+from collections.abc import Sequence
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from .config import Thresholds
 from .evaluate import weighted_median
-from .export import SHOPS, _product_to_dict, fair_reference_from_spans
+from .export import SHOPS, _product_to_dict, _selected_shops, fair_reference_from_spans
 from .matching import exact_offer_key
 from .storage import (
     Span,
@@ -78,19 +79,38 @@ def _z(value: str) -> str:
     return _iso_z(datetime.fromisoformat(value.replace("Z", "+00:00")))
 
 
-def export_moment(conn: sqlite3.Connection) -> datetime:
+def export_moment(conn: sqlite3.Connection, *, shops: Sequence[str] | None = None) -> datetime:
     """Момент выпуска catalog-v2 — из данных, а не из часов экспортёра.
 
-    Последний успешный обход по всем магазинам: пока новых наблюдений нет,
-    содержимое не меняется и хеши стабильны между запусками — манифест остаётся
-    честным детектором изменений, а публикации не дёргают gh-pages. Fallback —
-    конец последнего отрезка (успешных обходов не было, манифест и так пуст);
-    на совсем пустой базе — текущее время (вывод от него не зависит).
+    Последний успешный обход по экспортируемым магазинам (`shops=None` — по
+    всем): пока новых наблюдений нет, содержимое не меняется и хеши стабильны
+    между запусками — манифест остаётся честным детектором изменений, а
+    публикации не дёргают gh-pages. Учитывать чужой магазин нельзя: его
+    обновление сдвигало бы момент и пересчитывало хеши файлов, которых в
+    выпуске нет. Fallback — конец последнего отрезка (успешных обходов не
+    было, манифест и так пуст); на совсем пустой базе — текущее время (вывод
+    от него не зависит).
     """
-    row = conn.execute("SELECT MAX(started_at) FROM crawls WHERE ok = 1").fetchone()
+    selected = _selected_shops(shops)
+    if not selected:  # пустой фильтр — манифест пуст, содержимого нет
+        return datetime.now(UTC)
+    if len(selected) == len(SHOPS):  # все магазины реестра — без лишних фильтров
+        row = conn.execute("SELECT MAX(started_at) FROM crawls WHERE ok = 1").fetchone()
+    else:
+        placeholders = ", ".join("?" * len(selected))
+        row = conn.execute(
+            f"SELECT MAX(started_at) FROM crawls WHERE ok = 1 AND shop IN ({placeholders})",
+            selected,
+        ).fetchone()
     stamp = row[0] if row else None
     if not stamp:
-        row = conn.execute("SELECT MAX(last_seen) FROM spans").fetchone()
+        # Fallback — по последнему наблюдению тех же магазинов (identity = shop:sku).
+        prefixes = [f"{shop}:%" for shop in selected]
+        row = conn.execute(
+            "SELECT MAX(last_seen) FROM spans WHERE "
+            + " OR ".join(["identity LIKE ?"] * len(prefixes)),
+            prefixes,
+        ).fetchone()
         stamp = row[0] if row else None
     if not stamp:
         return datetime.now(UTC)
@@ -156,8 +176,19 @@ def _history_row(spans: list[Span], at: datetime, window_since: datetime) -> dic
     }
 
 
-def export_catalog(conn: sqlite3.Connection, out_dir: Path, *, at: datetime) -> Path:
+def export_catalog(
+    conn: sqlite3.Connection,
+    out_dir: Path,
+    *,
+    at: datetime,
+    shops: Sequence[str] | None = None,
+) -> Path:
     """Выпускает catalog-v2 в out_dir и возвращает каталог catalog-v2.
+
+    `shops` ограничивает выпуск указанными магазинами (порядок — как в SHOPS);
+    None — все магазины реестра. Файлы магазинов вне фильтра не пишутся, а
+    манифест ссылается только на выпущенные: локальная публикация не должна
+    вывозить в data/local/ чужие (устаревшие) магазины.
 
     Все чтения идут в одном снимке SQLite: обход, завершившийся параллельно,
     увидит следующий экспорт — манифест и файлы магазинов всегда согласованы.
@@ -172,8 +203,8 @@ def export_catalog(conn: sqlite3.Connection, out_dir: Path, *, at: datetime) -> 
     if own_snapshot:
         conn.execute("BEGIN")  # единый снимок WAL для всех чтений экспорта
     try:
-        shops: dict[str, dict] = {}
-        for shop in SHOPS:  # стабильный порядок магазинов
+        shops_entries: dict[str, dict] = {}
+        for shop in _selected_shops(shops):  # стабильный порядок магазинов
             last_crawl = last_successful_crawl(conn, shop)
             if last_crawl is None:
                 # Магазин без успешного обхода не получает запись манифеста.
@@ -216,7 +247,7 @@ def export_catalog(conn: sqlite3.Connection, out_dir: Path, *, at: datetime) -> 
             history_body = _write(
                 shop_dir / "history.json", {"schema": SCHEMA_VERSION, "shop": shop, "items": items}
             )
-            shops[shop] = {
+            shops_entries[shop] = {
                 "last_crawl": _iso_z(last_crawl),
                 "count": len(rows),
                 "index_sha256": hashlib.sha256(index_body).hexdigest(),
@@ -229,6 +260,6 @@ def export_catalog(conn: sqlite3.Connection, out_dir: Path, *, at: datetime) -> 
 
     # Файлы магазинов завершены — манифест заменяется атомарно.
     tmp = catalog_dir / "manifest.json.tmp"
-    _write(tmp, {"schema": SCHEMA_VERSION, "shops": shops})
+    _write(tmp, {"schema": SCHEMA_VERSION, "shops": shops_entries})
     os.replace(tmp, catalog_dir / "manifest.json")
     return catalog_dir

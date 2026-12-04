@@ -88,13 +88,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "publish-local":
         from .publish import publish_local
 
-        publish_local()
+        publish_local(shops=args.shop)
         return 0
 
     if args.command == "export":
         from .export import export_for_web
 
-        target = export_for_web()
+        target = export_for_web(shops=args.shop)
         logging.info("срез для веб-панели: %s", target)
         return 0
 

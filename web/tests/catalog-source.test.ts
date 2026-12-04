@@ -37,7 +37,7 @@ const CLOUD_LATEST: DashboardData = {
 	stats
 };
 
-// Локальный обход mechta старше облачного — приоритет стороны от свежести не зависит.
+// Локальный обход mechta старше облачного — выбирается облако (CRIT-01).
 const LOCAL_LATEST: DashboardData = {
 	updated_at: '2026-11-21T10:00:00Z',
 	deals: [],
@@ -167,15 +167,38 @@ async function fixtures() {
 	};
 }
 
-test('селектор: stale local выигрывает, манифест и last_crawl — от выбранной стороны', async () => {
+test('селектор: свежее облако выигрывает у устаревшего local (CRIT-01)', async () => {
 	const f = await fixtures();
 	const sources = selectShopSources(CLOUD_LATEST, LOCAL_LATEST, f.cloudManifest, f.localManifest);
 	const mechta = sources.get('mechta')!;
-	assert.equal(mechta.side, 'local');
-	// локальный обход (10:00) старше облачного (12:00), но правило merge — приоритет у local
-	assert.equal(mechta.last_crawl, '2026-11-21T10:00:00Z');
-	assert.equal(mechta.entry, f.localManifest.shops.mechta);
+	assert.equal(mechta.side, 'cloud');
+	// локальный обход (10:00) старше облачного (12:00) — источник облачный
+	assert.equal(mechta.last_crawl, '2026-11-21T12:00:00Z');
+	assert.equal(mechta.entry, f.cloudManifest.shops.mechta);
 	assert.equal(mechta.mismatch, false);
+});
+
+test('селектор: local побеждает, когда его last_crawl новее или равен облачному', async () => {
+	const localNewer: DashboardData = {
+		...LOCAL_LATEST,
+		shops: [shopStatus('mechta', '2026-11-21T13:00:00Z')]
+	};
+	const newer = selectShopSources(CLOUD_LATEST, localNewer, null, null);
+	assert.equal(newer.get('mechta')!.side, 'local');
+	assert.equal(newer.get('mechta')!.last_crawl, '2026-11-21T13:00:00Z');
+
+	const localEqual: DashboardData = {
+		...LOCAL_LATEST,
+		shops: [shopStatus('mechta', '2026-11-21T12:00:00Z')]
+	};
+	const equal = selectShopSources(CLOUD_LATEST, localEqual, null, null);
+	assert.equal(equal.get('mechta')!.side, 'local');
+	// невалидная метка local считается отсутствующей — источник облачный
+	const localBroken: DashboardData = {
+		...LOCAL_LATEST,
+		shops: [shopStatus('mechta', 'не-дата')]
+	};
+	assert.equal(selectShopSources(CLOUD_LATEST, localBroken, null, null).get('mechta')!.side, 'cloud');
 });
 
 test('селектор: cloud-only, local без обхода и магазин без источника', async () => {
@@ -396,7 +419,8 @@ test('смена версии во время запроса: запоздавш
 
 test('изменение версии shopkz не сбрасывает mechta', async () => {
 	const f = await fixtures();
-	const urlM = `/data/local/catalog-v2/mechta/history.json?v=${f.mechtaHash}`;
+	// mechta в облаке свежее локального среза — источник облачный.
+	const urlM = `/data/catalog-v2/mechta/history.json?v=${f.mechtaHash}`;
 	const urlS = `/data/catalog-v2/shopkz/history.json?v=${f.shopkzHash}`;
 	const v2Hash = await sha256(enc(SHOPKZ_HISTORY_V2));
 	const routes: Routes = {

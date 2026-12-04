@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -28,12 +29,27 @@ log = logging.getLogger("skidki.publish")
 BRANCH = "gh-pages"
 WORKTREE = ROOT / ".pages"
 TARGET = Path("data") / "local"
+# Магазины, которые обходит домашний ПК. ПК не должен вывозить в data/local/
+# чужие сети: разовый локальный обход всех магазинов 2026-11-27 оставил там
+# 4-дневный срез, который перекрывал свежий облачный (CRIT-01). Переопределяется
+# через SKIDKI_LOCAL_SHOPS (через запятую) или явным списком `shops`.
+DEFAULT_LOCAL_SHOPS = ("mechta",)
+LOCAL_SHOPS_ENV = "SKIDKI_LOCAL_SHOPS"
 
 
 def _git(*args: str, cwd: Path = ROOT, check: bool = True) -> subprocess.CompletedProcess:
     return subprocess.run(
         ["git", *args], cwd=cwd, check=check, capture_output=True, text=True, encoding="utf-8"
     )
+
+
+def local_shops(shops: list[str] | None = None) -> tuple[str, ...]:
+    """Магазины локальной публикации: аргумент, SKIDKI_LOCAL_SHOPS или mechta."""
+    if shops:
+        return tuple(shops)
+    raw = os.environ.get(LOCAL_SHOPS_ENV, "")
+    selected = tuple(part.strip() for part in raw.split(",") if part.strip())
+    return selected or DEFAULT_LOCAL_SHOPS
 
 
 def _ensure_worktree() -> None:
@@ -45,14 +61,22 @@ def _ensure_worktree() -> None:
     _git("reset", "--quiet", "--hard", f"origin/{BRANCH}", cwd=WORKTREE)
 
 
-def publish_local(db_path: Path | None = None, attempts: int = 3) -> bool:
-    """Выгружает срез локальной базы и публикует его. True — опубликовано."""
+def publish_local(
+    db_path: Path | None = None, attempts: int = 3, shops: list[str] | tuple[str, ...] | None = None
+) -> bool:
+    """Выгружает срез локальной базы и публикует его. True — опубликовано.
+
+    `shops` ограничивает выгрузку магазинами, которые обходит ПК (по
+    умолчанию — SKIDKI_LOCAL_SHOPS или mechta): остальные сети публикует
+    облако, и локальный срез не должен их перекрывать.
+    """
+    selected = local_shops(list(shops) if shops else None)
     for attempt in range(1, attempts + 1):
         _ensure_worktree()
         out = WORKTREE / TARGET
         if out.exists():
             shutil.rmtree(out)
-        export_for_web(db_path, out)
+        export_for_web(db_path, out, shops=selected)
         with connect(db_path) as conn:
             prefs = export_prefs(conn)
         (out / "prefs.json").write_text(

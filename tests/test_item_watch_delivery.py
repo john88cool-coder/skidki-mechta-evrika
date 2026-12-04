@@ -173,15 +173,15 @@ def test_golden_price_path_exactly_two_notifications(tmp_path):
 # ==================== Выбор стороны (правило задачи 3) ====================
 
 
-def test_local_with_last_crawl_wins_and_cloud_only_shop_visible(tmp_path):
+def test_fresher_side_wins_and_cloud_only_shop_visible(tmp_path):
     db = tmp_path / "sides.sqlite3"
     clock = Clock(T0)
     with storage.connect(db) as conn:
         storage.upsert_item_watch(conn, "mechta", SKU, 120_000)
         storage.upsert_item_watch(conn, "shopkz", "77", 120_000)
     panel = FakePanel(clock)
-    # Облако обновило mechta позже локального среза — но local с last_crawl побеждает.
-    panel.put_price("mechta", SKU, 125_000, side="cloud", last_crawl=T0 + timedelta(hours=1))
+    # Облако обновило mechta позже локального среза — побеждает облако (CRIT-01).
+    panel.put_price("mechta", SKU, 118_000, side="cloud", last_crawl=T0 + timedelta(hours=1))
     panel.put_price("mechta", SKU, 119_000, side="local", last_crawl=T0)
     # shopkz обошлён только в облаке — домашний слушатель видит его без целей в облаке.
     panel.put_price("shopkz", "77", 115_000, side="cloud", last_crawl=T0)
@@ -191,9 +191,31 @@ def test_local_with_last_crawl_wins_and_cloud_only_shop_visible(tmp_path):
     texts = [m["text"] for m in api.messages]
     mechta = next(t for t in texts if "A:17" in t)
     shopkz = next(t for t in texts if "77" in t)
-    assert "119 000" in mechta and "125 000" not in mechta  # local, а не cloud
+    assert "118 000" in mechta and "119 000" not in mechta  # cloud, а не устаревший local
     assert "115 000" in shopkz  # cloud-only магазин
     assert any(r.endswith("catalog-v2/shopkz/index.json") for r in panel.requests)
+
+
+def test_publication_reader_picks_fresher_side_by_last_crawl(tmp_path):
+    """sources(): свежесть last_crawl решает сторону, при равенстве — local."""
+    clock = Clock(T0)
+    panel = FakePanel(clock)
+    panel.put_price("mechta", SKU, 125_000, side="cloud", last_crawl=T0 + timedelta(hours=1))
+    panel.put_price("mechta", SKU, 119_000, side="local", last_crawl=T0 - timedelta(days=4))
+    reader = make_reader(panel)
+    assert reader.sources()["mechta"][0] == "cloud"
+
+    # local новее — побеждает local.
+    panel.put_price("mechta", SKU, 118_000, side="local", last_crawl=T0 + timedelta(hours=2))
+    assert make_reader(panel).sources()["mechta"][0] == "local"
+
+    # точное равенство — local (обратная совместимость гибрида).
+    panel.put_price("mechta", SKU, 117_000, side="local", last_crawl=T0 + timedelta(hours=1))
+    assert make_reader(panel).sources()["mechta"][0] == "local"
+
+    # невалидная метка local считается отсутствующей — источник облачный.
+    panel.entries["local"]["mechta"]["last_crawl"] = "не-дата"
+    assert make_reader(panel).sources()["mechta"][0] == "cloud"
 
 
 def test_version_switch_processes_new_snapshot_same_version_ignored(tmp_path):

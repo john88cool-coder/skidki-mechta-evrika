@@ -155,6 +155,24 @@ def panel_url() -> str:
     return os.environ.get(PANEL_URL_ENV) or DEFAULT_PANEL_URL
 
 
+def _crawl_moment(entry: dict | None) -> datetime | None:
+    """`last_crawl` записи манифеста; None — метки нет или она невалидна.
+
+    Правило выбора стороны общее с фронтендом (merge.ts, pickFresherSide):
+    пустая и неразборчивая строка считается отсутствующей меткой.
+    """
+    if not isinstance(entry, dict):
+        return None
+    value = entry.get("last_crawl")
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return moment if moment.tzinfo is not None else moment.replace(tzinfo=UTC)
+
+
 @dataclass(frozen=True)
 class ItemObservation:
     """Срез одного магазина из опубликованного каталога выбранной стороны."""
@@ -170,11 +188,12 @@ class PublicationReader:
     """Читатель публикации проекта (catalog-v2) с внедряемым HTTP.
 
     Правило выбора стороны — то же, что в задаче 3 (catalog-source.ts):
-    local с last_crawl в манифесте побеждает, иначе cloud. Так домашний
-    слушатель видит товар магазина, обойдённого только в облаке, при этом
-    цели владельца никуда не передаются — читаются только опубликованные
-    индексы. HTTP_GET(url) возвращает bytes (None — 404) или бросает
-    httpx.HTTPError; в тестах подменяется fake-функцией.
+    побеждает сторона с более свежим last_crawl манифеста (при равенстве —
+    local). Так домашний слушатель видит товар магазина, обойдённого только
+    в облаке, а устаревший локальный срез не отбирает магазин у свежего
+    облачного; при этом цели владельца никуда не передаются — читаются
+    только опубликованные индексы. HTTP_GET(url) возвращает bytes (None —
+    404) или бросает httpx.HTTPError; в тестах подменяется fake-функцией.
     """
 
     def __init__(
@@ -229,18 +248,30 @@ class PublicationReader:
         return self.sources()
 
     def sources(self) -> dict[str, tuple[str, dict]]:
-        """Магазин -> (сторона, запись манифеста); только магазины с last_crawl."""
+        """Магазин -> (сторона, запись манифеста).
+
+        Сторона выбирается по свежести `last_crawl` — то же правило, что в
+        web/src/lib/utils/merge.ts: при разовом локальном обходе чужих сетей
+        в базе ПК остаётся 4-дневный срез, и безусловный приоритет local
+        отбирал магазин у свежего 2-часового облачного среза, после чего
+        `poll_item_watches` отбрасывал наблюдение по STALE_AFTER. Метка
+        разбирается как ISO 8601; невалидная считается отсутствующей.
+        """
         if self._sources is not None:
             return self._sources
         cloud = self._manifest("data/catalog-v2/manifest.json")
         local = self._manifest("data/local/catalog-v2/manifest.json")
         out: dict[str, tuple[str, dict]] = {}
-        for shop, entry in (local or {}).items():
-            if entry.get("last_crawl"):
-                out[shop] = ("local", entry)  # local с last_crawl побеждает
-        for shop, entry in (cloud or {}).items():
-            if shop not in out and entry.get("last_crawl"):
-                out[shop] = ("cloud", entry)
+        names = [*(local or {}), *(cloud or {})]
+        for shop in dict.fromkeys(names):
+            cloud_entry = (cloud or {}).get(shop)
+            local_entry = (local or {}).get(shop)
+            cloud_crawl = _crawl_moment(cloud_entry)
+            local_crawl = _crawl_moment(local_entry)
+            if local_crawl is not None and (cloud_crawl is None or local_crawl >= cloud_crawl):
+                out[shop] = ("local", local_entry)  # local побеждает при равенстве
+            elif cloud_crawl is not None:
+                out[shop] = ("cloud", cloud_entry)
         self._sources = out
         return out
 

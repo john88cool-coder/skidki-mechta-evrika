@@ -60,7 +60,9 @@ def _build_db(tmp_path, extra: list[Product] | None = None) -> Path:
     return db
 
 
-def _export_for_web(db: Path, out: Path, *, moment: datetime = ANCHOR) -> Path:
+def _export_for_web(
+    db: Path, out: Path, *, moment: datetime = ANCHOR, shops: tuple[str, ...] | None = None
+) -> Path:
     """export_for_web с заданным «временем запуска» вместо часов машины:
     разные `moment` имитируют разные запуски экспортёра на одних данных."""
     original = export.datetime
@@ -72,7 +74,7 @@ def _export_for_web(db: Path, out: Path, *, moment: datetime = ANCHOR) -> Path:
 
     export.datetime = _Frozen
     try:
-        return export.export_for_web(db_path=db, out_dir=out)
+        return export.export_for_web(db_path=db, out_dir=out, shops=shops)
     finally:
         export.datetime = original
 
@@ -125,7 +127,50 @@ def test_manifest_lists_successful_shops_with_counts_and_hashes(tmp_path):
         assert entry["count"] == len(index["rows"]) == SPEC["expected"]["counts"][shop]
 
 
-def test_index_serves_no_discount_position_exactly(tmp_path):
+def test_export_filtered_by_shops_writes_only_selected(tmp_path):
+    """CRIT-01: локальная публикация ограничена магазинами ПК.
+
+    `shops=("mechta",)` не выпускает чужие сети ни в latest.json (shops,
+    deals, stats), ни в history.json, ни в catalog-v2/manifest.json — иначе
+    устаревший срез из локальной базы перекрывал бы свежее облако.
+    """
+    db = _build_db(tmp_path)
+    out = _export_for_web(db, tmp_path / "web", shops=("mechta",))
+
+    latest = json.loads((out / "latest.json").read_text(encoding="utf-8"))
+    assert [s["name"] for s in latest["shops"]] == ["mechta"]
+    assert {d["product"]["shop"] for d in latest["deals"]} <= {"mechta"}
+    assert latest["stats"]["total_products"] == sum(s["item_count"] for s in latest["shops"])
+
+    history = json.loads((out / "history.json").read_text(encoding="utf-8"))["history"]
+    assert history  # позиции mechta в витрине получили историю
+    assert all(identity.startswith("mechta:") for identity in history)
+
+    manifest = json.loads((out / "catalog-v2" / "manifest.json").read_text(encoding="utf-8"))
+    assert list(manifest["shops"]) == ["mechta"]
+    # Каталоги чужих магазинов не выпускаются вовсе.
+    assert sorted(p.name for p in (out / "catalog-v2").iterdir() if p.is_dir()) == ["mechta"]
+
+
+def test_export_filter_keeps_stable_shop_order(tmp_path):
+    """Порядок магазинов в выпуске — как в SHOPS, независимо от порядка аргумента."""
+    db = _build_db(tmp_path)
+    out = _export_for_web(db, tmp_path / "web", shops=("alser", "mechta"))
+    latest = json.loads((out / "latest.json").read_text(encoding="utf-8"))
+    assert [s["name"] for s in latest["shops"]] == ["mechta", "alser"]
+    manifest = json.loads((out / "catalog-v2" / "manifest.json").read_text(encoding="utf-8"))
+    assert list(manifest["shops"]) == ["mechta", "alser"]
+
+
+def test_export_moment_ignores_other_shops_when_filtered(tmp_path):
+    """Момент catalog-v2 считается по экспортируемым магазинам: обновление
+    чужой сети не сдвигает версию локального выпуска (иначе манифест
+    переписывался бы на каждый облачный обход)."""
+    db = _build_db(tmp_path)
+    with storage.connect(db) as conn:
+        storage.record_crawl(conn, "evrika", 0, True, None, at=ANCHOR + timedelta(hours=5))
+        assert catalog_export.export_moment(conn, shops=("mechta",)) == ANCHOR
+        assert catalog_export.export_moment(conn) == ANCHOR + timedelta(hours=5)
     """Позиция без скидки присутствует; SKU «A:17» возвращается целиком."""
     db = _build_db(tmp_path)
     out = _export_for_web(db, tmp_path / "web")

@@ -1,4 +1,4 @@
-import type { DashboardData, ShopStatus } from '../types';
+import type { DashboardData, ShopSource, ShopStatus } from '../types';
 
 function median(values: number[]): number {
 	if (!values.length) return 0;
@@ -6,25 +6,56 @@ function median(values: number[]): number {
 	return sorted[Math.floor(sorted.length / 2)];
 }
 
+/** Метка обхода в миллисекундах; пустая или невалидная строка — данных нет. */
+export function crawlMillis(value: string | null | undefined): number | null {
+	if (!value) return null;
+	const parsed = Date.parse(value);
+	return Number.isFinite(parsed) ? parsed : null;
+}
+
+/**
+ * Сторона с более свежим last_crawl — общее правило mergeSnapshots и
+ * selectShopSources. Метка есть только у одной стороны — она и побеждает;
+ * у обеих — более поздняя; при равенстве — local (гибридный режим: ПК
+ * публикует те же магазины и его срез считается основным). Обе метки
+ * отсутствуют — cloud: локальному срезу нечем доказать свежесть.
+ */
+export function pickFresherSide(
+	cloudCrawl: string | null | undefined,
+	localCrawl: string | null | undefined
+): ShopSource {
+	const cloud = crawlMillis(cloudCrawl);
+	const local = crawlMillis(localCrawl);
+	if (local === null) return 'cloud';
+	if (cloud === null) return 'local';
+	return local >= cloud ? 'local' : 'cloud';
+}
+
 /**
  * Облачный срез + срез домашнего ПК (data/local/). mechta обходится только
- * с ПК: облачный срез её не знает и помечал «требует проверки». Из
- * локального среза берутся магазины, которые ПК реально обходил; их строки
- * и скидки заменяют облачные.
+ * с ПК: облачный срез её не знает и помечал «требует проверки». Сторона
+ * выбирается по магазину и по свежести last_crawl: разовый локальный обход
+ * чужих сетей оставлял в локальной базе 4-дневный срез, который затирал
+ * свежий 2-часовой облачный (CRIT-01). Статус и сделки берутся строго от
+ * победившей для магазина стороны.
  */
 export function mergeSnapshots(cloud: DashboardData | null, local: DashboardData | null): DashboardData | null {
 	if (!local) return cloud;
 	if (!cloud) return local;
-	const localShops = new Set(local.shops.filter((s) => s.last_crawl).map((s) => s.name));
-	if (!localShops.size) return cloud;
-	const shops = cloud.shops.map((s) => (localShops.has(s.name) ? local.shops.find((l) => l.name === s.name)! : s));
-	for (const s of local.shops) if (localShops.has(s.name) && !shops.some((x) => x.name === s.name)) shops.push(s);
+	const localShops = new Map(local.shops.map((s) => [s.name, s]));
+	const sides = new Map<string, ShopSource>();
+	for (const s of cloud.shops) sides.set(s.name, pickFresherSide(s.last_crawl, localShops.get(s.name)?.last_crawl));
+	for (const s of local.shops) if (!sides.has(s.name)) sides.set(s.name, pickFresherSide(null, s.last_crawl));
+	const localWins = new Set([...sides].filter(([, side]) => side === 'local').map(([name]) => name));
+	if (!localWins.size) return cloud;
+	const shops = cloud.shops.map((s) => (localWins.has(s.name) ? localShops.get(s.name)! : s));
+	for (const s of local.shops) if (localWins.has(s.name) && !shops.some((x) => x.name === s.name)) shops.push(s);
 	const suspicious = (d: DashboardData['deals'][number]) => (d.badges ?? []).includes('Рисованная?');
 	const effectivePct = (d: DashboardData['deals'][number]) =>
 		(d.fair_discount ?? 0) > 0 ? d.fair_discount! : (d.drop_pct ?? 0);
 	const deals = [
-		...cloud.deals.filter((d) => !localShops.has(d.product.shop)),
-		...local.deals.filter((d) => localShops.has(d.product.shop))
+		...cloud.deals.filter((d) => sides.get(d.product.shop) !== 'local'),
+		...local.deals.filter((d) => sides.get(d.product.shop) === 'local')
 	].sort(
 		(a, b) =>
 			Number(suspicious(a)) - Number(suspicious(b)) ||
