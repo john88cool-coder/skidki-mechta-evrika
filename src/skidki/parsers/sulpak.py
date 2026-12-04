@@ -47,7 +47,7 @@ MAX_PASSES = 2
 CARD_BLOCK = re.compile(r'<div class="product__item product__item-js.*?(?=<div class="product__item product__item-js|$)', re.S)
 DATA_CODE = re.compile(r'data-code="(\d+)"')
 DATA_NAME = re.compile(r'data-name="([^"]*)"')
-DATA_PRICE = re.compile(r'data-price="([\d.]+)"')
+DATA_PRICE = re.compile(r'data-price="(-?[\d.]+)"')
 DATA_BRAND = re.compile(r'data-brand="([^"]*)"')
 CARD_HREF = re.compile(r'href="(/g/[a-z0-9-]+)"')
 OLD_PRICE = re.compile(r'product__item-price-old[^>]*>\s*([\d\s]+)\s*₸')
@@ -99,6 +99,10 @@ def parse_blocks(
         old_match = OLD_PRICE.search(block)
         old = int(old_match.group(1).replace(" ", "").replace("\xa0", "")) if old_match else None
         price_int = int(float(price.group(1)))
+        # Нулевая и отрицательная цена — битая карточка (каталог отдаёт
+        # data-price="0" для позиций без цены); в историю такое не попадает.
+        if price_int <= 0:
+            continue
         products.append(Product(
             shop=SHOP,
             sku=code.group(1),

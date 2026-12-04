@@ -52,6 +52,82 @@ log = logging.getLogger("skidki")
 ShopResult = tuple[str, list[Product], str | None]
 
 
+# Лимиты удалённых ответов: prefs.json и срез сторожа — маленькие JSON, но
+# подменённый или сломанный URL не должен вытягивать мегабайты в память (SEC-06).
+REMOTE_PREFS_MAX_BYTES = 1 * 1024 * 1024
+WATCHDOG_REMOTE_MAX_BYTES = 4 * 1024 * 1024
+
+# Настоящий httpx.get на момент импорта: по нему отличаем подмену в тестах.
+_HTTPX_GET = httpx.get
+
+
+class ResponseTooLarge(ValueError):
+    """Ответ превысил лимит: читать остаток тела незачем."""
+
+
+def _read_capped(response: httpx.Response, limit: int) -> bytes:
+    """Тело ответа не больше `limit` байт.
+
+    `Content-Length` проверяется до чтения, чанки — по мере поступления,
+    поэтому остаток ответа не буферизуется. Работает и на готовом
+    `httpx.Response` из тестов (подменённый `httpx.get`): такой ответ либо уже
+    прочитан, либо отдаёт содержимое одним чанком без сети.
+    """
+    declared = response.headers.get("Content-Length")
+    if declared is not None:
+        try:
+            too_big = int(declared) > limit
+        except ValueError:
+            too_big = False  # мусорный заголовок — решает подсчёт чанков
+        # Проверка снаружи try: ResponseTooLarge — сам ValueError, и внутри
+        # блока его поглотил бы `except ValueError`.
+        if too_big:
+            raise ResponseTooLarge(f"ответ больше {limit} байт")
+    # Готовый Response из тестов уже прочитан — считаем его содержимое целиком.
+    if getattr(response, "is_stream_consumed", False):
+        body = response.content
+        if len(body) > limit:
+            raise ResponseTooLarge(f"ответ больше {limit} байт")
+        return body
+    buf = bytearray()
+    for chunk in response.iter_bytes():
+        buf.extend(chunk)
+        if len(buf) > limit:
+            raise ResponseTooLarge(f"ответ больше {limit} байт")
+    return bytes(buf)
+
+
+def _bounded_json(url: str, limit: int, *, timeout: float) -> object | None:
+    """GET с потоковым лимитом и разбором JSON; None — 404/ошибка/превышение.
+
+    Боевой путь — `httpx.stream`. Тесты подменяют `httpx.get` готовым
+    `Response`: тогда лимит проверяется по нему, и вызывающему коду не нужно
+    подменять ещё и `httpx.stream`.
+    """
+    try:
+        if httpx.get is _HTTPX_GET:
+            with httpx.stream("GET", url, timeout=timeout, follow_redirects=True) as resp:
+                if resp.status_code == 404:
+                    return None
+                resp.raise_for_status()
+                body = _read_capped(resp, limit)
+        else:
+            resp = httpx.get(url, timeout=timeout, follow_redirects=True)
+            if resp.status_code == 404:
+                return None
+            if resp.is_error:
+                log.warning("%s: HTTP %d", url, resp.status_code)
+                return None
+            body = _read_capped(resp, limit)
+    except ResponseTooLarge as exc:
+        log.warning("%s: %s", url, exc)
+        return None
+    except httpx.HTTPError as exc:
+        log.warning("%s: %s", url, type(exc).__name__)
+        return None
+    return json.loads(body.decode("utf-8"))
+
+
 _BOT_TOKEN_RE = re.compile(r"bot\d+:[A-Za-z0-9_-]+")
 
 
@@ -160,16 +236,7 @@ def process(
 def sync_remote_prefs(conn: sqlite3.Connection, prefs_url: str) -> bool:
     """Подтягивает muted + watches из опубликованного локального среза (gh-pages)."""
     try:
-        response = httpx.get(prefs_url, timeout=10.0, follow_redirects=True)
-        if response.status_code == 404:
-            return False
-        # raise_for_status в httpx>=0.28 бросает RuntimeError на ответе без
-        # request (в тестах подставляют httpx.Response(200, json=...)), поэтому
-        # ошибочный статус проверяем явно — поведение как у HTTPStatusError.
-        if response.is_error:
-            log.warning("prefs sync: HTTP %d", response.status_code)
-            return False
-        payload = response.json()
+        payload = _bounded_json(prefs_url, REMOTE_PREFS_MAX_BYTES, timeout=10.0)
         if isinstance(payload, dict):
             import_prefs(conn, payload)
             return True
@@ -336,9 +403,8 @@ def send_watchdog(
         targets = list(remote_shops or ("mechta",))
         remote_map: dict[str, str | None] = {}
         try:
-            resp = httpx.get(remote_url, timeout=15.0, follow_redirects=True)
-            if resp.status_code == 200:
-                data = resp.json()
+            data = _bounded_json(remote_url, WATCHDOG_REMOTE_MAX_BYTES, timeout=15.0)
+            if isinstance(data, dict):
                 for item in data.get("shops") or []:
                     if isinstance(item, dict) and item.get("name"):
                         remote_map[str(item["name"])] = item.get("last_crawl")

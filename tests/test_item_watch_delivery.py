@@ -15,6 +15,7 @@ import time
 from datetime import UTC, datetime, timedelta
 
 import httpx
+import pytest
 
 from skidki import bot, item_watch, storage
 
@@ -245,6 +246,137 @@ def test_version_switch_processes_new_snapshot_same_version_ignored(tmp_path):
     panel.put_price("mechta", SKU, 117_000, side="local")
     _tick(db, panel, clock, api)
     assert len(api.messages) == 2
+
+
+# ==================== Потоковый лимит ответа (CRIT-02/SEC-06) ====================
+
+
+def test_max_response_bytes_has_growth_headroom():
+    """shopkz/index.json уже ~8,1 МБ: лимит 8 МБ обрывал бы его, нужен запас 3×."""
+    assert item_watch.MAX_RESPONSE_BYTES >= 24 * 1024 * 1024
+
+
+def test_default_get_rejects_declared_content_length_without_reading_body(monkeypatch):
+    """Content-Length больше лимита — ValueError до чтения тела."""
+    read: list[int] = []
+
+    class FakeStream:
+        status_code = 200
+        headers = {"Content-Length": str(50 * 1024 * 1024)}
+
+        def __init__(self, *args, **kwargs) -> None:
+            pass
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def raise_for_status(self) -> None:
+            return None
+
+        def iter_bytes(self):
+            read.append(1)
+            yield b"x"
+
+    monkeypatch.setattr(httpx, "stream", FakeStream)
+    reader = item_watch.PublicationReader(PANEL, attempts=1, retry_delay=0)
+    with pytest.raises(ValueError, match="больше"):
+        reader._default_get(PANEL + "big.json")
+    assert read == []  # тело даже не начали читать
+
+
+def test_default_get_aborts_stream_when_chunks_exceed_limit(monkeypatch):
+    """Без Content-Length лимит срабатывает в потоке: остаток чанков не читается."""
+    chunks_read: list[int] = []
+
+    class FakeStream:
+        status_code = 200
+        headers: dict[str, str] = {}
+
+        def __init__(self, *args, **kwargs) -> None:
+            pass
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def raise_for_status(self) -> None:
+            return None
+
+        def iter_bytes(self):
+            for i in range(1000):
+                chunks_read.append(i)
+                yield b"x" * 1024  # 1 КБ за чанк — 1000 КБ всего
+
+    monkeypatch.setattr(httpx, "stream", FakeStream)
+    reader = item_watch.PublicationReader(PANEL, attempts=1, retry_delay=0, max_bytes=10 * 1024)
+    with pytest.raises(ValueError, match="больше"):
+        reader._default_get(PANEL + "big.json")
+    assert len(chunks_read) < 1000  # чтение оборвано, остаток не буферизован
+    assert chunks_read == list(range(len(chunks_read)))  # читали подряд, без пропусков
+
+
+def test_default_get_returns_body_under_limit_and_none_on_404(monkeypatch):
+    class FakeStream:
+        status_code = 200
+
+        def __init__(self, *args, **kwargs) -> None:
+            self.headers = {"Content-Length": "4"}
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def raise_for_status(self) -> None:
+            return None
+
+        def iter_bytes(self):
+            yield b"ab"
+            yield b"cd"
+
+    monkeypatch.setattr(httpx, "stream", FakeStream)
+    reader = item_watch.PublicationReader(PANEL, attempts=1, retry_delay=0, max_bytes=64)
+    assert reader._default_get(PANEL + "ok.json") == b"abcd"
+
+
+def test_default_get_returns_none_on_404(monkeypatch):
+    class Fake404:
+        status_code = 404
+        headers: dict[str, str] = {}
+
+        def __init__(self, *args, **kwargs) -> None:
+            pass
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def raise_for_status(self) -> None:  # 404 не доходит до raise
+            raise AssertionError("404 не должен проверяться через raise_for_status")
+
+        def iter_bytes(self):
+            return iter(())
+
+    monkeypatch.setattr(httpx, "stream", Fake404)
+    reader = item_watch.PublicationReader(PANEL, attempts=1, retry_delay=0)
+    assert reader._default_get(PANEL + "missing.json") is None
+
+
+def test_fetch_keeps_byte_check_for_injected_get():
+    """Внедрённый http_get (fake в тестах) всё равно проходит проверку размера."""
+    reader = item_watch.PublicationReader(
+        PANEL, http_get=lambda url: b"x" * 100, attempts=1, retry_delay=0, max_bytes=10
+    )
+    with pytest.raises(ValueError, match="больше"):
+        reader._fetch(PANEL + "fake.json")
 
 
 # ==================== Свежесть и ошибки измерения ====================

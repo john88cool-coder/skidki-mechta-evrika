@@ -135,8 +135,10 @@ log = logging.getLogger("skidki.item_watch")
 # Порог устаревания среза — тот же, что на панели (export.py stale_after и
 # merge.ts staleAfterMs): обход расписан раз в 2 часа, 6 часов — запас.
 STALE_AFTER = timedelta(hours=6)
-# Ограничение размера ответа: index.json крупнейшего магазина ~ единицы МБ.
-MAX_RESPONSE_BYTES = 8 * 1024 * 1024
+# Ограничение размера ответа: index.json крупнейшего магазина (shopkz) уже
+# занимает ~8,1 МБ. 24 МБ — трёхкратный запас на рост каталога; больше —
+# ответ читается потоково и обрывается до буферизации остатка.
+MAX_RESPONSE_BYTES = 24 * 1024 * 1024
 # Фиксированный разрешённый URL панели (GitHub Pages проекта). Администратор
 # может переопределить корень переменной окружения SKIDKI_PANEL_URL; ссылки
 # из внешних источников не принимаются никогда.
@@ -217,11 +219,30 @@ class PublicationReader:
     # ---------- HTTP ----------
 
     def _default_get(self, url: str) -> bytes | None:
-        resp = httpx.get(url, timeout=self._timeout, follow_redirects=True)
-        if resp.status_code == HTTPStatus.NOT_FOUND:
-            return None
-        resp.raise_for_status()
-        return resp.content
+        """Стриминговый GET с жёстким лимитом: остаток ответа не буферизуется.
+
+        `Content-Length` проверяется до чтения тела, а чанки — по мере
+        поступления: при превышении `max_bytes` соединение обрывается сразу,
+        не дожидаясь мегабайтов в память.
+        """
+        with httpx.stream("GET", url, timeout=self._timeout, follow_redirects=True) as resp:
+            if resp.status_code == HTTPStatus.NOT_FOUND:
+                return None
+            resp.raise_for_status()
+            declared = resp.headers.get("Content-Length")
+            if declared is not None:
+                try:
+                    too_big = int(declared) > self._max_bytes
+                except ValueError:
+                    too_big = False  # мусорный заголовок — решает подсчёт чанков
+                if too_big:
+                    raise ValueError(f"ответ больше {self._max_bytes} байт: {url}")
+            buf = bytearray()
+            for chunk in resp.iter_bytes():
+                buf.extend(chunk)
+                if len(buf) > self._max_bytes:
+                    raise ValueError(f"ответ больше {self._max_bytes} байт: {url}")
+            return bytes(buf)
 
     def _fetch(self, url: str) -> bytes | None:
         """GET с тайм-аутом, ограничением размера и повтором с задержкой."""

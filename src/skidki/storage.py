@@ -8,6 +8,7 @@
 
 from __future__ import annotations
 
+import logging
 import secrets
 import sqlite3
 from collections.abc import Iterable, Iterator
@@ -18,6 +19,8 @@ from pathlib import Path
 
 from .config import DB_PATH
 from .models import Product
+
+log = logging.getLogger("skidki.storage")
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS products (
@@ -47,6 +50,11 @@ CREATE TABLE IF NOT EXISTS spans (
     stock_note  TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_spans_identity ON spans(identity, last_seen);
+-- QW-05: магазин (экспорт и обход фильтруют по shop) и время последнего
+-- наблюдения (окна retention и истории). Индекс по mpn создаётся в _migrate:
+-- на старых базах колонки ещё нет, когда выполняется эта схема.
+CREATE INDEX IF NOT EXISTS idx_products_shop ON products(shop);
+CREATE INDEX IF NOT EXISTS idx_spans_last_seen ON spans(last_seen);
 
 -- Найденные находки. delivered_at = NULL — найдена, но не доставлена:
 -- дедупликацию расходуют только доставленные (урок gpu-deals).
@@ -192,6 +200,11 @@ def _migrate(conn: sqlite3.Connection) -> None:
         conn.execute("ALTER TABLE products ADD COLUMN rating REAL")
     if "reviews_count" not in columns:
         conn.execute("ALTER TABLE products ADD COLUMN reviews_count INTEGER")
+    # QW-05: индекс по артикулу — после миграции колонки. Частичный: mpn
+    # заполнен не у всех магазинов, пустые значения в индексе бесполезны.
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_products_mpn ON products(mpn) WHERE mpn IS NOT NULL"
+    )
 
 
 @contextmanager
@@ -208,6 +221,7 @@ def connect(path: Path | None = None) -> Iterator[sqlite3.Connection]:
         conn.execute("PRAGMA journal_mode = WAL")
         conn.execute("PRAGMA synchronous = NORMAL")
         conn.execute("PRAGMA busy_timeout = 5000")
+        conn.execute("PRAGMA foreign_keys = ON")
         if existed_key is None or existed_key not in _INITIALIZED_DBS:
             conn.executescript(SCHEMA)
             _migrate(conn)
@@ -225,8 +239,16 @@ _SQL_CHUNK = 400
 def save_products(
     conn: sqlite3.Connection, products: Iterable[Product], at: datetime | None = None
 ) -> int:
-    """Записывает наблюдения обхода пакетно: продлевает или открывает отрезки."""
-    items = list(products)
+    """Записывает наблюдения обхода пакетно: продлевает или открывает отрезки.
+
+    Позиции с неположительной ценой отбрасываются: битая карточка парсера
+    (sulpak отдавал data-price="0") не должна попадать в историю — нулевая
+    цена выглядит как снижение на 100% и портит медианы и вердикты (CRIT-05).
+    """
+    all_items = list(products)
+    items = [p for p in all_items if p.price > 0]
+    for invalid in (p for p in all_items if p.price <= 0):
+        log.warning("пропущена позиция с ценой %s: %s/%s", invalid.price, invalid.shop, invalid.sku)
     if not items:
         return 0
     moment = at or now()
@@ -1165,10 +1187,31 @@ def last_successful_crawl(conn: sqlite3.Connection, shop: str) -> datetime | Non
     return _dt(row["started_at"]) if row else None
 
 
+def purge_invalid_prices(conn: sqlite3.Connection) -> int:
+    """Удаляет из `spans` строки с неположительной ценой; возвращает число строк.
+
+    Нулевая цена — след битой карточки (sulpak отдавал data-price="0") или
+    старого парсера: такая строка выглядит как снижение на 100% и искажает
+    медианы, вердикты и графики. Идемпотентно: чистые базы не меняются.
+    Быстрая проверка `EXISTS` не даёт платить за удаление на каждом обходе.
+    """
+    exists = conn.execute("SELECT 1 FROM spans WHERE price <= 0 LIMIT 1").fetchone()
+    if exists is None:
+        return 0
+    removed = conn.execute("DELETE FROM spans WHERE price <= 0").rowcount
+    log.warning("удалено отрезков с неположительной ценой: %d", removed)
+    return removed
+
+
 def prune(conn: sqlite3.Connection, days: int, at: datetime | None = None) -> int:
-    """Удаляет историю старше окна; возвращает число удалённых отрезков."""
+    """Удаляет историю старше окна; возвращает число удалённых отрезков.
+
+    Заодно вычищает отрезки с неположительной ценой: prune идёт раз за обход,
+    а экспорт и вердикты читают spans после него.
+    """
     since = _iso((at or now()) - timedelta(days=days))
     removed = conn.execute("DELETE FROM spans WHERE last_seen < ?", (since,)).rowcount
+    removed += purge_invalid_prices(conn)
     conn.execute("DELETE FROM products WHERE last_seen < ?", (since,))
     conn.execute("DELETE FROM alerts WHERE identity NOT IN (SELECT identity FROM products)")
     conn.execute("DELETE FROM queue WHERE identity NOT IN (SELECT identity FROM products)")

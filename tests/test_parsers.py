@@ -262,6 +262,39 @@ def test_sulpak_pages_count(sulpak_ajax):
     assert sulpak.pages_count(sulpak_ajax["paginator"]) == 45
 
 
+def test_sulpak_drops_zero_and_negative_price_cards():
+    """CRIT-05: data-price="0" и "-100" — битые карточки, в историю не идут."""
+    html = (
+        '<div class="product__item product__item-js" data-code="1" '
+        'data-name="Нулевая цена" data-price="0">'
+        '<a href="/g/zero">Нулевая</a>'
+        "</div>"
+        '<div class="product__item product__item-js" data-code="2" '
+        'data-name="Отрицательная цена" data-price="-100">'
+        '<a href="/g/negative">Отрицательная</a>'
+        "</div>"
+        '<div class="product__item product__item-js" data-code="3" '
+        'data-name="Живая карточка" data-price="329990">'
+        '<a href="/g/alive">Живая</a>'
+        "</div>"
+    )
+    products = sulpak.parse_blocks(html, group="home")
+    assert [p.sku for p in products] == ["3"]
+    assert products[0].price == 329_990
+
+
+def test_sulpak_zero_price_does_not_shadow_old_price():
+    """Нулевая цена не превращает зачёркнутую в «скидку 100%»."""
+    html = (
+        '<div class="product__item product__item-js" data-code="9" '
+        'data-name="Битая" data-price="0">'
+        '<a href="/g/x">Битая</a>'
+        '<span class="product__item-price">149 990 ₸</span>'
+        "</div>"
+    )
+    assert sulpak.parse_blocks(html) == []
+
+
 def test_sulpak_dedupe_doubles(sulpak_html):
     # AJAX дублирует каждый блок (список + плитка) — _dedupe оставляет первые.
     parsed = sulpak.parse_blocks(sulpak_html, "phones")
