@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:20:53.899647+00:00",
+  "updated_at": "2026-12-04T11:21:31.923366+00:00",
   "deals": [
     {
       "product": {
@@ -2330,6 +2330,39 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200021227",
+        "title": "Монитор Samsung LS24F330EAIXCI 24 FHD/VA/5ms/100Hz",
+        "price": 29990,
+        "old_price": 49990,
+        "url": "https://www.mechta.kz/product/monitor-samsung-ls24f330eaixci-24-fhdva5ms100hz/",
+        "brand": "Samsung",
+        "category": "Мониторы",
+        "group": "computers",
+        "in_stock": true,
+        "discount_pct": 40,
+        "image": "https://pi.mdev.kz/c234b9e1-3f31-444c-9fcd-f21f9f8620d4?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 40,
+      "fair_discount": 25.0,
+      "base_price": 39990,
+      "pump_price": null,
+      "value_score": 71,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 15.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200012003",
         "title": "Стеклокерамическая плита HANSA FCCW 64103",
         "price": 179990,
@@ -2804,14 +2837,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-04T07:23:38+00:00",
-      "item_count": 8081,
+      "last_crawl": "2026-12-04T11:21:19+00:00",
+      "item_count": 8082,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8081,
-    "total_deals": 89,
+    "total_products": 8082,
+    "total_deals": 90,
     "avg_discount": 58.0
   }
 }
