@@ -48,6 +48,8 @@
 
 	function submit(e: SubmitEvent) {
 		e.preventDefault();
+		// Enter — явное намерение: не ждём дебаунс, применяем сразу.
+		applyNow();
 		const trimmed = q.trim();
 		const target = `${base}/search${trimmed ? `?${new URLSearchParams({ q: trimmed })}` : ''}`;
 		if (target === page.url.pathname + page.url.search) void runSearch();
@@ -61,20 +63,52 @@
 		if (urlQ === lastUrlQ) return;
 		lastUrlQ = urlQ;
 		q = urlQ;
+		// Переход по ссылке меняет q — применять дебаунс незачем, это уже итог.
+		applyNow();
 		if (urlQ) void runSearch();
 	});
 	if (untrack(() => lastUrlQ)) void runSearch();
 
-	let results = $derived.by(() => {
-		const needle = q.trim();
+	/**
+	 * Запрос, по которому реально ищем. С debounce: каждый keystroke иначе
+	 * пересобирал нормализованный каталог (~40 тыс. строк) по два раза —
+	 * отдельно для витрины и отдельно для счётчика (QW-14).
+	 */
+	let debouncedQ = $state(untrack(() => q));
+	let debounceTimer: ReturnType<typeof setTimeout> | undefined;
+
+	function applyNow() {
+		if (debounceTimer !== undefined) {
+			clearTimeout(debounceTimer);
+			debounceTimer = undefined;
+		}
+		debouncedQ = q;
+	}
+
+	$effect(() => {
+		const typed = q;
+		// Уже задебаунсено (переход по URL или Enter) — второй таймер не нужен.
+		if (typed === debouncedQ) return;
+		debounceTimer = setTimeout(() => {
+			debounceTimer = undefined;
+			debouncedQ = typed;
+		}, 150);
+		return () => {
+			if (debounceTimer !== undefined) {
+				clearTimeout(debounceTimer);
+				debounceTimer = undefined;
+			}
+		};
+	});
+
+	/** Все совпадения считаются один раз; срез для показа — из него же. */
+	let allMatches = $derived.by(() => {
+		const needle = debouncedQ.trim();
 		if (!needle) return [];
-		return searchCatalog(rows, needle, shown);
+		return searchCatalog(rows, needle, Infinity);
 	});
-	let total = $derived.by(() => {
-		const needle = q.trim();
-		if (!needle) return 0;
-		return searchCatalog(rows, needle, Infinity).length;
-	});
+	let total = $derived(allMatches.length);
+	let results = $derived(allMatches.slice(0, shown));
 	let canMore = $derived(results.length < total);
 	let finished = $derived(started && !loading);
 </script>
@@ -143,12 +177,12 @@
 				Показать ещё · осталось {total - results.length}
 			</button>
 		{/if}
-	{:else if finished && q.trim() && !failed.length}
-		<div class="empty-state mt-8">
-			<SearchX size={28} style="color:var(--ink-4)" />
-			<p style="color:var(--ink-3)">Ничего не нашлось. Попробуйте название, модель или SKU целиком.</p>
-		</div>
-	{:else if finished && q.trim() && failed.length && !rows.length}
+{:else if finished && debouncedQ.trim() && !failed.length}
+	<div class="empty-state mt-8">
+		<SearchX size={28} style="color:var(--ink-4)" />
+		<p style="color:var(--ink-3)">Ничего не нашлось. Попробуйте название, модель или SKU целиком.</p>
+	</div>
+{:else if finished && debouncedQ.trim() && failed.length && !rows.length}
 		<div class="empty-state mt-8">
 			<p style="color:var(--ink-3)">Результаты недоступны — каталог не загрузился. Попробуйте повторить.</p>
 		</div>

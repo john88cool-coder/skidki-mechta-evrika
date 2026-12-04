@@ -22,24 +22,19 @@
 
 	let runtimePromise: Promise<EChartsRuntime> | null = null;
 
+	/**
+	 * Рантайм ECharts собирается в `$lib/utils/echarts-runtime` статическими
+	 * именованными импортами — это включает tree-shaking. Динамический
+	 * namespace-импорт здесь (`import('echarts/charts')` и т.п.) тянул в
+	 * клиентскую сборку candlestick/sankey/treemap/funnel/pictorialBar (~1 МБ).
+	 * Ленивость сохраняется: сам модуль грузится только когда график нужен.
+	 */
 	function loadECharts(): Promise<EChartsRuntime> {
 		if (!runtimePromise) {
-			runtimePromise = Promise.all([
-				import('echarts/core'),
-				import('echarts/charts'),
-				import('echarts/components'),
-				import('echarts/renderers')
-			]).then(([core, charts, components, renderers]) => {
-				core.use([
-					charts.LineChart,
-					components.GridComponent,
-					components.TooltipComponent,
-					components.LegendComponent,
-					components.MarkLineComponent,
-					renderers.CanvasRenderer
-				]);
-				return { init: core.init, LinearGradient: core.graphic.LinearGradient };
-			});
+			runtimePromise = import('$lib/utils/echarts-runtime').then((rt) => ({
+				init: rt.init,
+				LinearGradient: rt.graphic.LinearGradient
+			}));
 		}
 		return runtimePromise;
 	}

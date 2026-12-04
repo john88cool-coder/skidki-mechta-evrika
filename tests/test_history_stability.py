@@ -15,8 +15,11 @@ catalog-v2/<shop>/history.json нет ни одного поля от момен
 
 import hashlib
 import json
+from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+
+import pytest
 
 from skidki import catalog_export
 from skidki.export import SHOPS, export_for_web
@@ -94,14 +97,39 @@ def _changed(before: dict[str, str], after: dict[str, str]) -> list[str]:
     return [shop for shop in SHOPS if before[shop] != after[shop]]
 
 
-def test_no_change_exports_keep_history_bytes_stable(tmp_path):
+@dataclass(frozen=True)
+class DayRun:
+    """Один прогон суток: SHA-256 каждого history.json и байты нужных экспортов.
+
+    Неизменяемый снимок: тесты только читают его, поэтому один прогон
+    обслуживает все три сценария (раньше каждый тест заново сеял 40 дней и
+    делал свои 12 экспортов — 36 вместо 12, ~35 с на тест).
+    """
+
+    hashes: list[dict[str, str]]
+    kept: dict[int, dict[str, bytes]]
+
+
+@pytest.fixture(scope="module")
+def day_run(tmp_path_factory) -> DayRun:
+    """Общий прогон суток для всех тестов файла.
+
+    `keep` — объединение экспортов, нужных тестам: 1–2 (смена одного SKU),
+    6–7 (полночь). Остальные экспорты нужны только хешами.
+    """
+    work = tmp_path_factory.mktemp("history_stability")
+    db = work / "day.sqlite3"
+    _seed(db)
+    hashes, kept = _run_day(db, work / "pub", keep=(1, 2, 6, 7))
+    return DayRun(hashes=hashes, kept=kept)
+
+
+def test_no_change_exports_keep_history_bytes_stable(day_run: DayRun):
     """Обходы без изменений не переписывают history.json: байты и SHA-256 шести
     файлов одинаковы между экспортами 3–5 и 8–12 (после полночи). До задачи
     каждые 2 часа переписывались все магазины: coverage_days считалось от
     момента выпуска, который двигает каждый успешный обход."""
-    db = tmp_path / "day.sqlite3"
-    _seed(db)
-    hashes, _kept = _run_day(db, tmp_path / "pub")
+    hashes = day_run.hashes
 
     for n in (3, 4, 5, 8, 9, 10, 11, 12):
         rewritten = _changed(hashes[n - 2], hashes[n - 1])
@@ -110,13 +138,11 @@ def test_no_change_exports_keep_history_bytes_stable(tmp_path):
         )
 
 
-def test_single_persistent_sku_change_rewrites_only_that_shop(tmp_path):
+def test_single_persistent_sku_change_rewrites_only_that_shop(day_run: DayRun):
     """Персистентная смена цены одного SKU (mechta/P0000, 15:00) меняет только
     history.json соответствующего магазина, и только строку этого SKU; остальные
     пять магазинов байт в байт те же."""
-    db = tmp_path / "day.sqlite3"
-    _seed(db)
-    hashes, kept = _run_day(db, tmp_path / "pub", keep=(1, 2))
+    hashes, kept = day_run.hashes, day_run.kept
 
     assert _changed(hashes[0], hashes[1]) == ["mechta"]
     before = json.loads(kept[1]["mechta"])["items"]
@@ -124,16 +150,14 @@ def test_single_persistent_sku_change_rewrites_only_that_shop(tmp_path):
     assert [sku for sku in before if before[sku] != after[sku]] == ["P0000"]
 
 
-def test_midnight_adds_one_day_point_after_real_crawl(tmp_path):
+def test_midnight_adds_one_day_point_after_real_crawl(day_run: DayRun):
     """Полночь сама по себе не переписывает историю: экспорт 7 (01:00) меняет
     history.json только новой дневной точкой после реального обхода — у каждой
     позиции в наличии появляется одна хвостовая точка 2026-11-21, прочие поля
     (recent_points, min, median, days_at_current, first_stocked) те же. Шесть
     магазинов сценария все с позициями, поэтому переписаны все шесть — и только
     по этой объяснимой причине."""
-    db = tmp_path / "day.sqlite3"
-    _seed(db)
-    hashes, kept = _run_day(db, tmp_path / "pub", keep=(6, 7))
+    hashes, kept = day_run.hashes, day_run.kept
 
     rewritten = _changed(hashes[5], hashes[6])
     assert rewritten == list(SHOPS)
