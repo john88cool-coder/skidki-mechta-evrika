@@ -14,6 +14,7 @@ import json
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
+from catalog_helpers import merged_items, shard_files
 from conftest import FIXTURES
 
 from skidki import catalog_export, export, storage
@@ -118,9 +119,14 @@ def test_manifest_lists_successful_shops_with_counts_and_hashes(tmp_path):
     for shop, entry in manifest["shops"].items():
         assert entry["last_crawl"] == SPEC["expected"]["last_crawl"]
         body = (out / "catalog-v2" / shop / "index.json").read_bytes()
-        hist = (out / "catalog-v2" / shop / "history.json").read_bytes()
         assert entry["index_sha256"] == hashlib.sha256(body).hexdigest()
-        assert entry["history_sha256"] == hashlib.sha256(hist).hexdigest()
+        # История шардирована: монолита нет, хеш у каждого бакета свой.
+        assert entry["history_sha256"] is None
+        assert entry["history_shards"] == catalog_export.HISTORY_SHARDS
+        shards = shard_files(out, shop)
+        assert entry["history_shard_sha256"] == {
+            bucket: hashlib.sha256(data).hexdigest() for bucket, data in shards.items()
+        }
         index = json.loads(body)
         assert index["schema"] == 2
         assert index["shop"] == shop
@@ -231,7 +237,7 @@ def test_disappeared_product_keeps_last_known_price_and_dates(tmp_path):
         r["product"]["sku"]: r
         for r in json.loads((out / "catalog-v2" / "mechta" / "index.json").read_text(encoding="utf-8"))["rows"]
     }
-    hist = json.loads((out / "catalog-v2" / "mechta" / "history.json").read_text(encoding="utf-8"))["items"]
+    hist = merged_items(shard_files(out, "mechta"))
 
     gone = rows["GONE5"]
     assert gone["product"]["in_stock"] is False  # предложения недоступны
@@ -271,7 +277,7 @@ def test_history_file_keeps_daily_chart_and_raw_tail(tmp_path):
     от момента выпуска)."""
     db = _build_db(tmp_path)
     out = _export_for_web(db, tmp_path / "web")
-    items = json.loads((out / "catalog-v2" / "shopkz" / "history.json").read_text(encoding="utf-8"))["items"]
+    items = merged_items(shard_files(out, "shopkz"))
     expected = SPEC["expected"]["shopkz_77_history"]
     row = items["77"]
 
@@ -303,10 +309,10 @@ def test_reexport_of_unchanged_data_produces_same_hashes(tmp_path):
         second / "catalog-v2" / "manifest.json"
     ).read_bytes()
     for shop in SPEC["expected"]["manifest_shops"]:
-        for name in ("index.json", "history.json"):
-            assert (first / "catalog-v2" / shop / name).read_bytes() == (
-                second / "catalog-v2" / shop / name
-            ).read_bytes()
+        assert (first / "catalog-v2" / shop / "index.json").read_bytes() == (
+            second / "catalog-v2" / shop / "index.json"
+        ).read_bytes()
+        assert shard_files(first, shop) == shard_files(second, shop)
     assert not list((first / "catalog-v2").glob("*.tmp"))  # атомарная замена без мусора
 
 
@@ -690,3 +696,108 @@ def test_quality_stable_between_runs_and_absent_without_crawl(tmp_path):
     )
     manifest = json.loads((first / "catalog-v2" / "manifest.json").read_text(encoding="utf-8"))
     assert "technodom" not in manifest["shops"]
+
+
+# ==================== Шардирование истории (CRIT-02 шаг 2) ====================
+
+
+def test_history_shard_shared_vector_with_frontend():
+    """Общий вектор Python ↔ TypeScript: та же формула в
+    web/src/lib/utils/catalog-source.ts (historyShardForSku) и в тесте
+    web/tests/catalog-source.test.ts. Расхождение сломало бы карточки."""
+    expected = {
+        "30000005646": "11",
+        "A:17": "0b",
+        "тест/№1": "07",
+        "P0000": "0e",
+        "W1": "0b",
+        "77": "28",
+    }
+    for sku, bucket in expected.items():
+        assert catalog_export.history_shard(sku) == bucket, sku
+    assert catalog_export.history_shard("30000005646") == catalog_export.history_shard("30000005646")
+    # Любой бакет — два hex-символа диапазона "00".."3f".
+    for sku in ("a", "b", "c", "d", "e", "f"):
+        bucket = catalog_export.history_shard(sku)
+        assert len(bucket) == 2
+        assert 0 <= int(bucket, 16) < catalog_export.HISTORY_SHARDS
+
+
+def test_export_writes_sharded_history_without_monolith(tmp_path):
+    """История магазина разложена по history/<bucket>.json; монолита нет,
+    каждый бакет хранит ровно свои SKU и валиден по SHA-256 из манифеста."""
+    db = _build_db(tmp_path)
+    out = _export_for_web(db, tmp_path / "web")
+    manifest = json.loads((out / "catalog-v2" / "manifest.json").read_text(encoding="utf-8"))
+
+    for shop in SPEC["expected"]["manifest_shops"]:
+        shop_dir = out / "catalog-v2" / shop
+        assert not (shop_dir / "history.json").exists(), f"{shop}: остался монолит"
+        shards = shard_files(out, shop)
+        entry = manifest["shops"][shop]
+        if entry["count"] == 0:
+            assert shards == {} and entry["history_shard_sha256"] == {}
+            continue
+        assert shards, f"{shop}: нет бакетов истории"
+        index = json.loads((shop_dir / "index.json").read_text(encoding="utf-8"))
+        all_skus = {row["product"]["sku"] for row in index["rows"]}
+        seen: set[str] = set()
+        for bucket, body in shards.items():
+            data = json.loads(body)
+            assert data["schema"] == 2
+            assert data["shop"] == shop
+            assert data["shard"] == bucket
+            assert hashlib.sha256(body).hexdigest() == entry["history_shard_sha256"][bucket]
+            # Ключи бакета — ровно те SKU, что хешируются в этот бакет.
+            for sku in data["items"]:
+                assert catalog_export.history_shard(sku) == bucket
+                seen.add(sku)
+        assert seen == all_skus, f"{shop}: бакеты не покрывают каталог"
+
+
+def test_history_buckets_and_manifest_bytes_are_deterministic(tmp_path):
+    """Повторный выпуск на тех же данных: побайтово те же бакеты и манифест,
+    ключи history_shard_sha256 отсортированы ("00".."3f")."""
+    db = _build_db(tmp_path)
+    first, second = tmp_path / "first", tmp_path / "second"
+    with storage.connect(db) as conn:
+        catalog_export.export_catalog(conn, first, at=ANCHOR)
+        catalog_export.export_catalog(conn, second, at=ANCHOR)
+
+    assert (first / "catalog-v2" / "manifest.json").read_bytes() == (
+        second / "catalog-v2" / "manifest.json"
+    ).read_bytes()
+    for shop in SPEC["expected"]["manifest_shops"]:
+        assert shard_files(first, shop) == shard_files(second, shop)
+
+    manifest = json.loads((first / "catalog-v2" / "manifest.json").read_text(encoding="utf-8"))
+    for shop, entry in manifest["shops"].items():
+        keys = list(entry["history_shard_sha256"])
+        assert keys == sorted(keys), f"{shop}: ключи бакетов не отсортированы"
+
+
+def test_export_removes_stale_buckets_and_legacy_monolith(tmp_path):
+    """Устаревшие бакеты и монолит прошлых версий удаляются: keep_files: true
+    не должен копить файлы, которых уже нет в выпуске."""
+    db = _build_db(tmp_path)
+    out = tmp_path / "web"
+    with storage.connect(db) as conn:
+        catalog_export.export_catalog(conn, out, at=ANCHOR)
+
+    shop_dir = out / "catalog-v2" / "mechta"
+    history_dir = shop_dir / "history"
+    # Хвосты прежних версий: монолит и бакет, которого в этом выпуске нет.
+    (shop_dir / "history.json").write_bytes(b'{"schema":2,"shop":"mechta","items":{}}')
+    fresh_bucket = sorted(history_dir.glob("*.json"))[0].stem
+    stale_bucket = "3f" if fresh_bucket != "3f" else "3e"
+    (history_dir / f"{stale_bucket}.json").write_bytes(b"stale")
+
+    with storage.connect(db) as conn:
+        catalog_export.export_catalog(conn, out, at=ANCHOR)
+
+    assert not (shop_dir / "history.json").exists()
+    assert not (history_dir / f"{stale_bucket}.json").exists()
+    manifest = json.loads((out / "catalog-v2" / "manifest.json").read_text(encoding="utf-8"))
+    assert sorted(manifest["shops"]["mechta"]["history_shard_sha256"]) == sorted(
+        path.stem for path in history_dir.glob("*.json")
+    )

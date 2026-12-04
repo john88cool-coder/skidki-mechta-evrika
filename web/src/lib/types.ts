@@ -97,7 +97,11 @@ export interface CatalogManifestEntry {
 	last_crawl: string;
 	count: number;
 	index_sha256: string;
-	history_sha256: string;
+	/** Старый монолит: null/undefined при шардированной истории. */
+	history_sha256?: string | null;
+	/** Шардированная история: число бакетов и хеш файла каждого бакета. */
+	history_shards?: number;
+	history_shard_sha256?: Record<string, string>;
 }
 
 export interface CatalogManifest {
@@ -121,6 +125,8 @@ export interface HistoryRow {
 export interface CatalogHistoryFile {
 	schema: number;
 	shop: string;
+	/** Бакет шардированной истории; у старого монолита поля нет. */
+	shard?: string;
 	items: Record<string, HistoryRow>;
 }
 

@@ -21,6 +21,8 @@ from pathlib import Path
 
 import pytest
 
+from catalog_helpers import history_digest, merged_items, shard_files
+
 from skidki import catalog_export
 from skidki.export import SHOPS, export_for_web
 from skidki.models import Product
@@ -69,12 +71,14 @@ def _run_day(
     db: Path, out: Path, keep: tuple[int, ...] = ()
 ) -> tuple[list[dict[str, str]], dict[int, dict[str, bytes]]]:
     """Сутки из 12 экспортов с обходами каждые 2 часа. Возвращает SHA-256
-    history.json каждого магазина по экспортам и байты выбранных экспортов
-    (для байтового диффа). Часы машины не подменяются: момент выпуска —
-    export_moment из данных, как в производстве."""
+    истории каждого магазина по экспортам и байты бакетов выбранных экспортов
+    (для байтового диффа). Хеш считается по содержимому всех бакетов магазина
+    (history_digest), поэтому проверки «история не изменилась» остались теми
+    же по смыслу — сравнивается набор строк, а не расположение файла.
+    Часы машины не подменяются: момент выпуска — export_moment из данных."""
     out.mkdir(parents=True, exist_ok=True)
     hashes: list[dict[str, str]] = []
-    kept: dict[int, dict[str, bytes]] = {}
+    kept: dict[int, dict[str, dict[str, bytes]]] = {}
     for idx, hour in enumerate(HOURS, 1):
         day = 20 if hour >= 13 else 21
         t = datetime(2026, 11, day, hour, 0, tzinfo=UTC)
@@ -83,13 +87,10 @@ def _run_day(
                 save_products(conn, _products(shop, changed=idx >= CHANGED_FROM), at=t)
                 record_crawl(conn, shop, N, True, None, at=t)
         export_for_web(db_path=db, out_dir=out)
-        bodies = {
-            shop: (out / "catalog-v2" / shop / "history.json").read_bytes()
-            for shop in SHOPS
-        }
-        hashes.append({shop: hashlib.sha256(body).hexdigest() for shop, body in bodies.items()})
+        shards = {shop: shard_files(out, shop) for shop in SHOPS}
+        hashes.append({shop: history_digest(shards[shop]) for shop in SHOPS})
         if idx in keep:
-            kept[idx] = bodies
+            kept[idx] = shards
     return hashes, kept
 
 
@@ -99,7 +100,7 @@ def _changed(before: dict[str, str], after: dict[str, str]) -> list[str]:
 
 @dataclass(frozen=True)
 class DayRun:
-    """Один прогон суток: SHA-256 каждого history.json и байты нужных экспортов.
+    """Один прогон суток: SHA-256 истории магазина и байты бакетов.
 
     Неизменяемый снимок: тесты только читают его, поэтому один прогон
     обслуживает все три сценария (раньше каждый тест заново сеял 40 дней и
@@ -107,7 +108,7 @@ class DayRun:
     """
 
     hashes: list[dict[str, str]]
-    kept: dict[int, dict[str, bytes]]
+    kept: dict[int, dict[str, dict[str, bytes]]]
 
 
 @pytest.fixture(scope="module")
@@ -145,8 +146,8 @@ def test_single_persistent_sku_change_rewrites_only_that_shop(day_run: DayRun):
     hashes, kept = day_run.hashes, day_run.kept
 
     assert _changed(hashes[0], hashes[1]) == ["mechta"]
-    before = json.loads(kept[1]["mechta"])["items"]
-    after = json.loads(kept[2]["mechta"])["items"]
+    before = merged_items(kept[1]["mechta"])
+    after = merged_items(kept[2]["mechta"])
     assert [sku for sku in before if before[sku] != after[sku]] == ["P0000"]
 
 
@@ -162,8 +163,8 @@ def test_midnight_adds_one_day_point_after_real_crawl(day_run: DayRun):
     rewritten = _changed(hashes[5], hashes[6])
     assert rewritten == list(SHOPS)
     for shop in rewritten:
-        before = json.loads(kept[6][shop])["items"]
-        after = json.loads(kept[7][shop])["items"]
+        before = merged_items(kept[6][shop])
+        after = merged_items(kept[7][shop])
         assert set(before) == set(after)
         for sku, old in before.items():
             new = after[sku]
@@ -202,14 +203,10 @@ def test_no_in_stock_observations_writes_null_first_stocked(tmp_path):
         catalog_export.export_catalog(conn, first_out, at=anchor)
         catalog_export.export_catalog(conn, second_out, at=anchor + timedelta(hours=2))
 
-    row = json.loads((first_out / "catalog-v2" / "mechta" / "history.json").read_text("utf-8"))[
-        "items"
-    ]["OOS1"]
+    row = merged_items(shard_files(first_out, "mechta"))["OOS1"]
     assert row["points"] == []
     assert row["first_stocked"] is None
-    assert (first_out / "catalog-v2" / "mechta" / "history.json").read_bytes() == (
-        second_out / "catalog-v2" / "mechta" / "history.json"
-    ).read_bytes()
+    assert shard_files(first_out, "mechta") == shard_files(second_out, "mechta")
 
 
 def test_first_stocked_is_windowed_sample_not_all_time_first_seen(tmp_path):
@@ -241,9 +238,7 @@ def test_first_stocked_is_windowed_sample_not_all_time_first_seen(tmp_path):
         for r in json.loads((out / "catalog-v2" / "mechta" / "index.json").read_text("utf-8"))["rows"]
         if r["product"]["sku"] == "W1"
     )
-    row = json.loads((out / "catalog-v2" / "mechta" / "history.json").read_text("utf-8"))["items"][
-        "W1"
-    ]
+    row = merged_items(shard_files(out, "mechta"))["W1"]
     assert index_row["product"]["first_seen"] == "2026-10-13T12:00:00Z"  # всё время
     assert row["first_stocked"] == "2026-10-17T12:00:00Z"  # окно retention (35 дней)
     assert row["first_stocked"][:10] == row["points"][0]["date"]

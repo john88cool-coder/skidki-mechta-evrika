@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createCatalogLoader, selectShopSources, type FetchLike } from '../src/lib/utils/catalog-source.ts';
+import { createCatalogLoader, historyShardForSku, selectShopSources, type FetchLike } from '../src/lib/utils/catalog-source.ts';
 import type { CatalogHistoryFile, CatalogIndex, CatalogManifest, DashboardData } from '../src/lib/types.ts';
 
 const enc = (body: unknown): Uint8Array => new TextEncoder().encode(JSON.stringify(body));
@@ -448,4 +448,250 @@ test('изменение версии shopkz не сбрасывает mechta', 
 	const v2Hash2 = await sha256(enc(SHOPKZ_HISTORY_V2));
 	assert.equal((await loader.loadHistory('shopkz', '77'))?.points[0]?.price, 115000);
 	assert.equal(r.count(`/data/catalog-v2/shopkz/history.json?v=${v2Hash2}`), 1);
+});
+
+// ==================== Шардированная история (CRIT-02 шаг 2) ====================
+
+test('historyShardForSku: общий вектор с Python (history_shard)', async () => {
+	// Те же значения закреплены в tests/test_catalog_export.py. Расхождение
+	// реализаций значило бы запрос несуществующего бакета на карточке.
+	const expected: Record<string, string> = {
+		'30000005646': '11',
+		'A:17': '0b',
+		'тест/№1': '07',
+		P0000: '0e',
+		W1: '0b',
+		'77': '28'
+	};
+	for (const [sku, bucket] of Object.entries(expected)) {
+		assert.equal(await historyShardForSku(sku, 64), bucket, sku);
+	}
+});
+
+interface Sharded {
+	manifest: CatalogManifest;
+	bodies: Map<string, Uint8Array>;
+	bucketOf: Map<string, string>;
+}
+
+/** Манифест с шардированной историей: бакеты по той же формуле, что Python. */
+async function shardedManifest(shop: string, items: Record<string, unknown>): Promise<Sharded> {
+	const bodies = new Map<string, Uint8Array>();
+	const perBucket: Record<string, Record<string, unknown>> = {};
+	const bucketOf = new Map<string, string>();
+	for (const [sku, row] of Object.entries(items)) {
+		const bucket = await historyShardForSku(sku, 64);
+		bucketOf.set(sku, bucket);
+		(perBucket[bucket] ??= {})[sku] = row;
+	}
+	const hashes: Record<string, string> = {};
+	for (const bucket of Object.keys(perBucket).sort()) {
+		const body = enc({ schema: 2, shop, shard: bucket, items: perBucket[bucket] });
+		bodies.set(bucket, body);
+		hashes[bucket] = await sha256(body);
+	}
+	return {
+		manifest: {
+			schema: 2,
+			shops: {
+				[shop]: {
+					last_crawl: '2026-11-21T12:00:00Z',
+					count: Object.keys(items).length,
+					index_sha256: await sha256(enc({ schema: 2, shop, rows: [] })),
+					history_sha256: null,
+					history_shards: 64,
+					history_shard_sha256: hashes
+				}
+			}
+		},
+		bodies,
+		bucketOf
+	};
+}
+
+test('шардированная история: ровно один запрос — свой бакет SKU', async () => {
+	const { manifest, bodies, bucketOf } = await shardedManifest('mechta', {
+		'30000005646': {
+			points: [{ date: '2026-11-20', price: 120000 }],
+			recent_points: [],
+			min: 120000,
+			median: 120000,
+			days_at_current: 1,
+			first_stocked: '2026-11-20T10:00:00Z'
+		},
+		W1: { points: [], recent_points: [], min: null, median: null, days_at_current: 0, first_stocked: null }
+	});
+	const bucket = bucketOf.get('30000005646')!;
+	const hash = manifest.shops.mechta.history_shard_sha256![bucket];
+	const body = JSON.parse(new TextDecoder().decode(bodies.get(bucket)!));
+
+	const r = makeFetch({
+		cloudLatest: CLOUD_LATEST,
+		cloudManifest: manifest,
+		big: new Map([[`/data/catalog-v2/mechta/history/${bucket}.json?v=${hash}`, ok(body)]])
+	});
+	const loader = createCatalogLoader(r.fetchFn, '');
+	const row = await loader.loadHistory('mechta', '30000005646');
+	assert.equal(row?.min, 120000);
+	assert.equal(r.count('/data/catalog-v2/mechta/history/'), 1);
+	assert.equal(r.count(`history/${bucket}.json`), 1);
+	assert.equal(r.count('catalog-v2/mechta/history.json'), 0); // монолит не запрашивался
+});
+
+test('шардированная история: бакета нет в манифесте — null без HTTP', async () => {
+	const { manifest } = await shardedManifest('mechta', { A: { min: 1 } });
+	const r = makeFetch({ cloudLatest: CLOUD_LATEST, cloudManifest: manifest, big: new Map() });
+	const loader = createCatalogLoader(r.fetchFn, '');
+	// SKU, чей бакет в манифест не попал: сеть не трогаем вовсе.
+	assert.equal(await loader.loadHistory('mechta', 'SKU-без-бакета'), null);
+	assert.equal(r.count('/history/'), 0);
+});
+
+test('шардированная история: mismatch хеша — перевалидировать манифест и повторить', async () => {
+	const { manifest, bodies, bucketOf } = await shardedManifest('mechta', { W1: { min: 5 } });
+	const bucket = bucketOf.get('W1')!;
+	const good = JSON.parse(new TextDecoder().decode(bodies.get(bucket)!));
+	const goodHash = manifest.shops.mechta.history_shard_sha256![bucket];
+	const badHash = '0'.repeat(64);
+
+	// Сломанный манифест обещает badHash; после refresh публикуется целый.
+	const broken: CatalogManifest = structuredClone(manifest);
+	broken.shops.mechta.history_shard_sha256![bucket] = badHash;
+	const routes: Routes = {
+		cloudLatest: CLOUD_LATEST,
+		cloudManifest: broken,
+		big: new Map([
+			[`/data/catalog-v2/mechta/history/${bucket}.json?v=${badHash}`, () => ok(good)],
+			[`/data/catalog-v2/mechta/history/${bucket}.json?v=${goodHash}`, () => ok(good)]
+		])
+	};
+	const r = makeFetch(routes);
+	const loader = createCatalogLoader(r.fetchFn, '');
+	const pending = loader.loadHistory('mechta', 'W1');
+	routes.cloudManifest = manifest; // новая публикация до retry
+	const row = await pending;
+	assert.equal(row?.min, 5);
+	assert.equal(r.count(`history/${bucket}.json`), 2); // одна попытка + retry
+});
+
+test('шардированная история: mismatch не исправился — ошибка после retry', async () => {
+	const { manifest, bodies, bucketOf } = await shardedManifest('mechta', { W1: { min: 5 } });
+	const bucket = bucketOf.get('W1')!;
+	const good = JSON.parse(new TextDecoder().decode(bodies.get(bucket)!));
+	const badHash = '1'.repeat(64);
+
+	const broken: CatalogManifest = structuredClone(manifest);
+	broken.shops.mechta.history_shard_sha256![bucket] = badHash;
+	const r = makeFetch({
+		cloudLatest: CLOUD_LATEST,
+		cloudManifest: broken, // остаётся битым и после refresh
+		big: new Map([[`/data/catalog-v2/mechta/history/${bucket}.json?v=${badHash}`, () => ok(good)]])
+	});
+	const loader = createCatalogLoader(r.fetchFn, '');
+	await assert.rejects(loader.loadHistory('mechta', 'W1'), /хеш history/);
+});
+
+test('обратная совместимость: старый монолитный манифест читается как раньше', async () => {
+	// Манифест без history_shards — сторона ещё не обновилась (ПК или облако).
+	const manifest: CatalogManifest = {
+		schema: 2,
+		shops: {
+			mechta: {
+				last_crawl: '2026-11-21T12:00:00Z',
+				count: 1,
+				index_sha256: await sha256(enc({ schema: 2, shop: 'mechta', rows: [] })),
+				history_sha256: await sha256(enc(MECHTA_HISTORY))
+			}
+		}
+	};
+	const hash = manifest.shops.mechta.history_sha256;
+	const r = makeFetch({
+		cloudLatest: CLOUD_LATEST,
+		cloudManifest: manifest,
+		big: new Map([[`/data/catalog-v2/mechta/history.json?v=${hash}`, () => ok(MECHTA_HISTORY)]])
+	});
+	const loader = createCatalogLoader(r.fetchFn, '');
+	assert.equal((await loader.loadHistory('mechta', 'A:17'))?.min, 120000);
+	assert.equal(r.count('/data/catalog-v2/mechta/history.json'), 1);
+	assert.equal(r.count('/history/'), 0);
+});
+
+test('PERF-07: кэш больших файлов не растёт без границ', async () => {
+	// У магазина ровно 64 бакета, а вкладка листает карточки разных магазинов:
+	// без потолка карта росла бы на 64 записи за каждый новый магазин.
+	const items: Record<string, unknown> = {};
+	for (let i = 0; i < 400; i++) items[`SKU${i}`] = { min: i };
+	const a = await shardedManifest('mechta', items);
+	const b = await shardedManifest('evrika', items);
+	const buckets = Object.keys(a.manifest.shops.mechta.history_shard_sha256!);
+	assert.equal(buckets.length, 64, `ожидались все 64 бакета, got ${buckets.length}`);
+
+	// Фабрики, а не готовые Response: вытесненный бакет запрашивается повторно,
+	// а тело Response одноразово.
+	const big = new Map<string, () => Response>();
+	for (const shop of ['mechta', 'evrika'] as const) {
+		const src = shop === 'mechta' ? a : b;
+		for (const [bucket, hash] of Object.entries(src.manifest.shops[shop].history_shard_sha256!)) {
+			const parsed = JSON.parse(new TextDecoder().decode(src.bodies.get(bucket)!));
+			big.set(`/data/catalog-v2/${shop}/history/${bucket}.json?v=${hash}`, () => ok(parsed));
+		}
+	}
+	const manifest: CatalogManifest = {
+		schema: 2,
+		shops: { ...a.manifest.shops, ...b.manifest.shops }
+	};
+	const r = makeFetch({ cloudLatest: CLOUD_LATEST, cloudManifest: manifest, big });
+	const loader = createCatalogLoader(r.fetchFn, '');
+
+	// Заполняем кэш обоими магазинами: 128 бакетов при потолке 64.
+	for (const sku of Object.keys(items)) {
+		await loader.loadHistory('mechta', sku);
+		await loader.loadHistory('evrika', sku);
+	}
+	const afterSweep = r.count('/history/');
+	// Первый бакет mechta вытеснен более поздними — идём в сеть.
+	await loader.loadHistory('mechta', 'SKU0');
+	assert.equal(r.count('/history/') - afterSweep, 1, 'вытесненный бакет должен перезагрузиться');
+	// И теперь он в кэше — повторный вызов без сети.
+	const cachedAgain = r.count('/history/');
+	await loader.loadHistory('mechta', 'SKU0');
+	assert.equal(r.count('/history/') - cachedAgain, 0);
+	// Последний прочитанный бакет точно в кэше (его никто не вытеснял).
+	const beforeLast = r.count('/history/');
+	await loader.loadHistory('evrika', Object.keys(items).at(-1)!);
+	assert.equal(r.count('/history/') - beforeLast, 0);
+});
+
+test('PERF-07: новая версия бакета вытесняет старую запись', async () => {
+	const v1 = await shardedManifest('mechta', { W1: { min: 1 } });
+	const bucket = v1.bucketOf.get('W1')!;
+	const h1 = v1.manifest.shops.mechta.history_shard_sha256![bucket];
+	const v2 = await shardedManifest('mechta', { W1: { min: 2 } });
+	const h2 = v2.manifest.shops.mechta.history_shard_sha256![bucket];
+
+	const routes: Routes = {
+		cloudLatest: CLOUD_LATEST,
+		cloudManifest: v1.manifest,
+		big: new Map([
+			[
+				`/data/catalog-v2/mechta/history/${bucket}.json?v=${h1}`,
+				() => ok(JSON.parse(new TextDecoder().decode(v1.bodies.get(bucket)!)))
+			],
+			[
+				`/data/catalog-v2/mechta/history/${bucket}.json?v=${h2}`,
+				() => ok(JSON.parse(new TextDecoder().decode(v2.bodies.get(bucket)!)))
+			]
+		])
+	};
+	const r = makeFetch(routes);
+	const loader = createCatalogLoader(r.fetchFn, '');
+	assert.equal((await loader.loadHistory('mechta', 'W1'))?.min, 1);
+	routes.cloudManifest = v2.manifest;
+	await loader.refreshSources();
+	assert.equal((await loader.loadHistory('mechta', 'W1'))?.min, 2);
+	// Возврат к старому манифесту: прошлая версия бакета вытеснена — идём в сеть.
+	routes.cloudManifest = v1.manifest;
+	await loader.refreshSources();
+	assert.equal((await loader.loadHistory('mechta', 'W1'))?.min, 1);
+	assert.equal(r.count(`history/${bucket}.json`), 3);
 });

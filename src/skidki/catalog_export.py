@@ -2,12 +2,16 @@
 
 Витрина (latest.json) показывает только скидки; карточка товара Stage 2
 должна открываться и без скидки, поэтому каждому магазину с успешным
-обходом выпускаются стабильные файлы catalog-v2/<shop>/{index,history}.json,
-а manifest.json связывает их SHA-256, время последнего обхода и счётчики
-качества покрытия (quality) по всему каталогу магазина. Файлы
-магазинов завершаются первыми, манифест заменяется атомарно: читатель не
-видит манифест, ссылающийся на недописанный ресурс. Пути стабильны, поэтому
-публикация с keep_files: true не копит файлы между выпусками.
+обходом выпускаются стабильные файлы: catalog-v2/<shop>/index.json и история,
+разложенная по бакетам catalog-v2/<shop>/history/<bucket>.json (64 бакета,
+бакет = первый байт SHA-256(sku) % 64). Монолитный history.json больше не
+выпускается: он доходил до 8+ МБ, и карточка тянула его целиком ради одного
+SKU. manifest.json связывает SHA-256 каждого ресурса (индекс — один хеш,
+история — history_shard_sha256 по бакетам), время последнего обхода и счётчики
+качества покрытия (quality) по всему каталогу магазина. Файлы магазинов
+завершаются первыми, манифест заменяется атомарно: читатель не видит манифест,
+ссылающийся на недописанный ресурс. Пути стабильны, устаревшие бакеты
+удаляются, поэтому публикация с keep_files: true не копит файлы между выпусками.
 
 Контракт на диске: схема — целое 2, время — UTC ISO 8601 (суффикс Z),
 цена — положительное целое число тенге, отсутствующее значение — JSON null.
@@ -40,6 +44,22 @@ SCHEMA_VERSION = 2
 # Хвост карточки: пять видимых наблюдений и стоящее перед ними наблюдение —
 # база сравнения. Не даунсемплить: проценты на карточке сравнивают соседние цены.
 RECENT_OBSERVATIONS = 6
+# История шардируется на 64 бакета ("00".."3f"): один history.json крупнейшего
+# магазина перевалил за 8 МБ, и карточка тянула его целиком ради одного SKU.
+# Бакет = первый байт SHA-256(sku) % 64. Формула продублирована во фронтенде
+# (historyShardForSku) и закреплена общим тестовым вектором.
+HISTORY_SHARDS = 64
+
+
+def history_shard(sku: str, shards: int = HISTORY_SHARDS) -> str:
+    """Бакет истории для SKU — детерминированно и одинаково в Python и TS.
+
+    Первый байт SHA-256(utf8(sku)) по модулю `shards`, два hex-символа нижнего
+    регистра. Обе стороны обязаны считать одно и то же, иначе карточка
+    запросит несуществующий бакет; совпадение закреплено тестовым вектором.
+    """
+    digest = hashlib.sha256(sku.encode("utf-8")).digest()
+    return f"{digest[0] % shards:02x}"
 
 
 def _quality(rows: list[dict]) -> dict:
@@ -244,14 +264,48 @@ def export_catalog(
             index_body = _write(
                 shop_dir / "index.json", {"schema": SCHEMA_VERSION, "shop": shop, "rows": rows}
             )
-            history_body = _write(
-                shop_dir / "history.json", {"schema": SCHEMA_VERSION, "shop": shop, "items": items}
-            )
+            # История — по бакетам: {bucket: {sku: row}}. Ключи внутри бакета
+            # в том же порядке, в каком items собирались (SKU лексикографически),
+            # — байты файла не зависят от порядка обхода словаря.
+            by_bucket: dict[str, dict[str, dict]] = {}
+            for sku, row in items.items():
+                by_bucket.setdefault(history_shard(sku), {})[sku] = row
+
+            history_dir = shop_dir / "history"
+            history_dir.mkdir(parents=True, exist_ok=True)
+            shard_hashes: dict[str, str] = {}
+            for bucket in sorted(by_bucket):  # "00".."3f" — детерминизм манифеста
+                body = _write(
+                    history_dir / f"{bucket}.json",
+                    {
+                        "schema": SCHEMA_VERSION,
+                        "shop": shop,
+                        "shard": bucket,
+                        "items": by_bucket[bucket],
+                    },
+                )
+                shard_hashes[bucket] = hashlib.sha256(body).hexdigest()
+
+            # keep_files: true и локальная папка не должны копить мусор: убираем
+            # бакеты, которых в этом выпуске нет, и монолит прошлых версий.
+            for stale in history_dir.glob("*.json"):
+                if stale.stem not in shard_hashes:
+                    stale.unlink()
+            legacy = shop_dir / "history.json"
+            if legacy.exists():
+                legacy.unlink()
+            if not shard_hashes:
+                history_dir.rmdir()  # пустой магазин (успех без позиций)
+
             shops_entries[shop] = {
                 "last_crawl": _iso_z(last_crawl),
                 "count": len(rows),
                 "index_sha256": hashlib.sha256(index_body).hexdigest(),
-                "history_sha256": hashlib.sha256(history_body).hexdigest(),
+                # history_sha256 больше не выпускается: поле остаётся null для
+                # явной схемы, а клиент читает history_shard_sha256.
+                "history_sha256": None,
+                "history_shards": HISTORY_SHARDS,
+                "history_shard_sha256": shard_hashes,
                 "quality": _quality(rows),
             }
     finally:

@@ -87,6 +87,22 @@ export interface CatalogLoader {
 
 type BigKind = 'index' | 'history';
 
+/**
+ * Бакет истории SKU — та же формула, что `history_shard` в
+ * src/skidki/catalog_export.py: первый байт SHA-256(utf8(sku)) % shards,
+ * два hex-символа нижнего регистра. Расхождение реализаций сломало бы
+ * карточки (запрос несуществующего бакета), поэтому вектор закреплён
+ * тестами с обеих сторон.
+ */
+export async function historyShardForSku(sku: string, shards: number): Promise<string> {
+	const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(sku));
+	const byte = new Uint8Array(digest)[0];
+	return (byte % shards).toString(16).padStart(2, '0');
+}
+
+/** Потолок кэша больших файлов: вкладка живёт часами с автообновлением. */
+const BIG_CACHE_LIMIT = 64;
+
 /** Чистый (без рун и $app) загрузчик catalog-v2: кэш и in-flight промисы ключуются
  * стороной, магазином, типом ресурса и хешем версии. */
 class HttpCatalogLoader implements CatalogLoader {
@@ -103,6 +119,28 @@ class HttpCatalogLoader implements CatalogLoader {
 	constructor(fetchFn: FetchLike, base: string) {
 		this.fetchFn = fetchFn;
 		this.base = base;
+	}
+
+	/** Привязка всё ещё актуальна: за время загрузки могла выйти новая версия. */
+	private isCurrent(shop: string, binding: ShopSourceBinding): boolean {
+		return this.sources?.get(shop) === binding;
+	}
+
+	/**
+	 * PERF-07: кладём в кэш, выбрасывая прошлые версии того же ресурса
+	 * (префикс ключа) и не давая карте расти сверх потолка. Без этого
+	 * автообновление каждые 5 минут копило снимки бесконечно.
+	 */
+	private remember<T>(cache: Map<string, T>, prefix: string, key: string, value: T): void {
+		for (const existing of [...cache.keys()]) {
+			if (existing.startsWith(prefix) && existing !== key) cache.delete(existing);
+		}
+		while (cache.size >= BIG_CACHE_LIMIT) {
+			const oldest = cache.keys().next().value;
+			if (oldest === undefined) break;
+			cache.delete(oldest);
+		}
+		cache.set(key, value);
 	}
 
 	/** Маленькие файлы: свежесть через HTTP revalidation (cache: 'no-cache'). */
@@ -151,14 +189,108 @@ class HttpCatalogLoader implements CatalogLoader {
 	}
 
 	async loadHistory(shop: string, sku: string): Promise<HistoryRow | null> {
-		const file = (await this.loadBig(shop, 'history')) as CatalogHistoryFile | null;
+		const binding = await this.getSource(shop);
+		if (!binding?.entry) return null; // только Stage 1: витрина и legacy-история
+		const entry = binding.entry;
+		// Шардированная история: грузим ровно один бакет SKU.
+		if (entry.history_shards && entry.history_shards > 0 && entry.history_shard_sha256) {
+			const bucket = await historyShardForSku(sku, entry.history_shards);
+			const hash = entry.history_shard_sha256[bucket];
+			if (!hash) return null; // бакета нет в манифесте — 0 сетевых запросов
+			const file = await this.loadShard(shop, binding, bucket, hash);
+			return file?.items[sku] ?? null;
+		}
+		// Обратная совместимость: сторона ещё публикует монолитный history.json
+		// (ПК или облако не обновились) — читаем как раньше.
+		if (!entry.history_sha256) return null;
+		const file = (await this.loadBigWith(binding, shop, 'history')) as CatalogHistoryFile | null;
 		return file?.items[sku] ?? null;
+	}
+
+	/** Один бакет истории: кэш и in-flight ключуются (сторона, магазин, бакет, хеш). */
+	private async loadShard(
+		shop: string,
+		binding: ShopSourceBinding,
+		bucket: string,
+		hash: string
+	): Promise<CatalogHistoryFile | null> {
+		const key = `${binding.side}|${shop}|history|${bucket}|${hash}`;
+		const cached = this.historyCache.get(key);
+		if (cached) return cached;
+		const inflight = this.pending.get(key);
+		if (inflight) return inflight as Promise<CatalogHistoryFile | null>;
+		const request = this.fetchVerifiedShard(shop, binding, bucket, hash);
+		this.pending.set(key, request);
+		try {
+			const data = await request;
+			// Запоздавший ответ старой версии не должен вытеснить свежий кэш.
+			if (data && this.isCurrent(shop, binding)) {
+				this.remember(this.historyCache, `${binding.side}|${shop}|history|${bucket}|`, key, data);
+			}
+			return data;
+		} finally {
+			// После сбоя удаляем неудачный промис: следующий вызов повторит загрузку.
+			if (this.pending.get(key) === request) this.pending.delete(key);
+		}
+	}
+
+	/** Бакет с проверкой SHA-256, schema, магазина и бакета; при 404/mismatch —
+	 * один раз обновить манифест и повторить (как fetchVerified для монолита). */
+	private async fetchVerifiedShard(
+		shop: string,
+		binding: ShopSourceBinding,
+		bucket: string,
+		hash: string,
+		retried = false
+	): Promise<CatalogHistoryFile | null> {
+		const prefix = binding.side === 'local' ? 'local/' : '';
+		const url = `${this.base}/data/${prefix}catalog-v2/${encodeURIComponent(shop)}/history/${bucket}.json?v=${hash}`;
+		const res = await this.fetchFn(url);
+		if (res.status !== 404 && !res.ok) throw new Error(`HTTP ${res.status}`);
+		const bytes = res.status === 404 ? null : new Uint8Array(await res.arrayBuffer());
+		const actual = bytes ? await sha256Hex(bytes) : null;
+		if (res.status === 404 || actual !== hash) {
+			if (retried) {
+				if (res.status === 404) return null; // манифест обещает, а бакета нет
+				throw new Error(`хеш history/${bucket}.json магазина ${shop} не совпал с манифестом`);
+			}
+			const sources = await this.refreshSources();
+			const fresh = sources.get(shop) ?? null;
+			const freshEntry = fresh?.entry;
+			if (!fresh || !freshEntry) return null;
+			if (!freshEntry.history_shards || !freshEntry.history_shard_sha256) {
+				// Сторона успела вернуться к монолиту — читаем его.
+				if (!freshEntry.history_sha256) return null;
+				return (await this.loadBig(shop, 'history')) as CatalogHistoryFile | null;
+			}
+			const freshHash = freshEntry.history_shard_sha256[bucket];
+			if (!freshHash) return null; // бакет исчез из манифеста
+			return this.fetchVerifiedShard(shop, fresh, bucket, freshHash, true);
+		}
+		const parsed = JSON.parse(new TextDecoder().decode(bytes!)) as CatalogHistoryFile;
+		if (parsed.schema !== 2 || parsed.shop !== shop) {
+			throw new Error(`history/${bucket}.json магазина ${shop}: неожиданная схема или магазин`);
+		}
+		if (parsed.shard !== undefined && parsed.shard !== bucket) {
+			throw new Error(`history/${bucket}.json магазина ${shop}: чужой бакет ${parsed.shard}`);
+		}
+		return parsed;
 	}
 
 	private async loadBig(shop: string, kind: BigKind): Promise<CatalogIndex | CatalogHistoryFile | null> {
 		const binding = await this.getSource(shop);
 		if (!binding?.entry) return null; // только Stage 1: витрина и legacy-история
-		const hash = kind === 'index' ? binding.entry.index_sha256 : binding.entry.history_sha256;
+		return this.loadBigWith(binding, shop, kind);
+	}
+
+	/** Загрузка большого файла по уже полученной привязке: без повторного
+	 * getSource (иначе mismatch-перевалидация манифеста случалась бы дважды). */
+	private async loadBigWith(
+		binding: ShopSourceBinding,
+		shop: string,
+		kind: BigKind
+	): Promise<CatalogIndex | CatalogHistoryFile | null> {
+		const hash = kind === 'index' ? binding.entry!.index_sha256 : binding.entry!.history_sha256;
 		const key = `${binding.side}|${shop}|${kind}|${hash}`;
 		const cache: Map<string, CatalogIndex | CatalogHistoryFile> =
 			kind === 'index' ? this.indexCache : this.historyCache;
@@ -170,7 +302,10 @@ class HttpCatalogLoader implements CatalogLoader {
 		this.pending.set(key, request);
 		try {
 			const data = await request;
-			if (data) cache.set(key, data);
+			// Запоздавший ответ старой версии не должен вытеснить свежий кэш.
+			if (data && this.isCurrent(shop, binding)) {
+				this.remember(cache, `${binding.side}|${shop}|${kind}|`, key, data);
+			}
 			return data;
 		} finally {
 			// После сбоя удалять неудачный promise: следующий вызов повторит загрузку.
