@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { base } from '#lib/utils/paths.js';
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { untrack } from 'svelte';
-	import { catalog } from '$lib/stores/catalog.svelte';
-	import { searchCatalog, gatherRows, type GatherResult } from '$lib/utils/catalog-search';
-	import { shopLabel, formatPrice } from '$lib/utils/format';
-	import { locale } from '$lib/stores/locale.svelte';
+	import { catalog } from '#lib/stores/catalog.svelte.js';
+	import { searchCatalog, gatherRows, type GatherResult } from '#lib/utils/catalog-search.js';
+	import { shopLabel, formatPrice } from '#lib/utils/format.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { Search, SearchX, ArrowRight, RefreshCw } from '@lucide/svelte';
-	import type { CatalogRow } from '$lib/types';
+	import type { CatalogRow } from '#lib/types.js';
 
 	const PAGE = 24;
 	const CATALOG_SOURCES = '__catalog__';

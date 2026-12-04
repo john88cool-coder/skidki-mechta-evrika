@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { base } from '$app/paths';
-	import { dashboard } from '$lib/stores/data.svelte';
-	import { catalog } from '$lib/stores/catalog.svelte';
-	import ShopStatusCard from '$lib/components/ShopStatusCard.svelte';
-	import { formatPrice, formatDate } from '$lib/utils/format';
-	import { verdictOf, realRank, isReal } from '$lib/utils/verdict';
-	import { qualitySummary, type CatalogQuality, type QualitySummary } from '$lib/utils/quality';
-	import { locale } from '$lib/stores/locale.svelte';
-	import type { ShopSourceBinding } from '$lib/utils/catalog-source';
-	import type { CatalogManifestEntry, Deal, ShopStatus } from '$lib/types';
+	import { base } from '#lib/utils/paths.js';
+	import { dashboard } from '#lib/stores/data.svelte.js';
+	import { catalog } from '#lib/stores/catalog.svelte.js';
+	import ShopStatusCard from '#lib/components/ShopStatusCard.svelte';
+	import { formatPrice, formatDate } from '#lib/utils/format.js';
+	import { verdictOf, realRank, isReal } from '#lib/utils/verdict.js';
+	import { qualitySummary, type CatalogQuality, type QualitySummary } from '#lib/utils/quality.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
+	import type { ShopSourceBinding } from '#lib/utils/catalog-source.js';
+	import type { CatalogManifestEntry, Deal, ShopStatus } from '#lib/types.js';
 	import { RefreshCw } from '@lucide/svelte';
 
 	/** Записи манифеста с качеством (задача 7); манифесты Stage 2 без quality — как v1. */

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { Verdict } from '$lib/utils/verdict';
-	import { verdictLabel } from '$lib/utils/verdict';
-	import { locale } from '$lib/stores/locale.svelte';
+	import type { Verdict } from '#lib/utils/verdict.js';
+	import { verdictLabel } from '#lib/utils/verdict.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { ShieldCheck, TriangleAlert, TrendingUp, Ban, Hourglass } from '@lucide/svelte';
 
 	interface Props { verdict: Verdict; size?: 'sm' | 'md' }

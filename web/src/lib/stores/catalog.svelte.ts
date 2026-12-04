@@ -1,5 +1,5 @@
-import { base } from '$app/paths';
-import { createCatalogLoader, type CatalogLoader } from '$lib/utils/catalog-source';
+import { base } from '#lib/utils/paths.js';
+import { createCatalogLoader, type CatalogLoader } from '#lib/utils/catalog-source.js';
 
 /**
  * Хранилище catalog-v2: чистый лоадер (кэш по стороне+магазину+хешу, общие

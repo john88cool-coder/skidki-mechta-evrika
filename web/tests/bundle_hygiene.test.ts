@@ -20,7 +20,7 @@ test('PriceChart lazily loads the modular echarts runtime instead of the monolit
 	const src = fs.readFileSync(path.join(root, 'src/lib/components/PriceChart.svelte'), 'utf8');
 	assert.equal(/import\s+\*\s+as\s+echarts\s+from\s+['"]echarts['"]/.test(src), false);
 	// Ленивость: единственный вход в ECharts — динамический импорт рантайма.
-	assert.equal(src.includes("import('$lib/utils/echarts-runtime')"), true, 'нет ленивого импорта рантайма');
+	assert.equal(src.includes("import('#lib/utils/echarts-runtime.js')"), true, 'нет ленивого импорта рантайма');
 	assert.equal(src.includes('ResizeObserver'), true);
 });
 

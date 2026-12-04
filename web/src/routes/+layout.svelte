@@ -1,14 +1,14 @@
 <script lang="ts">
 	import '../app.css';
-	import Header from '$lib/components/Header.svelte';
-	import TabBar from '$lib/components/TabBar.svelte';
-	import CommandPalette from '$lib/components/CommandPalette.svelte';
+	import Header from '#lib/components/Header.svelte';
+	import TabBar from '#lib/components/TabBar.svelte';
+	import CommandPalette from '#lib/components/CommandPalette.svelte';
 	import { onMount } from 'svelte';
-	import { base } from '$app/paths';
-	import { theme } from '$lib/stores/theme.svelte';
-	import { favorites } from '$lib/stores/favorites.svelte';
-	import { locale } from '$lib/stores/locale.svelte';
-	import { dashboard, startAutoRefresh } from '$lib/stores/data.svelte';
+	import { base } from '#lib/utils/paths.js';
+	import { theme } from '#lib/stores/theme.svelte.js';
+	import { favorites } from '#lib/stores/favorites.svelte.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
+	import { dashboard, startAutoRefresh } from '#lib/stores/data.svelte.js';
 
 	let { children } = $props();
 	let paletteOpen = $state(false);

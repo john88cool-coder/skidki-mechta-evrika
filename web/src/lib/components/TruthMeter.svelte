@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { base } from '$app/paths';
-	import { VERDICT_ORDER, verdictLabel, type VerdictKind } from '$lib/utils/verdict';
-	import { locale } from '$lib/stores/locale.svelte';
+	import { base } from '#lib/utils/paths.js';
+	import { VERDICT_ORDER, verdictLabel, type VerdictKind } from '#lib/utils/verdict.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 
 	/** «Шкала правды»: во что превращаются скидки на ценниках после проверки историей. */
 	interface Props { counts: Record<VerdictKind, number>; total: number }

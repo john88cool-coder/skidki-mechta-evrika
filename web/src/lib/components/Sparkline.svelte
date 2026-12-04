@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { PricePoint } from '$lib/types';
-	import { sparkline } from '$lib/utils/sparkline';
+	import type { PricePoint } from '#lib/types.js';
+	import { sparkline } from '#lib/utils/sparkline.js';
 
 	/** Мини-график цены в карточке: видно без клика, как цена шла последние недели. */
 	interface Props { points: PricePoint[]; label?: string }

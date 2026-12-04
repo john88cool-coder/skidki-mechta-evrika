@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { base } from '#lib/utils/paths.js';
 	import { page } from '$app/state';
-	import { dashboard } from '$lib/stores/data.svelte';
-	import { favorites } from '$lib/stores/favorites.svelte';
-	import { timeAgo } from '$lib/utils/format';
-	import { NAV_ITEMS, isActive, navLabel } from '$lib/utils/nav';
+	import { dashboard } from '#lib/stores/data.svelte.js';
+	import { favorites } from '#lib/stores/favorites.svelte.js';
+	import { timeAgo } from '#lib/utils/format.js';
+	import { NAV_ITEMS, isActive, navLabel } from '#lib/utils/nav.js';
 	import { ArrowDownRight, LayoutGrid, Tag, Activity, Heart, Search, Sun, Moon, RefreshCw } from '@lucide/svelte';
-	import { theme } from '$lib/stores/theme.svelte';
-	import { locale } from '$lib/stores/locale.svelte';
+	import { theme } from '#lib/stores/theme.svelte.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 
 	interface Props { onsearch?: () => void }
 	let { onsearch }: Props = $props();

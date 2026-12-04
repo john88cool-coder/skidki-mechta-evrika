@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { base } from '$app/paths';
-	import { dashboard } from '$lib/stores/data.svelte';
-	import { favorites } from '$lib/stores/favorites.svelte';
-	import DealCard from '$lib/components/DealCard.svelte';
-	import { bySortKey, sortLabel, type SortKey } from '$lib/utils/sort';
-	import { resolveDealsWithSnapshots } from '$lib/utils/snapshots';
+	import { base } from '#lib/utils/paths.js';
+	import { dashboard } from '#lib/stores/data.svelte.js';
+	import { favorites } from '#lib/stores/favorites.svelte.js';
+	import DealCard from '#lib/components/DealCard.svelte';
+	import { bySortKey, sortLabel, type SortKey } from '#lib/utils/sort.js';
+	import { resolveDealsWithSnapshots } from '#lib/utils/snapshots.js';
 	import { Heart, Trash2, ArrowRight, ShoppingBag, ArrowUpDown, ChevronDown, Check, Copy } from '@lucide/svelte';
-	import { locale } from '$lib/stores/locale.svelte';
+	import { locale } from '#lib/stores/locale.svelte.js';
 
 	// Порядок каталога («Скидка на ценнике») — по умолчанию; «Сначала новинки»
 	// показывает, что появилось в мониторинге последним.

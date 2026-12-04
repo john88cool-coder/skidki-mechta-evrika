@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { base } from '#lib/utils/paths.js';
 	import { page } from '$app/state';
-	import { favorites } from '$lib/stores/favorites.svelte';
-	import { NAV_ITEMS, isActive, navLabel } from '$lib/utils/nav';
-	import { locale } from '$lib/stores/locale.svelte';
+	import { favorites } from '#lib/stores/favorites.svelte.js';
+	import { NAV_ITEMS, isActive, navLabel } from '#lib/utils/nav.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { LayoutGrid, Tag, Activity, Heart } from '@lucide/svelte';
 
 	/** Нижняя панель разделов на телефоне: под большим пальцем, шапка остаётся низкой. */

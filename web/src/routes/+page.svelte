@@ -1,16 +1,16 @@
 <script lang="ts">
-	import { base } from '$app/paths';
-	import { dashboard, fetchHistory } from '$lib/stores/data.svelte';
-	import DealCard from '$lib/components/DealCard.svelte';
-	import PriceChart from '$lib/components/PriceChart.svelte';
-	import SkeletonCard from '$lib/components/SkeletonCard.svelte';
-	import TruthMeter from '$lib/components/TruthMeter.svelte';
-	import { formatPrice, shopLabel, groupLabel, timeAgo } from '$lib/utils/format';
-	import { verdictOf, realRank, countVerdicts, isReal } from '$lib/utils/verdict';
-	import type { ProductHistory } from '$lib/types';
+	import { base } from '#lib/utils/paths.js';
+	import { dashboard, fetchHistory } from '#lib/stores/data.svelte.js';
+	import DealCard from '#lib/components/DealCard.svelte';
+	import PriceChart from '#lib/components/PriceChart.svelte';
+	import SkeletonCard from '#lib/components/SkeletonCard.svelte';
+	import TruthMeter from '#lib/components/TruthMeter.svelte';
+	import { formatPrice, shopLabel, groupLabel, timeAgo } from '#lib/utils/format.js';
+	import { verdictOf, realRank, countVerdicts, isReal } from '#lib/utils/verdict.js';
+	import type { ProductHistory } from '#lib/types.js';
 	import { ArrowRight, Ban, TrendingDown, Search } from '@lucide/svelte';
-	import { favorites } from '$lib/stores/favorites.svelte';
-	import { locale } from '$lib/stores/locale.svelte';
+	import { favorites } from '#lib/stores/favorites.svelte.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { goto } from '$app/navigation';
 
 	let checkQuery = $state('');

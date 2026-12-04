@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { base } from '#lib/utils/paths.js';
 	import { page } from '$app/state';
-	import type { Deal } from '$lib/types';
-	import { dashboard, priceHistory } from '$lib/stores/data.svelte';
-	import { favorites, favId } from '$lib/stores/favorites.svelte';
-	import { formatPrice, formatPct, shopLabel, safeExternalUrl, effectivePrice, installmentLabel, stockNote } from '$lib/utils/format';
-	import { verdictOf } from '$lib/utils/verdict';
-	import { locale } from '$lib/stores/locale.svelte';
+	import type { Deal } from '#lib/types.js';
+	import { dashboard, priceHistory } from '#lib/stores/data.svelte.js';
+	import { favorites, favId } from '#lib/stores/favorites.svelte.js';
+	import { formatPrice, formatPct, shopLabel, safeExternalUrl, effectivePrice, installmentLabel, stockNote } from '#lib/utils/format.js';
+	import { verdictOf } from '#lib/utils/verdict.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { ExternalLink, ImageOff, Clock3, Heart } from '@lucide/svelte';
 	import VerdictChip from './VerdictChip.svelte';
 	import Sparkline from './Sparkline.svelte';

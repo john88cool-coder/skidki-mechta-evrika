@@ -1,15 +1,15 @@
-import { base } from '$app/paths';
-import type { DashboardData, Product, PricePoint, ProductHistory } from '$lib/types';
-import { mergeSnapshots, withFreshness, freshnessOf } from '$lib/utils/merge';
+import { base } from '#lib/utils/paths.js';
+import type { DashboardData, Product, PricePoint, ProductHistory } from '#lib/types.js';
+import { mergeSnapshots, withFreshness, freshnessOf } from '#lib/utils/merge.js';
 import {
 	buildFallbackProduct,
 	computeDaysAtCurrent,
 	loadItemCard,
 	SideVersions,
 	type ItemLoad
-} from '$lib/utils/history';
-import { getSnapshot } from '$lib/utils/snapshots';
-import { catalog } from '$lib/stores/catalog.svelte';
+} from '#lib/utils/history.js';
+import { getSnapshot } from '#lib/utils/snapshots.js';
+import { catalog } from '#lib/stores/catalog.svelte.js';
 
 /** Пустой срез: панель до первого опубликованного обхода. */
 const EMPTY: DashboardData = {

@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { dashboard, loadCatalogItem } from '$lib/stores/data.svelte';
-	import { itemBackHref, priceViewOf, baseDelta, recentPrices, formatChange, historyPointsForRange, type ItemCard, type PriceRange } from '$lib/utils/history';
-	import PriceChart from '$lib/components/PriceChart.svelte';
-	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl, effectivePrice, installmentLabel, stockNote } from '$lib/utils/format';
-	import { verdictOf } from '$lib/utils/verdict';
-	import { locale } from '$lib/stores/locale.svelte';
-	import { relatedDeals } from '$lib/utils/related';
-import { partialOffers, offersVisibleFor, type OffersState } from '$lib/utils/catalog-offers';
+	import { dashboard, loadCatalogItem } from '#lib/stores/data.svelte.js';
+	import { itemBackHref, priceViewOf, baseDelta, recentPrices, formatChange, historyPointsForRange, type ItemCard, type PriceRange } from '#lib/utils/history.js';
+	import PriceChart from '#lib/components/PriceChart.svelte';
+	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl, effectivePrice, installmentLabel, stockNote } from '#lib/utils/format.js';
+	import { verdictOf } from '#lib/utils/verdict.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
+	import { relatedDeals } from '#lib/utils/related.js';
+import { partialOffers, offersVisibleFor, type OffersState } from '#lib/utils/catalog-offers.js';
 import {
 	encodeWatchPayload,
 	loadOwnerSetting,
@@ -19,14 +19,14 @@ import {
 	watchCopyCommand,
 	watchShopAllowed,
 	watchStartLink
-} from '$lib/utils/watch-link';
-import VerdictChip from '$lib/components/VerdictChip.svelte';
-import { getSnapshot } from '$lib/utils/snapshots';
+} from '#lib/utils/watch-link.js';
+import VerdictChip from '#lib/components/VerdictChip.svelte';
+import { getSnapshot } from '#lib/utils/snapshots.js';
 import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, Check, ArrowRightLeft, BellRing } from '@lucide/svelte';
-	import { favorites, favId } from '$lib/stores/favorites.svelte';
-	import { catalog } from '$lib/stores/catalog.svelte';
-	import type { CatalogIndex } from '$lib/types';
-	import { base } from '$app/paths';
+	import { favorites, favId } from '#lib/stores/favorites.svelte.js';
+	import { catalog } from '#lib/stores/catalog.svelte.js';
+	import type { CatalogIndex } from '#lib/types.js';
+	import { base } from '#lib/utils/paths.js';
 
 	let shop = $derived(page.url.searchParams.get('shop') ?? '');
 	let sku = $derived(page.url.searchParams.get('sku') ?? '');

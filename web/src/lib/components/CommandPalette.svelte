@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { base } from '#lib/utils/paths.js';
 	import { goto } from '$app/navigation';
-	import { dashboard } from '$lib/stores/data.svelte';
-	import { catalog } from '$lib/stores/catalog.svelte';
-	import { searchCatalog, gatherRows, createOnceGate } from '$lib/utils/catalog-search';
-	import { shopLabel, formatPrice } from '$lib/utils/format';
-	import { navLabel, type NavKey } from '$lib/utils/nav';
-	import { locale } from '$lib/stores/locale.svelte';
+	import { dashboard } from '#lib/stores/data.svelte.js';
+	import { catalog } from '#lib/stores/catalog.svelte.js';
+	import { searchCatalog, gatherRows, createOnceGate } from '#lib/utils/catalog-search.js';
+	import { shopLabel, formatPrice } from '#lib/utils/format.js';
+	import { navLabel, type NavKey } from '#lib/utils/nav.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { Search, Tag, LayoutGrid, Activity, Heart, X, Loader2 } from '@lucide/svelte';
-	import type { CatalogRow, Deal } from '$lib/types';
+	import type { CatalogRow, Deal } from '#lib/types.js';
 
 	interface Props { open: boolean; onclose: () => void }
 	let { open, onclose }: Props = $props();

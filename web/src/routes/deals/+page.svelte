@@ -2,16 +2,16 @@
 	import { page } from '$app/state';
 	import { replaceState } from '$app/navigation';
 	import { untrack } from 'svelte';
-	import { dashboard } from '$lib/stores/data.svelte';
-	import { favorites, favId } from '$lib/stores/favorites.svelte';
-	import DealCard from '$lib/components/DealCard.svelte';
-	import SkeletonCard from '$lib/components/SkeletonCard.svelte';
-	import { shopLabel, groupLabel } from '$lib/utils/format';
-	import { verdictOf, isReal, verdictLabel, type VerdictKind } from '$lib/utils/verdict';
-	import { bySortKey, sortLabel, type SortKey } from '$lib/utils/sort';
-	import { locale } from '$lib/stores/locale.svelte';
-	import { countExtraFilters } from '$lib/utils/filters';
-	import { brandKey, brandOptions } from '$lib/utils/brands';
+	import { dashboard } from '#lib/stores/data.svelte.js';
+	import { favorites, favId } from '#lib/stores/favorites.svelte.js';
+	import DealCard from '#lib/components/DealCard.svelte';
+	import SkeletonCard from '#lib/components/SkeletonCard.svelte';
+	import { shopLabel, groupLabel } from '#lib/utils/format.js';
+	import { verdictOf, isReal, verdictLabel, type VerdictKind } from '#lib/utils/verdict.js';
+	import { bySortKey, sortLabel, type SortKey } from '#lib/utils/sort.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
+	import { countExtraFilters } from '#lib/utils/filters.js';
+	import { brandKey, brandOptions } from '#lib/utils/brands.js';
 	import { Search, X, SlidersHorizontal, ArrowUpDown, Heart, ChevronDown } from '@lucide/svelte';
 
 	type VerdictFilter = 'all' | 'real' | VerdictKind;
@@ -52,7 +52,7 @@
 		if (verdictFilter !== 'all') filters.v = verdictFilter;
 		if (sort !== 'real') filters.sort = sort;
 		return untrack(() => {
-			const url = new URL(page.url);
+			const url = new URL(page.url.href);
 			for (const k of [...url.searchParams.keys()]) url.searchParams.delete(k);
 			for (const [k, v] of Object.entries(filters)) url.searchParams.set(k, v);
 			return url.pathname + url.search;

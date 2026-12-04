@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { base } from '$app/paths';
-	import { formatPrice } from '$lib/utils/format';
-	import { VERDICT_LABELS, INFLATION_GAP } from '$lib/utils/verdict';
+	import { base } from '#lib/utils/paths.js';
+	import { formatPrice } from '#lib/utils/format.js';
+	import { VERDICT_LABELS, INFLATION_GAP } from '#lib/utils/verdict.js';
 	import {
 		LOW_WINDOW_DAYS,
 		MIN_HISTORY_DAYS,
@@ -9,7 +9,7 @@
 		RETENTION_DAYS,
 		TREND_WINDOW_DAYS,
 		ruDays
-	} from '$lib/utils/quality';
+	} from '#lib/utils/quality.js';
 	import { ArrowLeft } from '@lucide/svelte';
 
 	/**

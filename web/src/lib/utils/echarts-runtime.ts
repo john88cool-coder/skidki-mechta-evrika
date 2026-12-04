@@ -6,7 +6,7 @@
  * попадали candlestick, sankey, treemap, funnel и pictorialBar (~1 МБ в пяти
  * чанках), хотя рисуется одна линия. Статические именованные импорты ниже
  * позволяют бандлеру выбросить всё неиспользуемое, а ленивым остаётся сам
- * модуль: PriceChart загружает его через `import('$lib/utils/echarts-runtime')`
+ * модуль: PriceChart загружает его через `import('#lib/utils/echarts-runtime.js')`
  * только на /item, где график действительно нужен.
  */
 import { init, use, graphic, type EChartsType } from 'echarts/core';

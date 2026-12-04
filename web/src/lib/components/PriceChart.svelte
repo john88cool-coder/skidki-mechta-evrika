@@ -1,9 +1,9 @@
 <script lang="ts">
 	import type { EChartsOption } from 'echarts';
 	import type { EChartsType } from 'echarts/core';
-	import { theme } from '$lib/stores/theme.svelte';
-	import { formatPrice } from '$lib/utils/format';
-	import type { PricePoint } from '$lib/types';
+	import { theme } from '#lib/stores/theme.svelte.js';
+	import { formatPrice } from '#lib/utils/format.js';
+	import type { PricePoint } from '#lib/types.js';
 
 	interface Props {
 		data?: PricePoint[];
@@ -34,7 +34,7 @@
 	let runtimePromise: Promise<EChartsRuntime> | null = null;
 
 	/**
-	 * Рантайм ECharts собирается в `$lib/utils/echarts-runtime` статическими
+	 * Рантайм ECharts собирается в `#lib/utils/echarts-runtime.js` статическими
 	 * именованными импортами — это включает tree-shaking. Динамический
 	 * namespace-импорт здесь (`import('echarts/charts')` и т.п.) тянул в
 	 * клиентскую сборку candlestick/sankey/treemap/funnel/pictorialBar (~1 МБ).
@@ -42,7 +42,7 @@
 	 */
 	function loadECharts(): Promise<EChartsRuntime> {
 		if (!runtimePromise) {
-			runtimePromise = import('$lib/utils/echarts-runtime').then((rt) => ({
+			runtimePromise = import('#lib/utils/echarts-runtime.js').then((rt) => ({
 				init: rt.init,
 				LinearGradient: rt.graphic.LinearGradient
 			}));

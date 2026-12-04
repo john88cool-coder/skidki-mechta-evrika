@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { ShopStatus } from '$lib/types';
-	import { timeAgo } from '$lib/utils/format';
-	import { locale } from '$lib/stores/locale.svelte';
+	import type { ShopStatus } from '#lib/types.js';
+	import { timeAgo } from '#lib/utils/format.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { CheckCircle2, AlertTriangle, XCircle } from '@lucide/svelte';
 
 	interface Props { shop: ShopStatus; }

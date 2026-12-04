@@ -1,6 +1,6 @@
 // Избранное: локально в браузере, без бэкенда. Хватает для кейса "отследить товар".
-import type { Product } from '$lib/types';
-import { rememberProduct } from '$lib/utils/snapshots';
+import type { Product } from '#lib/types.js';
+import { rememberProduct } from '#lib/utils/snapshots.js';
 
 const KEY = 'skidki-favorites';
 
