@@ -297,6 +297,10 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 				{#if card.product.rating && card.product.rating > 0}
 					<span class="text-xs font-mono" style="color:var(--ink-3)">★ {card.product.rating.toFixed(1)}{card.product.reviews_count ? ` (${card.product.reviews_count})` : ''}</span>
 				{/if}
+				{#if card.product.in_stock && card.product.stock_note}
+					<!-- Уточнение наличия от магазина: «на витрине», «осталось мало». -->
+					<span class="stock-note">{card.product.stock_note}</span>
+				{/if}
 			</div>
 			<h1 class="mt-2 text-xl font-bold tracking-tight leading-tight" style="color:var(--ink)">{card.product.title}</h1>
 			{#if view}
@@ -485,6 +489,15 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 {/if}
 
 <style>
+.stock-note {
+	font-size: 11px;
+	font-weight: 600;
+	color: var(--warn);
+	background: var(--warn-bg);
+	border: 1px solid var(--warn-line);
+	padding: 2px 8px;
+	border-radius: 999px;
+}
 @media (max-width: 640px) {
 	.item-head { flex-direction: column; }
 	.item-head img { width: 100%; height: 180px; }

@@ -123,3 +123,108 @@ def test_return_to_earlier_price_is_not_a_drop(conn, tmp_path):
 
     deals = {d["product"]["sku"]: d for d in _json(_export(conn, tmp_path), "latest.json")["deals"]}
     assert "vac" not in deals or not deals["vac"]["fair_discount"]
+
+
+# ==================== OPP-02: RSS-фид подтверждённых снижений ====================
+
+
+def _deal(sku: str, *, price: int, fair: float | None, badges: list[str] | None = None,
+          title: str = "Товар", base: int | None = None) -> dict:
+    return {
+        "product": {
+            "shop": "mechta", "sku": sku, "title": title, "price": price,
+            "url": f"https://www.mechta.kz/product/{sku}/",
+            "in_stock": True,
+        },
+        "signal": "deal",
+        "drop_pct": 80 if fair is None else fair,
+        "fair_discount": fair,
+        "base_price": base,
+        "badges": badges or [],
+    }
+
+
+def test_export_rss_is_valid_and_keeps_only_confirmed_drops(tmp_path):
+    import xml.etree.ElementTree as ET
+
+    deals = [
+        _deal("honest", price=210_000, fair=30.0, base=300_000, title="Ноутбук"),
+        _deal("painted", price=100_000, fair=5.0, badges=["Рисованная?"], title="Телевизор"),
+        _deal("unconfirmed", price=50_000, fair=None, title="Пылесос"),
+        _deal("second", price=80_000, fair=45.0, base=145_000, title="Наушники"),
+    ]
+    path = export.export_rss(tmp_path, deals)
+
+    root = ET.fromstring(path.read_bytes())
+    assert root.tag == "rss"
+    assert root.get("version") == "2.0"
+    items = root.findall("./channel/item")
+    # Только подтверждённые, по убыванию честной скидки.
+    guids = [item.findtext("guid") for item in items]
+    assert guids == ["mechta:second", "mechta:honest"]
+    assert all(item.find("guid").get("isPermaLink") == "false" for item in items)
+    # Заголовок несёт цену и честный процент.
+    assert "80 000 ₸" in items[0].findtext("title")
+    assert "45%" in items[0].findtext("title")
+    # Ссылка ведёт на карточку панели, в описании — магазин и обычная цена.
+    assert "item?shop=mechta&sku=honest" in items[1].findtext("link")
+    assert "обычно 300 000 ₸" in items[1].findtext("description")
+    assert "mechta.kz" in items[1].findtext("description")
+
+
+def test_export_rss_escapes_special_characters(tmp_path):
+    import xml.etree.ElementTree as ET
+
+    deals = [_deal("weird", price=1000, fair=20.0, title='Наушники & "кавычки" <b>тег</b>')]
+    path = export.export_rss(tmp_path, deals)
+
+    raw = path.read_text(encoding="utf-8")
+    # Неэкранированных & и < в тексте быть не может (кроме разметки XML).
+    assert "&amp;" in raw
+    assert "&lt;b&gt;" in raw
+    assert "<b>тег</b>" not in raw
+    root = ET.fromstring(raw.encode("utf-8"))
+    title = root.find("./channel/item/title").text
+    assert title.startswith('Наушники & "кавычки" <b>тег</b>')
+
+
+def test_export_rss_limits_to_fifty(tmp_path):
+    import xml.etree.ElementTree as ET
+
+    deals = [_deal(f"S{i}", price=1000 + i, fair=float(i + 1)) for i in range(80)]
+    root = ET.fromstring(export.export_rss(tmp_path, deals).read_bytes())
+    items = root.findall("./channel/item")
+    assert len(items) == 50
+    # Самые сильные первыми.
+    assert items[0].findtext("guid") == "mechta:S79"
+
+
+def test_export_for_web_writes_deals_xml(tmp_path):
+    import xml.etree.ElementTree as ET
+
+    conn_db = tmp_path / "rss.sqlite3"
+    out = tmp_path / "data"
+    with storage.connect(conn_db) as conn:
+        seed(conn, product(200_000, sku="1", old_price=400_000), hours=4)
+        export.export_for_web(db_path=conn_db, out_dir=out)
+
+    path = out / "deals.xml"
+    assert path.is_file()
+    root = ET.fromstring(path.read_bytes())
+    assert root.tag == "rss"
+
+
+def test_product_dict_carries_stock_note(tmp_path):
+    """IMP-10: уточнение наличия парсеров («на витрине») доходит до панели."""
+    db = tmp_path / "stock.sqlite3"
+    out = tmp_path / "data"
+    from dataclasses import replace
+
+    item = replace(product(50_000, sku="1", old_price=100_000), stock_note="на витрине")
+    with storage.connect(db) as conn:
+        storage.save_products(conn, [item], at=storage.now() - timedelta(hours=2))
+        storage.record_crawl(conn, "mechta", 1, True, None, at=storage.now() - timedelta(hours=2))
+        export.export_dashboard(conn, out)
+
+    latest = json.loads((out / "latest.json").read_text(encoding="utf-8"))
+    assert latest["deals"][0]["product"]["stock_note"] == "на витрине"

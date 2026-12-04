@@ -9,7 +9,7 @@ import os
 import sys
 from pathlib import Path
 
-from .config import settings
+from .config import ROOT, settings
 from .crawler import run_once, send_sample, send_watchdog
 from .notify import ConsoleNotifier, Notifier, TelegramNotifier
 from .parsers import REGISTRY
@@ -84,13 +84,14 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "command",
-        choices=("crawl", "watchdog", "sample", "bot", "export", "publish-local"),
+        choices=("crawl", "watchdog", "sample", "bot", "export", "publish-local", "doctor"),
         help=(
             "crawl — обход и уведомления; watchdog — тревога, если обходы перестали приходить; "
             "sample — пример сводки на текущих скидках из базы; "
             "bot — слушатель кнопок и команд Telegram (группы уведомлений); "
             "export — JSON-срез для веб-панели на GitHub Pages; "
-            "publish-local — срез домашнего ПК (mechta) в gh-pages/data/local"
+            "publish-local — срез домашнего ПК (mechta) в gh-pages/data/local; "
+            "doctor — диагностика базы, обходов, секретов и размеров индексов"
         ),
     )
     parser.add_argument("--shop", action="append", choices=sorted(REGISTRY), help="только эти магазины")
@@ -111,6 +112,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--remote-url",
         help="watchdog: URL опубликованного локального среза (data/local/latest.json)",
+    )
+    parser.add_argument(
+        "--web-data",
+        metavar="DIR",
+        help="doctor: каталог с catalog-v2 (по умолчанию web/static/data)",
     )
     parser.add_argument(
         "--remote-shop",
@@ -137,6 +143,13 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     notifier = _build_notifier(args.console)
+
+    if args.command == "doctor":
+        from .doctor import run_doctor
+
+        web_data = Path(args.web_data) if args.web_data else ROOT / "web" / "static" / "data"
+        code, _checks = run_doctor(web_data_dir=web_data)
+        return code
 
     if args.command == "publish-local":
         from .publish import publish_local

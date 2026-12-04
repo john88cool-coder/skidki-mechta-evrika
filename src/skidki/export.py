@@ -10,10 +10,12 @@ from __future__ import annotations
 import json
 import os
 import sqlite3
+import xml.etree.ElementTree as ET
 from collections.abc import Iterable, Sequence
 from statistics import median
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from urllib.parse import quote
 
 from .config import ROOT, Thresholds
 from .evaluate import coverage_days, honest_baseline, returned_to_earlier, weighted_median
@@ -154,6 +156,8 @@ def _product_to_dict(p: Product, first_seen: str | None = None) -> dict:
         "category": p.category,
         "group": p.group,
         "in_stock": p.in_stock,
+        # «на витрине»/«осталось мало»: парсеры это собирают, панель показывает.
+        "stock_note": p.stock_note,
         "discount_pct": p.shop_discount_pct,
         "image": p.image,
         "mpn": p.mpn,
@@ -309,11 +313,14 @@ def _selected_shops(shops: Sequence[str] | None) -> tuple[str, ...]:
     return tuple(shop for shop in SHOPS if shop in wanted)
 
 
-def export_dashboard(
-    conn: sqlite3.Connection, out_dir: Path, *, shops: Sequence[str] | None = None
-) -> list[Product]:
-    """Главный JSON: топ-скидки по выбранным магазинам и состояние обходов."""
-    out_dir.mkdir(parents=True, exist_ok=True)
+def _dashboard_payload(
+    conn: sqlite3.Connection, *, shops: Sequence[str] | None = None
+) -> tuple[dict, list[Product]]:
+    """Данные витрины и позиции для истории — без записи на диск.
+
+    Вынесено из export_dashboard, чтобы один расчёт обслуживал и latest.json,
+    и RSS-фид: второй проход по базе ради deals.xml не нужен.
+    """
     selected = _selected_shops(shops)
 
     # Порог «давно не было обхода»: расписание — раз в 2 часа.
@@ -457,14 +464,28 @@ def export_dashboard(
         },
     }
 
-    with open(out_dir / "latest.json", "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
     # Позиции витрины — для истории: у каждой карточки должен быть график.
-    return [
+    shown = [
         picked[identity]
         for deal in deals
         if (identity := f'{deal["product"]["shop"]}:{deal["product"]["sku"]}') in picked
     ]
+    return data, shown
+
+
+def _write_latest(out_dir: Path, data: dict) -> None:
+    with open(out_dir / "latest.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def export_dashboard(
+    conn: sqlite3.Connection, out_dir: Path, *, shops: Sequence[str] | None = None
+) -> list[Product]:
+    """Главный JSON: топ-скидки по выбранным магазинам и состояние обходов."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    data, shown = _dashboard_payload(conn, shops=shops)
+    _write_latest(out_dir, data)
+    return shown
 
 
 def export_history(
@@ -580,6 +601,86 @@ def export_history(
         json.dump({"updated_at": datetime.now(UTC).isoformat(timespec="seconds"), "history": history}, f, ensure_ascii=False)
 
 
+DEFAULT_SITE_URL = "https://john88cool-coder.github.io/skidki-mechta-evrika/"
+RSS_LIMIT = 50
+
+
+def _tenge(amount: int | float | None) -> str:
+    """Цена в формате «450 000 ₸» — без внешних зависимостей."""
+    if amount is None:
+        return "—"
+    return f"{int(round(amount)):,}".replace(",", " ") + " ₸"
+
+
+def _confirmed_deals(deals: list[dict]) -> list[dict]:
+    """Только подтверждённые историей скидки: fair_discount > 0 и не «Рисованная?».
+
+    То же правило, что у avg_discount: RSS обещает «реальные снижения», значит
+    заявленный ценник без подтверждения в него не попадает.
+    """
+    return [
+        deal
+        for deal in deals
+        if (deal.get("fair_discount") or 0) > 0
+        and "Рисованная?" not in (deal.get("badges") or [])
+    ]
+
+
+def export_rss(
+    out_dir: Path,
+    deals: list[dict],
+    *,
+    site_url: str = DEFAULT_SITE_URL,
+) -> Path:
+    """RSS 2.0 самых сильных подтверждённых снижений → data/deals.xml.
+
+    Публичный канал для читалок: до RSS_LIMIT позиций, отсортированных по
+    честной скидке. XML собирает ElementTree — он экранирует &, <, > и
+    кавычки сам, поэтому названия товаров с «&» не ломают документ.
+    Ссылка ведёт на карточку панели, guid — стабильный shop:sku.
+    """
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    base = site_url if site_url.endswith("/") else site_url + "/"
+
+    rss = ET.Element("rss", {"version": "2.0"})
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = "skidki — реальные снижения цен в Казахстане"
+    ET.SubElement(channel, "link").text = base
+    ET.SubElement(channel, "description").text = (
+        "Подтверждённые историей снижения цен в магазинах Казахстана. "
+        "Обновляется после каждого обхода."
+    )
+    ET.SubElement(channel, "language").text = "ru-kz"
+
+    for deal in sorted(_confirmed_deals(deals), key=lambda d: float(d["fair_discount"]), reverse=True)[:RSS_LIMIT]:
+        product = deal["product"]
+        fair = float(deal["fair_discount"])
+        title = product.get("title") or product.get("sku") or "Товар"
+        shop = product["shop"]
+        sku = str(product["sku"])
+        link = f"{base}item?shop={quote(shop)}&sku={quote(sku, safe='')}"
+        usual = deal.get("base_price") or product.get("old_price")
+        description = f"Цена {_tenge(product.get('price'))}"
+        if usual:
+            description += f", обычно {_tenge(usual)}"
+        description += f". Честная скидка −{fair:g}%."
+        if product.get("url"):
+            description += f' <a href="{product["url"]}">Открыть в магазине</a>'
+
+        item = ET.SubElement(channel, "item")
+        ET.SubElement(item, "title").text = f"{title} — {_tenge(product.get('price'))} (−{fair:g}%)"
+        ET.SubElement(item, "link").text = link
+        # guid не является ссылкой: стабильный ключ позиции для дедупликации.
+        ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = f"{shop}:{sku}"
+        ET.SubElement(item, "description").text = description
+        ET.SubElement(item, "category").text = _shop_label(shop)
+
+    target = out_dir / "deals.xml"
+    ET.ElementTree(rss).write(target, encoding="utf-8", xml_declaration=True)
+    return target
+
+
 def export_for_web(
     db_path: Path | None = None,
     out_dir: Path | None = None,
@@ -601,8 +702,12 @@ def export_for_web(
         # а catalog-v2 «после». Импорт локальный: catalog_export использует
         # хелперы этого модуля (_product_to_dict, fair_reference_from_spans, SHOPS).
         conn.execute("BEGIN")
-        shown = export_dashboard(conn, out, shops=shops)
+        data, shown = _dashboard_payload(conn, shops=shops)
+        _write_latest(out, data)
         export_history(conn, out, shown=shown, shops=shops)
+        # Публичный RSS — из тех же deals, что ушли в latest.json: второй
+        # проход по базе не нужен, состав совпадает с витриной.
+        export_rss(out, data["deals"])
         from .catalog_export import export_catalog, export_moment
 
         # Момент каталога — из данных (последний успешный обход): пока новых

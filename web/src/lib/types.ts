@@ -9,6 +9,8 @@ export interface Product {
 	category?: string | null;
 	group?: string | null;
 	in_stock: boolean;
+	/** Уточнение наличия от магазина: «на витрине», «осталось мало» и т.п. */
+	stock_note?: string | null;
 	discount_pct?: number | null;
 	image?: string | null;
 	mpn?: string | null;

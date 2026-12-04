@@ -19,6 +19,9 @@ TRUSTED_BRANDS: set[str] = {
     "dell", "msi", "canon", "nikon", "dyson", "tefal", "braun", "kitchenaid",
     "jbl", "bose", "sennheiser", "pioneer", "yamaha", "artel", "beko", "haier",
     "indesit", "atlant", "biryusa", "pozis",
+    # Актуальный ассортимент рынка КЗ: роботы-пылесосы, ТВ, климат, цифровая техника.
+    "dreame", "roborock", "tcl", "hisense", "midea", "delonghi", "garmin",
+    "nothing", "poco",
 }
 TOP_BRANDS: set[str] = {
     "samsung", "apple", "xiaomi", "lg", "sony", "bosch", "dyson", "asus", "lenovo", "hp",

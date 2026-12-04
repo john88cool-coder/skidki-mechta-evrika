@@ -72,7 +72,12 @@
 		<div class="dc-meta">
 			<span class="dc-shop">{shopLabel(product.shop)}</span>
 			<VerdictChip {verdict} />
-			{#if !product.in_stock}<span class="dc-out">Нет в наличии</span>{/if}
+			{#if !product.in_stock}
+				<span class="dc-out">Нет в наличии</span>
+			{:else if product.stock_note}
+				<!-- «на витрине»: товар есть, но не на складе — предупреждаем, не пугаем. -->
+				<span class="dc-note" title="Наличие от магазина">{product.stock_note}</span>
+			{/if}
 		</div>
 		<h3><a class="dc-link" href={itemHref}>{product.title}</a></h3>
 		<div class="dc-price">
@@ -155,6 +160,11 @@
 	.dc-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
 	.dc-shop { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); }
 	.dc-out { font-size: 12px; font-weight: 600; color: var(--bad); }
+	.dc-note {
+		font-size: 11px; font-weight: 600; color: var(--warn);
+		background: var(--warn-bg); border: 1px solid var(--warn-line);
+		padding: 1px 7px; border-radius: 999px;
+	}
 	.deal-card h3 {
 		margin-top: 8px;
 		font-size: 14px; line-height: 1.4; font-weight: 600; letter-spacing: -0.01em;

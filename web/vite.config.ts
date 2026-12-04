@@ -27,6 +27,15 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 			paths: { base },
+			prerender: {
+				// data/*.json и data/deals.xml публикует обход в ветку gh-pages:
+				// в репозитории их нет, поэтому 404 при пререндере ожидаем и
+				// ломать сборку не должен. Прочие ошибки остаются фатальными.
+				handleHttpError: ({ path, status, message }) => {
+					if (status === 404 && path.startsWith('/data/')) return;
+					throw new Error(message);
+				}
+			},
 			adapter: adapter({
 				pages: 'build',
 				assets: 'build',

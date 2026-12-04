@@ -234,3 +234,59 @@ test('onceGate: сбой сбрасывает врата — следующий 
 	assert.equal(await gate(), 'ok');
 	assert.equal(calls, 2);
 });
+
+/* ===== OPP-04: RU↔EN алиасы и транслитерация ===== */
+
+const BRAND_ROWS: CatalogRow[] = [
+	row({ shop: 'mechta', sku: 'IP16', title: 'Apple iPhone 16 128GB', brand: 'Apple', url: 'https://mechta.kz/item/ip16/', price: 420000 }),
+	row({ shop: 'mechta', sku: 'IP16P', title: 'Apple iPhone 16 Pro', brand: 'Apple', url: 'https://mechta.kz/item/ip16p/', price: 620000 }),
+	row({ shop: 'mechta', sku: 'DY15', title: 'Dyson V15 Detect', brand: 'Dyson', url: 'https://mechta.kz/item/dy15/', price: 350000 }),
+	row({ shop: 'shopkz', sku: 'S24', title: 'Samsung Galaxy S24 Ultra', brand: 'Samsung', url: 'https://shopkz.kz/p/s24', price: 480000 }),
+	row({ shop: 'shopkz', sku: 'X14', title: 'Xiaomi 14T', brand: 'Xiaomi', url: 'https://shopkz.kz/p/x14', price: 220000 }),
+	row({ shop: 'shopkz', sku: 'MB2', title: 'Apple MacBook Air M2', brand: 'Apple', url: 'https://shopkz.kz/p/mb2', price: 590000 }),
+	row({ shop: 'shopkz', sku: 'HS43', title: 'Hisense 43A6K', brand: 'Hisense', url: 'https://shopkz.kz/p/hs43', price: 150000 }),
+	row({ shop: 'mechta', sku: 'TCL50', title: 'Телевизор TCL 50P635', brand: 'TCL', url: 'https://mechta.kz/item/tcl50/', price: 180000 })
+];
+
+test('«айфон 16» находит iPhone 16 через алиас бренда', () => {
+	const found = skus(searchCatalog(BRAND_ROWS, 'айфон 16', 10));
+	assert.deepEqual(found, ['IP16', 'IP16P']);
+});
+
+test('«дайсон v15» находит Dyson V15', () => {
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'дайсон v15', 10)), ['DY15']);
+});
+
+test('«самсунг», «сяоми», «ксяоми», «макбук» находят латинские бренды', () => {
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'самсунг', 10)), ['S24']);
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'сяоми', 10)), ['X14']);
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'ксяоми', 10)), ['X14']);
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'макбук', 10)), ['MB2']);
+});
+
+test('транслитерация и алиас покрывают Hisense и TCL', () => {
+	// «хайсенс» есть в алиасах; «тсл» тоже.
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'хайсенс', 10)), ['HS43']);
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'тсл', 10)), ['TCL50']);
+	// Транслитерация неизвестного кириллического слова: «телевизор» → televizor,
+	// а в названии «Телевизор TCL» латиницы нет — совпадение по кириллице.
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'телевизор', 10)), ['TCL50']);
+});
+
+test('точный поиск по SKU и URL не сломан алиасами', () => {
+	// SKU — точное совпадение, приоритет выше словесного.
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'IP16', 10)), ['IP16']);
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 's24', 10)), ['S24']);
+	// URL — точное совпадение целиком.
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'https://shopkz.kz/p/mb2', 10)), ['MB2']);
+	assert.deepEqual(skus(searchCatalog(BRAND_ROWS, 'https://mechta.kz/item/dy15/', 10)), ['DY15']);
+});
+
+test('ruToLat транслитерирует кириллицу и не трогает латиницу', async () => {
+	const { ruToLat } = await import('../src/lib/utils/catalog-search.ts');
+	assert.equal(ruToLat('хайсенс'), 'khaisens');
+	assert.equal(ruToLat('Самсунг'), 'samsung');
+	assert.equal(ruToLat('телевизор'), 'televizor');
+	assert.equal(ruToLat('iPhone 16'), 'iphone 16'); // нормализация регистра, транслит не нужен
+	assert.equal(ruToLat('ёлка'), 'elka');
+});

@@ -5,12 +5,90 @@ import type { CatalogLoader, ShopSourceBinding } from './catalog-source';
  * Чистый поиск по строкам catalog-v2. Сеть не трогает: вход — уже загруженные
  * строки индексов; вставленная ссылка только сравнивается с адресами товаров.
  */
-export type TextQuery = { kind: 'text'; words: string[]; raw: string };
+export type TextQuery = {
+	kind: 'text';
+	words: string[];
+	/** Варианты каждого слова (алиас/транслитерация) — считаются один раз. */
+	variants: string[][];
+	raw: string;
+};
 export type UrlQuery = { kind: 'url'; host: string; path: string; params: string };
 
 /** NFKC, нижний регистр, ё → е, схлопнуть пробелы. */
 export function normalizeText(value: string): string {
 	return value.normalize('NFKC').toLowerCase().replaceAll('ё', 'е').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Частые брендовые и продуктовые алиасы «по-русски → латиницей».
+ * Поиск без них требовал точного вхождения подстроки: «айфон 16» не находил
+ * iPhone 16, «дайсон» — Dyson. Ключи и значения — в нижнем регистре.
+ */
+export const BRAND_ALIASES: Record<string, string> = {
+	айфон: 'iphone',
+	айпад: 'ipad',
+	макбук: 'macbook',
+	эйрподс: 'airpods',
+	эпл: 'apple',
+	дайсон: 'dyson',
+	самсунг: 'samsung',
+	сяоми: 'xiaomi',
+	ксяоми: 'xiaomi',
+	редми: 'redmi',
+	поко: 'poco',
+	хуавей: 'huawei',
+	хонор: 'honor',
+	сони: 'sony',
+	плейстейшн: 'playstation',
+	пс5: 'ps5',
+	бош: 'bosch',
+	филипс: 'philips',
+	тефаль: 'tefal',
+	делонги: 'delonghi',
+	дрими: 'dreame',
+	роборок: 'roborock',
+	леново: 'lenovo',
+	асус: 'asus',
+	эйсер: 'acer',
+	лж: 'lg',
+	хаер: 'haier',
+	мидеа: 'midea',
+	гармин: 'garmin',
+	хайсенс: 'hisense',
+	тсл: 'tcl'
+};
+
+/** Кириллица → латиница для неизвестных алиасам названий («хайсенс» → khaisens). */
+const TRANSLITERATION: Record<string, string> = {
+	а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z',
+	и: 'i', й: 'i', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r',
+	с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh',
+	щ: 'shch', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya'
+};
+
+/**
+ * Транслитерация кириллицы в латиницу. Нужна для неизвестных алиасам
+ * названий: без неё «мидеа» (есть в алиасах) работала бы, а «горенье» —
+ * нет. Возвращает исходную строку, если кириллицы в ней нет.
+ */
+export function ruToLat(value: string): string {
+	let out = '';
+	for (const char of normalizeText(value)) out += TRANSLITERATION[char] ?? char;
+	return out;
+}
+
+/**
+ * Варианты одного токена запроса: сам токен, алиас и транслитерация.
+ * Считается один раз до цикла по строкам каталога (40к строк): иначе
+ * нормализация повторялась бы на каждом товаре.
+ */
+function tokenVariants(token: string): string[] {
+	const variants = [token];
+	const alias = BRAND_ALIASES[token];
+	if (alias) variants.push(alias);
+	const latin = ruToLat(token);
+	if (latin !== token) variants.push(latin);
+	return variants;
 }
 
 /** Параметры, которые не влияют на товар: только их и убираем из ссылки. */
@@ -98,7 +176,9 @@ function matchRow(row: CatalogRow, text: TextQuery, url: UrlQuery | null): Match
 	const needle = text.raw;
 	if (exactSkuOrMpn(row, needle)) return { row, tier: TIER_EXACT, extraWords: 0 };
 	const hay = normalizeText(`${p.title} ${p.brand ?? ''} ${p.mpn ?? ''}`);
-	if (!text.words.every((w) => hay.includes(w))) return null;
+	// Слово запроса совпало, если в названии есть оно само, его алиас
+	// («айфон» → iphone) или транслитерация («хайсенс» → khaisens).
+	if (!text.variants.every((group) => group.some((w) => hay.includes(w)))) return null;
 	return { row, tier: TIER_WORDS, extraWords: hay.split(' ').length - text.words.length };
 }
 
@@ -124,7 +204,13 @@ export function searchCatalog(rows: CatalogRow[], query: string, limit: number):
 	const normalized = normalizeText(query);
 	if (!normalized || limit <= 0) return [];
 	const url = parseUrlQuery(query);
-	const text: TextQuery = { kind: 'text', words: normalized.split(' '), raw: normalized };
+	const words = normalized.split(' ');
+	const text: TextQuery = {
+		kind: 'text',
+		words,
+		variants: words.map(tokenVariants),
+		raw: normalized
+	};
 	const matches: Match[] = [];
 	for (const row of rows) {
 		const m = matchRow(row, text, url);
