@@ -35,13 +35,28 @@ jobs:
         id: db
         uses: actions/cache/restore@v4
         with:
-          path: data/skidki.sqlite3
-          key: skidki-db-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: skidki-db-
+          # Кэшируем СЖАТЫЙ файл: несжатая база ~57 МБ 12 раз в сутки
+          # вытесняла кэш GitHub. Оба пути в path — чтобы первый запуск
+          # после деплоя подхватил старую несжатую базу, а не начал с нуля.
+          path: |
+            data/skidki.sqlite3
+            data/skidki.sqlite3.gz
+          key: skidki-db-gz-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            skidki-db-gz-
+            skidki-db-
+
+      - name: Распаковать базу
+        # Старый кэш содержит sqlite3, новый — только .gz.
+        run: |
+          mkdir -p data
+          if [ -f data/skidki.sqlite3.gz ] && [ ! -f "$SKIDKI_DB" ]; then
+            gzip -dc data/skidki.sqlite3.gz > "$SKIDKI_DB"
+            echo "::notice title=База::распакована из data/skidki.sqlite3.gz"
+          fi
 
       - name: Состояние базы
         run: |
-          mkdir -p data
           if [ -f "$SKIDKI_DB" ]; then
             ls -la "$SKIDKI_DB"
             echo "::notice title=База::восстановлена из ${{ steps.db.outputs.cache-matched-key }}"
@@ -97,21 +112,26 @@ jobs:
           path: web/static/data
           retention-days: 3
 
-      - name: Сохранить базу
+      - name: Сжать базу для кэша
         # Наблюдения и недоставленные алерты переживают отказ Telegram.
         if: always() && hashFiles('data/skidki.sqlite3') != ''
+        run: gzip -c "$SKIDKI_DB" > data/skidki.sqlite3.gz
+
+      - name: Сохранить базу
+        if: always() && hashFiles('data/skidki.sqlite3.gz') != ''
         uses: actions/cache/save@v4
         with:
-          path: data/skidki.sqlite3
-          key: skidki-db-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data/skidki.sqlite3.gz
+          key: skidki-db-gz-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Резервная копия базы
-        # Страховка на случай потери кэша: базу можно скачать из артефакта запуска.
-        if: always()
+        # Страховка на случай потери кэша. Артефакт сжатый: скачанный
+        # skidki-db.gz распаковывается `gzip -dc skidki-db.gz > skidki.sqlite3`.
+        if: always() && hashFiles('data/skidki.sqlite3.gz') != ''
         uses: actions/upload-artifact@v4
         with:
           name: skidki-db
-          path: data/skidki.sqlite3
+          path: data/skidki.sqlite3.gz
           retention-days: 7
           if-no-files-found: ignore
 

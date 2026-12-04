@@ -341,7 +341,7 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 						<ArrowRightLeft size={14} /> {offersLoading ? 'Загружаем…' : 'Сравнить цены'}
 					</button>
 				{/if}
-				<button onclick={toggleFav} class="item-btn" class:on={fav}><Heart size={14} fill={fav ? 'currentColor' : 'none'} /> {fav ? 'В избранном' : 'В избранное'}</button>
+				<button onclick={toggleFav} class="item-btn" class:on={fav} aria-pressed={fav}><Heart size={14} fill={fav ? 'currentColor' : 'none'} /> {fav ? 'В избранном' : 'В избранное'}</button>
 				<button onclick={shareItem} class="item-btn">{#if copiedItem}<Check size={14} /> Скопировано{:else}<Share2 size={14} /> Поделиться{/if}</button>
 				<button onclick={copyLink} class="item-btn">{#if copiedLink}<Check size={14} />{:else}<Copy size={14} />{/if} Ссылка</button>
 			</div>

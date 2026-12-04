@@ -11,6 +11,10 @@ const tabBar = fs.readFileSync(path.join(root, 'src/lib/components/TabBar.svelte
 const layout = fs.readFileSync(path.join(root, 'src/routes/+layout.svelte'), 'utf8');
 const homePage = fs.readFileSync(path.join(root, 'src/routes/+page.svelte'), 'utf8');
 const palette = fs.readFileSync(path.join(root, 'src/lib/components/CommandPalette.svelte'), 'utf8');
+const priceChart = fs.readFileSync(path.join(root, 'src/lib/components/PriceChart.svelte'), 'utf8');
+const itemPage = fs.readFileSync(path.join(root, 'src/routes/item/+page.svelte'), 'utf8');
+const dealsPage = fs.readFileSync(path.join(root, 'src/routes/deals/+page.svelte'), 'utf8');
+const appHtml = fs.readFileSync(path.join(root, 'src/app.html'), 'utf8');
 
 /** Значения hex-токенов внутри первого блока, начинающегося с `selector {`. */
 function tokens(selector: string): Record<string, string> {
@@ -178,4 +182,43 @@ test('текстовые акцентные бейджи используют к
 		assert.match(body, /background:\s*var\(--accent-strong\)/, `${name}: старый фон бейджа`);
 		assert.match(body, /color:\s*#fff/, `${name}: текст бейджа должен остаться белым`);
 	}
+});
+
+/* ===== IMP-08: доступность графика и ARIA ===== */
+
+test('PriceChart: график — role="img" с информативным aria-label', () => {
+	assert.match(priceChart, /role="img"/, 'нет role="img"');
+	assert.match(priceChart, /aria-label=\{ariaLabel\}/, 'aria-label не привязан к сводке');
+	assert.match(priceChart, /График истории цены/, 'в сводке нет описания графика');
+	// Склонение: «1 точка», «2 точки», «5 точек» — без «1 точек».
+	assert.match(priceChart, /точка.*точки.*точек/s, 'нет склонения для числа точек');
+});
+
+test('PriceChart: prefers-reduced-motion отключает анимацию', () => {
+	assert.match(priceChart, /prefers-reduced-motion: reduce/, 'не читается настройка движения');
+	assert.match(priceChart, /animationDuration/, 'анимация не управляется флагом');
+});
+
+test('item: кнопка избранного сообщает состояние через aria-pressed', () => {
+	assert.match(itemPage, /aria-pressed=\{fav\}/, 'нет aria-pressed на избранном');
+});
+
+test('layout: баннер ошибки загрузки данных — role="alert"', () => {
+	const banner = layout.slice(layout.indexOf('{#if dashboard.error}'));
+	assert.match(banner.slice(0, 200), /role="alert"/, 'баннер ошибки не объявлен alert');
+});
+
+test('deals: счётчик найденного обновляется через aria-live', () => {
+	const pill = dealsPage.slice(dealsPage.indexOf('class="found-pill"') - 40);
+	assert.match(pill.slice(0, 80), /aria-live="polite"/, 'нет aria-live на счётчике');
+});
+
+test('CSP: скрипты только свои, внешние — лишь шрифты Google', () => {
+	assert.match(appHtml, /http-equiv="Content-Security-Policy"/, 'нет CSP-мета');
+	assert.match(appHtml, /default-src 'self'/, "нет default-src 'self'");
+	assert.match(appHtml, /object-src 'none'/, 'object-src не запрещён');
+	assert.match(appHtml, /base-uri 'self'/, 'base-uri не ограничен');
+	// Шрифтам Google — стили и файлы шрифтов, но не скрипты.
+	assert.match(appHtml, /style-src 'self' 'unsafe-inline' https:\/\/fonts\.googleapis\.com/);
+	assert.match(appHtml, /font-src 'self' https:\/\/fonts\.gstatic\.com/);
 });

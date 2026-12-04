@@ -25,11 +25,24 @@ jobs:
 
       - name: База из кэша
         # Базы нет — сторож увидит «ни одного обхода» и поднимет тревогу, это верно.
+        # Оба пути: новый кэш хранит .gz, старый — несжатый sqlite3.
         uses: actions/cache/restore@v4
         with:
-          path: data/skidki.sqlite3
-          key: skidki-db-watchdog-${{ github.run_id }}
-          restore-keys: skidki-db-
+          path: |
+            data/skidki.sqlite3
+            data/skidki.sqlite3.gz
+          key: skidki-db-gz-watchdog-${{ github.run_id }}
+          restore-keys: |
+            skidki-db-gz-
+            skidki-db-
+
+      - name: Распаковать базу
+        run: |
+          mkdir -p data
+          if [ -f data/skidki.sqlite3.gz ] && [ ! -f "$SKIDKI_DB" ]; then
+            gzip -dc data/skidki.sqlite3.gz > "$SKIDKI_DB"
+            echo "::notice title=База::распакована из data/skidki.sqlite3.gz"
+          fi
 
       - uses: actions/setup-python@v5
         with:

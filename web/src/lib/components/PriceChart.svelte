@@ -14,6 +14,17 @@
 	let chartEl: HTMLDivElement | undefined = $state();
 	let chart: EChartsType | undefined;
 
+	/** Текстовый эквивалент графика: canvas/скринридер сам по себе не читаем. */
+	let ariaLabel = $derived.by(() => {
+		const prices = data.map((p) => p.price).filter((v) => Number.isFinite(v));
+		if (!prices.length) return 'График истории цены: данных пока нет';
+		const min = Math.min(...prices);
+		const max = Math.max(...prices);
+		const n = data.length;
+		const word = n === 1 ? 'точка' : n >= 2 && n <= 4 ? 'точки' : 'точек';
+		return `График истории цены: ${n} ${word}, от ${formatPrice(min)} до ${formatPrice(max)}`;
+	});
+
 	type GradientCtor = typeof import('echarts/core').graphic.LinearGradient;
 	type EChartsRuntime = {
 		init: typeof import('echarts/core').init;
@@ -43,7 +54,8 @@
 		LinearGradient: GradientCtor,
 		dark: boolean,
 		points: PricePoint[],
-		fmt?: (label: string) => string
+		fmt?: (label: string) => string,
+		animation = true
 	): EChartsOption {
 		const labels = points.map((p) => (fmt ? fmt(p.date) : p.date));
 		const prices = points.map((p) => p.price);
@@ -59,6 +71,9 @@
 		const accent = dark ? '#ff6b4a' : '#ff3b1f';
 		return {
 			backgroundColor: 'transparent',
+			// prefers-reduced-motion: без анимации появления/переходов.
+			animation,
+			animationDuration: animation ? 400 : 0,
 			grid: { top: hasOld ? 30 : 14, right: 16, bottom: 28, left: 56 },
 			legend: hasOld
 				? { top: 0, right: 0, itemWidth: 14, itemHeight: 2, textStyle: { color: ink, fontSize: 11 }, data: ['Цена', 'На ценнике'] }
@@ -147,7 +162,9 @@
 		void loadECharts().then((rt) => {
 			if (cancelled || !el.isConnected) return;
 			chart = chart ?? rt.init(el);
-			chart.setOption(buildOption(rt.LinearGradient, dark, points, fmt), true);
+			const reduced = typeof window !== 'undefined'
+				&& window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+			chart.setOption(buildOption(rt.LinearGradient, dark, points, fmt, !reduced), true);
 		}).catch((error) => {
 			// Чанк графика не догрузился: сбрасываем промис, чтобы следующий
 			// прогон эффекта (смена темы/данных) повторил попытку.
@@ -175,4 +192,10 @@
 	});
 </script>
 
-<div bind:this={chartEl} style="height: {height}px" class="w-full"></div>
+<div
+	bind:this={chartEl}
+	role="img"
+	aria-label={ariaLabel}
+	style="height: {height}px"
+	class="w-full"
+></div>

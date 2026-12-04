@@ -34,7 +34,7 @@
 	<Header onsearch={() => (paletteOpen = true)} />
 	<main class="app-main flex-1 w-full" id="main-content">
 		{#if dashboard.error}
-			<div class="mb-4 rounded-2xl px-4 py-3 text-sm flex items-center gap-2" style="background:var(--accent-2); border:1px solid color-mix(in srgb, var(--accent) 22%, transparent); color:var(--accent-ink)">
+			<div role="alert" class="mb-4 rounded-2xl px-4 py-3 text-sm flex items-center gap-2" style="background:var(--accent-2); border:1px solid color-mix(in srgb, var(--accent) 22%, transparent); color:var(--accent-ink)">
 				Не удалось загрузить данные: {dashboard.error}. Обновится автоматически.
 			</div>
 		{/if}

@@ -142,7 +142,7 @@
 			<strong>нарисована</strong> или пока <strong>без истории</strong>. Фильтры сохраняются в ссылке.
 		</p>
 	</div>
-	<div class="found-pill">
+	<div class="found-pill" aria-live="polite">
 		<span>Найдено</span><strong>{filtered.length}</strong><span>из {dashboard.deals.length}</span>
 	</div>
 </div>

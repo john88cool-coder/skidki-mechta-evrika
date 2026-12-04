@@ -5,6 +5,16 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="color-scheme" content="light dark" />
 		<meta name="theme-color" content="#0a0f0d" />
+		<!--
+			CSP: всё своё, внешние только шрифты Google. 'unsafe-inline' нужен
+			SvelteKit для inline-бутстрапа и Tailwind для inline-стилей; скриптов
+			из других источников нет. object/base ограничены — XSS-поверхность
+			минимальна без ломки предзагрузки данных и canvas ECharts.
+		-->
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+		/>
 		<meta name="description" content="Skidki — мониторинг скидок в магазинах Казахстана. История цен, честная скидка, лучший выбор. 6 магазинов, обход несколько раз в день." />
 		<meta name="keywords" content="скидки Казахстан, цены, Мечта, Технодом, Сулпак, Эврика, Kaspi, Wildberries, мониторинг цен" />
 		<meta property="og:type" content="website" />

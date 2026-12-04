@@ -6,6 +6,11 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Минимальные права: тесты только читают репозиторий. Явное ограничение
+# защищает от расширенных GITHUB_TOKEN по умолчанию.
+permissions:
+  contents: read
+
 jobs:
   pytest:
     runs-on: ubuntu-latest
