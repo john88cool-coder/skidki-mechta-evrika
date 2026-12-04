@@ -35,6 +35,8 @@ CREATE TABLE IF NOT EXISTS products (
     mpn           TEXT,
     rating        REAL,
     reviews_count INTEGER,
+    bonus              INTEGER,
+    installment_months INTEGER,
     first_seen    TEXT NOT NULL,
     last_seen     TEXT NOT NULL
 );
@@ -212,6 +214,11 @@ def _migrate(conn: sqlite3.Connection) -> None:
         conn.execute("ALTER TABLE products ADD COLUMN rating REAL")
     if "reviews_count" not in columns:
         conn.execute("ALTER TABLE products ADD COLUMN reviews_count INTEGER")
+    # OPP-01: бонусы/кэшбэк в тенге и срок рассрочки 0-0-N.
+    if "bonus" not in columns:
+        conn.execute("ALTER TABLE products ADD COLUMN bonus INTEGER")
+    if "installment_months" not in columns:
+        conn.execute("ALTER TABLE products ADD COLUMN installment_months INTEGER")
     # QW-05: индекс по артикулу — после миграции колонки. Частичный: mpn
     # заполнен не у всех магазинов, пустые значения в индексе бесполезны.
     conn.execute(
@@ -268,8 +275,9 @@ def save_products(
 
     conn.executemany(
         """INSERT INTO products (identity, shop, title, brand, category, url, grp, image,
-                                 mpn, rating, reviews_count, first_seen, last_seen)
-           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
+                                 mpn, rating, reviews_count, bonus, installment_months,
+                                 first_seen, last_seen)
+           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
            ON CONFLICT(identity) DO UPDATE SET
                title = excluded.title,
                brand = COALESCE(excluded.brand, products.brand),
@@ -280,11 +288,14 @@ def save_products(
                mpn = COALESCE(excluded.mpn, products.mpn),
                rating = COALESCE(excluded.rating, products.rating),
                reviews_count = COALESCE(excluded.reviews_count, products.reviews_count),
+               bonus = COALESCE(excluded.bonus, products.bonus),
+               installment_months = COALESCE(excluded.installment_months, products.installment_months),
                last_seen = excluded.last_seen""",
         [
             (
                 p.identity, p.shop, p.title, p.brand, p.category, p.url, p.group,
-                p.image, p.mpn, p.rating, p.reviews_count, stamp, stamp,
+                p.image, p.mpn, p.rating, p.reviews_count, p.bonus,
+                p.installment_months, stamp, stamp,
             )
             for p in items
         ],
@@ -511,7 +522,7 @@ def current_deals(
     """
     rows = conn.execute(
         """SELECT p.identity, p.shop, p.title, p.brand, p.category, p.url, p.grp, p.image,
-                  p.mpn, p.rating, p.reviews_count,
+                  p.mpn, p.rating, p.reviews_count, p.bonus, p.installment_months,
                   s.price, s.old_price, s.in_stock, s.stock_note
            FROM products p
            JOIN spans s ON s.id = (
@@ -553,7 +564,7 @@ def price_drop_candidates(
                SELECT identity, MAX(price) AS peak FROM spans
                WHERE in_stock = 1 AND last_seen >= ? GROUP BY identity)
            SELECT p.identity, p.shop, p.title, p.brand, p.category, p.url, p.grp, p.image,
-                  p.mpn, p.rating, p.reviews_count,
+                  p.mpn, p.rating, p.reviews_count, p.bonus, p.installment_months,
                   s.price, s.old_price, s.in_stock, s.stock_note, peak.peak
            FROM products p
            JOIN peak ON peak.identity = p.identity
@@ -593,6 +604,8 @@ def _product(row: sqlite3.Row) -> Product:
         mpn=row["mpn"] if "mpn" in keys else None,
         rating=row["rating"] if "rating" in keys else None,
         reviews_count=row["reviews_count"] if "reviews_count" in keys else None,
+        bonus=row["bonus"] if "bonus" in keys else None,
+        installment_months=row["installment_months"] if "installment_months" in keys else None,
     )
 
 
@@ -603,7 +616,7 @@ def active_catalog_products(conn: sqlite3.Connection) -> list[Product]:
     """
     rows = conn.execute(
         """SELECT p.identity, p.shop, p.title, p.brand, p.category, p.url, p.grp, p.image,
-                  p.mpn, p.rating, p.reviews_count,
+                  p.mpn, p.rating, p.reviews_count, p.bonus, p.installment_months,
                   s.price, s.old_price, s.in_stock, s.stock_note
            FROM products p
            JOIN (
@@ -635,7 +648,7 @@ def catalog_products_for_shop(
     prefix = f"{shop}:"
     rows = conn.execute(
         """SELECT p.identity, p.shop, p.title, p.brand, p.category, p.url, p.grp, p.image,
-                  p.mpn, p.rating, p.reviews_count,
+                  p.mpn, p.rating, p.reviews_count, p.bonus, p.installment_months,
                   s.price, s.old_price, s.in_stock, s.stock_note, s.last_seen
            FROM products p
            JOIN (
@@ -737,7 +750,7 @@ def take_queue(conn: sqlite3.Connection, since: datetime) -> list[Queued]:
     rows = conn.execute(
         """SELECT q.identity, q.price AS queued_price, q.signals, q.found_at,
                   p.shop, p.title, p.brand, p.category, p.url, p.grp,
-                  p.image, p.mpn, p.rating, p.reviews_count,
+                  p.image, p.mpn, p.rating, p.reviews_count, p.bonus, p.installment_months,
                   s.price, s.old_price, s.in_stock, s.stock_note, s.last_seen
            FROM queue q
            JOIN products p ON p.identity = q.identity
@@ -1115,7 +1128,7 @@ def find_product(conn: sqlite3.Connection, shop: str, sku: str) -> Product | Non
     """Позиция локальной базы по точной паре (shop, sku); без отрезка цена 0."""
     row = conn.execute(
         """SELECT p.identity, p.shop, p.title, p.brand, p.category, p.url, p.grp, p.image,
-                  p.mpn, p.rating, p.reviews_count,
+                  p.mpn, p.rating, p.reviews_count, p.bonus, p.installment_months,
                   s.price, s.old_price, s.in_stock, s.stock_note
            FROM products p
            LEFT JOIN spans s ON s.id = (
@@ -1143,7 +1156,7 @@ def search_products(conn: sqlite3.Connection, query: str, limit: int = 8) -> lis
         return []
     rows = conn.execute(
         """SELECT p.identity, p.shop, p.title, p.brand, p.category, p.url, p.grp, p.image,
-                  p.mpn, p.rating, p.reviews_count,
+                  p.mpn, p.rating, p.reviews_count, p.bonus, p.installment_months,
                   s.price, s.old_price, s.in_stock, s.stock_note, s.last_seen
            FROM products p
            JOIN (

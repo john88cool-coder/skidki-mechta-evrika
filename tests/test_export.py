@@ -228,3 +228,23 @@ def test_product_dict_carries_stock_note(tmp_path):
 
     latest = json.loads((out / "latest.json").read_text(encoding="utf-8"))
     assert latest["deals"][0]["product"]["stock_note"] == "на витрине"
+
+
+def test_product_dict_carries_bonus_and_installment(tmp_path):
+    """OPP-01: бонусы и срок рассрочки доходят до панели; None — как null."""
+    db = tmp_path / "perks.sqlite3"
+    out = tmp_path / "data"
+    from dataclasses import replace
+
+    item = replace(
+        product(50_000, sku="1", old_price=100_000), bonus=5_000, installment_months=24
+    )
+    with storage.connect(db) as conn:
+        storage.save_products(conn, [item], at=storage.now() - timedelta(hours=2))
+        storage.record_crawl(conn, "mechta", 1, True, None, at=storage.now() - timedelta(hours=2))
+        export.export_dashboard(conn, out)
+
+    latest = json.loads((out / "latest.json").read_text(encoding="utf-8"))
+    payload = latest["deals"][0]["product"]
+    assert payload["bonus"] == 5_000
+    assert payload["installment_months"] == 24

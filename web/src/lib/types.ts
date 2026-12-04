@@ -24,6 +24,10 @@ export interface Product {
 	inflated_gap?: number | null;
 	rating?: number | null;
 	reviews_count?: number | null;
+	/** Кэшбэк/бонусы магазина в тенге (0 < bonus < price). */
+	bonus?: number | null;
+	/** Максимальный срок рассрочки 0-0-N. */
+	installment_months?: number | null;
 }
 
 export interface ShopStatus {

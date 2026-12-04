@@ -64,6 +64,19 @@ def _stock_note(item: dict) -> str | None:
     return None
 
 
+def _installment_months(item: dict) -> int | None:
+    """Срок рассрочки из credit.months; значения < 2 не рассрочка."""
+    credit = item.get("credit")
+    if not isinstance(credit, dict):
+        return None
+    raw = credit.get("months")
+    try:
+        months = int(raw)
+    except (TypeError, ValueError):
+        return None
+    return months if months >= 2 else None
+
+
 def parse(data: dict, group: str | None = None) -> list[Product]:
     products: list[Product] = []
     for item in data.get("products") or []:
@@ -101,6 +114,7 @@ def parse(data: dict, group: str | None = None) -> list[Product]:
             mpn=bracket_article(" ".join(name.split())),
             rating=rating,
             reviews_count=reviews_count,
+            installment_months=_installment_months(item),
         ))
     return products
 

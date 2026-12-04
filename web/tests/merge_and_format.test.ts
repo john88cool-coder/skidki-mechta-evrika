@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mergeSnapshots } from '../src/lib/utils/merge.ts';
-import { groupLabel, safeExternalUrl, kaspiSearchUrl } from '../src/lib/utils/format.ts';
+import { effectivePrice, groupLabel, installmentLabel, safeExternalUrl, kaspiSearchUrl } from '../src/lib/utils/format.ts';
 
 test('groupLabel translates "other" to Russian label instead of raw slug', () => {
 	assert.equal(groupLabel('other'), '🗂 Прочее');
@@ -132,4 +132,28 @@ test('avg_discount = 0, когда подтверждённых скидок н�
 		stats: { total_products: 10, total_deals: 1, avg_discount: 80 }
 	};
 	assert.equal(mergeSnapshots(cloud, cloud)!.stats.avg_discount, 0);
+});
+
+test('effectivePrice: цена минус бонус только при 0 < bonus < price', () => {
+	assert.equal(effectivePrice(150_000, 5_000), 145_000);
+	assert.equal(effectivePrice(150_000, null), null);
+	assert.equal(effectivePrice(150_000, undefined), null);
+	assert.equal(effectivePrice(150_000, 0), null);
+	assert.equal(effectivePrice(150_000, -5_000), null);
+	assert.equal(effectivePrice(150_000, 150_000), null);
+	assert.equal(effectivePrice(150_000, 200_000), null);
+	assert.equal(effectivePrice(Number.NaN, 5_000), null);
+});
+
+test('installmentLabel: 0-0-N и платёж вверх до целого тенге', () => {
+	const label = installmentLabel(450_000, 12);
+	assert.ok(label);
+	assert.equal(label!.replace(/\u00a0/g, ' '), '0-0-12 · от 37 500 ₸/мес');
+	// 100 000 / 24 = 4166.67 → ceil 4167.
+	assert.equal(installmentLabel(100_000, 24)!.replace(/\u00a0/g, ' '), '0-0-24 · от 4 167 ₸/мес');
+	for (const months of [null, undefined, 0, 1, 1.5, -12]) {
+		assert.equal(installmentLabel(450_000, months as number | null | undefined), null);
+	}
+	assert.equal(installmentLabel(0, 12), null);
+	assert.equal(installmentLabel(-100_000, 12), null);
 });

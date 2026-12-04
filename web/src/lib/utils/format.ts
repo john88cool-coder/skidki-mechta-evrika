@@ -2,6 +2,26 @@ export function formatPrice(price: number): string {
 	return price.toLocaleString('ru-RU').replace(/,/g, ' ') + ' ₸';
 }
 
+/**
+ * Цена с учётом бонусов: price − bonus, только если бонус реально уменьшает
+ * цену (0 < bonus < price). Иначе null — показывать нечего.
+ */
+export function effectivePrice(price: number, bonus: number | null | undefined): number | null {
+	if (!Number.isFinite(price) || bonus == null || !Number.isFinite(bonus)) return null;
+	return bonus > 0 && bonus < price ? price - bonus : null;
+}
+
+/**
+ * Подпись рассрочки 0-0-N: «0-0-12 · от 37 500 ₸/мес». Срок — целое ≥ 2,
+ * платёж округляется вверх до целого тенге.
+ */
+export function installmentLabel(price: number, months: number | null | undefined): string | null {
+	if (!Number.isFinite(price) || price <= 0) return null;
+	if (months == null || !Number.isInteger(months) || months < 2) return null;
+	const perMonth = Math.ceil(price / months);
+	return `0-0-${months} · от ${formatPrice(perMonth)}/мес`;
+}
+
 export function formatPct(pct: number): string {
 	return `−${Math.round(pct)}%`;
 }

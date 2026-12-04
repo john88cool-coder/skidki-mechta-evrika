@@ -41,6 +41,9 @@ DATA_PRODUCT = re.compile(r"data-product='([^']+)'")
 CARD_URL = re.compile(r'<link itemprop="url" href="(/offer/[^"]+)"')
 OLD_PRICE = re.compile(r'class="old_price">\s*<span>([\d\s]+)\s*₸')
 CURRENT_PRICE = re.compile(r'class="current_price">\s*<span>([\d\s]+)\s*₸')
+# Кешбэк карточки: <div ... title="Кешбэк">+7 300 Б</div>. Баллы shop.kz
+# подписаны «Б»; в бонусной программе магазина балл равен тенге.
+CASHBACK = re.compile(r'title="Кешбэк">\s*\+\s*([\d\s\xa0]+)\s*Б', re.I)
 # Пагинация Битрикса отдаёт ссылки на первые страницы и на последнюю.
 PAGE_LINK = re.compile(r'PAGEN_1=(\d+)')
 
@@ -105,6 +108,10 @@ def parse_cards(html: str, group: str | None = None) -> list[Product]:
             price = _tenge(current.group(1))
         old_match = OLD_PRICE.search(segment)
         old = _tenge(old_match.group(1)) if old_match else None
+        cash = CASHBACK.search(segment)
+        bonus = _tenge(cash.group(1)) if cash else None
+        if bonus is not None and not (0 < bonus < price):
+            bonus = None
         variant = str(data.get("item_variant") or "").strip() or None
         products.append(Product(
             shop=SHOP,
@@ -120,6 +127,7 @@ def parse_cards(html: str, group: str | None = None) -> list[Product]:
             group=group,
             image=data.get("image") or None,
             mpn=variant,
+            bonus=bonus,
         ))
     return products
 

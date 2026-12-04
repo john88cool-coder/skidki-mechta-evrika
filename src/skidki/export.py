@@ -163,6 +163,9 @@ def _product_to_dict(p: Product, first_seen: str | None = None) -> dict:
         "mpn": p.mpn,
         "rating": p.rating,
         "reviews_count": p.reviews_count,
+        # OPP-01: бонусы в тенге и срок рассрочки 0-0-N; null — магазин не отдал.
+        "bonus": p.bonus,
+        "installment_months": p.installment_months,
         "first_seen": first_seen,
     }
 

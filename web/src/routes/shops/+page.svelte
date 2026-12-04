@@ -85,6 +85,7 @@
 			Какая доля скидок на ценниках подтверждается историей цены и сколько товаров в магазине реально подешевело. Честные — выше.
 			<a href="{base}/methodology">Как мы считаем</a>
 		</p>
+		<p class="region-note">Цены и наличие: Алматы</p>
 	</div>
 	<button onclick={() => dashboard.refresh()} class="reset-btn">
 		<RefreshCw size={14} class={dashboard.loading ? 'animate-spin' : ''} /> Обновить
@@ -148,6 +149,7 @@
 	.stat .sub a:hover { color: var(--ink); }
 	.page-description a { color: var(--ink-3); text-decoration: underline; text-underline-offset: 3px; }
 	.page-description a:hover { color: var(--ink); }
+	.region-note { margin-top: 6px; font-size: 12px; color: var(--ink-4); }
 	.best { display: inline-block; margin-top: 4px; font-family: var(--font-mono); font-size: 14px; color: var(--ink); text-decoration: none; }
 	.best b { color: var(--success); }
 	.best:hover { text-decoration: underline; text-underline-offset: 3px; }

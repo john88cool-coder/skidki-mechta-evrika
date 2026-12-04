@@ -4,7 +4,7 @@
 	import type { Deal } from '$lib/types';
 	import { dashboard, priceHistory } from '$lib/stores/data.svelte';
 	import { favorites, favId } from '$lib/stores/favorites.svelte';
-	import { formatPrice, formatPct, shopLabel, safeExternalUrl } from '$lib/utils/format';
+	import { formatPrice, formatPct, shopLabel, safeExternalUrl, effectivePrice, installmentLabel } from '$lib/utils/format';
 	import { verdictOf } from '$lib/utils/verdict';
 	import { ExternalLink, ImageOff, Clock3, Heart } from '@lucide/svelte';
 	import VerdictChip from './VerdictChip.svelte';
@@ -31,6 +31,25 @@
 	let failedImage = $state('');
 	let points = $derived(priceHistory.data?.history[`${product.shop}:${product.sku}`]?.points ?? []);
 	let source = $derived(dashboard.shops.find((s) => s.name === product.shop));
+	// Компактный чип: бонус в тенге и/или срок 0-0-N; подробности — в title.
+	let perk = $derived.by(() => {
+		const parts: string[] = [];
+		const effective = effectivePrice(product.price, product.bonus);
+		if (effective != null && product.bonus != null) parts.push(`+${formatPrice(product.bonus)}`);
+		const installment = installmentLabel(product.price, product.installment_months);
+		if (installment) parts.push(installment.split(' · ')[0]);
+		return parts.length ? parts.join(' · ') : null;
+	});
+	let perkTitle = $derived.by(() => {
+		const parts: string[] = [];
+		const effective = effectivePrice(product.price, product.bonus);
+		if (effective != null && product.bonus != null) {
+			parts.push(`Бонусы магазина: ${formatPrice(product.bonus)} · с учётом бонусов ${formatPrice(effective)}`);
+		}
+		const installment = installmentLabel(product.price, product.installment_months);
+		if (installment) parts.push(`Рассрочка ${installment}`);
+		return parts.join(' · ');
+	});
 	// Пояснение — только там, где вердикт расходится с ценником.
 	let hint = $derived(
 		verdict.kind === 'inflated' || verdict.kind === 'pumped' || verdict.kind === 'painted' ? verdict.hint : null
@@ -77,6 +96,9 @@
 			{:else if product.stock_note}
 				<!-- «на витрине»: товар есть, но не на складе — предупреждаем, не пугаем. -->
 				<span class="dc-note" title="Наличие от магазина">{product.stock_note}</span>
+			{/if}
+			{#if perk}
+				<span class="dc-perk" title={perkTitle}>{perk}</span>
 			{/if}
 		</div>
 		<h3><a class="dc-link" href={itemHref}>{product.title}</a></h3>
@@ -164,6 +186,12 @@
 		font-size: 11px; font-weight: 600; color: var(--warn);
 		background: var(--warn-bg); border: 1px solid var(--warn-line);
 		padding: 1px 7px; border-radius: 999px;
+	}
+	.dc-perk {
+		font-size: 10px; font-weight: 700; letter-spacing: 0.02em;
+		color: var(--ink-3); background: var(--paper-2);
+		border: 1px solid var(--line); padding: 1px 6px; border-radius: 999px;
+		white-space: nowrap;
 	}
 	.deal-card h3 {
 		margin-top: 8px;

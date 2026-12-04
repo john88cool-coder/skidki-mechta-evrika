@@ -7,6 +7,7 @@ from skidki.storage import (
     connect,
     daily_prices_for_shop,
     enqueue,
+    find_product,
     price_drop_candidates,
     prune,
     purge_invalid_prices,
@@ -32,20 +33,26 @@ def test_product_optional_metadata_fields_and_queue_roundtrip(tmp_path):
         mpn="Phoinix-B19L",
         rating=4.95,
         reviews_count=77,
+        bonus=5_000,
+        installment_months=24,
     )
     with connect(db) as conn:
         mode = conn.execute("PRAGMA journal_mode").fetchone()[0].lower()
         assert mode == "wal"
         save_products(conn, [item], at=t0)
+        found = find_product(conn, item.shop, item.sku)
         enqueue(conn, item.identity, item.price, '[{"signal": "скидка магазина", "base": 99990}]', at=t0)
         queued = take_queue(conn, since=t0 - timedelta(hours=1))
 
+    assert found is not None
+    assert (found.bonus, found.installment_months) == (5_000, 24)
     assert len(queued) == 1
     got = queued[0].product
     assert got.image == "https://api.technodom.kz/f3/api/v1/images/gt4.webp"
     assert got.mpn == "Phoinix-B19L"
     assert got.rating == 4.95
     assert got.reviews_count == 77
+    assert (got.bonus, got.installment_months) == (5_000, 24)
 
 
 def test_legacy_db_migrates_new_columns_and_watches_table(tmp_path):
@@ -71,7 +78,7 @@ def test_legacy_db_migrates_new_columns_and_watches_table(tmp_path):
     with connect(db) as conn:
         cols = {row[1] for row in conn.execute("PRAGMA table_info(products)")}
         tables = {row[0] for row in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-    assert {"grp", "image", "mpn", "rating", "reviews_count"} <= cols
+    assert {"grp", "image", "mpn", "rating", "reviews_count", "bonus", "installment_months"} <= cols
     assert "watches" in tables
 
 
@@ -193,8 +200,18 @@ def test_indexes_and_foreign_keys_are_added_to_existing_db(tmp_path):
     with connect(db) as conn:
         indexes = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='index'")}
         fk = conn.execute("PRAGMA foreign_keys").fetchone()[0]
+        # После ALTER старые базы принимают и читают новые поля.
+        save_products(
+            conn,
+            [Product(shop="mechta", sku="old", title="Old", price=10_000, url="https://x/old",
+                     bonus=700, installment_months=12)],
+            at=datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc),
+        )
+        migrated = find_product(conn, "mechta", "old")
     assert {"idx_products_shop", "idx_spans_last_seen", "idx_products_mpn"} <= indexes
     assert fk == 1
+    assert migrated is not None
+    assert (migrated.bonus, migrated.installment_months) == (700, 12)
 
 
 # ==================== OPP-09: долгосрочная дневная история ====================

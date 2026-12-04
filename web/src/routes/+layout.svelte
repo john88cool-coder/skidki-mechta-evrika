@@ -41,7 +41,7 @@
 		{@render children()}
 		<footer class="app-footer">
 			<span><strong style="color:var(--ink)">skidki</strong> · Наблюдаем за ценами в Казахстане · 6 магазинов · история каждой цены</span>
-			<span>₸ KZT · Актуальную цену и наличие проверяйте в магазине · <a href="{base}/methodology" style="color:var(--ink-3)">Как мы считаем</a> · <a href="{base}/data/deals.xml" rel="external" type="application/rss+xml" style="color:var(--ink-3)">RSS</a></span>
+			<span>₸ KZT · Цены и наличие: Алматы · Актуальную цену и наличие проверяйте в магазине · <a href="{base}/methodology" style="color:var(--ink-3)">Как мы считаем</a> · <a href="{base}/data/deals.xml" rel="external" type="application/rss+xml" style="color:var(--ink-3)">RSS</a></span>
 		</footer>
 	</main>
 </div>

@@ -70,6 +70,24 @@ def parse_categories(sitemap_xml: str) -> list[str]:
     return keywords
 
 
+def _installment_months(item: dict) -> int | None:
+    """Максимальный срок рассрочки из credits.loansData[].month_count."""
+    credits = item.get("credits")
+    if not isinstance(credits, dict):
+        return None
+    months: list[int] = []
+    for loan in credits.get("loansData") or []:
+        if not isinstance(loan, dict):
+            continue
+        try:
+            value = int(loan.get("month_count"))
+        except (TypeError, ValueError):
+            continue
+        if value >= 2:
+            months.append(value)
+    return max(months) if months else None
+
+
 def parse(data: dict, group: str, category: str | None = None) -> list[Product]:
     payload = data.get("data") or {}
     crumbs = payload.get("breadcrumbs") or []
@@ -110,6 +128,7 @@ def parse(data: dict, group: str, category: str | None = None) -> list[Product]:
             mpn=bracket_article(" ".join(str(title).split())),
             rating=round(float(rating_raw), 2) if rating_raw and float(rating_raw) > 0 else None,
             reviews_count=int(rev_raw) if rev_raw is not None else None,
+            installment_months=_installment_months(item),
         ))
     return products
 

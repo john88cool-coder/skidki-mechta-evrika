@@ -3,7 +3,7 @@
 	import { dashboard, loadCatalogItem } from '$lib/stores/data.svelte';
 	import { itemBackHref, priceViewOf, baseDelta, recentPrices, formatChange, historyPointsForRange, type ItemCard, type PriceRange } from '$lib/utils/history';
 	import PriceChart from '$lib/components/PriceChart.svelte';
-	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl } from '$lib/utils/format';
+	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl, effectivePrice, installmentLabel } from '$lib/utils/format';
 	import { verdictOf } from '$lib/utils/verdict';
 	import { relatedDeals } from '$lib/utils/related';
 import { partialOffers, offersVisibleFor, type OffersState } from '$lib/utils/catalog-offers';
@@ -44,6 +44,9 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	/** Диапазон графика: по умолчанию окно 35 дней, «За год» — при long_points. */
 	let chartRange = $state<PriceRange>('35d');
 	let chartPoints = $derived(card ? historyPointsForRange(card, chartRange) : []);
+	/** Кэшбэк/рассрочка — только валидные значения, иначе бейджей нет. */
+	let bonusEffective = $derived(card ? effectivePrice(card.product.price, card.product.bonus) : null);
+	let installmentText = $derived(card ? installmentLabel(card.product.price, card.product.installment_months) : null);
 
 	$effect(() => {
 		const tick = retryTick; // повтор по кнопке перезапускает загрузку того же товара
@@ -333,6 +336,15 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 					<del class="font-mono text-sm" style="color:var(--ink-4)" title="Зачёркнутая цена магазина">{formatPrice(card.product.old_price)}</del>
 				{/if}
 			</div>
+			<div class="perk-row">
+				{#if bonusEffective != null && card.product.bonus != null}
+					<span class="perk-badge">+{formatPrice(card.product.bonus)} бонусами · с учётом бонусов {formatPrice(bonusEffective)}</span>
+				{/if}
+				{#if installmentText}
+					<span class="perk-badge">{installmentText}</span>
+				{/if}
+				<span class="city-note">Цены и наличие: Алматы</span>
+			</div>
 			<div class="item-actions mt-4 flex flex-wrap gap-2">
 				{#if view?.kind !== 'delisted' && storeUrl}
 					<a href={storeUrl} target="_blank" rel="noopener noreferrer" class="item-btn primary"><ExternalLink size={14} /> В магазин</a>
@@ -552,6 +564,15 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 .range-btn[aria-pressed='true'] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
 .range-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .stat-note { font-size: 11px; margin-top: 4px; color: var(--ink-4); }
+.perk-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 10px; }
+.perk-badge {
+	display: inline-flex; align-items: center; gap: 4px;
+	padding: 5px 10px; border-radius: 999px;
+	font-size: 12px; font-weight: 600; line-height: 1.2;
+	background: var(--success-bg); color: var(--success);
+	border: 1px solid color-mix(in srgb, var(--success) 22%, transparent);
+}
+.city-note { font-size: 12px; color: var(--ink-4); }
 .state-pill {
 	display: inline-flex; align-items: center; gap: 6px;
 	font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px;

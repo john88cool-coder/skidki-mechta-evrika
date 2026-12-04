@@ -30,6 +30,8 @@ class Product:
     mpn: str | None = None  # заводской партномер для межмагазинного матчинга
     rating: float | None = None  # оценка покупателей в шкале 0.0..5.0
     reviews_count: int | None = None  # число отзывов
+    bonus: int | None = None  # кэшбэк/бонусы магазина в тенге (0 < bonus < price)
+    installment_months: int | None = None  # максимальный срок рассрочки 0-0-N
 
     @property
     def identity(self) -> str:

@@ -1,3 +1,7 @@
+import json
+
+from conftest import FIXTURES
+
 from skidki.parsers import alser, evrika, mechta, shopkz, sulpak, technodom
 
 
@@ -194,3 +198,60 @@ def test_evrika_infers_brand_from_title_when_missing_in_html():
     assert [p.brand for p in items] == ["Ray-Ban", "Яндекс"]
     # Артикул в скобках — если сеть его указала (в этих карточках — нет).
     assert all(p.mpn is None for p in items)
+
+
+# ==================== OPP-01: бонусы и рассрочка в реальных фикстурах ====================
+
+
+def test_technodom_fixture_extracts_cashback_and_0_0_24():
+    data = json.loads((FIXTURES / "technodom_products.json").read_text(encoding="utf-8"))
+    items = technodom.parse(data)
+    assert [(p.sku, p.bonus, p.installment_months) for p in items] == [
+        ("273887", 2_499, 24),
+        ("281516", 749, None),
+        ("284773", None, 24),
+    ]
+    assert all(p.bonus is None or 0 < p.bonus < p.price for p in items)
+
+
+def test_mechta_fixture_extracts_credit_months():
+    data = json.loads((FIXTURES / "mechta_products.json").read_text(encoding="utf-8"))
+    items = mechta.parse(data)
+    assert [p.installment_months for p in items] == [12, 12, None, 12, 12]
+    # Бонусов в карточках mechta нет — ничего не выдумываем.
+    assert all(p.bonus is None for p in items)
+
+
+def test_alser_fixture_extracts_loan_months():
+    data = json.loads((FIXTURES / "alser_catalog.json").read_text(encoding="utf-8"))
+    items = alser.parse(data, group="computers")
+    assert [p.installment_months for p in items] == [24, 24]
+    assert all(p.bonus is None for p in items)
+
+
+def test_shopkz_fixture_extracts_cashback_bonus():
+    html = (FIXTURES / "shopkz_listing.html").read_text(encoding="utf-8")
+    items = shopkz.parse_cards(html)
+    assert [(p.sku, p.bonus) for p in items if p.bonus] == [
+        ("1725967", 7_300),
+        ("1725965", 6_900),
+    ]
+    assert all(p.bonus is None or 0 < p.bonus < p.price for p in items)
+    assert all(p.installment_months is None for p in items)
+
+
+def test_sulpak_and_evrika_fixtures_have_no_usable_bonus_or_installment():
+    """sulpak отдаёт bonusModel.bonus=0/cashback=null и priceCredit без срока;
+    evrika не отдаёт ни бонусов, ни рассрочки — поля остаются None."""
+    listing = (FIXTURES / "sulpak_listing.html").read_text(encoding="utf-8")
+    ajax = json.loads((FIXTURES / "sulpak_ajax.json").read_text(encoding="utf-8"))
+    for products in (
+        sulpak.parse_blocks(listing),
+        sulpak.parse_blocks(ajax["products"]),
+    ):
+        assert products
+        assert all(p.bonus is None and p.installment_months is None for p in products)
+
+    evrika_html = (FIXTURES / "evrika_category.html").read_text(encoding="utf-8")
+    evrika_items, _ = evrika.parse_page(evrika_html, group="phones")
+    assert all(p.bonus is None and p.installment_months is None for p in evrika_items)
