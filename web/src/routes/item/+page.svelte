@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { dashboard, loadCatalogItem } from '$lib/stores/data.svelte';
-	import { itemBackHref, priceViewOf, baseDelta, recentPrices, formatChange, type ItemCard } from '$lib/utils/history';
+	import { itemBackHref, priceViewOf, baseDelta, recentPrices, formatChange, historyPointsForRange, type ItemCard, type PriceRange } from '$lib/utils/history';
 	import PriceChart from '$lib/components/PriceChart.svelte';
 	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl } from '$lib/utils/format';
 	import { verdictOf } from '$lib/utils/verdict';
@@ -41,6 +41,9 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	let failed = $state<{ kind: 'missing' } | { kind: 'unavailable'; reason: string | null } | null>(null);
 	let loading = $state(true);
 	let retryTick = $state(0);
+	/** Диапазон графика: по умолчанию окно 35 дней, «За год» — при long_points. */
+	let chartRange = $state<PriceRange>('35d');
+	let chartPoints = $derived(card ? historyPointsForRange(card, chartRange) : []);
 
 	$effect(() => {
 		const tick = retryTick; // повтор по кнопке перезапускает загрузку того же товара
@@ -50,6 +53,7 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 		// только для активной пары (запоздавший ответ получает stale и отбрасывается).
 		card = null;
 		failed = null;
+		chartRange = '35d'; // новый товар открывается в окне 35 дней
 		offersState = null; // блок офферов предыдущего товара не показываем
 		offersError = null;
 		offersForIdentity = null;
@@ -440,15 +444,29 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	{#if card.stats}
 		<section class="stat-grid" style="margin-bottom:20px">
 			<div class="stat-card"><p>Обычная цена</p><p style="color:var(--ink)">{view?.basePrice != null ? formatPrice(view.basePrice) : '—'}</p></div>
-			<div class="stat-card"><p>Минимум за 35 дней</p><p style="color:var(--success)">{card.stats.min90d != null ? formatPrice(card.stats.min90d) : '—'}</p></div>
+			<div class="stat-card">
+				<p>Минимум за 35 дней</p>
+				<p style="color:var(--success)">{card.stats.min90d != null ? formatPrice(card.stats.min90d) : '—'}</p>
+				{#if card.min365d != null && card.min365d !== card.stats.min90d}
+					<p class="stat-note">Минимум за год: {formatPrice(card.min365d)}</p>
+				{/if}
+			</div>
 			<div class="stat-card"><p>Дней с этой ценой</p><p style="color:var(--ink)">{card.stats.daysAtCurrent ?? '—'}</p></div>
 		</section>
 	{/if}
 
 	{#if card.points.length}
 		<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
-			<h2 class="text-sm font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><TrendingDown size={14} /> История цены</h2>
-			<div class="mt-4"><PriceChart data={card.points} height={260} labelFormatter={(d) => (d.length >= 10 ? formatDate(d) : d)} /></div>
+			<div class="chart-head">
+				<h2 class="text-sm font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><TrendingDown size={14} /> История цены</h2>
+				{#if card.longPoints.length}
+					<div class="range-switch" role="group" aria-label="Диапазон истории цены">
+						<button type="button" class="range-btn" aria-pressed={chartRange === '35d'} onclick={() => (chartRange = '35d')}>35 дней</button>
+						<button type="button" class="range-btn" aria-pressed={chartRange === 'year'} onclick={() => (chartRange = 'year')}>За год</button>
+					</div>
+				{/if}
+			</div>
+			<div class="mt-4"><PriceChart data={chartPoints} height={260} labelFormatter={(d) => (d.length >= 10 ? formatDate(d) : d)} /></div>
 		</section>
 
 		<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
@@ -518,6 +536,22 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	font-family: inherit;
 }
 .watch-input:focus { outline: none; border-color: var(--ink-3); }
+.chart-head {
+	display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+.range-switch {
+	display: inline-flex; gap: 2px; padding: 2px; border-radius: 999px;
+	background: var(--paper-2); border: 1px solid var(--line);
+}
+.range-btn {
+	border: 0; background: transparent; color: var(--ink-3); cursor: pointer;
+	font: inherit; font-size: 12px; font-weight: 600; line-height: 1;
+	padding: 6px 10px; border-radius: 999px;
+}
+.range-btn:hover { color: var(--ink); }
+.range-btn[aria-pressed='true'] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
+.range-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.stat-note { font-size: 11px; margin-top: 4px; color: var(--ink-4); }
 .state-pill {
 	display: inline-flex; align-items: center; gap: 6px;
 	font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px;

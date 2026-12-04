@@ -56,6 +56,18 @@ CREATE INDEX IF NOT EXISTS idx_spans_identity ON spans(identity, last_seen);
 CREATE INDEX IF NOT EXISTS idx_products_shop ON products(shop);
 CREATE INDEX IF NOT EXISTS idx_spans_last_seen ON spans(last_seen);
 
+-- Долгосрочная дневная история: spans старше retention удаляются, но дневные
+-- min/max живут до года. Без FK на products: история переживает временное
+-- исчезновение товара из каталога и возврат. День — UTC 'YYYY-MM-DD'.
+CREATE TABLE IF NOT EXISTS daily_prices (
+    identity  TEXT    NOT NULL,
+    day       TEXT    NOT NULL,
+    min_price INTEGER NOT NULL,
+    max_price INTEGER NOT NULL,
+    PRIMARY KEY (identity, day)
+);
+CREATE INDEX IF NOT EXISTS idx_daily_prices_day ON daily_prices(day);
+
 -- Найденные находки. delivered_at = NULL — найдена, но не доставлена:
 -- дедупликацию расходуют только доставленные (урок gpu-deals).
 CREATE TABLE IF NOT EXISTS alerts (
@@ -378,6 +390,30 @@ def histories_for_shop(
     grouped: dict[str, list[Span]] = {}
     for row in rows:
         grouped.setdefault(row["identity"], []).append(_span(row))
+    return grouped
+
+
+def daily_prices_for_shop(
+    conn: sqlite3.Connection, shop: str, since_day: str
+) -> dict[str, list[tuple[str, int, int]]]:
+    """Дневные min/max магазина не старше `since_day`, по identity.
+
+    Один пакетный запрос на магазин (без N+1): диапазон identity использует
+    первичный ключ (identity, day), поэтому сортировка по дню бесплатна.
+    """
+    prefix = f"{shop}:"
+    rows = conn.execute(
+        """SELECT identity, day, min_price, max_price
+           FROM daily_prices
+           WHERE identity >= ? AND identity < ? AND day >= ?
+           ORDER BY identity, day""",
+        (prefix, f"{shop};", since_day),
+    ).fetchall()
+    grouped: dict[str, list[tuple[str, int, int]]] = {}
+    for row in rows:
+        grouped.setdefault(row["identity"], []).append(
+            (row["day"], int(row["min_price"]), int(row["max_price"]))
+        )
     return grouped
 
 
@@ -1235,13 +1271,38 @@ def purge_invalid_prices(conn: sqlite3.Connection) -> int:
     return removed
 
 
-def prune(conn: sqlite3.Connection, days: int, at: datetime | None = None) -> int:
+def prune(
+    conn: sqlite3.Connection,
+    days: int,
+    at: datetime | None = None,
+    long_retention_days: int = 365,
+) -> int:
     """Удаляет историю старше окна; возвращает число удалённых отрезков.
 
-    Заодно вычищает отрезки с неположительной ценой: prune идёт раз за обход,
-    а экспорт и вердикты читают spans после него.
+    Перед удалением старые отрезки сворачиваются в `daily_prices`: дневные
+    min/max переживают retention и доступны карточке до года. В дневную
+    историю попадают только наблюдения в наличии с положительной ценой:
+    снятый с продажи товар и битые цены ценой не считаются. Заодно prune
+    вычищает отрезки с неположительной ценой: он идёт раз за обход, а экспорт
+    и вердикты читают spans после него.
     """
-    since = _iso((at or now()) - timedelta(days=days))
+    moment = at or now()
+    since = _iso(moment - timedelta(days=days))
+    # Агрегация строго ДО DELETE: после удаления восстанавливать min/max не из чего.
+    # День — первый день отрезка (UTC), как и точка дневного графика.
+    conn.execute(
+        """INSERT INTO daily_prices (identity, day, min_price, max_price)
+           SELECT identity, substr(first_seen, 1, 10), MIN(price), MAX(price)
+           FROM spans
+           WHERE last_seen < ? AND in_stock = 1 AND price > 0
+           GROUP BY identity, substr(first_seen, 1, 10)
+           ON CONFLICT(identity, day) DO UPDATE SET
+               min_price = MIN(daily_prices.min_price, excluded.min_price),
+               max_price = MAX(daily_prices.max_price, excluded.max_price)""",
+        (since,),
+    )
+    cutoff_day = (moment.astimezone(UTC) - timedelta(days=long_retention_days)).date().isoformat()
+    conn.execute("DELETE FROM daily_prices WHERE day < ?", (cutoff_day,))
     removed = conn.execute("DELETE FROM spans WHERE last_seen < ?", (since,)).rowcount
     removed += purge_invalid_prices(conn)
     conn.execute("DELETE FROM products WHERE last_seen < ?", (since,))

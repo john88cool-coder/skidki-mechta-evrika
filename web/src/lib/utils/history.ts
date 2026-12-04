@@ -92,6 +92,10 @@ export interface ItemCard {
 	basePrice: number | null;
 	/** Точки истории; может быть пусто — график не показываем. */
 	points: PricePoint[];
+	/** Долгосрочные дневные точки старше окна (до года); пусто — переключателя нет. */
+	longPoints: PricePoint[];
+	/** Минимум за год из catalog-v2; null — долгосрочной истории нет. */
+	min365d: number | null;
 	recent: PricePoint[];
 	stats: ItemStats | null;
 	/** Дата последнего наблюдения из catalog-v2 (для выбывших позиций). */
@@ -100,6 +104,23 @@ export interface ItemCard {
 	firstStocked: string | null;
 	/** Дней накопленной истории; null — истории нет вовсе. */
 	coverageDays: number | null;
+}
+
+/** Диапазон графика карточки: окно retention или годовой ряд. */
+export type PriceRange = '35d' | 'year';
+
+/**
+ * Точки для выбранного диапазона. Годовой режим склеивает долгосрочные дни с
+ * окном; повтор дня (если старый файл успел его продублировать) схлопывается,
+ * приоритет у свежей точки из `points`.
+ */
+export function historyPointsForRange(card: ItemCard, range: PriceRange): PricePoint[] {
+	if (range === '35d' || !card.longPoints.length) return card.points;
+	const byDate = new Map<string, PricePoint>();
+	for (const point of [...card.longPoints, ...card.points]) {
+		byDate.set(point.date, point);
+	}
+	return [...byDate.values()];
 }
 
 export type ItemLoad =
@@ -158,6 +179,8 @@ function cardFromRow(row: CatalogRow, history: HistoryRow | null, evalTime: stri
 		product: row.product,
 		basePrice: row.base_price,
 		points,
+		longPoints: history?.long_points ?? [],
+		min365d: history?.min_365d ?? null,
 		recent: history?.recent_points ?? points,
 		stats: history
 			? { min90d: history.min, median30d: history.median, daysAtCurrent: history.days_at_current }
@@ -176,6 +199,8 @@ function cardFromLegacy(legacy: ProductHistory): ItemCard {
 		product: legacy.product,
 		basePrice: median > 0 ? median : null,
 		points: legacy.history,
+		longPoints: legacy.long_points ?? [],
+		min365d: legacy.min_365d ?? null,
 		recent: legacy.recent ?? legacy.history,
 		stats: {
 			min90d: legacy.stats.min_90d,
@@ -194,6 +219,8 @@ function cardFromFavorites(product: Product): ItemCard {
 		product,
 		basePrice: null,
 		points: [],
+		longPoints: [],
+		min365d: null,
 		recent: [],
 		stats: null,
 		lastSeen: null,

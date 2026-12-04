@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
 	MIN_COVERAGE_DAYS,
+	historyPointsForRange,
 	itemBackHref,
 	loadItemCard,
 	priceViewOf,
@@ -340,4 +341,53 @@ test('возврат: только явные пути /, /deals, /search под
 	assert.equal(itemBackHref('/deals', '', origin), '/deals');
 	assert.equal(itemBackHref('/search?q=x', '', origin), '/search?q=x');
 	assert.equal(itemBackHref('/other', '', origin), '/deals');
+});
+
+test('долгосрочная история: long_points и min_365d пробрасываются в карточку', async () => {
+	const long = [
+		{ date: '2026-08-01', price: 90000 },
+		{ date: '2026-09-01', price: 95000 }
+	];
+	const res = await loadItemCard(
+		emptyDeps({
+			loader: {
+				loadIndex: async () => ({ schema: 2, shop: 'mechta', rows: [row()] }),
+				loadHistory: async () => historyRow({ long_points: long, min_365d: 90000 }),
+				getSource: async () => null
+			}
+		}),
+		'mechta',
+		'A:17'
+	);
+	if (res.status !== 'found') assert.fail(`ожидается found, получено ${res.status}`);
+	assert.deepEqual(res.card.longPoints, long);
+	assert.equal(res.card.min365d, 90000);
+});
+
+test('годовой диапазон объединяет long_points и points без дублей дней', async () => {
+	const res = await loadItemCard(
+		emptyDeps({
+			loader: {
+				loadIndex: async () => ({ schema: 2, shop: 'mechta', rows: [row()] }),
+				loadHistory: async () =>
+					historyRow({
+						long_points: [
+							{ date: '2026-08-01', price: 90000 },
+							{ date: '2026-11-15', price: 1 }
+						],
+						min_365d: 90000
+					}),
+				getSource: async () => null
+			}
+		}),
+		'mechta',
+		'A:17'
+	);
+	if (res.status !== 'found') assert.fail(`ожидается found, получено ${res.status}`);
+	const window = historyPointsForRange(res.card, '35d');
+	assert.deepEqual(window.map((p) => p.date), ['2026-11-15', '2026-11-18', '2026-11-21']);
+	const year = historyPointsForRange(res.card, 'year');
+	assert.deepEqual(year.map((p) => p.date), ['2026-08-01', '2026-11-15', '2026-11-18', '2026-11-21']);
+	// Повтор дня 2026-11-15 схлопнут, приоритет у свежей точки из points.
+	assert.equal(year.find((p) => p.date === '2026-11-15')?.price, 120000);
 });

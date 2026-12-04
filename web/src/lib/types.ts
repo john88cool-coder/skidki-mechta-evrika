@@ -75,6 +75,9 @@ export interface ProductHistory {
 		median_30d: number;
 		days_at_current: number;
 	};
+	/** Долгосрочные дневные точки (до года), если срез их отдал. */
+	long_points?: PricePoint[];
+	min_365d?: number | null;
 }
 
 /** catalog-v2 (задача 2): одна строка индекса магазина — товар и его оценки. */
@@ -122,6 +125,10 @@ export interface HistoryRow {
 	first_stocked?: string | null;
 	/** Старые файлы до задачи «Стабильность»: числовое покрытие от момента их выпуска. */
 	coverage_days?: number;
+	/** Дневные точки старше 35-дневного окна (до года), по возрастанию даты. */
+	long_points?: PricePoint[];
+	/** Минимум за год: long_points + минимум 35-дневного окна. */
+	min_365d?: number | null;
 }
 
 export interface CatalogHistoryFile {

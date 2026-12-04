@@ -30,6 +30,7 @@ EXPECTED_INDEXES = (
     "idx_products_shop",
     "idx_spans_last_seen",
     "idx_products_mpn",
+    "idx_daily_prices_day",
 )
 STALE_AFTER = timedelta(hours=6)
 # index.json крупнее 75% лимита читателя рискует перестать грузиться.

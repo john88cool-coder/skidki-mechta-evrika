@@ -801,3 +801,61 @@ def test_export_removes_stale_buckets_and_legacy_monolith(tmp_path):
     assert sorted(manifest["shops"]["mechta"]["history_shard_sha256"]) == sorted(
         path.stem for path in history_dir.glob("*.json")
     )
+
+
+# ===== OPP-09: долгосрочная дневная история в history/<bucket>.json =====
+
+
+def test_history_adds_long_points_and_yearly_min_without_duplicating_days(tmp_path):
+    """Старый день из daily_prices попадает в long_points, день, уже бывший в
+    points, не дублируется; min_365d учитывает и старый минимум, и окно."""
+    db = tmp_path / "long.sqlite3"
+    old = ANCHOR - timedelta(days=100)
+    recent = ANCHOR - timedelta(days=1)
+    out = tmp_path / "out"
+
+    def item(price: int) -> Product:
+        return Product(
+            shop="mechta",
+            sku="LONG1",
+            title="Длинная история 256GB",
+            price=price,
+            url="https://mechta.kz/product/long/",
+        )
+
+    with storage.connect(db) as conn:
+        storage.save_products(conn, [item(70_000)], at=old)
+        storage.save_products(conn, [item(90_000)], at=recent)
+        storage.record_crawl(conn, "mechta", 1, True, None, at=ANCHOR)
+        # prune сворачивает старый отрезок в daily_prices и удаляет его из spans.
+        storage.prune(conn, 35, at=ANCHOR)
+        # День, уже попавший в points, не должен дать вторую точку/минимум.
+        conn.execute(
+            "INSERT INTO daily_prices (identity, day, min_price, max_price) VALUES (?,?,?,?)",
+            ("mechta:LONG1", recent.date().isoformat(), 50_000, 50_000),
+        )
+        catalog_export.export_catalog(conn, out, at=ANCHOR)
+
+    row = merged_items(shard_files(out, "mechta"))["LONG1"]
+    assert [point["date"] for point in row["points"]] == [recent.date().isoformat()]
+    assert row["long_points"] == [
+        {"date": old.date().isoformat(), "price": 70_000, "old_price": None}
+    ]
+    assert row["long_points"][-1]["date"] < row["points"][0]["date"]
+    assert row["min"] == 90_000
+    assert row["min_365d"] == 70_000  # минимум дня points (50 000) исключён
+
+
+def test_history_without_daily_prices_has_no_long_fields(tmp_path):
+    """Чистая 35-дневная база не получает новых полей: байты прежние."""
+    db = _build_db(tmp_path)
+    out = tmp_path / "web"
+    with storage.connect(db) as conn:
+        catalog_export.export_catalog(conn, out, at=ANCHOR)
+    seen = 0
+    for shop in SPEC["expected"]["manifest_shops"]:
+        for row in merged_items(shard_files(out, shop)).values():
+            seen += 1
+            assert "long_points" not in row
+            assert "min_365d" not in row
+    assert seen > 0

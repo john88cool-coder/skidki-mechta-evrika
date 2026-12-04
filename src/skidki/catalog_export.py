@@ -35,12 +35,17 @@ from .matching import exact_offer_key
 from .storage import (
     Span,
     catalog_products_for_shop,
+    daily_prices_for_shop,
     first_seen_map,
     histories_for_shop,
     last_successful_crawl,
 )
 
 SCHEMA_VERSION = 2
+# Долгосрочная дневная история — до года (retention spans короче). На график
+# «За год» отдаём не больше ~120 точек: больше не читается на телефоне.
+LONG_RETENTION_DAYS = 365
+MAX_LONG_POINTS = 120
 # Хвост карточки: пять видимых наблюдений и стоящее перед ними наблюдение —
 # база сравнения. Не даунсемплить: проценты на карточке сравнивают соседние цены.
 RECENT_OBSERVATIONS = 6
@@ -144,7 +149,55 @@ def _write(path: Path, payload: dict) -> bytes:
     return body
 
 
-def _history_row(spans: list[Span], at: datetime, window_since: datetime) -> dict:
+def _thin_points(points: list[dict], limit: int = MAX_LONG_POINTS) -> list[dict]:
+    """Равномерное прореживание длинного ряда: первый и последний дни сохраняются.
+
+    Детерминированно и без зависимости от порядка обхода словарей — иначе
+    повторный экспорт тех же данных давал бы другие байты.
+    """
+    if len(points) <= limit:
+        return points
+    step = (len(points) - 1) / (limit - 1)
+    indexes = sorted({round(i * step) for i in range(limit)})
+    return [points[i] for i in indexes]
+
+
+def _long_history(
+    daily: Sequence[tuple[str, int, int]],
+    points: list[dict],
+    min_35d: int | None,
+) -> tuple[list[dict], int | None]:
+    """Долгосрочные дневные точки и минимум за год или ([], None).
+
+    Берём только дни строго раньше первой точки 35-дневного графика: день,
+    уже попавший в `points`, не дублируется. `min_365d` считается по всем
+    дневным min, а не по прореженной выборке, иначе годовой минимум мог бы
+    потеряться при прореживании.
+    """
+    if not daily or not points:
+        return [], None
+    first_day = points[0]["date"]
+    eligible = sorted(
+        (item for item in daily if item[0] < first_day), key=lambda item: item[0]
+    )
+    if not eligible:
+        return [], None
+    full = [
+        {"date": day, "price": min_price, "old_price": None}
+        for day, min_price, _max_price in eligible
+    ]
+    prices = [point["price"] for point in full]
+    if min_35d is not None:
+        prices.append(min_35d)
+    return _thin_points(full), min(prices)
+
+
+def _history_row(
+    spans: list[Span],
+    at: datetime,
+    window_since: datetime,
+    daily: Sequence[tuple[str, int, int]] = (),
+) -> dict:
     """HistoryRow магазина: график по дням и хвост исходных наблюдений.
 
     Точки строятся по наблюдениям в наличии, как в legacy-истории: последняя
@@ -153,6 +206,9 @@ def _history_row(spans: list[Span], at: datetime, window_since: datetime) -> dic
     выпуска: первое наблюдение в наличии пишется меткой first_stocked из той
     же выборки отрезков, что построила график (окно retention), — покрытие
     карточки фронтенд считает от времени оценки соответствующего среза.
+
+    Долгосрочные поля добавляются только при наличии дневной истории старше
+    первой точки окна: на чистых 35-дневных базах байты не меняются.
     """
     stocked = [s for s in spans if s.in_stock]
     by_day: dict[str, dict] = {}
@@ -183,7 +239,7 @@ def _history_row(spans: list[Span], at: datetime, window_since: datetime) -> dic
             0, int((last.last_seen - streak_start).total_seconds() // 86_400)
         )
 
-    return {
+    row = {
         "points": points,
         "recent_points": [
             {"date": _iso_z(s.first_seen), "price": s.price, "old_price": s.old_price}
@@ -194,6 +250,11 @@ def _history_row(spans: list[Span], at: datetime, window_since: datetime) -> dic
         "days_at_current": days_at_current,
         "first_stocked": _iso_z(min(s.first_seen for s in stocked)) if stocked else None,
     }
+    long_points, min_365d = _long_history(daily, points, row["min"])
+    if long_points:
+        row["long_points"] = long_points
+        row["min_365d"] = min_365d
+    return row
 
 
 def export_catalog(
@@ -216,6 +277,9 @@ def export_catalog(
     th = Thresholds()
     window_since = at - timedelta(days=th.retention_days)
     fair_since = at - timedelta(days=th.low_window_days)
+    year_since_day = (
+        at.astimezone(UTC) - timedelta(days=LONG_RETENTION_DAYS)
+    ).date().isoformat()
     catalog_dir = Path(out_dir) / "catalog-v2"
     catalog_dir.mkdir(parents=True, exist_ok=True)
 
@@ -231,6 +295,8 @@ def export_catalog(
                 continue
             products = catalog_products_for_shop(conn, shop, window_since)
             histories = histories_for_shop(conn, shop, window_since)
+            # Один пакетный запрос на магазин: длинная история не делает SQL на SKU.
+            daily = daily_prices_for_shop(conn, shop, year_since_day)
             first_seen = first_seen_map(conn, (p.identity for p in products))
             shop_dir = catalog_dir / shop
             shop_dir.mkdir(parents=True, exist_ok=True)
@@ -259,7 +325,9 @@ def export_catalog(
                         "exact_model": exact_offer_key(product),
                     }
                 )
-                items[product.sku] = _history_row(spans, at, window_since)
+                items[product.sku] = _history_row(
+                    spans, at, window_since, daily.get(product.identity, ())
+                )
 
             index_body = _write(
                 shop_dir / "index.json", {"schema": SCHEMA_VERSION, "shop": shop, "rows": rows}

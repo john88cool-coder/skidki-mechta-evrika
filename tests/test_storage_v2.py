@@ -5,6 +5,7 @@ from skidki import storage as storage_mod
 from skidki.models import Product
 from skidki.storage import (
     connect,
+    daily_prices_for_shop,
     enqueue,
     price_drop_candidates,
     prune,
@@ -161,7 +162,10 @@ def test_connect_creates_query_indexes(tmp_path):
     db = tmp_path / "indexes.sqlite3"
     with connect(db) as conn:
         indexes = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='index'")}
+        tables = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     assert {"idx_products_shop", "idx_spans_last_seen", "idx_products_mpn"} <= indexes
+    assert "idx_daily_prices_day" in indexes
+    assert "daily_prices" in tables
 
 
 def test_indexes_and_foreign_keys_are_added_to_existing_db(tmp_path):
@@ -191,3 +195,116 @@ def test_indexes_and_foreign_keys_are_added_to_existing_db(tmp_path):
         fk = conn.execute("PRAGMA foreign_keys").fetchone()[0]
     assert {"idx_products_shop", "idx_spans_last_seen", "idx_products_mpn"} <= indexes
     assert fk == 1
+
+
+# ==================== OPP-09: долгосрочная дневная история ====================
+
+
+def _insert_span(
+    conn,
+    identity: str,
+    first_seen: str,
+    last_seen: str,
+    price: int,
+    *,
+    in_stock: int = 1,
+) -> None:
+    conn.execute(
+        """INSERT INTO spans (identity, first_seen, last_seen, price, old_price, in_stock, stock_note)
+           VALUES (?,?,?,?,?,?,?)""",
+        (identity, first_seen, last_seen, price, None, in_stock, None),
+    )
+
+
+def test_prune_aggregates_removed_stock_spans_into_daily_prices(tmp_path):
+    """Перед удалением старые отрезки в наличии дают дневные MIN/MAX.
+
+    Снятые с продажи и битые цены в дневную историю не попадают; свежий
+    отрезок не агрегируется, пока не выйдет из окна.
+    """
+    db = tmp_path / "daily.sqlite3"
+    now_ = datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc)
+    with connect(db) as conn:
+        _insert_span(conn, "mechta:1", "2026-09-01T02:00:00+00:00", "2026-09-01T05:00:00+00:00", 100_000)
+        _insert_span(conn, "mechta:1", "2026-09-01T08:00:00+00:00", "2026-09-01T10:00:00+00:00", 90_000)
+        _insert_span(conn, "mechta:1", "2026-09-02T02:00:00+00:00", "2026-09-02T05:00:00+00:00", 80_000)
+        _insert_span(conn, "mechta:1", "2026-09-01T02:00:00+00:00", "2026-09-01T05:00:00+00:00", 50_000, in_stock=0)
+        _insert_span(conn, "mechta:1", "2026-09-01T02:00:00+00:00", "2026-09-01T05:00:00+00:00", 0)
+        _insert_span(conn, "mechta:1", "2026-11-20T02:00:00+00:00", "2026-11-20T05:00:00+00:00", 70_000)
+
+        assert prune(conn, days=35, at=now_) == 5
+        rows = [
+            tuple(row)
+            for row in conn.execute(
+                "SELECT identity, day, min_price, max_price FROM daily_prices ORDER BY identity, day"
+            )
+        ]
+    assert rows == [
+        ("mechta:1", "2026-09-01", 90_000, 100_000),
+        ("mechta:1", "2026-09-02", 80_000, 80_000),
+    ]
+
+    # Идемпотентно: повторный prune ничего не добавляет и не меняет.
+    with connect(db) as conn:
+        assert prune(conn, days=35, at=now_) == 0
+        again = [
+            tuple(row)
+            for row in conn.execute(
+                "SELECT identity, day, min_price, max_price FROM daily_prices ORDER BY identity, day"
+            )
+        ]
+    assert again == rows
+
+
+def test_prune_upserts_daily_min_max_and_drops_rows_older_than_year(tmp_path):
+    """ON CONFLICT обновляет MIN/MAX при повторной агрегации того же дня;
+    дневные строки старше long_retention_days удаляются."""
+    db = tmp_path / "daily_upsert.sqlite3"
+    now_ = datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc)
+    with connect(db) as conn:
+        conn.execute(
+            "INSERT INTO daily_prices (identity, day, min_price, max_price) VALUES (?,?,?,?)",
+            ("mechta:1", "2024-01-01", 5_000, 6_000),
+        )
+        _insert_span(conn, "mechta:1", "2026-09-01T02:00:00+00:00", "2026-09-01T05:00:00+00:00", 100_000)
+        prune(conn, days=35, at=now_)
+        # Второй старый отрезок того же дня: min/max должны расшириться.
+        _insert_span(conn, "mechta:1", "2026-09-01T08:00:00+00:00", "2026-09-01T09:00:00+00:00", 80_000)
+        _insert_span(conn, "mechta:1", "2026-09-01T10:00:00+00:00", "2026-09-01T11:00:00+00:00", 120_000)
+        prune(conn, days=35, at=now_)
+
+        row = conn.execute(
+            "SELECT min_price, max_price FROM daily_prices WHERE identity = ? AND day = ?",
+            ("mechta:1", "2026-09-01"),
+        ).fetchone()
+        old = conn.execute(
+            "SELECT COUNT(*) FROM daily_prices WHERE day < ?",
+            ((now_ - timedelta(days=365)).date().isoformat(),),
+        ).fetchone()[0]
+    assert (row["min_price"], row["max_price"]) == (80_000, 120_000)
+    assert old == 0
+
+
+def test_daily_prices_for_shop_returns_sorted_rows_only_for_shop(tmp_path):
+    """Хелпер отдаёт только свой магазин, сортирует по дню и фильтрует since_day."""
+    db = tmp_path / "daily_shop.sqlite3"
+    rows = [
+        ("mechta:1", "2026-09-02", 80_000, 90_000),
+        ("mechta:1", "2026-09-01", 90_000, 100_000),  # нарочно не по порядку
+        ("mechta:2", "2026-09-03", 50_000, 60_000),
+        ("shopkz:1", "2026-09-01", 10_000, 20_000),
+        ("mechta:1", "2023-01-01", 1_000, 2_000),  # старше since_day
+    ]
+    with connect(db) as conn:
+        conn.executemany(
+            "INSERT INTO daily_prices (identity, day, min_price, max_price) VALUES (?,?,?,?)",
+            rows,
+        )
+        got = daily_prices_for_shop(conn, "mechta", "2026-09-01")
+    assert got == {
+        "mechta:1": [
+            ("2026-09-01", 90_000, 100_000),
+            ("2026-09-02", 80_000, 90_000),
+        ],
+        "mechta:2": [("2026-09-03", 50_000, 60_000)],
+    }
