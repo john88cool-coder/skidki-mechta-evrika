@@ -1,5 +1,7 @@
 <script lang="ts">
 	import type { Verdict } from '$lib/utils/verdict';
+	import { verdictLabel } from '$lib/utils/verdict';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { ShieldCheck, TriangleAlert, TrendingUp, Ban, Hourglass } from '@lucide/svelte';
 
 	interface Props { verdict: Verdict; size?: 'sm' | 'md' }
@@ -9,5 +11,5 @@
 </script>
 
 <span class="verdict-chip {verdict.kind} {size}" title={verdict.hint}>
-	<Icon size={size === 'md' ? 14 : 12} aria-hidden="true" />{verdict.label}
+	<Icon size={size === 'md' ? 14 : 12} aria-hidden="true" />{verdictLabel(verdict.kind, locale.current)}
 </span>

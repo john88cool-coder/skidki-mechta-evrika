@@ -1,5 +1,6 @@
 import { formatPrice } from './format.ts';
 import { verdictOf, type Verdict } from './verdict.ts';
+import { t, type Locale } from '../i18n/messages.ts';
 import type { CatalogIndex, CatalogRow, Deal, HistoryRow, PricePoint, Product, ProductHistory } from '../types';
 
 export interface RecentPrice extends PricePoint { change: number | null }
@@ -327,12 +328,12 @@ export type PriceView = {
  * наблюдений, неизвестная база — без процента экономии, выбытие — дата последнего
  * наблюдения и без предложения покупки.
  */
-export function priceViewOf(input: PriceViewInput): PriceView {
+export function priceViewOf(input: PriceViewInput, lang: Locale = 'ru'): PriceView {
 	const price = input.price;
 	const firstSeen = input.firstSeen ?? null;
 	const lastSeen = input.lastSeen ?? null;
 	if (input.deal) {
-		const verdict = verdictOf(input.deal);
+		const verdict = verdictOf(input.deal, lang);
 		const base = input.deal.base_price ?? input.basePrice ?? null;
 		const deviation = base != null && price != null ? base - price : null;
 		const percent = base != null && deviation != null && deviation > 0 ? (deviation / base) * 100 : null;
@@ -344,24 +345,24 @@ export function priceViewOf(input: PriceViewInput): PriceView {
 	if (!input.available) {
 		return {
 			kind: 'delisted',
-			label: 'Нет в продаже',
-			hint: 'Позиция недоступна для покупки; показана последняя известная цена.',
+			label: t('price_delisted', lang),
+			hint: t('price_delisted_hint', lang),
 			verdict: null, price, basePrice: null, deviation: null, percent: null, firstSeen, lastSeen
 		};
 	}
 	if (input.coverageDays == null || input.coverageDays < MIN_COVERAGE_DAYS) {
 		return {
 			kind: 'thin-history',
-			label: 'Пока мало истории',
-			hint: 'Сравнение с обычной ценой появится по мере накопления истории.',
+			label: t('price_thin', lang),
+			hint: t('price_thin_hint', lang),
 			verdict: null, price, basePrice: null, deviation: null, percent: null, firstSeen, lastSeen
 		};
 	}
 	if (input.basePrice == null || price == null) {
 		return {
 			kind: 'no-base',
-			label: 'Обычная цена неизвестна',
-			hint: 'Сравнение с обычной ценой появится, когда накопится история.',
+			label: t('price_no_base', lang),
+			hint: t('price_no_base_hint', lang),
 			verdict: null, price, basePrice: null, deviation: null, percent: null, firstSeen, lastSeen
 		};
 	}
@@ -369,23 +370,23 @@ export function priceViewOf(input: PriceViewInput): PriceView {
 	if (deviation === 0) {
 		return {
 			kind: 'flat',
-			label: 'На уровне обычной цены',
-			hint: 'Текущая цена совпадает с обычной — скидки сейчас нет.',
+			label: t('price_flat', lang),
+			hint: t('price_flat_hint', lang),
 			verdict: null, price, basePrice: input.basePrice, deviation, percent: 0, firstSeen, lastSeen
 		};
 	}
 	if (deviation > 0) {
 		return {
 			kind: 'below',
-			label: 'Ниже обычной цены',
-			hint: `Дешевле обычной на ${formatPrice(deviation)}.`,
+			label: t('price_below', lang),
+			hint: t('price_below_hint', lang, { amount: formatPrice(deviation) }),
 			verdict: null, price, basePrice: input.basePrice, deviation, percent: (deviation / input.basePrice) * 100, firstSeen, lastSeen
 		};
 	}
 	return {
 		kind: 'above',
-		label: 'Выше обычной цены',
-		hint: `Дороже обычной на ${formatPrice(-deviation)}.`,
+		label: t('price_above', lang),
+		hint: t('price_above_hint', lang, { amount: formatPrice(-deviation) }),
 		verdict: null, price, basePrice: input.basePrice, deviation, percent: null, firstSeen, lastSeen
 	};
 }

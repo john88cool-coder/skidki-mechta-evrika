@@ -4,8 +4,9 @@
 	import type { Deal } from '$lib/types';
 	import { dashboard, priceHistory } from '$lib/stores/data.svelte';
 	import { favorites, favId } from '$lib/stores/favorites.svelte';
-	import { formatPrice, formatPct, shopLabel, safeExternalUrl, effectivePrice, installmentLabel } from '$lib/utils/format';
+	import { formatPrice, formatPct, shopLabel, safeExternalUrl, effectivePrice, installmentLabel, stockNote } from '$lib/utils/format';
 	import { verdictOf } from '$lib/utils/verdict';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { ExternalLink, ImageOff, Clock3, Heart } from '@lucide/svelte';
 	import VerdictChip from './VerdictChip.svelte';
 	import Sparkline from './Sparkline.svelte';
@@ -22,7 +23,7 @@
 	let storeUrl = $derived(safeExternalUrl(product.url));
 	let hasDiscount = $derived(!!product.old_price && product.old_price > product.price);
 	let discount = $derived(hasDiscount ? (1 - product.price / product.old_price!) * 100 : null);
-	let verdict = $derived(verdictOf(deal));
+	let verdict = $derived(verdictOf(deal, locale.current));
 	// «Обычная цена» — честная база из среза; показываем, когда она выше текущей.
 	let usual = $derived(deal.base_price && deal.base_price > product.price * 1.01 ? deal.base_price : null);
 	let itemHref = $derived(`${base}/item?shop=${encodeURIComponent(product.shop)}&sku=${encodeURIComponent(product.sku)}&from=${encodeURIComponent(returnTo ?? page.url.pathname + page.url.search)}`);
@@ -36,7 +37,7 @@
 		const parts: string[] = [];
 		const effective = effectivePrice(product.price, product.bonus);
 		if (effective != null && product.bonus != null) parts.push(`+${formatPrice(product.bonus)}`);
-		const installment = installmentLabel(product.price, product.installment_months);
+		const installment = installmentLabel(product.price, product.installment_months, locale.current);
 		if (installment) parts.push(installment.split(' · ')[0]);
 		return parts.length ? parts.join(' · ') : null;
 	});
@@ -44,10 +45,13 @@
 		const parts: string[] = [];
 		const effective = effectivePrice(product.price, product.bonus);
 		if (effective != null && product.bonus != null) {
-			parts.push(`Бонусы магазина: ${formatPrice(product.bonus)} · с учётом бонусов ${formatPrice(effective)}`);
+			parts.push(locale.t('card_bonus_title', {
+				bonus: formatPrice(product.bonus),
+				effective: formatPrice(effective)
+			}));
 		}
-		const installment = installmentLabel(product.price, product.installment_months);
-		if (installment) parts.push(`Рассрочка ${installment}`);
+		const installment = installmentLabel(product.price, product.installment_months, locale.current);
+		if (installment) parts.push(locale.t('card_installment_title', { label: installment }));
 		return parts.join(' · ');
 	});
 	// Пояснение — только там, где вердикт расходится с ценником.
@@ -71,19 +75,19 @@
 			<span class="dc-noimg"><ImageOff size={22} /></span>
 		{/if}
 		{#if verdict.real}
-			<span class="dc-pill real" title={verdict.hint}>-{Math.round(verdict.real)}%<small>реально</small></span>
+			<span class="dc-pill real" title={verdict.hint}>-{Math.round(verdict.real)}%<small>{locale.t('verdict_real')}</small></span>
 		{:else if discount !== null}
 			<!-- Без подтверждения истории ярко-красный «−82% СКИДКА» перекрикивал
 			     честный вердикт: painted и unknown приглушены (QW-09). Зачёркивание —
 			     только для painted: у unknown цена настоящая, её просто не с чем сверить. -->
-			<span class="dc-pill" class:painted={verdict.kind === 'painted'} class:muted={verdict.kind === 'unknown'} title={verdict.hint}>{formatPct(discount)}<small>{verdict.kind === 'painted' ? 'на ценнике' : verdict.kind === 'unknown' ? 'не проверено' : 'скидка'}</small></span>
+			<span class="dc-pill" class:painted={verdict.kind === 'painted'} class:muted={verdict.kind === 'unknown'} title={verdict.hint}>{formatPct(discount)}<small>{verdict.kind === 'painted' ? locale.t('verdict_on_label') : verdict.kind === 'unknown' ? locale.t('verdict_unchecked') : locale.t('verdict_discount')}</small></span>
 		{/if}
 		<button
 			class="dc-fav"
 			class:on={isFav}
 			onclick={() => favorites.toggle(id, product)}
 			aria-pressed={isFav}
-			aria-label={isFav ? `Убрать из избранного: ${product.title}` : `В избранное: ${product.title}`}
+			aria-label={isFav ? locale.t('card_fav_remove_aria', { title: product.title }) : locale.t('card_fav_add_aria', { title: product.title })}
 		><Heart size={16} fill={isFav ? 'currentColor' : 'none'} /></button>
 	</div>
 
@@ -92,10 +96,10 @@
 			<span class="dc-shop">{shopLabel(product.shop)}</span>
 			<VerdictChip {verdict} />
 			{#if !product.in_stock}
-				<span class="dc-out">Нет в наличии</span>
+				<span class="dc-out">{locale.t('card_out_of_stock')}</span>
 			{:else if product.stock_note}
 				<!-- «на витрине»: товар есть, но не на складе — предупреждаем, не пугаем. -->
-				<span class="dc-note" title="Наличие от магазина">{product.stock_note}</span>
+				<span class="dc-note" title={locale.t('card_stock_title')}>{stockNote(product.stock_note, locale.current)}</span>
 			{/if}
 			{#if perk}
 				<span class="dc-perk" title={perkTitle}>{perk}</span>
@@ -107,23 +111,23 @@
 			{#if usual}
 				<span>обычно {formatPrice(usual)}</span>
 			{:else if hasDiscount}
-				<del title="Зачёркнутая цена магазина">{formatPrice(product.old_price!)}</del>
+				<del title={locale.t('item_strikethrough')}>{formatPrice(product.old_price!)}</del>
 			{/if}
 		</div>
 		{#if hint}<p class="dc-hint {verdict.kind}">{hint}</p>{/if}
 		{#if source && source.status !== 'ok'}
-			<p class="dc-stale"><Clock3 size={13} /> {source.status === 'warning' ? 'Данные магазина устарели' : 'Источник требует проверки'}</p>
+			<p class="dc-stale"><Clock3 size={13} /> {source.status === 'warning' ? locale.t('card_stale') : locale.t('card_check_source')}</p>
 		{/if}
 		<div class="dc-foot">
 			<div class="dc-spark">
 				{#if points.length > 1}
-					<Sparkline {points} label="Цена {product.title}" />
+					<Sparkline {points} label={locale.t('card_price_aria', { title: product.title })} />
 				{:else}
-					<span class="dc-nohist">{priceHistory.loading ? 'Загружаем историю…' : 'История копится'}</span>
+					<span class="dc-nohist">{priceHistory.loading ? locale.t('card_loading_history') : locale.t('card_history_accumulating')}</span>
 				{/if}
 			</div>
 			{#if product.url && product.url !== '#'}
-				<a class="dc-store" href={product.url} target="_blank" rel="noopener noreferrer" aria-label="Открыть в магазине {shopLabel(product.shop)}: {product.title}" title="В магазин"><ExternalLink size={16} /></a>
+				<a class="dc-store" href={product.url} target="_blank" rel="noopener noreferrer" aria-label={locale.t('card_open_store_aria', { shop: shopLabel(product.shop), title: product.title })} title={locale.t('action_go_shop')}><ExternalLink size={16} /></a>
 			{/if}
 		</div>
 	</div>

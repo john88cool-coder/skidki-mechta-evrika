@@ -1,3 +1,5 @@
+import { t, type Locale, type MessageKey } from '../i18n/messages.ts';
+
 export function formatPrice(price: number): string {
 	return price.toLocaleString('ru-RU').replace(/,/g, ' ') + ' ₸';
 }
@@ -15,11 +17,15 @@ export function effectivePrice(price: number, bonus: number | null | undefined):
  * Подпись рассрочки 0-0-N: «0-0-12 · от 37 500 ₸/мес». Срок — целое ≥ 2,
  * платёж округляется вверх до целого тенге.
  */
-export function installmentLabel(price: number, months: number | null | undefined): string | null {
+export function installmentLabel(
+	price: number,
+	months: number | null | undefined,
+	lang: Locale = 'ru'
+): string | null {
 	if (!Number.isFinite(price) || price <= 0) return null;
 	if (months == null || !Number.isInteger(months) || months < 2) return null;
 	const perMonth = Math.ceil(price / months);
-	return `0-0-${months} · от ${formatPrice(perMonth)}/мес`;
+	return t('perk_installment', lang, { months, payment: formatPrice(perMonth) });
 }
 
 export function formatPct(pct: number): string {
@@ -60,15 +66,15 @@ export function formatTime(dateStr: string): string {
 	return date.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
 }
 
-export function timeAgo(dateStr: string): string {
+export function timeAgo(dateStr: string, lang: Locale = 'ru'): string {
 	const date = new Date(dateStr);
 	const now = new Date();
 	const diff = Math.floor((now.getTime() - date.getTime()) / 1000);
 
-	if (diff < 60) return 'только что';
-	if (diff < 3600) return `${Math.floor(diff / 60)} мин назад`;
-	if (diff < 86400) return `${Math.floor(diff / 3600)} ч назад`;
-	return `${Math.floor(diff / 86400)} дн назад`;
+	if (diff < 60) return t('time_just_now', lang);
+	if (diff < 3600) return t('time_minutes', lang, { n: Math.floor(diff / 60) });
+	if (diff < 86400) return t('time_hours', lang, { n: Math.floor(diff / 3600) });
+	return t('time_days', lang, { n: Math.floor(diff / 86400) });
 }
 
 const SHOP_LABELS: Record<string, string> = {
@@ -112,17 +118,30 @@ export function kaspiSearchUrl(title: string): string {
 	return `https://kaspi.kz/shop/search/?text=${encodeURIComponent(title)}`;
 }
 
-export function groupLabel(group: string): string {
-	const labels: Record<string, string> = {
-		phones: '📱 Смартфоны',
-		computers: '💻 Ноутбуки',
-		tv: '📺 ТВ',
-		home: '🏠 Для дома',
-		kitchen: '🍳 Кухня',
-		beauty: '💄 Красота',
-		other: '🗂 Прочее'
+const GROUP_KEYS: Record<string, MessageKey> = {
+	phones: 'group_phones',
+	computers: 'group_computers',
+	tv: 'group_tv',
+	home: 'group_home',
+	kitchen: 'group_kitchen',
+	beauty: 'group_beauty',
+	other: 'group_other'
+};
+
+export function groupLabel(group: string, lang: Locale = 'ru'): string {
+	const key = GROUP_KEYS[group];
+	return key ? t(key, lang) : group;
+}
+
+/** Наличие от магазина: известные формулировки переводим, прочие оставляем. */
+export function stockNote(note: string | null | undefined, lang: Locale = 'ru'): string | null {
+	if (!note) return null;
+	const key: Record<string, MessageKey> = {
+		'на витрине': 'item_stock_showcase',
+		'осталось мало': 'item_stock_low',
+		'предзаказ': 'item_stock_preorder'
 	};
-	return labels[group] ?? group;
+	return key[note] ? t(key[note], lang) : note;
 }
 
 export function badgeLabel(badge: string): string {

@@ -3,8 +3,9 @@
 	import { dashboard, loadCatalogItem } from '$lib/stores/data.svelte';
 	import { itemBackHref, priceViewOf, baseDelta, recentPrices, formatChange, historyPointsForRange, type ItemCard, type PriceRange } from '$lib/utils/history';
 	import PriceChart from '$lib/components/PriceChart.svelte';
-	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl, effectivePrice, installmentLabel } from '$lib/utils/format';
+	import { formatPrice, formatDate, shopLabel, safeExternalUrl, kaspiSearchUrl, effectivePrice, installmentLabel, stockNote } from '$lib/utils/format';
 	import { verdictOf } from '$lib/utils/verdict';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { relatedDeals } from '$lib/utils/related';
 import { partialOffers, offersVisibleFor, type OffersState } from '$lib/utils/catalog-offers';
 import {
@@ -46,7 +47,7 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	let chartPoints = $derived(card ? historyPointsForRange(card, chartRange) : []);
 	/** Кэшбэк/рассрочка — только валидные значения, иначе бейджей нет. */
 	let bonusEffective = $derived(card ? effectivePrice(card.product.price, card.product.bonus) : null);
-	let installmentText = $derived(card ? installmentLabel(card.product.price, card.product.installment_months) : null);
+	let installmentText = $derived(card ? installmentLabel(card.product.price, card.product.installment_months, locale.current) : null);
 
 	$effect(() => {
 		const tick = retryTick; // повтор по кнопке перезапускает загрузку того же товара
@@ -104,17 +105,17 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 			lastSeen: card.lastSeen,
 			available: card.product.in_stock !== false,
 			deal: dealForItem
-		});
+		}, locale.current);
 	});
 	let verdict = $derived(view?.verdict ?? null);
 	/** Совет покупателю — вывод из вердикта, а не ещё одна цифра. */
 	let advice = $derived.by(() => {
 		if (!verdict) return null;
-		if (verdict.kind === 'honest') return { tone: 'good', title: 'Можно брать', text: verdict.hint };
-		if (verdict.kind === 'inflated') return { tone: 'warn', title: 'Скидка есть, но меньше заявленной', text: verdict.hint };
-		if (verdict.kind === 'pumped') return { tone: 'warn', title: 'Накрутка перед скидкой', text: verdict.hint };
-		if (verdict.kind === 'painted') return { tone: 'bad', title: 'Не спешите', text: verdict.hint + ' Реальной выгоды сейчас нет.' };
-		return { tone: 'muted', title: 'Пока рано судить', text: verdict.hint };
+		if (verdict.kind === 'honest') return { tone: 'good', title: locale.t('item_advice_honest'), text: verdict.hint };
+		if (verdict.kind === 'inflated') return { tone: 'warn', title: locale.t('item_advice_inflated'), text: verdict.hint };
+		if (verdict.kind === 'pumped') return { tone: 'warn', title: locale.t('item_advice_pumped'), text: verdict.hint };
+		if (verdict.kind === 'painted') return { tone: 'bad', title: locale.t('item_advice_painted'), text: verdict.hint + locale.t('item_advice_painted_note') };
+		return { tone: 'muted', title: locale.t('item_advice_unknown'), text: verdict.hint };
 	});
 	/** Выгода считается от той же «обычной цены», что и вердикт: одна база на всю страницу. */
 	let saving = $derived.by(() => {
@@ -272,24 +273,24 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	}
 </script>
 
-<svelte:head><title>{card?.product.title ?? 'История цены'} — skidki</title></svelte:head>
+<svelte:head><title>{card?.product.title ?? locale.t('item_chart_history')} — skidki</title></svelte:head>
 
 <a href={backHref} class="inline-flex items-center gap-1.5 text-sm font-medium mb-5" style="color:var(--ink-3)">
-	<ArrowLeft size={14} /> К скидкам
+	<ArrowLeft size={14} /> {locale.t('item_back')}
 </a>
 
 {#if loading}
 	<div class="flex h-64 items-center justify-center"><span class="h-8 w-8 animate-spin rounded-full border-[3px] border-[var(--line)] border-t-[var(--accent)]"></span></div>
 {:else if failed?.kind === 'missing'}
 	<div class="rounded-2xl p-12 text-center" style="background:var(--surface); border:1px solid var(--line); color:var(--ink-3)">
-		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">Товар не найден</h1>
-		<p>Товар не найден в каталоге этого магазина.</p>
+		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">{locale.t('item_not_found')}</h1>
+		<p>{locale.t('item_not_found_hint')}</p>
 	</div>
 {:else if failed?.kind === 'unavailable'}
 	<div class="rounded-2xl p-12 text-center" style="background:var(--surface); border:1px solid var(--line); color:var(--ink-3)">
-		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">Не удалось загрузить товар</h1>
-		<p>Не удалось загрузить данные о товаре{failed.reason ? ` — ${failed.reason}` : ''}.</p>
-		<button class="item-btn" style="margin-top:14px" onclick={() => (retryTick += 1)}>Повторить</button>
+		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">{locale.t('item_load_failed')}</h1>
+		<p>{locale.t('item_load_failed_hint', { reason: failed.reason ? ` — ${failed.reason}` : '' })}</p>
+		<button class="item-btn" style="margin-top:14px" onclick={() => (retryTick += 1)}>{locale.t('action_retry')}</button>
 	</div>
 {:else if card}
 	<div class="item-head flex gap-4 mb-6">
@@ -306,7 +307,7 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 				{/if}
 				{#if card.product.in_stock && card.product.stock_note}
 					<!-- Уточнение наличия от магазина: «на витрине», «осталось мало». -->
-					<span class="stock-note">{card.product.stock_note}</span>
+					<span class="stock-note">{stockNote(card.product.stock_note, locale.current)}</span>
 				{/if}
 			</div>
 			<h1 class="mt-2 text-xl font-bold tracking-tight leading-tight" style="color:var(--ink)">{card.product.title}</h1>
@@ -315,14 +316,14 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 					{#if view.kind === 'deal' && verdict}
 						<VerdictChip {verdict} size="md" />
 					{:else}
-						<span class="state-pill" data-kind={view.kind}>{view.label}{#if view.kind === 'thin-history' && view.firstSeen} · наблюдаем с {formatDate(view.firstSeen)}{/if}</span>
+						<span class="state-pill" data-kind={view.kind}>{view.label}{#if view.kind === 'thin-history' && view.firstSeen} · {locale.t('item_observed_since', { date: formatDate(view.firstSeen) })}{/if}</span>
 					{/if}
 				</div>
 			{/if}
 			<div class="mt-3 flex flex-wrap items-baseline gap-3">
 				<span class="font-mono text-3xl font-black tracking-tight" style="color:var(--ink)">{formatPrice(card.product.price)}</span>
 				{#if view?.kind === 'delisted' && view.lastSeen}
-					<span class="text-sm" style="color:var(--ink-4)">цена на {formatDate(view.lastSeen)}</span>
+					<span class="text-sm" style="color:var(--ink-4)">{locale.t('item_price_at', { date: formatDate(view.lastSeen) })}</span>
 				{/if}
 				{#if saving}
 					<span class="inline-flex items-center gap-1 text-sm font-semibold px-2.5 py-1 rounded-full" style="background:var(--success-bg); color:var(--success)">
@@ -331,35 +332,35 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 					</span>
 				{/if}
 				{#if baseLine}
-					<span class="font-mono text-sm" style="color:var(--ink-4)">обычно {formatPrice(baseLine)}</span>
+					<span class="font-mono text-sm" style="color:var(--ink-4)">{locale.t('item_usual', { price: formatPrice(baseLine) })}</span>
 				{:else if card.product.old_price && card.product.old_price > card.product.price}
-					<del class="font-mono text-sm" style="color:var(--ink-4)" title="Зачёркнутая цена магазина">{formatPrice(card.product.old_price)}</del>
+					<del class="font-mono text-sm" style="color:var(--ink-4)" title={locale.t('item_strikethrough')}>{formatPrice(card.product.old_price)}</del>
 				{/if}
 			</div>
 			<div class="perk-row">
 				{#if bonusEffective != null && card.product.bonus != null}
-					<span class="perk-badge">+{formatPrice(card.product.bonus)} бонусами · с учётом бонусов {formatPrice(bonusEffective)}</span>
+					<span class="perk-badge">{locale.t('item_bonus_badge', { bonus: formatPrice(card.product.bonus), effective: formatPrice(bonusEffective) })}</span>
 				{/if}
 				{#if installmentText}
 					<span class="perk-badge">{installmentText}</span>
 				{/if}
-				<span class="city-note">Цены и наличие: Алматы</span>
+				<span class="city-note">{locale.t('region_note')}</span>
 			</div>
 			<div class="item-actions mt-4 flex flex-wrap gap-2">
 				{#if view?.kind !== 'delisted' && storeUrl}
-					<a href={storeUrl} target="_blank" rel="noopener noreferrer" class="item-btn primary"><ExternalLink size={14} /> В магазин</a>
+					<a href={storeUrl} target="_blank" rel="noopener noreferrer" class="item-btn primary"><ExternalLink size={14} /> {locale.t('action_go_shop')}</a>
 				{/if}
 				{#if kaspiUrl}
-					<a href={kaspiUrl} target="_blank" rel="noopener noreferrer" class="item-btn">Kaspi.kz · сверить</a>
+					<a href={kaspiUrl} target="_blank" rel="noopener noreferrer" class="item-btn">{locale.t('action_kaspi')}</a>
 				{/if}
 				{#if card.source === 'catalog-v2'}
 					<button onclick={comparePrices} class="item-btn" disabled={offersLoading}>
-						<ArrowRightLeft size={14} /> {offersLoading ? 'Загружаем…' : 'Сравнить цены'}
+						<ArrowRightLeft size={14} /> {offersLoading ? locale.t('action_loading') : locale.t('action_compare_prices')}
 					</button>
 				{/if}
-				<button onclick={toggleFav} class="item-btn" class:on={fav} aria-pressed={fav}><Heart size={14} fill={fav ? 'currentColor' : 'none'} /> {fav ? 'В избранном' : 'В избранное'}</button>
-				<button onclick={shareItem} class="item-btn">{#if copiedItem}<Check size={14} /> Скопировано{:else}<Share2 size={14} /> Поделиться{/if}</button>
-				<button onclick={copyLink} class="item-btn">{#if copiedLink}<Check size={14} />{:else}<Copy size={14} />{/if} Ссылка</button>
+				<button onclick={toggleFav} class="item-btn" class:on={fav} aria-pressed={fav}><Heart size={14} fill={fav ? 'currentColor' : 'none'} /> {fav ? locale.t('action_favorite_added') : locale.t('action_favorite_add')}</button>
+				<button onclick={shareItem} class="item-btn">{#if copiedItem}<Check size={14} /> {locale.t('action_copied')}{:else}<Share2 size={14} /> {locale.t('action_share')}{/if}</button>
+				<button onclick={copyLink} class="item-btn">{#if copiedLink}<Check size={14} />{:else}<Copy size={14} />{/if} {locale.t('action_link')}</button>
 			</div>
 		</div>
 	</div>
@@ -368,68 +369,68 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 		<section class="advice {advice.tone}">
 			<p class="advice-title">{advice.title}</p>
 			<p class="advice-text">{advice.text}</p>
-			<a href="{base}/methodology" class="advice-link">Почему такой вердикт?</a>
+			<a href="{base}/methodology" class="advice-link">{locale.t('item_advice_link')}</a>
 		</section>
 	{/if}
 
 	{#if card && watchSectionVisible}
 		<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
-			<h2 class="font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><BellRing size={14} /> Следить за ценой</h2>
-			<p class="text-xs mt-1" style="color:var(--ink-4)">Уведомление придёт в личном боте после подтверждения цели в Telegram.</p>
+			<h2 class="font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><BellRing size={14} /> {locale.t('item_watch_title')}</h2>
+			<p class="text-xs mt-1" style="color:var(--ink-4)">{locale.t('item_watch_hint')}</p>
 			{#if !ownerConfigured}
-				<button class="item-btn" style="margin-top:12px" onclick={openWatchSetup}>Настроить личного бота</button>
+				<button class="item-btn" style="margin-top:12px" onclick={openWatchSetup}>{locale.t('item_watch_setup')}</button>
 				{#if watchSetupOpen}
 					<div class="mt-3 grid gap-2" style="max-width:440px">
-						<input class="watch-input" type="text" bind:value={draftUsername} placeholder="username бота, например ivan_bot" autocomplete="off" spellcheck="false" aria-label="Username бота" />
+						<input class="watch-input" type="text" bind:value={draftUsername} placeholder={locale.t('item_watch_username_placeholder')} autocomplete="off" spellcheck="false" aria-label={locale.t('item_watch_username')} />
 						{#if draftUsername && !validBotUsername(draftUsername)}
-							<p class="text-xs" style="color:var(--bad)">Username бота: 5–32 символа — буквы, цифры, «_», заканчивается на «bot».</p>
+							<p class="text-xs" style="color:var(--bad)">{locale.t('item_watch_username_error')}</p>
 						{/if}
 						<label class="flex items-center gap-2 text-sm" style="color:var(--ink-2)">
-							<input type="checkbox" bind:checked={draftEnabled} /> Включить цели по товарам в этом браузере
+							<input type="checkbox" bind:checked={draftEnabled} /> {locale.t('item_watch_enable')}
 						</label>
-						<div><button class="item-btn" onclick={saveWatchSettings}>Сохранить</button></div>
+						<div><button class="item-btn" onclick={saveWatchSettings}>{locale.t('action_save')}</button></div>
 					</div>
 				{/if}
 			{:else if view?.kind !== 'delisted'}
 				<div class="mt-3 flex flex-wrap items-center gap-2">
-					<input class="watch-input" style="max-width:220px" inputmode="numeric" bind:value={watchPriceRaw} placeholder="Цель, ₸" autocomplete="off" />
+					<input class="watch-input" style="max-width:220px" inputmode="numeric" bind:value={watchPriceRaw} placeholder={locale.t('item_watch_target')} autocomplete="off" />
 					{#if watchLink}
-						<a class="item-btn primary" href={watchLink} target="_blank" rel="noopener">Открыть бота и подтвердить</a>
+						<a class="item-btn primary" href={watchLink} target="_blank" rel="noopener">{locale.t('item_watch_open_bot')}</a>
 					{:else if watchPayload}
 						<button class="item-btn primary" onclick={copyWatchCommand}>
-							{#if watchCopied}<Check size={14} /> Скопировано{:else}<Copy size={14} /> Скопировать команду{/if}
+							{#if watchCopied}<Check size={14} /> {locale.t('action_copied')}{:else}<Copy size={14} /> {locale.t('item_watch_copy_command')}{/if}
 						</button>
 					{/if}
 				</div>
 				{#if watchPriceRaw.length > 0 && watchPrice == null}
-					<p class="text-xs mt-2" style="color:var(--bad)">Цель — целое число ₸ от 1 до 999 999 999.</p>
+					<p class="text-xs mt-2" style="color:var(--bad)">{locale.t('item_watch_target_error')}</p>
 				{/if}
 				{#if watchEncodeFailed}
-					<p class="text-xs mt-2" style="color:var(--bad)">Артикул слишком длинный даже для команды — цель не передать.</p>
+					<p class="text-xs mt-2" style="color:var(--bad)">{locale.t('item_watch_sku_too_long')}</p>
 				{:else if watchPayload && !watchLink}
-					<p class="text-xs mt-2" style="color:var(--ink-4)">Артикул не помещается в ссылку Telegram — отправьте боту команду /watchitem.</p>
+					<p class="text-xs mt-2" style="color:var(--ink-4)">{locale.t('item_watch_no_link')}</p>
 				{/if}
 				{#if watchCopyFallback && watchPayload}
-					<p class="text-xs mt-2" style="color:var(--ink-3)">Автокопирование недоступно — выделите и скопируйте команду:</p>
+					<p class="text-xs mt-2" style="color:var(--ink-3)">{locale.t('item_watch_fallback')}</p>
 					<input class="watch-input" style="width:100%; margin-top:6px" readonly value={watchCopyCommand(watchPayload)} onfocus={(e) => e.currentTarget.select()} />
 				{/if}
 			{:else}
-				<p class="text-xs mt-2" style="color:var(--ink-4)">Позиция недоступна для покупки — следить не за чем.</p>
+				<p class="text-xs mt-2" style="color:var(--ink-4)">{locale.t('item_watch_unavailable')}</p>
 			{/if}
 		</section>
 	{/if}
 
 	{#if offersVisible}
 		<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
-			<h2 class="font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><ArrowRightLeft size={14} /> Та же комплектация в других магазинах</h2>
+			<h2 class="font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><ArrowRightLeft size={14} /> {locale.t('item_offers_title')}</h2>
 			{#if offersError}
-				<p class="text-sm mt-2" style="color:var(--bad)">Не удалось загрузить предложения{offersError ? ` — ${offersError}` : ''}.</p>
-				<button class="item-btn" style="margin-top:10px" onclick={comparePrices}>Повторить</button>
+				<p class="text-sm mt-2" style="color:var(--bad)">{locale.t('item_offers_failed', { reason: offersError ? ` — ${offersError}` : '' })}</p>
+				<button class="item-btn" style="margin-top:10px" onclick={comparePrices}>{locale.t('action_retry')}</button>
 			{:else if offersState!.kind === 'empty'}
-				<p class="text-sm mt-2" style="color:var(--ink-3)">В других магазинах этой комплектации сейчас нет{offersState!.partial ? ' — среди загруженных предложений' : ''}.</p>
+				<p class="text-sm mt-2" style="color:var(--ink-3)">{locale.t('item_offers_empty', { partial: offersState!.partial ? locale.t('item_offers_partial') : '' })}</p>
 			{:else if offersState!.kind === 'ready'}
 				{#if offersState!.state.note}
-					<p class="text-xs mt-1" style="color:var(--ink-4)">Показаны {offersState!.state.note} — не все магазины каталога загружены.</p>
+					<p class="text-xs mt-1" style="color:var(--ink-4)">{locale.t('item_offers_note', { note: offersState!.state.note })}</p>
 				{/if}
 				<div class="grid gap-2 mt-3">
 					{#each offersState!.state.offers as o (o.product.shop + ':' + o.product.sku)}
@@ -455,26 +456,26 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 
 	{#if card.stats}
 		<section class="stat-grid" style="margin-bottom:20px">
-			<div class="stat-card"><p>Обычная цена</p><p style="color:var(--ink)">{view?.basePrice != null ? formatPrice(view.basePrice) : '—'}</p></div>
+			<div class="stat-card"><p>{locale.t('item_stat_usual')}</p><p style="color:var(--ink)">{view?.basePrice != null ? formatPrice(view.basePrice) : '—'}</p></div>
 			<div class="stat-card">
-				<p>Минимум за 35 дней</p>
+				<p>{locale.t('item_stat_min35')}</p>
 				<p style="color:var(--success)">{card.stats.min90d != null ? formatPrice(card.stats.min90d) : '—'}</p>
 				{#if card.min365d != null && card.min365d !== card.stats.min90d}
-					<p class="stat-note">Минимум за год: {formatPrice(card.min365d)}</p>
+					<p class="stat-note">{locale.t('item_stat_min_year', { price: formatPrice(card.min365d) })}</p>
 				{/if}
 			</div>
-			<div class="stat-card"><p>Дней с этой ценой</p><p style="color:var(--ink)">{card.stats.daysAtCurrent ?? '—'}</p></div>
+			<div class="stat-card"><p>{locale.t('item_stat_days')}</p><p style="color:var(--ink)">{card.stats.daysAtCurrent ?? '—'}</p></div>
 		</section>
 	{/if}
 
 	{#if card.points.length}
 		<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
 			<div class="chart-head">
-				<h2 class="text-sm font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><TrendingDown size={14} /> История цены</h2>
+				<h2 class="text-sm font-bold tracking-tight flex items-center gap-2" style="color:var(--ink)"><TrendingDown size={14} /> {locale.t('item_chart_history')}</h2>
 				{#if card.longPoints.length}
-					<div class="range-switch" role="group" aria-label="Диапазон истории цены">
-						<button type="button" class="range-btn" aria-pressed={chartRange === '35d'} onclick={() => (chartRange = '35d')}>35 дней</button>
-						<button type="button" class="range-btn" aria-pressed={chartRange === 'year'} onclick={() => (chartRange = 'year')}>За год</button>
+					<div class="range-switch" role="group" aria-label={locale.t('item_chart_range')}>
+						<button type="button" class="range-btn" aria-pressed={chartRange === '35d'} onclick={() => (chartRange = '35d')}>{locale.t('item_range_35d')}</button>
+						<button type="button" class="range-btn" aria-pressed={chartRange === 'year'} onclick={() => (chartRange = 'year')}>{locale.t('item_range_year')}</button>
 					</div>
 				{/if}
 			</div>
@@ -482,11 +483,11 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 		</section>
 
 		<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
-			<h2 class="font-bold tracking-tight" style="color:var(--ink)">Последние наблюдения</h2>
-			<p class="text-xs mt-1" style="color:var(--ink-4)">Изменение к предыдущей записи · новые сверху</p>
+			<h2 class="font-bold tracking-tight" style="color:var(--ink)">{locale.t('item_recent_title')}</h2>
+			<p class="text-xs mt-1" style="color:var(--ink-4)">{locale.t('item_recent_hint')}</p>
 			<div class="overflow-x-auto mt-3">
 				<table class="w-full text-left text-sm">
-					<thead><tr class="text-xs" style="color:var(--ink-4); border-bottom:1px solid var(--line)"><th class="py-2 font-semibold">Дата</th><th class="font-semibold">Цена</th><th class="font-semibold">Изменение</th></tr></thead>
+					<thead><tr class="text-xs" style="color:var(--ink-4); border-bottom:1px solid var(--line)"><th class="py-2 font-semibold">{locale.t('item_col_date')}</th><th class="font-semibold">{locale.t('item_col_price')}</th><th class="font-semibold">{locale.t('item_col_change')}</th></tr></thead>
 					<tbody>
 						{#each recentPrices(card.recent.length ? card.recent : card.points).reverse() as point}
 							<tr style="border-bottom:1px solid var(--paper-2)"><td class="py-3" style="color:var(--ink-3)"><time datetime={point.date}>{formatDate(point.date)}</time></td><td class="font-mono font-medium" style="color:var(--ink)">{formatPrice(point.price)}</td><td class:price-down={point.change !== null && point.change < 0} class:price-up={point.change !== null && point.change > 0} class="font-mono text-sm">{formatChange(point.change)}</td></tr>
@@ -501,10 +502,10 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 	{@const related = relatedDeals(dealForItem, dashboard.deals)}
 	{#if related.length}
 	<section class="rounded-2xl p-5 mb-5" style="background:var(--surface); border:1px solid var(--line)">
-		<h2 class="font-bold tracking-tight" style="color:var(--ink)">Похожие</h2>
-		<p class="text-xs mt-1" style="color:var(--ink-4)">Та же группа, похожая цена — сначала та же категория и реальные снижения.</p>
+		<h2 class="font-bold tracking-tight" style="color:var(--ink)">{locale.t('item_related')}</h2>
+		<p class="text-xs mt-1" style="color:var(--ink-4)">{locale.t('item_related_hint')}</p>
 		<div class="grid gap-2 mt-3">
-			{#each related as r (r.product.shop + r.product.sku)}<a href="{base}/item?shop={encodeURIComponent(r.product.shop)}&sku={encodeURIComponent(r.product.sku)}" class="related-row"><span class="text-sm font-medium truncate" style="color:var(--ink)">{r.product.title}</span><VerdictChip verdict={verdictOf(r)} /><span class="font-mono text-sm font-bold shrink-0" style="color:var(--ink)">{formatPrice(r.product.price)}</span></a>{/each}
+			{#each related as r (r.product.shop + r.product.sku)}<a href="{base}/item?shop={encodeURIComponent(r.product.shop)}&sku={encodeURIComponent(r.product.sku)}" class="related-row"><span class="text-sm font-medium truncate" style="color:var(--ink)">{r.product.title}</span><VerdictChip verdict={verdictOf(r, locale.current)} /><span class="font-mono text-sm font-bold shrink-0" style="color:var(--ink)">{formatPrice(r.product.price)}</span></a>{/each}
 		</div>
 	</section>
 		{/if}
@@ -512,9 +513,9 @@ import { ArrowLeft, ExternalLink, ArrowDown, TrendingDown, Heart, Share2, Copy, 
 {:else}
 	<!-- Ссылка без shop/sku: страница без <h1> ломает структуру документа. -->
 	<div class="rounded-2xl p-12 text-center" style="background:var(--surface); border:1px solid var(--line); color:var(--ink-3)">
-		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">Товар не выбран</h1>
-		<p>Откройте карточку из каталога — история цены показывается по точной паре магазина и артикула.</p>
-		<a href="{base}/deals" class="item-btn" style="margin-top:14px">В каталог</a>
+		<h1 class="text-lg font-bold mb-1" style="color:var(--ink)">{locale.t('item_no_selection')}</h1>
+		<p>{locale.t('item_no_selection_hint')}</p>
+		<a href="{base}/deals" class="item-btn" style="margin-top:14px">{locale.t('item_to_catalog')}</a>
 	</div>
 {/if}
 

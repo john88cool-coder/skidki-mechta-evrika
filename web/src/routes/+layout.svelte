@@ -7,12 +7,14 @@
 	import { base } from '$app/paths';
 	import { theme } from '$lib/stores/theme.svelte';
 	import { favorites } from '$lib/stores/favorites.svelte';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { dashboard, startAutoRefresh } from '$lib/stores/data.svelte';
 
 	let { children } = $props();
 	let paletteOpen = $state(false);
 
 	onMount(() => {
+		locale.init();
 		theme.init();
 		favorites.init();
 		dashboard.refresh();
@@ -29,19 +31,19 @@
 	});
 </script>
 
-	<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-[var(--ink)] focus:text-[var(--on-ink)] focus:px-4 focus:py-2 focus:text-sm">К содержимому</a>
+	<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-[var(--ink)] focus:text-[var(--on-ink)] focus:px-4 focus:py-2 focus:text-sm">{locale.t('skip_to_content')}</a>
 <div class="min-h-screen flex flex-col">
 	<Header onsearch={() => (paletteOpen = true)} />
 	<main class="app-main flex-1 w-full" id="main-content">
 		{#if dashboard.error}
 			<div role="alert" class="mb-4 rounded-2xl px-4 py-3 text-sm flex items-center gap-2" style="background:var(--accent-2); border:1px solid color-mix(in srgb, var(--accent) 22%, transparent); color:var(--accent-ink)">
-				Не удалось загрузить данные: {dashboard.error}. Обновится автоматически.
+				{locale.t('layout_error', { error: dashboard.error })}
 			</div>
 		{/if}
 		{@render children()}
 		<footer class="app-footer">
-			<span><strong style="color:var(--ink)">skidki</strong> · Наблюдаем за ценами в Казахстане · 6 магазинов · история каждой цены</span>
-			<span>₸ KZT · Цены и наличие: Алматы · Актуальную цену и наличие проверяйте в магазине · <a href="{base}/methodology" style="color:var(--ink-3)">Как мы считаем</a> · <a href="{base}/data/deals.xml" rel="external" type="application/rss+xml" style="color:var(--ink-3)">RSS</a></span>
+			<span><strong style="color:var(--ink)">skidki</strong> · {locale.t('footer_about')}</span>
+			<span>₸ KZT · {locale.t('region_note')} · {locale.t('footer_check')} · <a href="{base}/methodology" style="color:var(--ink-3)">{locale.t('nav_methodology')}</a> · <a href="{base}/data/deals.xml" rel="external" type="application/rss+xml" style="color:var(--ink-3)">RSS</a></span>
 		</footer>
 	</main>
 </div>

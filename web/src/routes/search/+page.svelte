@@ -6,10 +6,12 @@
 	import { catalog } from '$lib/stores/catalog.svelte';
 	import { searchCatalog, gatherRows, type GatherResult } from '$lib/utils/catalog-search';
 	import { shopLabel, formatPrice } from '$lib/utils/format';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { Search, SearchX, ArrowRight, RefreshCw } from '@lucide/svelte';
 	import type { CatalogRow } from '$lib/types';
 
 	const PAGE = 24;
+	const CATALOG_SOURCES = '__catalog__';
 
 	let q = $state(untrack(() => page.url.searchParams.get('q') ?? ''));
 	let shown = $state(PAGE);
@@ -40,7 +42,7 @@
 			apply(res);
 		} catch (e) {
 			if (g !== gen) return;
-			failed = [...failed, 'источники каталога'];
+			failed = [...failed, CATALOG_SOURCES];
 		} finally {
 			if (g === gen) loading = false;
 		}
@@ -111,15 +113,17 @@
 	let results = $derived(allMatches.slice(0, shown));
 	let canMore = $derived(results.length < total);
 	let finished = $derived(started && !loading);
+	let sourceName = (name: string) =>
+		name === CATALOG_SOURCES ? locale.t('search_catalog_sources') : shopLabel(name);
 </script>
 
-<svelte:head><title>Поиск товара — skidki</title></svelte:head>
+<svelte:head><title>{locale.t('search_title')}</title></svelte:head>
 
 <div class="mx-auto max-w-[880px] px-4 py-8">
-	<p class="page-eyebrow">Поиск</p>
-	<h1 class="page-heading">Проверить <em>товар</em></h1>
+	<p class="page-eyebrow">{locale.t('search_eyebrow')}</p>
+	<h1 class="page-heading">{locale.t('search_heading_before')}<em>{locale.t('search_heading_accent')}</em></h1>
 	<p class="page-description">
-		Название, модель, SKU или ссылка на товар — проверим по полному каталогу и истории цены.
+		{locale.t('search_description')}
 	</p>
 
 	<form class="search-form mt-6" onsubmit={submit}>
@@ -129,33 +133,32 @@
 				type="search"
 				bind:value={q}
 				name="q"
-				aria-label="Название, модель, SKU или ссылка"
-				placeholder="Например: iPhone 16, Dyson V15 или ссылка на товар…"
+				aria-label={locale.t('search_aria')}
+				placeholder={locale.t('search_placeholder')}
 			/>
 		</label>
-		<button class="search-btn" type="submit">Найти</button>
+		<button class="search-btn" type="submit">{locale.t('search_button')}</button>
 	</form>
 
 	{#if loading}
-		<p class="search-status" role="status">Ищем ещё в магазинах…</p>
+		<p class="search-status" role="status">{locale.t('search_loading')}</p>
 	{/if}
 
 	{#if showcaseOnly.length && (started || results.length)}
 		<p class="search-note" role="note">
-			{shopLabel(showcaseOnly[0])}{#if showcaseOnly.length > 1} и ещё {showcaseOnly.length - 1}{/if}:
-			Доступны только товары витрины
+			{locale.t('search_showcase_only', { shops: showcaseOnly.map(shopLabel).join(', ') })}
 		</p>
 	{/if}
 
 	{#if failed.length}
 		<p class="search-note warn" role="alert">
-			Не удалось загрузить: {failed.map(shopLabel).join(', ')}.<br />
-			<button class="retry-btn" type="button" onclick={runSearch}><RefreshCw size={13} /> Повторить</button>
+			{locale.t('search_failed', { shops: failed.map(sourceName).join(', ') })}<br />
+			<button class="retry-btn" type="button" onclick={runSearch}><RefreshCw size={13} /> {locale.t('action_retry')}</button>
 		</p>
 	{/if}
 
 	{#if results.length}
-		<p class="found-pill mt-6"><span>Найдено</span><strong>{total}</strong></p>
+		<p class="found-pill mt-6"><span>{locale.t('search_found')}</span><strong>{total}</strong></p>
 		<ul class="search-results">
 			{#each results as r (r.product.shop + r.product.sku)}
 				<li>
@@ -165,7 +168,7 @@
 					>
 						<span class="shrink-0 text-[11px] font-bold tracking-widest uppercase px-1.5 py-0.5 rounded" style="background:var(--paper-2); color:var(--ink-3)">{shopLabel(r.product.shop)}</span>
 						<span class="truncate flex-1 font-medium">{r.product.title}</span>
-						{#if !r.product.in_stock}<span class="text-[11px]" style="color:var(--ink-4)">нет в наличии</span>{/if}
+						{#if !r.product.in_stock}<span class="text-[11px]" style="color:var(--ink-4)">{locale.t('search_out_of_stock')}</span>{/if}
 						<span class="font-mono font-bold shrink-0" style="color:var(--accent)">{formatPrice(r.product.price)}</span>
 						<ArrowRight size={14} class="shrink-0" style="color:var(--ink-4)" />
 					</a>
@@ -174,17 +177,17 @@
 		</ul>
 		{#if canMore}
 			<button class="more-btn mt-4" type="button" onclick={() => (shown += PAGE)}>
-				Показать ещё · осталось {total - results.length}
+				{locale.t('search_show_more', { count: total - results.length })}
 			</button>
 		{/if}
 {:else if finished && debouncedQ.trim() && !failed.length}
 	<div class="empty-state mt-8">
 		<SearchX size={28} style="color:var(--ink-4)" />
-		<p style="color:var(--ink-3)">Ничего не нашлось. Попробуйте название, модель или SKU целиком.</p>
+		<p style="color:var(--ink-3)">{locale.t('search_empty')}</p>
 	</div>
 {:else if finished && debouncedQ.trim() && failed.length && !rows.length}
 		<div class="empty-state mt-8">
-			<p style="color:var(--ink-3)">Результаты недоступны — каталог не загрузился. Попробуйте повторить.</p>
+			<p style="color:var(--ink-3)">{locale.t('search_unavailable')}</p>
 		</div>
 	{/if}
 </div>

@@ -10,6 +10,7 @@
  * Окна методики — те же пороги, что в бэкенде (skidki.config.Thresholds,
  * evaluate.PUMP_GAP): согласие проверяет тест, вызывающий живой python.
  */
+import { t, type Locale } from '../i18n/messages.ts';
 
 export interface CatalogQuality {
 	/** Все строки каталога магазина (v2). */
@@ -54,33 +55,34 @@ export const EMPTY_QUALITY_TEXT = 'нет проверенных скидок';
  */
 export function qualitySummary(
 	quality: CatalogQuality | null,
-	showcase: { claimed: number; checked: number; painted: number } | null
+	showcase: { claimed: number; checked: number; painted: number } | null,
+	lang: Locale = 'ru'
 ): QualitySummary {
 	if (!quality) {
 		const claimed = showcase?.claimed ?? 0;
 		const checked = showcase?.checked ?? 0;
 		const painted = showcase?.painted ?? 0;
 		if (!claimed) {
-			return { state: 'empty', text: EMPTY_QUALITY_TEXT, sample: 'по витрине', checked: 0, painted: 0, paintedShare: null };
+			return { state: 'empty', text: t('quality_empty', lang), sample: t('quality_showcase', lang), checked: 0, painted: 0, paintedShare: null };
 		}
 		return {
 			state: 'showcase',
-			text: `${checked} из ${claimed}`,
-			sample: 'по витрине',
+			text: t('quality_of', lang, { checked, claimed }),
+			sample: t('quality_showcase', lang),
 			checked,
 			painted,
 			paintedShare: checked ? painted / checked : null
 		};
 	}
 	if (!quality.advertised_rows) {
-		return { state: 'empty', text: EMPTY_QUALITY_TEXT, sample: 'по всему каталогу', checked: 0, painted: 0, paintedShare: null };
+		return { state: 'empty', text: t('quality_empty', lang), sample: t('quality_catalog', lang), checked: 0, painted: 0, paintedShare: null };
 	}
 	const checked = quality.advertised_checked;
 	const painted = quality.advertised_painted;
 	return {
 		state: checked ? 'checked' : 'none-checked',
-		text: `${checked} из ${quality.advertised_rows}`,
-		sample: 'по всему каталогу',
+		text: t('quality_of', lang, { checked, claimed: quality.advertised_rows }),
+		sample: t('quality_catalog', lang),
 		checked,
 		painted,
 		paintedShare: checked ? painted / checked : null

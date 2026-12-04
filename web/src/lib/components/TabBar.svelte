@@ -2,14 +2,15 @@
 	import { base } from '$app/paths';
 	import { page } from '$app/state';
 	import { favorites } from '$lib/stores/favorites.svelte';
-	import { NAV_ITEMS, isActive } from '$lib/utils/nav';
+	import { NAV_ITEMS, isActive, navLabel } from '$lib/utils/nav';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { LayoutGrid, Tag, Activity, Heart } from '@lucide/svelte';
 
 	/** Нижняя панель разделов на телефоне: под большим пальцем, шапка остаётся низкой. */
 	const ICONS = { home: LayoutGrid, deals: Tag, shops: Activity, favorites: Heart };
 </script>
 
-<nav class="tabbar" aria-label="Разделы">
+<nav class="tabbar" aria-label={locale.t('nav_sections')}>
 	{#each NAV_ITEMS as item (item.key)}
 		{@const Icon = ICONS[item.key]}
 		<a href="{base}{item.path}" aria-current={isActive(page.url.pathname, item.path, base) ? 'page' : undefined}>
@@ -17,7 +18,7 @@
 				<Icon size={20} />
 				{#if item.key === 'favorites' && favorites.count}<span class="tab-badge">{favorites.count}</span>{/if}
 			</span>
-			{item.label}
+			{navLabel(item.key, locale.current)}
 		</a>
 	{/each}
 </nav>

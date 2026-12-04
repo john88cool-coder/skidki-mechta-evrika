@@ -1,6 +1,7 @@
 import type { Deal } from '../types';
 import { byNovelty } from './novelty.ts';
 import { realRank } from './verdict.ts';
+import { t, type Locale, type MessageKey } from '../i18n/messages.ts';
 
 /** Ключи сортировки списков товаров. Одни и те же на всех страницах каталога. */
 export type SortKey = 'real' | 'new' | 'claimed' | 'price' | 'price_desc' | 'title';
@@ -13,6 +14,19 @@ export const SORT_LABELS: Record<SortKey, string> = {
 	price_desc: 'Сначала дороже',
 	title: 'По названию'
 };
+
+const SORT_KEYS: Record<SortKey, MessageKey> = {
+	real: 'sort_real',
+	new: 'sort_new',
+	claimed: 'sort_claimed',
+	price: 'sort_price',
+	price_desc: 'sort_price_desc',
+	title: 'sort_title'
+};
+
+export function sortLabel(key: SortKey, lang: Locale = 'ru'): string {
+	return t(SORT_KEYS[key], lang);
+}
 
 /**
  * Компаратор по ключу сортировки. Общий для страниц списков (/deals,

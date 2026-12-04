@@ -6,6 +6,7 @@
 	import { formatPrice, formatDate } from '$lib/utils/format';
 	import { verdictOf, realRank, isReal } from '$lib/utils/verdict';
 	import { qualitySummary, type CatalogQuality, type QualitySummary } from '$lib/utils/quality';
+	import { locale } from '$lib/stores/locale.svelte';
 	import type { ShopSourceBinding } from '$lib/utils/catalog-source';
 	import type { CatalogManifestEntry, Deal, ShopStatus } from '$lib/types';
 	import { RefreshCw } from '@lucide/svelte';
@@ -57,7 +58,7 @@
 			const entry = (binding?.entry ?? null) as EntryWithQuality | null;
 			// Качество — из манифеста выбранной стороны; витрина — только выборка v1.
 			const summary = sourcesLoaded
-				? qualitySummary(entry?.quality ?? null, entry?.quality ? null : { claimed: claimed.length, checked: checked.length, painted })
+				? qualitySummary(entry?.quality ?? null, entry?.quality ? null : { claimed: claimed.length, checked: checked.length, painted }, locale.current)
 				: null;
 			const crawlAt = binding?.last_crawl ?? shop.last_crawl;
 			const share = summary?.paintedShare ?? null;
@@ -75,20 +76,20 @@
 	});
 </script>
 
-<svelte:head><title>Магазины — skidki</title></svelte:head>
+<svelte:head><title>{locale.t('shops_title')}</title></svelte:head>
 
 <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
 	<div>
-		<p class="page-eyebrow">Источники</p>
-		<h1 class="page-heading">Честность <em>магазинов</em></h1>
+		<p class="page-eyebrow">{locale.t('shops_eyebrow')}</p>
+		<h1 class="page-heading">{locale.t('shops_heading')}</h1>
 		<p class="page-description">
-			Какая доля скидок на ценниках подтверждается историей цены и сколько товаров в магазине реально подешевело. Честные — выше.
-			<a href="{base}/methodology">Как мы считаем</a>
+			{locale.t('shops_description')}
+			<a href="{base}/methodology">{locale.t('nav_methodology')}</a>
 		</p>
-		<p class="region-note">Цены и наличие: Алматы</p>
+		<p class="region-note">{locale.t('region_note')}</p>
 	</div>
 	<button onclick={() => dashboard.refresh()} class="reset-btn">
-		<RefreshCw size={14} class={dashboard.loading ? 'animate-spin' : ''} /> Обновить
+		<RefreshCw size={14} class={dashboard.loading ? 'animate-spin' : ''} /> {locale.t('action_refresh')}
 	</button>
 </div>
 
@@ -102,23 +103,23 @@
 				<ShopStatusCard shop={row.shop} />
 				<div class="shop-stats">
 					<div class="stat">
-						<p>Проверено</p>
+						<p>{locale.t('shops_checked')}</p>
 						{#if row.summary}
 							<p class="big" class:long={row.summary.state === 'empty'}>{row.summary.text}</p>
 							<p class="sub">
-								{row.summary.sample}{#if row.crawlAt} · обход {formatDate(row.crawlAt)}{/if}{#if row.summary.checked} · нарисовано {row.summary.painted} из {row.summary.checked}{/if}
+								{row.summary.sample}{#if row.crawlAt} · {locale.t('shops_crawl', { date: formatDate(row.crawlAt) })}{/if}{#if row.summary.checked} · {locale.t('shops_painted_ratio', { painted: row.summary.painted, checked: row.summary.checked })}{/if}
 							</p>
 						{:else}
 							<p class="big">—</p>
 						{/if}
 					</div>
 					<div class="stat">
-						<p>Реально подешевело</p>
+						<p>{locale.t('shops_real')}</p>
 						<p class="big good">{row.real.length}</p>
-						<p class="sub"><a href="{base}/deals?v=real&shop={row.shop.name}">смотреть →</a></p>
+						<p class="sub"><a href="{base}/deals?v=real&shop={row.shop.name}">{locale.t('shops_view')}</a></p>
 					</div>
 					<div class="stat">
-						<p>Лучшее снижение</p>
+						<p>{locale.t('shops_best')}</p>
 						{#if row.real[0]}
 							<a class="best" href="{base}/item?shop={encodeURIComponent(row.real[0].product.shop)}&sku={encodeURIComponent(row.real[0].product.sku)}" title={row.real[0].product.title}>
 								<b>−{Math.round(verdictOf(row.real[0]).real ?? 0)}%</b> · {formatPrice(row.real[0].product.price)}

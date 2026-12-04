@@ -7,8 +7,9 @@
 	import DealCard from '$lib/components/DealCard.svelte';
 	import SkeletonCard from '$lib/components/SkeletonCard.svelte';
 	import { shopLabel, groupLabel } from '$lib/utils/format';
-	import { verdictOf, isReal, VERDICT_LABELS, type VerdictKind } from '$lib/utils/verdict';
-	import { bySortKey, SORT_LABELS, type SortKey } from '$lib/utils/sort';
+	import { verdictOf, isReal, verdictLabel, type VerdictKind } from '$lib/utils/verdict';
+	import { bySortKey, sortLabel, type SortKey } from '$lib/utils/sort';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { countExtraFilters } from '$lib/utils/filters';
 	import { brandKey, brandOptions } from '$lib/utils/brands';
 	import { Search, X, SlidersHorizontal, ArrowUpDown, Heart, ChevronDown } from '@lucide/svelte';
@@ -69,17 +70,21 @@
 	let groups = $derived(['all', ...new Set(dashboard.deals.map((d) => d.product.group ?? 'other'))]);
 	let brands = $derived(brandOptions(dashboard.deals));
 	const priceBuckets = [
-		{ value: 'all', label: 'любая' },
-		{ value: '50000', label: 'до 50 тыс.' },
-		{ value: '100000', label: 'до 100 тыс.' },
-		{ value: '200000', label: 'до 200 тыс.' },
-		{ value: '500000', label: 'до 500 тыс.' }
+		{ value: 'all', key: 'deals_any' as const },
+		{ value: '50000', key: 'deals_price_50' as const },
+		{ value: '100000', key: 'deals_price_100' as const },
+		{ value: '200000', key: 'deals_price_200' as const },
+		{ value: '500000', key: 'deals_price_500' as const }
 	];
-	const FILTER_LABELS: Record<VerdictFilter, string> = {
-		all: 'Все',
-		real: 'Реально подешевело',
-		...VERDICT_LABELS
-	};
+	let filterLabels = $derived({
+		all: locale.t('deals_all'),
+		real: locale.t('deals_real'),
+		honest: verdictLabel('honest', locale.current),
+		inflated: verdictLabel('inflated', locale.current),
+		pumped: verdictLabel('pumped', locale.current),
+		painted: verdictLabel('painted', locale.current),
+		unknown: verdictLabel('unknown', locale.current)
+	});
 
 	function matchesVerdict(kind: VerdictKind, filter: VerdictFilter): boolean {
 		if (filter === 'all') return true;
@@ -131,19 +136,18 @@
 	);
 </script>
 
-<svelte:head><title>Каталог скидок — skidki</title></svelte:head>
+<svelte:head><title>{locale.t('deals_title')}</title></svelte:head>
 
 <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
 	<div>
-		<p class="page-eyebrow">Каталог</p>
-		<h1 class="page-heading">Все <em>скидки</em></h1>
+		<p class="page-eyebrow">{locale.t('deals_eyebrow')}</p>
+		<h1 class="page-heading">{locale.t('deals_heading_before')}<em>{locale.t('deals_heading_accent')}</em></h1>
 		<p class="page-description">
-			У каждой позиции — вердикт по истории цены: <strong>честная</strong>, <strong>завышена</strong>,
-			<strong>нарисована</strong> или пока <strong>без истории</strong>. Фильтры сохраняются в ссылке.
+			{locale.t('deals_description')}
 		</p>
 	</div>
 	<div class="found-pill" aria-live="polite">
-		<span>Найдено</span><strong>{filtered.length}</strong><span>из {dashboard.deals.length}</span>
+		<span>{locale.t('deals_found')}</span><strong>{filtered.length}</strong><span>{locale.t('deals_of', { count: dashboard.deals.length })}</span>
 	</div>
 </div>
 
@@ -151,68 +155,68 @@
 	<div class="filters-row">
 		<label class="search-wrap">
 			<Search size={16} />
-			<input type="search" aria-label="Поиск товара" bind:value={query} placeholder="Поиск по названию, бренду, категории…" />
+			<input type="search" aria-label={locale.t('deals_search_aria')} bind:value={query} placeholder={locale.t('deals_search_placeholder')} />
 		</label>
 		<label class="select-wrap">
 			<ArrowUpDown size={14} />
-			<select aria-label="Сортировка" bind:value={sort}>
-				{#each SORTS as key (key)}<option value={key}>{SORT_LABELS[key]}</option>{/each}
+			<select aria-label={locale.t('deals_sort_aria')} bind:value={sort}>
+				{#each SORTS as key (key)}<option value={key}>{sortLabel(key, locale.current)}</option>{/each}
 			</select>
 			<ChevronDown size={14} />
 		</label>
 		{#if hasFilters}
-			<button onclick={reset} class="reset-btn"><X size={14} /> Сбросить</button>
+			<button onclick={reset} class="reset-btn"><X size={14} /> {locale.t('deals_reset')}</button>
 		{/if}
 		<button class="more-btn" onclick={() => (moreOpen = !moreOpen)} aria-expanded={moreOpen} aria-controls="more-filters">
-			<SlidersHorizontal size={14} /> Фильтры{#if extraCount}<span class="more-count">{extraCount}</span>{/if}
+			<SlidersHorizontal size={14} /> {locale.t('deals_filters')}{#if extraCount}<span class="more-count">{extraCount}</span>{/if}
 		</button>
 	</div>
 
-	<div class="chip-row scroll-row" role="group" aria-label="Вердикт">
-		<span class="chip-label">Вердикт</span>
+	<div class="chip-row scroll-row" role="group" aria-label={locale.t('deals_verdict')}>
+		<span class="chip-label">{locale.t('deals_verdict')}</span>
 		{#each VERDICT_FILTERS as key (key)}
 			<button onclick={() => (verdictFilter = key)} aria-pressed={verdictFilter === key} class="chip verdict-filter {key}" disabled={key !== 'all' && counts[key] === 0 && verdictFilter !== key}>
-				{FILTER_LABELS[key]}<span class="chip-count">{counts[key]}</span>
+				{filterLabels[key]}<span class="chip-count">{counts[key]}</span>
 			</button>
 		{/each}
 	</div>
 
 	{#if moreOpen}
 	<div class="filters-more" id="more-filters">
-	<div class="chip-row" role="group" aria-label="Магазин">
-		<span class="chip-label">Магазин</span>
+	<div class="chip-row" role="group" aria-label={locale.t('deals_shop')}>
+		<span class="chip-label">{locale.t('deals_shop')}</span>
 		{#each shops as name (name)}
-			<button onclick={() => (shop = name)} aria-pressed={shop === name} class="chip">{name === 'all' ? 'Все' : shopLabel(name)}</button>
+			<button onclick={() => (shop = name)} aria-pressed={shop === name} class="chip">{name === 'all' ? locale.t('deals_all') : shopLabel(name)}</button>
 		{/each}
 	</div>
-	<div class="chip-row" role="group" aria-label="Группа">
-		<span class="chip-label">Группа</span>
+	<div class="chip-row" role="group" aria-label={locale.t('deals_group')}>
+		<span class="chip-label">{locale.t('deals_group')}</span>
 		{#each groups as key (key)}
-			<button onclick={() => (group = key)} aria-pressed={group === key} class="chip">{key === 'all' ? 'Все' : groupLabel(key)}</button>
+			<button onclick={() => (group = key)} aria-pressed={group === key} class="chip">{key === 'all' ? locale.t('deals_all') : groupLabel(key, locale.current)}</button>
 		{/each}
 	</div>
 	<div class="filters-foot">
 		<label class="select-wrap compact">
-			<span class="chip-label">Бренд</span>
-			<select aria-label="Бренд" bind:value={brand}>
-				<option value="all">Все бренды</option>
+			<span class="chip-label">{locale.t('deals_brand')}</span>
+			<select aria-label={locale.t('deals_brand')} bind:value={brand}>
+				<option value="all">{locale.t('deals_all_brands')}</option>
 				{#each brands as b (b.key)}<option value={b.key}>{b.label} · {b.count}</option>{/each}
 			</select>
 			<ChevronDown size={14} />
 		</label>
 		<div class="range-wrap">
-			<span class="chip-label">Скидка от</span>
-			<input type="range" aria-label="Минимальная скидка" min="0" max="80" step="5" bind:value={minPct} />
-			<span class="range-val">{minPct ? `-${minPct}%` : 'любая'}</span>
+			<span class="chip-label">{locale.t('deals_discount_from')}</span>
+			<input type="range" aria-label={locale.t('deals_min_discount')} min="0" max="80" step="5" bind:value={minPct} />
+			<span class="range-val">{minPct ? `-${minPct}%` : locale.t('deals_any')}</span>
 		</div>
-		<div class="chip-row" role="group" aria-label="Цена">
-			<span class="chip-label">Цена</span>
+		<div class="chip-row" role="group" aria-label={locale.t('deals_price')}>
+			<span class="chip-label">{locale.t('deals_price')}</span>
 			{#each priceBuckets as b (b.value)}
-				<button onclick={() => (priceMax = b.value)} aria-pressed={priceMax === b.value} class="chip">{b.label}</button>
+				<button onclick={() => (priceMax = b.value)} aria-pressed={priceMax === b.value} class="chip">{locale.t(b.key)}</button>
 			{/each}
 		</div>
-		<button onclick={() => (inStockOnly = !inStockOnly)} aria-pressed={inStockOnly} class="chip">В наличии</button>
-		<button onclick={() => (favOnly = !favOnly)} aria-pressed={favOnly} class="chip"><Heart size={12} class="inline mr-1" />Избранное{favorites.count ? ` · ${favorites.count}` : ''}</button>
+		<button onclick={() => (inStockOnly = !inStockOnly)} aria-pressed={inStockOnly} class="chip">{locale.t('deals_in_stock')}</button>
+		<button onclick={() => (favOnly = !favOnly)} aria-pressed={favOnly} class="chip"><Heart size={12} class="inline mr-1" />{locale.t('deals_favorites')}{favorites.count ? ` · ${favorites.count}` : ''}</button>
 	</div>
 	</div>
 	{/if}
@@ -231,14 +235,14 @@
 	{#if filtered.length > limit}
 		<div class="more-row">
 			<button class="section-link" onclick={() => (limit += PAGE)}>
-				Показать ещё {Math.min(PAGE, filtered.length - limit)} <span style="color:var(--ink-4)">· осталось {filtered.length - limit}</span>
+				{locale.t('deals_show_more', { count: Math.min(PAGE, filtered.length - limit) })} <span style="color:var(--ink-4)">· {locale.t('deals_remaining', { count: filtered.length - limit })}</span>
 			</button>
 		</div>
 	{/if}
 {:else}
 	<div class="empty-state">
-		<p class="font-medium" style="color:var(--ink-2)">Ничего не нашлось</p>
-		<p class="text-sm mt-1" style="color:var(--ink-4)">Ослабьте фильтры или поиск.</p>
-		{#if hasFilters}<button onclick={reset} class="section-link mt-4">Сбросить фильтры</button>{/if}
+		<p class="font-medium" style="color:var(--ink-2)">{locale.t('deals_empty')}</p>
+		<p class="text-sm mt-1" style="color:var(--ink-4)">{locale.t('deals_empty_hint')}</p>
+		{#if hasFilters}<button onclick={reset} class="section-link mt-4">{locale.t('deals_reset_filters')}</button>{/if}
 	</div>
 {/if}

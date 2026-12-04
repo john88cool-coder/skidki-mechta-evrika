@@ -10,6 +10,7 @@
 	import type { ProductHistory } from '$lib/types';
 	import { ArrowRight, Ban, TrendingDown, Search } from '@lucide/svelte';
 	import { favorites } from '$lib/stores/favorites.svelte';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { goto } from '$app/navigation';
 
 	let checkQuery = $state('');
@@ -74,22 +75,22 @@
 </script>
 
 <svelte:head>
-	<title>skidki — какие скидки в Казахстане настоящие</title>
-	<meta name="description" content="Проверяем скидки шести магазинов Казахстана по истории цены: честные, завышенные и нарисованные." />
+	<title>{locale.t('home_title')}</title>
+	<meta name="description" content={locale.t('home_description')} />
 </svelte:head>
 
 <section class="hero">
 	<div class="hero-copy">
-		<p class="hero-kicker">Казахстан · {dashboard.shops.length || 6} магазинов · история каждой цены</p>
-		<h1 class="hero-title">Хорошая цена — <i>проверенная</i> историей.</h1>
+		<p class="hero-kicker">{locale.t('home_kicker', { shops: dashboard.shops.length || 6 })}</p>
+		<h1 class="hero-title">{locale.t('home_hero_before')}<i>{locale.t('home_hero_accent')}</i>{locale.t('home_hero_after')}</h1>
 		<p class="hero-text">
-			Магазин пишет «−80%», а мы смотрим, сколько товар стоил последний месяц. Остаётся то, что правда подешевело.
+			{locale.t('home_hero_text')}
 		</p>
 		{#if claimedDeals.length}
 			<TruthMeter {counts} total={claimedDeals.length} />
 		{/if}
 		<form class="hero-check" onsubmit={submitCheck}>
-			<label class="hero-check-label" for="hero-check-q">Проверить товар или ссылку</label>
+			<label class="hero-check-label" for="hero-check-q">{locale.t('home_check_label')}</label>
 			<div class="hero-check-row">
 				<div class="hero-check-input">
 					<Search size={16} />
@@ -97,28 +98,28 @@
 						id="hero-check-q"
 						type="search"
 						bind:value={checkQuery}
-						placeholder="Название, модель, SKU или ссылка…"
+						placeholder={locale.t('home_check_placeholder')}
 					/>
 				</div>
-				<button type="submit">Проверить</button>
+				<button type="submit">{locale.t('home_check_button')}</button>
 			</div>
 		</form>
 		<div class="hero-stats">
 			<div class="hero-stat">
 				<strong>{dashboard.stats.total_products ? dashboard.stats.total_products.toLocaleString('ru-RU') : '—'}</strong>
-				<span>позиций под наблюдением</span>
+				<span>{locale.t('home_stat_positions')}</span>
 			</div>
 			<a class="hero-stat link" href="{base}/deals?v=real">
 				<strong style="color:var(--hero-good)">{realDeals.length}</strong>
-				<span>реально подешевели →</span>
+				<span>{locale.t('home_stat_real')}</span>
 			</a>
 		</div>
 	</div>
 
 	<div class="hero-card">
 		<div class="hero-card-head">
-			<h3>Лучшее реальное снижение</h3>
-			{#if updatedAt}<span class="live-dot" class:stale title="Самый давний обход среди магазинов">{timeAgo(updatedAt)}</span>{/if}
+			<h3>{locale.t('home_best_title')}</h3>
+			{#if updatedAt}<span class="live-dot" class:stale title={locale.t('home_stale_title')}>{timeAgo(updatedAt, locale.current)}</span>{/if}
 		</div>
 		{#if best && featured}
 			<a class="featured-title" href="{base}/item?shop={encodeURIComponent(best.product.shop)}&sku={encodeURIComponent(best.product.sku)}">
@@ -126,14 +127,14 @@
 			</a>
 			<PriceChart data={featured.history} height={170} labelFormatter={(d) => (d.length >= 10 ? d.slice(8, 10) + '.' + d.slice(5, 7) : d)} />
 			<div class="featured-stats">
-				<div><p>обычно</p><p class="mono">{formatPrice(best.base_price ?? featured.stats.median_30d)}</p></div>
-				<div class="now"><p>сейчас</p><p class="mono">{formatPrice(best.product.price)}</p></div>
-				<div class="gain"><p>реально</p><p class="mono">−{Math.round(verdictOf(best).real ?? 0)}%</p></div>
+				<div><p>{locale.t('home_chart_usual')}</p><p class="mono">{formatPrice(best.base_price ?? featured.stats.median_30d)}</p></div>
+				<div class="now"><p>{locale.t('home_chart_now')}</p><p class="mono">{formatPrice(best.product.price)}</p></div>
+				<div class="gain"><p>{locale.t('home_chart_real')}</p><p class="mono">−{Math.round(verdictOf(best).real ?? 0)}%</p></div>
 			</div>
 		{:else if dashboard.loading}
-			<div class="featured-empty">Загружаем историю…</div>
+			<div class="featured-empty">{locale.t('home_loading_history')}</div>
 		{:else}
-			<div class="featured-empty">Реальные снижения появятся, когда накопится история (3+ дня).</div>
+			<div class="featured-empty">{locale.t('home_no_real')}</div>
 		{/if}
 	</div>
 </section>
@@ -143,12 +144,12 @@
 {:else}
 	<section class="block">
 		<div class="section-head">
-			<h2><TrendingDown size={20} class="inline -mt-1 mr-1" /> Реально <i>подешевело</i></h2>
+			<h2><TrendingDown size={20} class="inline -mt-1 mr-1" /> {locale.t('home_real_before')}<i>{locale.t('home_real_accent')}</i></h2>
 			{#if realDeals.length}
-				<a href="{base}/deals?v=real" class="section-link">Все {realDeals.length} <ArrowRight size={14} /></a>
+				<a href="{base}/deals?v=real" class="section-link">{locale.t('home_all_count', { count: realDeals.length })} <ArrowRight size={14} /></a>
 			{:else}
 				<!-- «Все 0 →» — тупик: ведём к тому, что на витрине реально есть. -->
-				<a href="{base}/deals" class="section-link">Смотреть все скидки <ArrowRight size={14} /></a>
+				<a href="{base}/deals" class="section-link">{locale.t('home_view_all')} <ArrowRight size={14} /></a>
 			{/if}
 		</div>
 		{#if realDeals.length}
@@ -159,13 +160,13 @@
 			<div class="empty-state">
 				<p style="color:var(--ink-3)">
 					{#if dashboard.deals.length}
-						Подтверждённых снижений пока нет — истории цен ещё не хватает (нужно 3+ дня). На витрине есть скидки на ценниках: их можно посмотреть с пометкой «не проверено».
+						{locale.t('home_empty_confirmed_deals')}
 					{:else}
-						Подтверждённых снижений пока нет — нужна история хотя бы за 3 дня.
+						{locale.t('home_empty_confirmed')}
 					{/if}
 				</p>
 				{#if dashboard.deals.length}
-					<a href="{base}/deals" class="empty-cta">Перейти к скидкам <ArrowRight size={14} /></a>
+					<a href="{base}/deals" class="empty-cta">{locale.t('home_cta_deals')} <ArrowRight size={14} /></a>
 				{/if}
 			</div>
 		{/if}
@@ -174,16 +175,16 @@
 	{#if painted.length}
 		<section class="block">
 			<div class="section-head">
-				<h2><Ban size={20} class="inline -mt-1 mr-1" /> Осторожно: <i>нарисованные</i></h2>
-				<a href="{base}/deals?v=painted" class="section-link">Все {painted.length} <ArrowRight size={14} /></a>
+				<h2><Ban size={20} class="inline -mt-1 mr-1" /> {locale.t('home_painted_before')}<i>{locale.t('home_painted_accent')}</i></h2>
+				<a href="{base}/deals?v=painted" class="section-link">{locale.t('home_all_count', { count: painted.length })} <ArrowRight size={14} /></a>
 			</div>
-			<p class="block-lead">Громкий процент на ценнике, а цена за всё время наблюдений не двигалась. Такие «скидки» не стоит принимать за повод купить.</p>
+			<p class="block-lead">{locale.t('home_painted_lead')}</p>
 			<div class="painted-list">
 				{#each painted.slice(0, 6) as d (d.product.shop + d.product.sku)}
 					<a class="painted-row" href="{base}/item?shop={encodeURIComponent(d.product.shop)}&sku={encodeURIComponent(d.product.sku)}">
 						<span class="painted-thumb">{#if d.product.image}<img src={d.product.image} alt="" loading="lazy" referrerpolicy="no-referrer" />{/if}</span>
-						<span class="painted-title"><b>{d.product.title}</b><small>{shopLabel(d.product.shop)} · цена держится {formatPrice(d.product.price)}</small></span>
-						<span class="painted-claim"><s>−{Math.round(d.drop_pct ?? 0)}%</s><small>на ценнике</small></span>
+						<span class="painted-title"><b>{d.product.title}</b><small>{shopLabel(d.product.shop)} · {locale.t('home_price_holds', { price: formatPrice(d.product.price) })}</small></span>
+						<span class="painted-claim"><s>−{Math.round(d.drop_pct ?? 0)}%</s><small>{locale.t('home_on_label')}</small></span>
 					</a>
 				{/each}
 			</div>
@@ -192,31 +193,31 @@
 
 	<div class="bottom-grid">
 		<section class="panel">
-			<h3>Где подешевело</h3>
-			<p class="panel-sub">Реальные снижения по группам</p>
+			<h3>{locale.t('home_where_cheaper')}</h3>
+			<p class="panel-sub">{locale.t('home_where_cheaper_sub')}</p>
 			<div class="group-rows">
 				{#each byGroup as [key, n] (key)}
 					<a class="group-row" href="{base}/deals?v=real&group={key}">
-						<span>{groupLabel(key)}</span>
+						<span>{groupLabel(key, locale.current)}</span>
 						<div class="group-bar"><i style="width:{(n / maxGroup) * 100}%"></i></div>
 						<b>{n}</b>
 					</a>
 				{:else}
-					<p class="panel-sub">Пока нет данных</p>
+					<p class="panel-sub">{locale.t('home_no_data')}</p>
 				{/each}
 			</div>
 		</section>
 		<section class="panel">
 			<div class="flex items-center justify-between">
-				<h3>Честность магазинов</h3>
-				<a href="{base}/shops" class="panel-link">Подробнее <ArrowRight size={12} /></a>
+				<h3>{locale.t('home_shops_honesty')}</h3>
+				<a href="{base}/shops" class="panel-link">{locale.t('home_more')} <ArrowRight size={12} /></a>
 			</div>
-			<p class="panel-sub">Доля нарисованных среди скидок на ценниках, которые удалось проверить</p>
+			<p class="panel-sub">{locale.t('home_honesty_sub')}</p>
 			<div class="group-rows">
 				{#each honesty as h (h.shop)}
 					<div class="group-row static">
 						<span>{shopLabel(h.shop)}</span>
-						<div class="honesty-bar" title="нарисовано {h.painted} из {h.checked}">
+						<div class="honesty-bar" title={locale.t('home_painted_ratio', { painted: h.painted, checked: h.checked })}>
 							{#if h.share !== null}<i class="bad" style="width:{h.share * 100}%"></i>{/if}
 						</div>
 						<b>{h.share === null ? '—' : Math.round(h.share * 100) + '%'}</b>

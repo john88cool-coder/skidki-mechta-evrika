@@ -1,3 +1,5 @@
+import { t, type Locale, type MessageKey } from '../i18n/messages.ts';
+
 /** Разделы панели: одни и те же в шапке и в нижней панели телефона. */
 export type NavKey = 'home' | 'deals' | 'shops' | 'favorites';
 
@@ -14,6 +16,18 @@ export const NAV_ITEMS: NavItem[] = [
 	{ key: 'shops', path: '/shops', label: 'Магазины' },
 	{ key: 'favorites', path: '/favorites', label: 'Избранное' }
 ];
+
+const NAV_KEYS: Record<NavKey, MessageKey> = {
+	home: 'nav_home',
+	deals: 'nav_deals',
+	shops: 'nav_shops',
+	favorites: 'nav_favorites'
+};
+
+/** Подпись раздела; `NAV_ITEMS[].label` остаётся русской для старых тестов. */
+export function navLabel(key: NavKey, lang: Locale = 'ru'): string {
+	return t(NAV_KEYS[key], lang);
+}
 
 /** Раздел активен на своей странице и на вложенных; главная — только на самой себе. */
 export function isActive(pathname: string, path: string, base = ''): boolean {

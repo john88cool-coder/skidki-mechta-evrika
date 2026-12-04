@@ -1,5 +1,6 @@
 import type { Deal } from '../types';
 import { formatPrice } from './format.ts';
+import { t, type Locale, type MessageKey } from '../i18n/messages.ts';
 
 /**
  * Вердикт ИС о скидке — единственный ответ на вопрос «настоящая ли она».
@@ -44,41 +45,59 @@ export const VERDICT_LABELS: Record<VerdictKind, string> = {
 	unknown: 'Без истории'
 };
 
+const VERDICT_KEYS: Record<VerdictKind, MessageKey> = {
+	honest: 'verdict_honest',
+	inflated: 'verdict_inflated',
+	pumped: 'verdict_pumped',
+	painted: 'verdict_painted',
+	unknown: 'verdict_unknown'
+};
+
+export function verdictLabel(kind: VerdictKind, lang: Locale = 'ru'): string {
+	return t(VERDICT_KEYS[kind], lang);
+}
+
 /** Цена действительно ниже прежней: такие позиции попадают в «реально подешевело». */
 export function isReal(kind: VerdictKind): boolean {
 	return kind === 'honest' || kind === 'inflated' || kind === 'pumped';
 }
 
-export function verdictOf(deal: VerdictInput): Verdict {
+export function verdictOf(deal: VerdictInput, lang: Locale = 'ru'): Verdict {
 	const claimed = deal.drop_pct ?? null;
 	const real = deal.fair_discount ?? null;
 	if (real === null) {
 		return {
-			kind: 'unknown', label: VERDICT_LABELS.unknown, claimed, real,
-			hint: 'Истории меньше 3 дней — проверить скидку пока нечем.'
+			kind: 'unknown', label: verdictLabel('unknown', lang), claimed, real,
+			hint: t('verdict_hint_unknown', lang)
 		};
 	}
 	if (real <= 0) {
 		return {
-			kind: 'painted', label: VERDICT_LABELS.painted, claimed, real: 0,
-			hint: 'Цена не ниже обычной: «скидка» посчитана от завышенной старой цены.'
+			kind: 'painted', label: verdictLabel('painted', lang), claimed, real: 0,
+			hint: t('verdict_hint_painted', lang)
 		};
 	}
 	if (deal.pump_price) {
 		return {
-			kind: 'pumped', label: VERDICT_LABELS.pumped, claimed, real,
-			hint: `Перед скидкой цену поднимали до ${formatPrice(deal.pump_price)}. От прежней цены это −${Math.round(real)}%.`
+			kind: 'pumped', label: verdictLabel('pumped', lang), claimed, real,
+			hint: t('verdict_hint_pumped', lang, {
+				price: formatPrice(deal.pump_price),
+				real: Math.round(real)
+			})
 		};
 	}
 	if (claimed !== null && claimed - real >= INFLATION_GAP) {
 		return {
-			kind: 'inflated', label: VERDICT_LABELS.inflated, claimed, real,
-			hint: `Цена правда упала на ${Math.round(real)}%, но магазин пишет −${Math.round(claimed)}%.`
+			kind: 'inflated', label: verdictLabel('inflated', lang), claimed, real,
+			hint: t('verdict_hint_inflated', lang, {
+				real: Math.round(real),
+				claimed: Math.round(claimed)
+			})
 		};
 	}
 	return {
-		kind: 'honest', label: VERDICT_LABELS.honest, claimed, real,
-		hint: `История подтверждает: цена ниже обычной на ${Math.round(real)}%.`
+		kind: 'honest', label: verdictLabel('honest', lang), claimed, real,
+		hint: t('verdict_hint_honest', lang, { real: Math.round(real) })
 	};
 }
 

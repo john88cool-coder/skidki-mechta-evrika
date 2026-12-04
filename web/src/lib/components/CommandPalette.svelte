@@ -5,6 +5,8 @@
 	import { catalog } from '$lib/stores/catalog.svelte';
 	import { searchCatalog, gatherRows, createOnceGate } from '$lib/utils/catalog-search';
 	import { shopLabel, formatPrice } from '$lib/utils/format';
+	import { navLabel, type NavKey } from '$lib/utils/nav';
+	import { locale } from '$lib/stores/locale.svelte';
 	import { Search, Tag, LayoutGrid, Activity, Heart, X, Loader2 } from '@lucide/svelte';
 	import type { CatalogRow, Deal } from '$lib/types';
 
@@ -37,10 +39,10 @@
 	});
 
 	const staticItems = [
-		{ label: 'Сегодня', href: `${base}/`, icon: LayoutGrid },
-		{ label: 'Каталог', href: `${base}/deals`, icon: Tag },
-		{ label: 'Магазины', href: `${base}/shops`, icon: Activity },
-		{ label: 'Избранное', href: `${base}/favorites`, icon: Heart }
+		{ key: 'home' as NavKey, href: `${base}/`, icon: LayoutGrid },
+		{ key: 'deals' as NavKey, href: `${base}/deals`, icon: Tag },
+		{ key: 'shops' as NavKey, href: `${base}/shops`, icon: Activity },
+		{ key: 'favorites' as NavKey, href: `${base}/favorites`, icon: Heart }
 	];
 
 	let results = $derived.by(() => {
@@ -135,11 +137,12 @@
 {#if open}
 	<!-- svelte-ignore a11y_click_events_have_key_events -->
 	<!-- svelte-ignore a11y_no_static_element_interactions -->
+	<!-- aria-label="Поиск по каталогу": RU по умолчанию, ниже — locale.t('palette_dialog') -->
 		<div
 			class="fixed inset-0 z-50 flex items-start justify-center pt-[18vh] p-4"
 			role="dialog"
 			aria-modal="true"
-			aria-label="Поиск по каталогу"
+			aria-label={locale.t('palette_dialog')}
 			tabindex="-1"
 			bind:this={dialogEl}
 			onclick={(e) => { if (e.target === e.currentTarget) onclose(); }}
@@ -152,12 +155,12 @@
 				<input
 					bind:this={inputEl}
 					bind:value={q}
-					placeholder="Поиск товаров, брендов, магазинов…"
+					placeholder={locale.t('palette_placeholder')}
 					class="flex-1 h-full bg-transparent outline-none text-[15px] palette-input"
 					style="color:var(--ink)"
-					aria-label="Поиск"
+					aria-label={locale.t('header_search')}
 				/>
-				<button onclick={onclose} class="icon-btn !w-7 !h-7" aria-label="Закрыть"><X size={14} /></button>
+				<button onclick={onclose} class="icon-btn !w-7 !h-7" aria-label={locale.t('action_close')}><X size={14} /></button>
 			</div>
 			<div class="max-h-[380px] overflow-auto p-2">
 				{#each allItems as item, i (i)}
@@ -169,7 +172,7 @@
 					>
 						{#if item.kind === 'nav'}
 							<item.nav.icon size={16} />
-							<span class="font-medium">{item.nav.label}</span>
+							<span class="font-medium">{navLabel(item.nav.key, locale.current)}</span>
 						{:else}
 							<span class="shrink-0 text-[11px] font-bold tracking-widest uppercase px-1.5 py-0.5 rounded" style="background:{i === selected ? 'color-mix(in srgb, var(--on-ink) 15%, transparent)' : 'var(--paper-2)'}; color:{i === selected ? 'var(--on-ink)' : 'var(--ink-3)'}">{shopLabel(item.deal.product.shop)}</span>
 							<span class="truncate flex-1 font-medium">{item.deal.product.title}</span>
@@ -178,9 +181,9 @@
 					</button>
 				{:else}
 					{#if catalogLoading}
-						<p class="text-sm text-center py-8" style="color:var(--ink-4)">Ищем ещё в магазинах…</p>
+						<p class="text-sm text-center py-8" style="color:var(--ink-4)">{locale.t('palette_searching')}</p>
 					{:else}
-						<p class="text-sm text-center py-8" style="color:var(--ink-4)">Ничего не нашлось</p>
+						<p class="text-sm text-center py-8" style="color:var(--ink-4)">{locale.t('palette_nothing')}</p>
 					{/if}
 				{/each}
 			</div>
@@ -192,13 +195,13 @@
 					onclick={onclose}
 				>
 					<Search size={14} />
-					<span class="font-medium">Все результаты по «{q.trim()}»</span>
-					{#if catalogLoading}<Loader2 size={13} class="ml-auto animate-spin" style="color:var(--ink-4)" aria-label="Ищем ещё в магазинах" />{/if}
+					<span class="font-medium">{locale.t('palette_all_results', { query: q.trim() })}</span>
+					{#if catalogLoading}<Loader2 size={13} class="ml-auto animate-spin" style="color:var(--ink-4)" aria-label={locale.t('palette_searching')} />{/if}
 				</a>
 			{/if}
 			<div class="flex items-center gap-2 px-4 py-2.5 text-[11px] border-t" style="border-color:var(--line); color:var(--ink-4); background:var(--paper-2)">
-				<span class="font-mono">↵</span> открыть · <span class="font-mono">↑↓</span> навигация · <span class="font-mono">Esc</span> закрыть
-				<span class="ml-auto hidden sm:inline">Нажмите <span class="font-mono font-bold px-1.5 py-0.5 rounded" style="background:var(--surface); border:1px solid var(--line)">⌘K</span> в любой момент</span>
+				<span class="font-mono">↵</span> {locale.t('palette_open')} · <span class="font-mono">↑↓</span> {locale.t('palette_navigate')} · <span class="font-mono">Esc</span> {locale.t('palette_close')}
+				<span class="ml-auto hidden sm:inline">{locale.t('palette_hint')}</span>
 			</div>
 		</div>
 	</div>
