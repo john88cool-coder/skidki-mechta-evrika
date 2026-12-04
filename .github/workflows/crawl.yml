@@ -16,15 +16,16 @@ on:
 permissions:
   contents: write  # для пуша в gh-pages
 
-# Единый writer: всё, что пишет базу, — одна группа (урок gpu-deals).
-concurrency:
-  group: db-writer
-  cancel-in-progress: false
-
 jobs:
   crawl:
     runs-on: ubuntu-latest
     timeout-minutes: 80
+    # Единый writer базы: всё, что пишет базу, — одна группа (урок gpu-deals).
+    # Группа именно на job, а не на workflow: publish ниже держит свою
+    # gh-pages и не должен стоять в очереди db-writer.
+    concurrency:
+      group: db-writer
+      cancel-in-progress: false
     env:
       SKIDKI_DB: ${{ github.workspace }}/data/skidki.sqlite3
     steps:
