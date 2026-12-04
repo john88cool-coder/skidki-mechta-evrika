@@ -27,7 +27,10 @@ def test_dashboard_lists_deals_and_shop_status(conn, tmp_path):
     data = _json(_export(conn, tmp_path), "latest.json")
 
     assert data["stats"]["total_deals"] == 1
-    assert data["stats"]["avg_discount"] == 50
+    # IMP-01: avg_discount — только подтверждённые историей скидки. Здесь
+    # история короткая (4 часа), fair_discount не подтверждён, поэтому в
+    # среднюю заявленные −50% не попадают.
+    assert data["stats"]["avg_discount"] == 0
     deal = data["deals"][0]
     assert deal["product"]["sku"] == "1"
     assert deal["drop_pct"] == 50

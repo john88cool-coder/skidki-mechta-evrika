@@ -88,3 +88,48 @@ test('kaspiSearchUrl кодирует название и ведёт на пои
 	assert.equal(tricky, 'https://kaspi.kz/shop/search/?text=' + encodeURIComponent('Телевизор & "кавычки" #1'));
 	assert.equal(new URL(tricky).searchParams.get('text'), 'Телевизор & "кавычки" #1');
 });
+
+test('avg_discount игнорирует «Рисованную?» с большим drop_pct (IMP-01)', () => {
+	const deal = (shop: string, sku: string, fair: number | null, drop: number | null, badges: string[] = []) => ({
+		product: { shop, sku, title: sku, price: 1000, url: '#', in_stock: true },
+		signal: 'deal' as const,
+		drop_pct: drop,
+		fair_discount: fair,
+		badges
+	});
+	const cloud = {
+		updated_at: '2026-12-01T10:00:00Z',
+		deals: [
+			// Честная подтверждённая скидка — единственный вклад в медиану.
+			deal('evrika', 'honest', 20, 25),
+			// «Рисованная?»: заявлено −90%, реально подтверждено 5 — не должно тянуть среднее.
+			deal('evrika', 'painted', 5, 90, ['Рисованная?']),
+			// Заявка без подтверждения истории — тоже мимо.
+			deal('evrika', 'unknown', null, 80)
+		],
+		shops: [{ name: 'evrika', label: 'Эврика', last_crawl: '2026-12-01T10:00:00Z', item_count: 10, status: 'ok' as const }],
+		stats: { total_products: 10, total_deals: 3, avg_discount: 90 }
+	};
+	// Тот же срез как local: merge пересчитывает stats (без merge — как есть).
+	const merged = mergeSnapshots(cloud, cloud)!;
+	// Медиана по [20] — painted 5 и unknown 80 отброшены, −90% не завышает.
+	assert.equal(merged.stats.avg_discount, 20);
+});
+
+test('avg_discount = 0, когда подтверждённых скидок нет', () => {
+	const cloud = {
+		updated_at: '2026-12-01T10:00:00Z',
+		deals: [
+			{
+				product: { shop: 'evrika', sku: 'p', title: 'p', price: 1000, url: '#', in_stock: true },
+				signal: 'deal' as const,
+				drop_pct: 80,
+				fair_discount: 0,
+				badges: ['Рисованная?']
+			}
+		],
+		shops: [{ name: 'evrika', label: 'Эврика', last_crawl: '2026-12-01T10:00:00Z', item_count: 10, status: 'ok' as const }],
+		stats: { total_products: 10, total_deals: 1, avg_discount: 80 }
+	};
+	assert.equal(mergeSnapshots(cloud, cloud)!.stats.avg_discount, 0);
+});

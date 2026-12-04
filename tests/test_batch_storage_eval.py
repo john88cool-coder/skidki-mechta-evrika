@@ -120,3 +120,52 @@ def test_batch_save_products_and_preloaded_evaluate_eliminate_n_plus_one(tmp_pat
         assert len(batch_hits) == 5
         assert all(Signal.DROP in sigs for _, sigs, _ in batch_hits)
         assert all(send is True for _, _, send in batch_hits)
+
+
+# ==================== IMP-02: пакетная загрузка отрезков ====================
+
+
+def test_histories_for_identities_batches_beyond_sql_chunk(tmp_path):
+    """Больше `_SQL_CHUNK` позиций — несколько пачек, результат полный и в
+    хронологическом порядке, как у одиночного `history`."""
+    from skidki.storage import _SQL_CHUNK, histories_for_identities, history
+
+    db = tmp_path / "batch.sqlite3"
+    t0 = datetime(2026, 11, 10, 12, 0, tzinfo=timezone.utc)
+    total = _SQL_CHUNK + 50  # гарантированно две пачки
+    with connect(db) as conn:
+        for i in range(total):
+            item = Product(shop="mechta", sku=f"B{i:04d}", title=f"Товар {i}", price=10_000 + i, url=f"https://x/{i}")
+            save_products(conn, [item], at=t0)
+            save_products(
+                conn,
+                [Product(shop="mechta", sku=item.sku, title=item.title, price=9_000 + i, url=item.url)],
+                at=t0 + timedelta(hours=2),
+            )
+        ids = [f"mechta:B{i:04d}" for i in range(total)]
+        grouped = histories_for_identities(conn, ids, since=t0 - timedelta(days=1))
+        single = history(conn, ids[0], since=t0 - timedelta(days=1))
+
+    assert set(grouped) == set(ids)
+    assert all(len(spans) == 2 for spans in grouped.values())
+    # От старых к новым, как у одиночного history.
+    assert [s.price for s in grouped[ids[0]]] == [10_000, 9_000]
+    assert grouped[ids[0]] == single
+
+
+def test_histories_for_identities_respects_window_and_missing(tmp_path):
+    """Окно отсекает старые отрезки, неизвестные identity не появляются."""
+    from skidki.storage import histories_for_identities
+
+    db = tmp_path / "window.sqlite3"
+    t0 = datetime(2026, 11, 10, 12, 0, tzinfo=timezone.utc)
+    with connect(db) as conn:
+        item = Product(shop="mechta", sku="W1", title="Т", price=100_000, url="https://x/w1")
+        save_products(conn, [item], at=t0 - timedelta(days=40))
+        save_products(conn, [item], at=t0)
+        grouped = histories_for_identities(
+            conn, ["mechta:W1", "mechta:НЕТ"], since=t0 - timedelta(days=3)
+        )
+
+    assert set(grouped) == {"mechta:W1"}
+    assert [s.price for s in grouped["mechta:W1"]] == [100_000]

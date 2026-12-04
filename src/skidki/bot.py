@@ -14,7 +14,7 @@ import re
 import sqlite3
 import threading
 import time
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from html import escape
 from pathlib import Path
@@ -309,18 +309,52 @@ def _confirm_item_draft(
 class Api:
     """Тонкая обёртка над Bot API. В логи — только имя метода: в URL токен."""
 
-    def __init__(self, token: str, timeout: float = 20.0) -> None:
+    # Повторы имеет смысл делать только для временных ошибок Telegram.
+    RETRY_STATUSES = frozenset({500, 502, 503, 504})
+    MAX_RETRIES = 2
+
+    def __init__(self, token: str, timeout: float = 20.0, *, sleep: Callable[[float], None] = time.sleep) -> None:
         self._base = f"https://api.telegram.org/bot{token}"
         self._timeout = timeout
+        # Пауза инъектируется: юнит-тесты не должны реально спать.
+        self._sleep = sleep
 
     def call(self, method: str, http_timeout: float | None = None, **params) -> dict:
-        response = httpx.post(
-            f"{self._base}/{method}", json=params, timeout=http_timeout or self._timeout
-        )
-        data = response.json()
-        if not data.get("ok"):
-            log.warning("%s: %s", method, data.get("description"))
-        return data
+        """POST метода Bot API с повторами на 429 и 5xx.
+
+        Telegram отвечает 429 при flood control и просит `parameters.retry_after`
+        — ждём его (но не больше 10 с) и повторяем; на 500/502/503/504 —
+        1 и 2 секунды. Всего до двух повторов, затем отдаём ответ как есть.
+        """
+        attempt = 0
+        while True:
+            response = httpx.post(
+                f"{self._base}/{method}", json=params, timeout=http_timeout or self._timeout
+            )
+            try:
+                data = response.json()
+            except ValueError:
+                # Текст ответа и URL (с токеном) в исключение не попадают.
+                raise ValueError("Telegram вернул не-JSON ответ") from None
+            status = response.status_code
+            if attempt < self.MAX_RETRIES:
+                if status == 429:
+                    parameters = data.get("parameters") or {}
+                    retry_after = parameters.get("retry_after")
+                    delay = min(float(retry_after), 10.0) if retry_after is not None else 1.0
+                    log.warning("%s: 429, повтор через %.1f с", method, delay)
+                    self._sleep(delay)
+                    attempt += 1
+                    continue
+                if status in self.RETRY_STATUSES:
+                    delay = 1.0 if attempt == 0 else 2.0
+                    log.warning("%s: HTTP %d, повтор через %.1f с", method, status, delay)
+                    self._sleep(delay)
+                    attempt += 1
+                    continue
+            if not data.get("ok"):
+                log.warning("%s: %s", method, data.get("description"))
+            return data
 
 
 def _send_menu(api: Api, chat_id: int, db_path: Path | None) -> None:

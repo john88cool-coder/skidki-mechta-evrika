@@ -143,3 +143,49 @@ def test_catalog_v2_verdict_matches_dashboard_for_showcase_item(tmp_path):
     assert row["fair_discount"] == deal["fair_discount"] == 50.0
     assert row["base_price"] == deal["base_price"] == 300_000
     assert row["pump_price"] == deal["pump_price"] is None
+
+
+def test_avg_discount_excludes_painted_claims(tmp_path):
+    """IMP-01: заявленная −90% «нарисованной» скидки не завышает среднюю.
+
+    Честный товар: цена падала по истории (fair_discount ≈ 30).
+    Рисованный: ценник −90%, а история подтверждает лишь малую часть —
+    в avg_discount не попадает вовсе.
+    """
+    db = tmp_path / "painted.sqlite3"
+    out = tmp_path / "webdata"
+    now = datetime.now(UTC)
+    start = now - timedelta(days=6)
+
+    honest = Product(shop="mechta", sku="honest", title="Ноутбук", price=210_000, url="https://x/h")
+    painted = Product(
+        shop="mechta", sku="painted", title="Телевизор", price=100_000,
+        old_price=1_000_000, url="https://x/p",
+    )
+    with storage.connect(db) as conn:
+        # История честного: 300k → 210k (падение 30%).
+        for h in range(0, 5 * 24, 4):
+            storage.save_products(
+                conn,
+                [Product(shop="mechta", sku="honest", title="Ноутбук", price=300_000, url="https://x/h")],
+                at=start + timedelta(hours=h),
+            )
+        # История рисованного: цена ровно 100k всё время, ценник −90%.
+        for h in range(0, 5 * 24, 4):
+            storage.save_products(
+                conn,
+                [Product(shop="mechta", sku="painted", title="Телевизор", price=100_000, url="https://x/p")],
+                at=start + timedelta(hours=h),
+            )
+        storage.save_products(conn, [honest], at=now - timedelta(hours=1))
+        storage.save_products(conn, [painted], at=now - timedelta(hours=1))
+        storage.record_crawl(conn, "mechta", 2, True, None, at=now - timedelta(hours=1))
+        export.export_dashboard(conn, out)
+
+    latest = json.loads((out / "latest.json").read_text(encoding="utf-8"))
+    by_sku = {d["product"]["sku"]: d for d in latest["deals"]}
+    assert by_sku["painted"]["drop_pct"] == 90
+    assert "Рисованная?" in by_sku["painted"]["badges"]
+    # Средняя — только по подтверждённой скидке честного товара.
+    assert latest["stats"]["avg_discount"] == round(by_sku["honest"]["fair_discount"], 1)
+    assert latest["stats"]["avg_discount"] < 90

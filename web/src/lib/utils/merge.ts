@@ -62,7 +62,12 @@ export function mergeSnapshots(cloud: DashboardData | null, local: DashboardData
 			(b.value_score ?? -1) - (a.value_score ?? -1) ||
 			effectivePct(b) - effectivePct(a)
 	);
-	const discounts = deals.map(effectivePct).filter((v) => v > 0);
+	// IMP-01: средняя скидка — только подтверждённые историей и не «Рисованная?».
+	// Заявленный процент painted-скидки её завышал и расходился с бэкендом
+	// (export.py: fair_discount > 0 без бейджа «Рисованная?»).
+	const discounts = deals
+		.filter((d) => (d.fair_discount ?? 0) > 0 && !suspicious(d))
+		.map((d) => d.fair_discount!);
 	return {
 		updated_at: cloud.updated_at > local.updated_at ? cloud.updated_at : local.updated_at,
 		deals,

@@ -245,6 +245,27 @@ def sync_remote_prefs(conn: sqlite3.Connection, prefs_url: str) -> bool:
     return False
 
 
+COMPACT_MIN_REMOVED = 1_000
+COMPACT_FREE_RATIO = 0.10
+
+
+def _should_compact(conn: sqlite3.Connection, removed: int) -> bool:
+    """Стоит ли VACUUM после prune.
+
+    VACUUM переписывает файл целиком, поэтому на одну удалённую строку его
+    запускать нельзя. Условия: удалено много строк или в файле накопилось
+    не меньше 10% свободных страниц.
+    """
+    if removed >= COMPACT_MIN_REMOVED:
+        return True
+    try:
+        free = conn.execute("PRAGMA freelist_count").fetchone()[0]
+        total = conn.execute("PRAGMA page_count").fetchone()[0]
+    except sqlite3.OperationalError:
+        return False
+    return bool(total) and free / total >= COMPACT_FREE_RATIO
+
+
 def run_once(
     notifier: Notifier,
     shops: Sequence[str] | None = None,
@@ -266,15 +287,27 @@ def run_once(
         for verdict in findings:
             enqueue(conn, verdict.product.identity, verdict.product.price, _dump_signals(verdict))
         removed = prune(conn, config.thresholds.retention_days)
-    freed = compact(db_path) if removed > 0 else 0
+        # VACUUM переписывает всю базу — на 1 удалённой строке это часы I/O
+        # впустую. Решение принимаем здесь, пока соединение открыто (PRAGMA
+        # freelist_count/page_count), а сам compact — после закрытия.
+        should_compact = removed > 0 and _should_compact(conn, removed)
+    freed = compact(db_path) if should_compact else 0
     log.info(
         "находок: %d, тревог: %d, удалено отрезков: %d, освобождено %d КБ",
         len(findings), len(breakages), removed, freed // 1024,
     )
 
+    # Тревога о поломке — отдельная отправка: сетевой сбой на ней не должен
+    # срывать сводку находок ниже.
     for message in breakages:
-        notifier.send(message)
+        try:
+            notifier.send(message)
+        except Exception as exc:  # noqa: BLE001 — Telegram не должен срывать обход
+            log.warning("тревога о поломке не отправлена: %s", type(exc).__name__)
+
     confirms = getattr(notifier, "confirms_delivery", False)
+    # Короткая транзакция только на чтение: сеть Telegram — вне соединения,
+    # иначе долгий send держал блокировку SQLite и мешал слушателю бота.
     with connect(db_path) as conn:
         since = now() - timedelta(hours=config.thresholds.queue_hours)
         muted = muted_groups(conn)
@@ -290,21 +323,24 @@ def run_once(
             "в очереди: %d, показано: %d, осталось: %d, выключены группы: %s",
             len(queued), len(shown), rest, ", ".join(sorted(muted)) or "—",
         )
-        if shown:
-            # Одни нарисованные «скидки» — не повод будить: снимаем их с очереди молча.
-            if has_real_findings(shown):
-                notifier.send(format_digest(shown, rest), digest_buttons())
-            else:
-                log.info("в сводке только нарисованные скидки (%d) — не отправляю", len(shown))
-            if confirms:
-                # Сводка — одна отправка: доставлена — её находки сняты с
-                # очереди; упала — все остаются до следующего обхода. Консоль
-                # (dry-run) очередь не расходует.
-                for verdict in shown:
-                    identity = verdict.product.identity
-                    record_alert(conn, identity, _primary(verdict).value, verdict.product.price)
-                    dequeue(conn, identity)
-                mark_alerts_delivered(conn, [verdict.product.identity for verdict in shown])
+        # Одни нарисованные «скидки» — не повод будить: снимаем их с очереди молча.
+        worth_sending = bool(shown) and has_real_findings(shown)
+        if shown and not worth_sending:
+            log.info("в сводке только нарисованные скидки (%d) — не отправляю", len(shown))
+
+    if worth_sending:
+        notifier.send(format_digest(shown, rest), digest_buttons())
+
+    if confirms and shown:
+        # Сводка — одна отправка: доставлена — её находки сняты с очереди;
+        # упала — все остаются до следующего обхода. Консоль (dry-run) очередь
+        # не расходует.
+        with connect(db_path) as conn:
+            for verdict in shown:
+                identity = verdict.product.identity
+                record_alert(conn, identity, _primary(verdict).value, verdict.product.price)
+                dequeue(conn, identity)
+            mark_alerts_delivered(conn, [verdict.product.identity for verdict in shown])
     return len(findings)
 
 

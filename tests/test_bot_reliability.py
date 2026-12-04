@@ -279,3 +279,93 @@ def test_startup_goto_in_parsers_uses_retry_helper():
     for name in ("mechta", "technodom", "sulpak", "alser"):
         source = (root / f"{name}.py").read_text(encoding="utf-8")
         assert "goto_with_retry(" in source, f"{name}: стартовый goto без ретрая"
+
+
+# ==================== IMP-03: Api.call — 429, 5xx, не-JSON ====================
+
+
+def _api_with_responses(monkeypatch, responses):
+    """Api с подменённым httpx.post; sleep собирает паузы, а не спит."""
+    import httpx
+
+    calls: list[dict] = []
+
+    def fake_post(url, json=None, timeout=None):
+        calls.append({"url": url, "params": json})
+        return responses.pop(0)
+
+    monkeypatch.setattr(httpx, "post", fake_post)
+    pauses: list[float] = []
+    return bot.Api("123:token", sleep=pauses.append), calls, pauses
+
+
+def test_api_call_retries_429_with_retry_after(monkeypatch):
+    import httpx
+
+    api, calls, pauses = _api_with_responses(
+        monkeypatch,
+        [
+            httpx.Response(429, json={"ok": False, "parameters": {"retry_after": 3}}),
+            httpx.Response(429, json={"ok": False, "parameters": {"retry_after": 7}}),
+            httpx.Response(200, json={"ok": True, "result": []}),
+        ],
+    )
+    assert api.call("getUpdates")["ok"] is True
+    assert pauses == [3.0, 7.0]  # ровно retry_after, не больше 10
+    assert len(calls) == 3
+
+
+def test_api_call_caps_retry_after_at_ten_seconds(monkeypatch):
+    import httpx
+
+    api, _calls, pauses = _api_with_responses(
+        monkeypatch,
+        [
+            httpx.Response(429, json={"ok": False, "parameters": {"retry_after": 120}}),
+            httpx.Response(200, json={"ok": True, "result": []}),
+        ],
+    )
+    assert api.call("getUpdates")["ok"] is True
+    assert pauses == [10.0]
+
+
+def test_api_call_retries_502_then_gives_up_after_two_retries(monkeypatch):
+    import httpx
+
+    api, calls, pauses = _api_with_responses(
+        monkeypatch,
+        [
+            httpx.Response(502, json={"ok": False}),
+            httpx.Response(502, json={"ok": False}),
+            httpx.Response(502, json={"ok": False}),
+        ],
+    )
+    assert api.call("getUpdates")["ok"] is False
+    assert pauses == [1.0, 2.0]  # 1 + 2 повтора, затем отдаём ответ
+    assert len(calls) == 3
+
+
+def test_api_call_non_json_response_is_safe_value_error(monkeypatch):
+    import httpx
+
+    api, _calls, _pauses = _api_with_responses(
+        monkeypatch, [httpx.Response(200, content=b"<html>not json</html>")]
+    )
+    with pytest.raises(ValueError) as exc:
+        api.call("getUpdates")
+    message = str(exc.value)
+    assert message == "Telegram вернул не-JSON ответ"
+    # Ни URL, ни токена в тексте исключения.
+    assert "123:token" not in message
+    assert "api.telegram.org" not in message
+
+
+def test_api_call_does_not_retry_400(monkeypatch):
+    import httpx
+
+    api, calls, pauses = _api_with_responses(
+        monkeypatch, [httpx.Response(400, json={"ok": False, "description": "bad"})]
+    )
+    assert api.call("getUpdates")["ok"] is False
+    assert pauses == []
+    assert len(calls) == 1

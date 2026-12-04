@@ -99,17 +99,50 @@ test('порог методики совпадает с порогом карт�
 
 /* ===== Константы окон отвечают Thresholds бэкенда ===== */
 
-/** CI веба ставит только node — без python кросс-проверка не падает, а пропускается. */
-function uvAvailable(): boolean {
-	try {
-		execFileSync('uv', ['--version'], { cwd: repoRoot, stdio: 'ignore', timeout: 30_000 });
-		return true;
-	} catch {
-		return false;
-	}
+/**
+ * Исполнитель Python для кросс-проверки: uv → python3 → py -3 → python.
+ *
+ * Раньше тест пропускался без uv, то есть в CI на ubuntu и на Windows без uv
+ * контракт не проверялся вовсе. `python3` есть на ubuntu-latest, `py -3` —
+ * штатный запуск на Windows. PYTHONPATH указывает на src репозитория: пакет
+ * не обязательно установлен.
+ */
+interface PythonRunner {
+	command: string;
+	args: string[];
 }
 
-test('константы окон равны живым Thresholds бэкенда', { skip: !uvAvailable() }, () => {
+let cachedRunner: PythonRunner | null | undefined;
+
+function resolvePython(): PythonRunner | null {
+	if (cachedRunner !== undefined) return cachedRunner;
+	const candidates: PythonRunner[] = [
+		{ command: 'uv', args: ['run', 'python'] },
+		{ command: 'python3', args: [] },
+		{ command: 'py', args: ['-3'] },
+		{ command: 'python', args: [] }
+	];
+	const env = { ...process.env, PYTHONPATH: path.join(repoRoot, 'src') };
+	for (const candidate of candidates) {
+		try {
+			execFileSync(candidate.command, [...candidate.args, '-c', 'import sys; print(sys.version)'], {
+				cwd: repoRoot,
+				env,
+				stdio: 'ignore',
+				timeout: 60_000
+			});
+			cachedRunner = candidate;
+			return candidate;
+		} catch {
+			// Исполнитель недоступен — пробуем следующий.
+		}
+	}
+	cachedRunner = null;
+	return null;
+}
+
+test('константы окон равны живым Thresholds бэкенда', { skip: resolvePython() === null }, () => {
+	const runner = resolvePython()!;
 	const script = [
 		'import json',
 		'from skidki.config import Thresholds',
@@ -123,8 +156,9 @@ test('константы окон равны живым Thresholds бэкенд�
 		"  'pump_gap': PUMP_GAP,",
 		'}))'
 	].join('\n');
-	const out = execFileSync('uv', ['run', 'python', '-c', script], {
+	const out = execFileSync(runner.command, [...runner.args, '-c', script], {
 		cwd: repoRoot,
+		env: { ...process.env, PYTHONPATH: path.join(repoRoot, 'src') },
 		encoding: 'utf8',
 		timeout: 120_000
 	});

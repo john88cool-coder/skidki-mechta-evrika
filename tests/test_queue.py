@@ -145,3 +145,50 @@ def test_muted_group_is_not_sent_but_waits(db, monkeypatch):
     second = Notifier()
     _run(db, monkeypatch, DEALS, second, limit=40)
     assert sorted(map(_sku, second.urls)) == sorted(str(i) for i in range(6, 12))
+
+
+# ==================== IMP-02: пакетные запросы ====================
+
+
+def test_take_queue_batches_crawl_lookup(conn):
+    """`take_queue` не делает SELECT по crawls на каждую позицию (N+1).
+
+    Считаем SQL-запросы к crawls: было по одному на элемент очереди, стало
+    один на все магазины.
+    """
+    from datetime import UTC, datetime
+
+    moment = datetime(2026, 9, 1, 6, 0, tzinfo=UTC)
+    items = [deal(70_000 - i * 100, sku=str(i), group="phones") for i in range(5)]
+    for item in items:
+        storage.save_products(conn, [item], at=moment)
+        storage.enqueue(conn, item.identity, item.price, "[]", at=moment)
+    storage.record_crawl(conn, "mechta", 5, True, None, at=moment)
+
+    statements: list[str] = []
+    conn.set_trace_callback(statements.append)
+    queued = storage.take_queue(conn, since=moment - timedelta(hours=1))
+    conn.set_trace_callback(None)
+
+    assert len(queued) == 5
+    crawl_selects = [s for s in statements if "FROM crawls" in s]
+    assert len(crawl_selects) == 1, f"ожидался один запрос к crawls, got {crawl_selects}"
+
+
+def test_take_queue_still_drops_items_missing_from_last_crawl(conn):
+    """Пакетная замена сохранила семантику: невидимое в последнем обходе — вон."""
+    from datetime import UTC, datetime
+
+    early = datetime(2026, 9, 1, 6, 0, tzinfo=UTC)
+    late = early + timedelta(hours=2)
+    stale = deal(70_000, sku="old", group="phones")
+    fresh = deal(71_000, sku="new", group="phones")
+    # Обе позиции в очереди, но последний обход видел только fresh.
+    storage.save_products(conn, [stale, fresh], at=early)
+    storage.enqueue(conn, stale.identity, stale.price, "[]", at=early)
+    storage.enqueue(conn, fresh.identity, fresh.price, "[]", at=early)
+    storage.save_products(conn, [fresh], at=late)
+    storage.record_crawl(conn, "mechta", 1, True, None, at=late)
+
+    queued = storage.take_queue(conn, since=early - timedelta(hours=1))
+    assert [item.product.sku for item in queued] == ["new"]

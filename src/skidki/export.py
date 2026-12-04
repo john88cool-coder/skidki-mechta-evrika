@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import os
 import sqlite3
-from collections.abc import Sequence
+from collections.abc import Iterable, Sequence
 from statistics import median
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
@@ -21,11 +21,13 @@ from .matching import marketplace_medians
 from .models import Product
 from .scoring import score_product
 from .storage import (
+    _SQL_CHUNK,
     Span,
     active_catalog_products,
     connect,
     current_deals,
     first_seen_map,
+    histories_for_identities,
     history as spans_history,
     last_successful_crawl,
     previous_item_count,
@@ -73,6 +75,71 @@ def _first_seen(conn: sqlite3.Connection, identity: str) -> str | None:
         "SELECT MIN(first_seen) FROM spans WHERE identity = ?", (identity,)
     ).fetchone()
     return fallback[0] if fallback and fallback[0] else None
+
+
+def _first_seen_map(conn: sqlite3.Connection, identities: Iterable[str]) -> dict[str, str]:
+    """`first_seen` всех позиций пакетно — вместо `_first_seen` на каждый товар.
+
+    Сначала products (там дата переживает prune), затем для отсутствующих —
+    MIN(first_seen) по spans, как в одиночном варианте.
+    """
+    ids = list(dict.fromkeys(identities))
+    found = first_seen_map(conn, ids)
+    missing = [identity for identity in ids if identity not in found]
+    for offset in range(0, len(missing), _SQL_CHUNK):
+        chunk = missing[offset : offset + _SQL_CHUNK]
+        placeholders = ",".join("?" for _ in chunk)
+        rows = conn.execute(
+            f"""SELECT identity, MIN(first_seen) AS first_seen FROM spans
+                WHERE identity IN ({placeholders}) GROUP BY identity""",
+            chunk,
+        ).fetchall()
+        for row in rows:
+            if row["first_seen"]:
+                found[row["identity"]] = row["first_seen"]
+    return found
+
+
+def _preload_history(
+    conn: sqlite3.Connection, identities: Iterable[str], at: datetime
+) -> dict[str, tuple[list[Span], datetime | None]]:
+    """Окно вердикта и последнее наблюдение — пакетно на весь выпуск.
+
+    Возвращает identity -> (отрезки low_window_days, last_seen последнего
+    отрезка). Раньше это был `spans_history` плюс отдельный SELECT на каждый
+    товар; здесь — один запрос на пачку в _SQL_CHUNK позиций.
+
+    Позиции без отрезков в окне retention добираются отдельной пачкой по
+    MAX(last_seen) без ограничения срока — ровно как прежний одиночный
+    fallback (последнее наблюдение могло остаться за окном).
+    """
+    th = Thresholds()
+    low_since = at - timedelta(days=th.low_window_days)
+    ids = list(dict.fromkeys(identities))
+    spans = histories_for_identities(conn, ids, at - timedelta(days=th.retention_days))
+    out: dict[str, tuple[list[Span], datetime | None]] = {
+        identity: (
+            [span for span in rows if span.last_seen >= low_since],
+            rows[-1].last_seen if rows else None,
+        )
+        for identity, rows in spans.items()
+    }
+    missing = [identity for identity in ids if identity not in out]
+    for offset in range(0, len(missing), _SQL_CHUNK):
+        chunk = missing[offset : offset + _SQL_CHUNK]
+        placeholders = ",".join("?" for _ in chunk)
+        rows = conn.execute(
+            f"""SELECT identity, MAX(last_seen) AS last_seen FROM spans
+                WHERE identity IN ({placeholders}) GROUP BY identity""",
+            chunk,
+        ).fetchall()
+        for row in rows:
+            if row["last_seen"]:
+                moment = datetime.fromisoformat(str(row["last_seen"]).replace("Z", "+00:00"))
+                if moment.tzinfo is None:
+                    moment = moment.replace(tzinfo=UTC)
+                out[row["identity"]] = ([], moment)
+    return out
 
 
 def _product_to_dict(p: Product, first_seen: str | None = None) -> dict:
@@ -138,24 +205,34 @@ def fair_reference_from_spans(
 
 
 def _fair_reference_and_age(
-    conn: sqlite3.Connection, product: Product, at: datetime
+    conn: sqlite3.Connection,
+    product: Product,
+    at: datetime,
+    preloaded: tuple[list[Span], datetime | None] | None = None,
 ) -> tuple[float | None, int | None, float | None, int | None]:
-    """За один запрос к истории: (fair_discount, reference, age_hours, pump_price)."""
+    """(fair_discount, reference, age_hours, pump_price) по истории позиции.
+
+    `preloaded` — окно и последнее наблюдение из `_preload_history`: в
+    пакетном экспорте запросов на товар нет.
+    """
     th = Thresholds()
     trend_since = at - timedelta(days=th.trend_window_days)
-    window = spans_history(conn, product.identity, at - timedelta(days=th.low_window_days))
-    last_seen: datetime | None = None
-    if not any(s.last_seen >= trend_since for s in window):
-        # Окно пусто: возраст позиции — по последнему отрезку из базы.
-        last = conn.execute(
-            "SELECT last_seen FROM spans WHERE identity = ? ORDER BY last_seen DESC, id DESC LIMIT 1",
-            (product.identity,),
-        ).fetchone()
-        if last and last[0]:
-            dt = datetime.fromisoformat(str(last[0]).replace("Z", "+00:00"))
-            if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=UTC)
-            last_seen = dt
+    if preloaded is not None:
+        window, last_seen = preloaded
+    else:
+        window = spans_history(conn, product.identity, at - timedelta(days=th.low_window_days))
+        last_seen = None
+        if not any(s.last_seen >= trend_since for s in window):
+            # Окно пусто: возраст позиции — по последнему отрезку из базы.
+            last = conn.execute(
+                "SELECT last_seen FROM spans WHERE identity = ? ORDER BY last_seen DESC, id DESC LIMIT 1",
+                (product.identity,),
+            ).fetchone()
+            if last and last[0]:
+                dt = datetime.fromisoformat(str(last[0]).replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=UTC)
+                last_seen = dt
     return fair_reference_from_spans(product, window, at, th, last_seen=last_seen)
 
 
@@ -167,9 +244,11 @@ def _deal_dict(
     *,
     first_seen: str | None = None,
     market_median: int | None = None,
+    history: tuple[list[Span], datetime | None] | None = None,
+    first_seen_resolved: bool = False,
 ) -> dict:
     """Позиция витрины: заявленная скидка магазина + вердикт собственной истории и рынка."""
-    fair, ref, age_h, pump_price = _fair_reference_and_age(conn, product, now)
+    fair, ref, age_h, pump_price = _fair_reference_and_age(conn, product, now, history)
     sc = score_product(
         product,
         fair_discount=fair,
@@ -178,7 +257,12 @@ def _deal_dict(
         reviews_count=product.reviews_count,
         age_hours=age_h,
     )
-    resolved_first = first_seen if first_seen is not None else _first_seen(conn, product.identity)
+    # В пакетном проходе отсутствие записи — валидный результат (нет ни в
+    # products, ни в spans), поэтому fallback на одиночный SELECT отключён.
+    resolved_first = (
+        first_seen if first_seen_resolved or first_seen is not None
+        else _first_seen(conn, product.identity)
+    )
     return {
         "product": _product_to_dict(product, resolved_first),
         "signal": signal,
@@ -253,7 +337,10 @@ def export_dashboard(
                 shop,
             )
         )
-    fmap = first_seen_map(conn, (p.identity for p in candidates))
+    # Пакетная подгрузка вместо запроса на товар (IMP-02): окно вердикта,
+    # последнее наблюдение и first_seen — один запрос на пачку позиций.
+    fmap = _first_seen_map(conn, (p.identity for p in candidates))
+    history = _preload_history(conn, (p.identity for p in candidates), now)
     for product in candidates:
         picked[product.identity] = product
         deals.append(
@@ -263,7 +350,9 @@ def export_dashboard(
                 now,
                 "deal",
                 first_seen=fmap.get(product.identity),
+                first_seen_resolved=True,
                 market_median=market_medians.get(product.identity),
+                history=history.get(product.identity),
             )
         )
     # Подозрительные («Рисованная?») — в конец: витрина обещает скидки,
@@ -284,20 +373,31 @@ def export_dashboard(
     # Реальные снижения по собственной истории — независимо от зачёркнутой цены.
     real: list[dict] = []
     since = now - timedelta(days=Thresholds().trend_window_days)
+    # Сначала собираем кандидатов всех магазинов, затем один раз грузим их
+    # историю и first_seen пачками.
+    real_products: list[Product] = []
     for shop in selected:
-        per_shop: list[dict] = []
         for product in price_drop_candidates(
             conn, since, REAL_DROP_PREFILTER_PCT, DASHBOARD_MIN_PRICE, REAL_DROP_PER_SHOP * 3, shop
         ):
-            if product.identity in shown_ids:
+            if product.identity not in shown_ids:
+                real_products.append(product)
+    real_first = _first_seen_map(conn, (p.identity for p in real_products))
+    real_history = _preload_history(conn, (p.identity for p in real_products), now)
+    for shop in selected:
+        per_shop: list[dict] = []
+        for product in real_products:
+            if product.shop != shop:
                 continue
             deal = _deal_dict(
                 conn,
                 product,
                 now,
                 "drop",
-                first_seen=fmap.get(product.identity),
+                first_seen=real_first.get(product.identity),
+                first_seen_resolved=True,
                 market_median=market_medians.get(product.identity),
+                history=real_history.get(product.identity),
             )
             if (deal["fair_discount"] or 0) >= Thresholds().drop_pct:
                 per_shop.append(deal)
@@ -335,12 +435,14 @@ def export_dashboard(
     # Статистика
     total_products = sum(s["item_count"] for s in shops)
     total_deals = len(deals)
+    # IMP-01: средняя скидка — только по подтверждённым историей. Заявленный
+    # drop_pct «нарисованных» скидок (бейдж «Рисованная?») её завышал: товар
+    # с ценником −80% и реальной скидкой −5% тянул медиану вверх.
     effective_discounts = [
         float(d["fair_discount"])
-        if (d.get("fair_discount") or 0) > 0
-        else float(d["drop_pct"])
         for d in deals
-        if (d.get("fair_discount") or 0) > 0 or (d.get("drop_pct") or 0) > 0
+        if (d.get("fair_discount") or 0) > 0
+        and "Рисованная?" not in (d.get("badges") or [])
     ]
     avg_discount = median(effective_discounts) if effective_discounts else 0.0
 
@@ -396,13 +498,25 @@ def export_history(
     window_since = now - timedelta(days=th.retention_days)
     since = window_since.isoformat(timespec="seconds")
 
-    for product in deals[:limit]:
+    # IMP-02: отрезки всех позиций — пачками по _SQL_CHUNK вместо запроса
+    # на товар. Строки берём как есть (без разбора в Span): даты графика —
+    # те же байты из базы, что и раньше.
+    wanted = deals[:limit]
+    spans_by_identity: dict[str, list[sqlite3.Row]] = {}
+    for offset in range(0, len(wanted), _SQL_CHUNK):
+        chunk = [product.identity for product in wanted[offset : offset + _SQL_CHUNK]]
+        placeholders = ",".join("?" for _ in chunk)
         rows = conn.execute(
-            """SELECT first_seen, price, old_price, last_seen FROM spans
-               WHERE identity = ? AND in_stock = 1 AND last_seen >= ?
-               ORDER BY first_seen""",
-            (product.identity, since),
+            f"""SELECT first_seen, price, old_price, last_seen, identity FROM spans
+                WHERE identity IN ({placeholders}) AND in_stock = 1 AND last_seen >= ?
+                ORDER BY identity, first_seen""",
+            (*chunk, since),
         ).fetchall()
+        for row in rows:
+            spans_by_identity.setdefault(row["identity"], []).append(row)
+
+    for product in wanted:
+        rows = spans_by_identity.get(product.identity, [])
         if not rows:
             continue
 

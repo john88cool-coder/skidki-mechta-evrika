@@ -381,6 +381,33 @@ def histories_for_shop(
     return grouped
 
 
+def histories_for_identities(
+    conn: sqlite3.Connection, identities: Iterable[str], since: datetime
+) -> dict[str, list[Span]]:
+    """Отрезки набора позиций пачками по `_SQL_CHUNK` — вместо запроса на товар.
+
+    Нужен экспорту: `spans_history` в цикле по сотням позиций давал по запросу
+    на каждую. Порядок внутри identity тот же, что у `history`: от старых к
+    новым.
+    """
+    ids = list(dict.fromkeys(identities))
+    grouped: dict[str, list[Span]] = {}
+    cutoff = _iso(since)
+    for offset in range(0, len(ids), _SQL_CHUNK):
+        chunk = ids[offset : offset + _SQL_CHUNK]
+        placeholders = ",".join("?" for _ in chunk)
+        rows = conn.execute(
+            f"""SELECT identity, first_seen, last_seen, price, in_stock, old_price
+                FROM spans
+                WHERE identity IN ({placeholders}) AND last_seen >= ?
+                ORDER BY identity, first_seen, id""",
+            (*chunk, cutoff),
+        ).fetchall()
+        for row in rows:
+            grouped.setdefault(row["identity"], []).append(_span(row))
+    return grouped
+
+
 def last_spans_for_shop(conn: sqlite3.Connection, shop: str) -> dict[str, Span]:
     """Последний отрезок каждой позиции магазина одним запросом."""
     prefix = f"{shop}:"
@@ -683,13 +710,18 @@ def take_queue(conn: sqlite3.Connection, since: datetime) -> list[Queued]:
                ORDER BY last_seen DESC, id DESC LIMIT 1)"""
     ).fetchall()
     alive: list[Queued] = []
+    # Последний успешный обход — одним запросом на все магазины очереди:
+    # раньше на каждую позицию шёл отдельный SELECT по crawls (N+1).
+    last_ok_by_shop = {
+        row["shop"]: row["started_at"]
+        for row in conn.execute(
+            "SELECT shop, MAX(started_at) AS started_at FROM crawls WHERE ok = 1 GROUP BY shop"
+        )
+    }
     for row in rows:
         # Снимаем с очереди: кончился, подорожал, или не виден в последнем обходе.
-        last_ok = conn.execute(
-            "SELECT started_at FROM crawls WHERE shop = ? AND ok = 1 ORDER BY started_at DESC, id DESC LIMIT 1",
-            (row["shop"],),
-        ).fetchone()
-        stale = last_ok is not None and row["last_seen"] < last_ok["started_at"]
+        last_ok = last_ok_by_shop.get(row["shop"])
+        stale = last_ok is not None and row["last_seen"] < last_ok
         if not row["in_stock"] or row["price"] > row["queued_price"] or stale:
             dequeue(conn, row["identity"])
             continue
