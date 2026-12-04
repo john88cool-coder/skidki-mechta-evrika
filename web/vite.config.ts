@@ -31,8 +31,11 @@ export default defineConfig({
 				// data/*.json и data/deals.xml публикует обход в ветку gh-pages:
 				// в репозитории их нет, поэтому 404 при пререндере ожидаем и
 				// ломать сборку не должен. Прочие ошибки остаются фатальными.
+				// В CI base непустой (/skidki-mechta-evrika), поэтому путь
+				// сначала приводим к локальному виду без base.
 				handleHttpError: ({ path, status, message }) => {
-					if (status === 404 && path.startsWith('/data/')) return;
+					const local = base && path.startsWith(base) ? path.slice(base.length) : path;
+					if (status === 404 && local.startsWith('/data/')) return;
 					throw new Error(message);
 				}
 			},
