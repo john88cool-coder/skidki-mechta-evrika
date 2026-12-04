@@ -28,6 +28,7 @@ from typing import TYPE_CHECKING
 
 from ..config import ALSER_GROUPS
 from ..browser import goto_with_retry
+from ..matching import bracket_article
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -105,6 +106,8 @@ def parse(data: dict, group: str, category: str | None = None) -> list[Product]:
             stock_note="на витрине" if showcase_only else None,
             group=group,
             image=item.get("image") or None,
+            # Артикул в скобках названия: (NH.QZ7ER.001), (SM-S928BZKDSKZ).
+            mpn=bracket_article(" ".join(str(title).split())),
             rating=round(float(rating_raw), 2) if rating_raw and float(rating_raw) > 0 else None,
             reviews_count=int(rev_raw) if rev_raw is not None else None,
         ))

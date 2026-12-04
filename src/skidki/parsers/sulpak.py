@@ -53,6 +53,11 @@ DATA_BRAND = re.compile(r'data-brand="([^"]*)"')
 CARD_HREF = re.compile(r'href="(/g/[a-z0-9-]+)"')
 OLD_PRICE = re.compile(r'product__item-price-old[^>]*>\s*([\d\s]+)\s*₸')
 SHOWCASE = re.compile(r"На витрине")
+# Рейтинг в листинге — закрашенные звёзды (их число = оценка из 5) и подпись
+# «2 отзыва». Полутонов у разметки нет, поэтому оценка целая.
+STAR_ACTIVE = re.compile(r"#star_active")
+STAR_ICON = re.compile(r'#star(?:_active|_inactive|_empty)?"')
+REVIEWS = re.compile(r">\s*(\d+)\s*отзыв", re.I)
 OUT_OF_STOCK = re.compile(r"Нет в наличии")
 # Миниатюра карточки: srcset/source с webp, либо img src.
 IMG_SRC = re.compile(r'(?:srcset|src)="(https://object\.pscloud\.io[^"]+?\.webp)"')
@@ -104,6 +109,10 @@ def parse_blocks(
         # data-price="0" для позиций без цены); в историю такое не попадает.
         if price_int <= 0:
             continue
+        filled = len(STAR_ACTIVE.findall(block))
+        total_stars = len(STAR_ICON.findall(block))
+        rating = float(filled) if filled and total_stars else None
+        reviews = REVIEWS.search(block)
         products.append(Product(
             shop=SHOP,
             sku=code.group(1),
@@ -118,6 +127,8 @@ def parse_blocks(
             stock_note="на витрине" if SHOWCASE.search(block) else None,
             group=group,
             image=_image(block),
+            rating=rating,
+            reviews_count=int(reviews.group(1)) if reviews else None,
         ))
     return products
 

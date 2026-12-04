@@ -24,6 +24,7 @@ from html import unescape
 from typing import TYPE_CHECKING
 
 from ..config import EVRIKA_GROUPS, EVRIKA_ROOTS
+from ..matching import bracket_article
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -309,6 +310,28 @@ _KNOWN_BRANDS: dict[str, str] = {
     "logitech": "Logitech",
     "razer": "Razer",
     "hyperx": "HyperX",
+    # Бренды, которые встречаются в названиях, но не были в словаре.
+    "яндекс": "Яндекс",
+    "yandex": "Яндекс",
+    "ray-ban": "Ray-Ban",
+    "rayban": "Ray-Ban",
+    "dreame": "Dreame",
+    "roborock": "Roborock",
+    "tecno": "Tecno",
+    "infinix": "Infinix",
+    "itel": "itel",
+    "microlab": "Microlab",
+    "kitfort": "Kitfort",
+    "tuvio": "Tuvio",
+    "weissgauff": "Weissgauff",
+    "maunfeld": "Maunfeld",
+    "gefest": "Gefest",
+    "artel": "Artel",
+    "atlant": "Atlant",
+    "biryusa": "Biryusa",
+    "acer": "Acer",
+    "hp": "HP",
+    "honor": "HONOR",
 }
 
 
@@ -360,6 +383,8 @@ def parse_page(
             in_stock=in_stock.get(anchor.group(2), True),
             group=group,
             image=image.group(1) if image else None,
+            # Артикул в скобках, если сеть его указала; иначе None.
+            mpn=bracket_article(title),
         ))
     return products, _last_page(html)
 

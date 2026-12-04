@@ -27,6 +27,7 @@ from urllib.parse import quote
 
 from ..config import TECHNODOM_ROOTS
 from ..browser import goto_with_retry
+from ..matching import bracket_article
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -98,6 +99,8 @@ def parse(data: dict, group: str | None = None) -> list[Product]:
             stock_note=_stock_note(item),
             group=group,
             image=f"https://api.technodom.kz/f3/api/v1/images/{images[0]}.webp" if images else None,
+            # Артикул в скобках названия: (Phoinix-B19L), (SM-S928BZKDSKZ).
+            mpn=bracket_article(" ".join(str(title).split())),
             rating=_normalize_rating(item.get("rating")),
             reviews_count=int(rev_raw) if rev_raw is not None else None,
         ))

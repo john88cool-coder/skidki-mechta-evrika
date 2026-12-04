@@ -18,6 +18,7 @@ from urllib.parse import urlencode
 
 from ..config import MECHTA_GROUPS, MECHTA_SECTIONS
 from ..browser import goto_with_retry
+from ..matching import bracket_article
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
@@ -96,6 +97,8 @@ def parse(data: dict, group: str | None = None) -> list[Product]:
             stock_note=_stock_note(item),
             group=group,
             image=f"{images[0]}?w=400" if images else None,
+            # Заводской код сети пишут в скобках названия: (MYQY3ZM/A), (SM-A075).
+            mpn=bracket_article(" ".join(name.split())),
             rating=rating,
             reviews_count=reviews_count,
         ))

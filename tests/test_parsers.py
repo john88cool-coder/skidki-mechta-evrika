@@ -341,3 +341,41 @@ def test_alser_parse(alser_data):
 
 def test_alser_groups_cover_all_groups():
     assert {g for _, g in ALSER_GROUPS} <= {"phones", "computers", "tv", "home", "kitchen", "beauty"}
+
+
+# ==================== OPP-03: артикулы и рейтинги из живых ответов ====================
+
+
+def test_mechta_extracts_mpn_from_bracketed_title(mechta_data):
+    """Заводской код сети пишут в скобках названия: (MYQY3ZM/A)."""
+    products = mechta.parse(mechta_data)
+    with_mpn = [p for p in products if p.mpn]
+    assert with_mpn, "ни у одной позиции фикстуры не извлечён mpn"
+    assert with_mpn[0].mpn == "MYQY3ZM/A"
+    # Числовой code магазина артикулом не становится.
+    assert all(p.mpn != p.sku for p in products)
+
+
+def test_technodom_extracts_mpn_from_bracketed_title(technodom_data):
+    products = technodom.parse(technodom_data)
+    with_mpn = [p for p in products if p.mpn]
+    assert with_mpn, "ни у одной позиции фикстуры не извлечён mpn"
+    assert with_mpn[0].mpn == "PHOINIX-B19L"
+
+
+def test_sulpak_extracts_rating_and_reviews_from_stars(sulpak_ajax):
+    """Звёзды в карточке — оценка из 5, подпись «N отзывов» — число отзывов."""
+    products = sulpak.parse_blocks(sulpak_ajax["products"], "phones")
+    assert products
+    assert all(p.rating == 5.0 for p in products if p.rating is not None)
+    assert any(p.rating for p in products)
+    assert any(p.reviews_count for p in products)
+    by_sku = {p.sku: p for p in products}
+    assert by_sku["636801"].reviews_count == 30
+
+
+def test_sulpak_no_stars_means_no_rating(sulpak_html):
+    """Карточка без звёзд (нет отзывов) не получает выдуманную оценку."""
+    products = sulpak.parse_blocks(sulpak_html, "phones")
+    assert any(p.rating is None for p in products)
+    assert all(p.rating is None or p.rating > 0 for p in products)

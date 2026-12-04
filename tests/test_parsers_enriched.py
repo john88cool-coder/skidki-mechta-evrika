@@ -156,3 +156,41 @@ def test_shopkz_unescapes_entities_extracts_mpn_and_blocks_bitrix_static():
     assert shopkz._should_abort_url("https://mc.yandex.ru/metrika/tag.js") is True
     assert shopkz._should_abort_url("https://shop.kz/cdn-cgi/challenge-platform/scripts/main.js") is False
     assert shopkz._should_abort_url("https://shop.kz/offers/noutbuki/") is False
+
+
+def test_alser_extracts_mpn_from_bracketed_title():
+    raw = {
+        "data": {
+            "breadcrumbs": [{"title": "Каталог"}],
+            "products": [
+                {
+                    "sku": "1459104",
+                    "title": 'Ноутбук Acer Nitro V 15 ANV15-52-511K 15.6" Intel i5/16GB/512GB (NH.QZ7ER.001)',
+                    "price": 429990,
+                    "link_url": "https://alser.kz/p/acer-nitro",
+                }
+            ],
+        }
+    }
+    items = alser.parse(raw, group="computers")
+    assert len(items) == 1
+    assert items[0].mpn == "NH.QZ7ER.001"
+
+
+def test_evrika_infers_brand_from_title_when_missing_in_html():
+    html = (
+        '<div class="productCard-ui">'
+        '<a class="styles__titleOfProduct" href="/catalog/ray-ban-meta/p45299">'
+        "Смарт-очки Ray-Ban Meta Wayfarer, Gen 2</a>"
+        '<span class="styles__currentPrice ">159 990 ₸</span>'
+        "</div>"
+        '<div class="productCard-ui">'
+        '<a class="styles__titleOfProduct" href="/catalog/yandex-station/p45300">'
+        "Умная колонка Яндекс Станция 3</a>"
+        '<span class="styles__currentPrice ">49 990 ₸</span>'
+        "</div>"
+    )
+    items, _ = evrika.parse_page(html, group="phones", category="gadgets")
+    assert [p.brand for p in items] == ["Ray-Ban", "Яндекс"]
+    # Артикул в скобках — если сеть его указала (в этих карточках — нет).
+    assert all(p.mpn is None for p in items)
