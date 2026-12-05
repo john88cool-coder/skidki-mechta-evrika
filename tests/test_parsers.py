@@ -237,7 +237,15 @@ def test_shopkz_parse_cards(shopkz_html):
 
 def test_shopkz_section_url_pagination():
     assert shopkz.section_url("noutbuki", 1) == "https://shop.kz/offers/noutbuki/"
-    assert shopkz.section_url("noutbuki", 3) == "https://shop.kz/offers/noutbuki/?PAGEN_1=3"
+    assert (
+        shopkz.section_url("noutbuki", 3)
+        == "https://shop.kz/offers/noutbuki/?PAGEN_1=3&PAGEN_2=3"
+    )
+
+
+def test_shopkz_last_page_supports_both_pagination_params():
+    assert shopkz.last_page('<a href="/offers/noutbuki/?PAGEN_1=3">3</a>') == 3
+    assert shopkz.last_page('<a href="/offers/noutbuki/?PAGEN_2=7">7</a>') == 7
 
 
 def test_shopkz_sections_cover_all_groups():

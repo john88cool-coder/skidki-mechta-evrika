@@ -1,6 +1,7 @@
 """shop.kz: SSR-листинги Битрикса (разведка 2026-09-15).
 
-Раздел каталога — /offers/<slug>/, пагинация ?PAGEN_1=N, 28 карточек на
+Раздел каталога — /offers/<slug>/, пагинация ?PAGEN_2=N (раньше была
+PAGEN_1; парсер передаёт оба параметра), 28 карточек на
 страницу (SIZEN_1 игнорируется). Данные карточки уже в HTML:
 
 - `data-product='{...}'` — JSON аналитики: `product_id`, `item_name`,
@@ -44,8 +45,9 @@ CURRENT_PRICE = re.compile(r'class="current_price">\s*<span>([\d\s]+)\s*₸')
 # Кешбэк карточки: <div ... title="Кешбэк">+7 300 Б</div>. Баллы shop.kz
 # подписаны «Б»; в бонусной программе магазина балл равен тенге.
 CASHBACK = re.compile(r'title="Кешбэк">\s*\+\s*([\d\s\xa0]+)\s*Б', re.I)
-# Пагинация Битрикса отдаёт ссылки на первые страницы и на последнюю.
-PAGE_LINK = re.compile(r'PAGEN_1=(\d+)')
+# Пагинация Битрикса: PAGEN_1 у старого шаблона, PAGEN_2 у текущего.
+# Передаём оба параметра — лишний сайт игнорирует.
+PAGE_LINK = re.compile(r'PAGEN_\d+=(\d+)')
 
 log = logging.getLogger(__name__)
 
@@ -56,7 +58,7 @@ def _tenge(text: str) -> int:
 
 def section_url(slug: str, page: int) -> str:
     base = f"{BASE}/offers/{slug}/"
-    return f"{base}?PAGEN_1={page}" if page > 1 else base
+    return f"{base}?PAGEN_1={page}&PAGEN_2={page}" if page > 1 else base
 
 
 _BLOCKED_URL_PARTS = (
@@ -133,7 +135,7 @@ def parse_cards(html: str, group: str | None = None) -> list[Product]:
 
 
 def last_page(html: str) -> int:
-    """Число страниц раздела по ссылкам пагинации (максимум PAGEN_1)."""
+    """Число страниц раздела по ссылкам пагинации (PAGEN_1 или PAGEN_2)."""
     pages = [int(match) for match in PAGE_LINK.findall(html)]
     return max(pages, default=1)
 
