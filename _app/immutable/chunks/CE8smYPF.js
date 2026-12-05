@@ -1,0 +1,1 @@
+import{t as e}from"./BJo5o9N2.js";var t=e(`/`).replace(/\/$/,``);export{t};
