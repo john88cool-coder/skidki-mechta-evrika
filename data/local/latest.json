@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:22:38.427739+00:00",
+  "updated_at": "2026-12-05T09:22:21.672905+00:00",
   "deals": [
     {
       "product": {
@@ -971,7 +971,7 @@
         "category": "Вертикальные пылесосы",
         "group": "home",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": null,
         "discount_pct": 62,
         "image": "https://pi.mdev.kz/4dfa41b4-9898-4ef2-bb32-da3ec52650e5?w=400",
         "mpn": null,
@@ -986,7 +986,7 @@
       "fair_discount": 33.3,
       "base_price": 299990,
       "pump_price": null,
-      "value_score": 85,
+      "value_score": 91,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -2826,13 +2826,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-05T07:22:20+00:00",
-      "item_count": 8086,
+      "last_crawl": "2026-12-05T09:21:59+00:00",
+      "item_count": 8080,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8086,
+    "total_products": 8080,
     "total_deals": 82,
     "avg_discount": 43.5
   }
