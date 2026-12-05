@@ -3,9 +3,9 @@ name: watchdog
 # Cloudflare закрыл доступ, workflow отключили) — тишина в Telegram неотличима
 # от «скидок нет». Сторож читает базу и сам будит владельца. Дважды в сутки:
 # 06:00 и 18:00 UTC (11:00 и 23:00 по Алматы).
-# Гибрид 2026-09-18: расписание вернулось — обход пяти магазинов снова в
-# Actions (crawl.yml) и кэш обновляется. mechta сюда не входит: её обход идёт
-# с ноутбука в свою базу, сторож облачной базы о ней не знает.
+# Гибрид 2026-09-18: обход пяти магазинов идёт в Actions (crawl.yml).
+# mechta в облачной базе нет — её свежесть проверяется отдельно по
+# опубликованному data/local/latest.json (--remote-url).
 on:
   schedule:
     - cron: '0 6,18 * * *'
@@ -25,15 +25,23 @@ jobs:
 
       - name: База из кэша
         # Базы нет — сторож увидит «ни одного обхода» и поднимет тревогу, это верно.
-        # Оба пути: новый кэш хранит .gz, старый — несжатый sqlite3.
+        # Путь совпадает с save в crawl.yml: actions/cache хеширует набор путей
+        # в версию кэша, поэтому лишний путь здесь делает кэш «невидимым».
         uses: actions/cache/restore@v4
         with:
-          path: |
-            data/skidki.sqlite3
-            data/skidki.sqlite3.gz
+          path: data/skidki.sqlite3.gz
           key: skidki-db-gz-watchdog-${{ github.run_id }}
           restore-keys: |
             skidki-db-gz-
+
+      - name: База из старого кэша
+        # Fallback на несжатую базу до перехода на gzip.
+        if: hashFiles('data/skidki.sqlite3.gz') == ''
+        uses: actions/cache/restore@v4
+        with:
+          path: data/skidki.sqlite3
+          key: skidki-db-legacy-watchdog-${{ github.run_id }}
+          restore-keys: |
             skidki-db-
 
       - name: Распаковать базу

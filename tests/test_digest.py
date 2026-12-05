@@ -146,6 +146,13 @@ def test_watchdog_names_stale_shops():
     assert "Эврика: ни одного успешного обхода" in text
 
 
+def test_watchdog_advice_depends_on_shop_location():
+    cloud = format_watchdog([("evrika", None)], 6)
+    assert "GitHub Actions" in cloud and "ПК" not in cloud
+    local = format_watchdog([("mechta", None)], 6)
+    assert "ПК" in local and "GitHub Actions" not in local
+
+
 def _deal(reference: int | None) -> str:
     item = Product(
         shop="mechta", sku="1", title="Пылесос", price=79_990,

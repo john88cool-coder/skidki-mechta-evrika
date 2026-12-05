@@ -267,5 +267,10 @@ def format_watchdog(stale: list[tuple[str, float | None]], max_age_hours: float)
         name = SHOP_LABELS.get(shop, shop)
         when = "ни одного успешного обхода" if age is None else f"последний успешный {age:.0f} ч назад"
         lines.append(f"• {name}: {when}")
-    lines.append("Тишина в Telegram сейчас не значит «скидок нет». Проверьте ПК и задачу skidki-crawl.")
+    advice = []
+    if any(shop == "mechta" for shop, _ in stale):
+        advice.append("Проверьте ПК и задачу skidki-crawl.")
+    if any(shop != "mechta" for shop, _ in stale):
+        advice.append("Проверьте GitHub Actions → crawl.yml.")
+    lines.append("Тишина в Telegram сейчас не значит «скидок нет». " + " ".join(advice))
     return "\n".join(lines)

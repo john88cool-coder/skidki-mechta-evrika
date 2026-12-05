@@ -12,6 +12,12 @@ on:
   schedule:
     - cron: '17 */2 * * *'
   workflow_dispatch:
+    inputs:
+      restore_legacy:
+        description: 'Один раз восстановить старую несжатую базу из кэша (после перехода на gzip)'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # для пуша в gh-pages
@@ -33,17 +39,28 @@ jobs:
 
       - name: База из кэша
         id: db
+        # При ручном restore_legacy пропускаем gz-кэш: нужна старая база с историей.
+        if: ${{ github.event_name != 'workflow_dispatch' || !inputs.restore_legacy }}
         uses: actions/cache/restore@v4
         with:
           # Кэшируем СЖАТЫЙ файл: несжатая база ~57 МБ 12 раз в сутки
-          # вытесняла кэш GitHub. Оба пути в path — чтобы первый запуск
-          # после деплоя подхватил старую несжатую базу, а не начал с нуля.
-          path: |
-            data/skidki.sqlite3
-            data/skidki.sqlite3.gz
+          # вытесняла кэш GitHub. Путь здесь ДОЛЖЕН совпадать с path в
+          # actions/cache/save ниже: actions/cache включает набор путей
+          # в версию кэша, иначе save кладёт кэш, который restore не видит.
+          path: data/skidki.sqlite3.gz
           key: skidki-db-gz-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             skidki-db-gz-
+
+      - name: База из старого кэша
+        # Один раз подхватываем несжатую базу, оставшуюся от workflow до
+        # перехода на gzip. Ключ и путь должны совпадать со старым save.
+        if: ${{ (github.event_name == 'workflow_dispatch' && inputs.restore_legacy) || hashFiles('data/skidki.sqlite3.gz') == '' }}
+        uses: actions/cache/restore@v4
+        with:
+          path: data/skidki.sqlite3
+          key: skidki-db-legacy-${{ github.run_id }}
+          restore-keys: |
             skidki-db-
 
       - name: Распаковать базу
@@ -59,7 +76,7 @@ jobs:
         run: |
           if [ -f "$SKIDKI_DB" ]; then
             ls -la "$SKIDKI_DB"
-            echo "::notice title=База::восстановлена из ${{ steps.db.outputs.cache-matched-key }}"
+            echo "::notice title=База::восстановлена из ${{ steps.db.outputs.cache-matched-key || 'старого кэша' }}"
           else
             echo "::notice title=База::кэша нет — холодный старт"
           fi
