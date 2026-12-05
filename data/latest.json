@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:20:16.598878+00:00",
+  "updated_at": "2026-12-05T20:44:14.222247+00:00",
   "deals": [
     {
       "product": {
@@ -6522,6 +6522,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "657341",
+        "title": "Смарт Часы Garmin fenix 9 Pro 43mm (010-04335-26)",
+        "price": 681990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-fenix-9-pro-43mm-010-04335-26",
+        "brand": "Garmin",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6456_0_6_Pv848J_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-28T01:45:48+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 25.1,
+      "base_price": 909990,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "657348",
         "title": "Смарт Часы Garmin Часы с навигатором fenix 9 Pro 47mm,AMOLED, титан, темные 010-04336-16",
         "price": 681990,
@@ -6717,6 +6751,40 @@
       "drop_pct": null,
       "fair_discount": 25.0,
       "base_price": 790990,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "657339",
+        "title": "Смарт Часы Garmin с навигатором Fenix 9 51mm 010-04763-01 Grey",
+        "price": 652990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-s-navigatorom-fenix-9-51mm-010-04763-01-grey",
+        "brand": "Garmin",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6454_0_1_rx475t_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-28T01:45:48+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 25.0,
+      "base_price": 870990,
       "pump_price": null,
       "value_score": 73,
       "is_pick": false,
@@ -8330,41 +8398,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "632614",
-        "title": "Холодильник Samsung RS90F65D1FWT",
-        "price": 886190,
-        "old_price": 1124990,
-        "url": "https://www.sulpak.kz/g/holodilniki-samsung-rs90f65d1fwt",
-        "brand": "Samsung",
-        "category": "holodilniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1671_0_1_JXeIet_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 17.4,
-      "base_price": 1072990,
-      "pump_price": null,
-      "value_score": 63,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 3.6
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "274362",
         "title": "Набор посуды 9пр Comfort Line WMF 732556040",
@@ -9032,8 +9065,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-05T20:19:57+00:00",
-      "item_count": 2788,
+      "last_crawl": "2026-12-05T20:44:03+00:00",
+      "item_count": 2787,
       "status": "ok"
     },
     {
@@ -9046,8 +9079,8 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-05T20:19:57+00:00",
-      "item_count": 3371,
+      "last_crawl": "2026-12-05T20:44:03+00:00",
+      "item_count": 3438,
       "status": "ok"
     },
     {
@@ -9060,14 +9093,14 @@
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-05T20:19:57+00:00",
+      "last_crawl": "2026-12-05T20:44:03+00:00",
       "item_count": 2376,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31784,
-    "total_deals": 265,
+    "total_products": 31850,
+    "total_deals": 266,
     "avg_discount": 23.9
   }
 }
