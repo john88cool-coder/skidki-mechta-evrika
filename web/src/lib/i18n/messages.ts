@@ -59,6 +59,9 @@ export const RU = {
 	time_minutes: '{n} мин назад',
 	time_hours: '{n} ч назад',
 	time_days: '{n} дн назад',
+	days_one: '{n} день',
+	days_few: '{n} дня',
+	days_many: '{n} дней',
 
 	// Группы товаров
 	group_phones: '📱 Смартфоны',
@@ -321,7 +324,51 @@ export const RU = {
 	palette_hint: 'Нажмите ⌘K в любой момент',
 
 	// Бонусы/рассрочка
-	perk_installment: '0-0-{months} · от {payment}/мес'
+	perk_installment: '0-0-{months} · от {payment}/мес',
+
+	// График цены
+	chart_price: 'Цена',
+	chart_on_label: 'На ценнике',
+	chart_median: 'Медиана',
+	chart_minimum: 'минимум',
+	chart_tooltip_on_label: 'на ценнике ',
+	chart_aria_empty: 'График истории цены: данных пока нет',
+	chart_aria_points: 'График истории цены: {count} {word}, от {min} до {max}',
+	chart_point_one: 'точка',
+	chart_point_few: 'точки',
+	chart_point_many: 'точек',
+
+	// Методика
+	methodology_title: 'Как мы считаем — skidki',
+	methodology_back: 'К магазинам',
+	methodology_eyebrow: 'Методика',
+	methodology_heading_before: 'Как мы ',
+	methodology_heading_accent: 'считаем',
+	methodology_description: 'Вердикт о скидке — единственный ответ на вопрос «настоящая ли она». Ниже — реальный расчёт: те же пороги, что используют сигналы и чипы интерфейса.',
+	methodology_median_title: 'Реальный расчёт за {days}',
+	methodology_median_text: '«Обычная цена» — это медиана цены за {days}, взвешенная по времени: цена, державшаяся неделю, весит больше, чем распродажа на два часа. Снижение считается от этой медианы, а не от зачёркнутой цены магазина. Подтверждённое падение — честное, заявленный процент сильно выше подтверждённого (на {gap}+ п.п.) — {inflated}.',
+	methodology_pump_title: 'Прежний уровень вместо накрутки',
+	methodology_pump_text: 'Магазины поднимают цену перед «скидкой». Если медиана за {days} ниже медианы окна тренда хотя бы на {gap}%, базой сравнения становится прежний уровень, а вердикт — «{pumped}»: падение считается от прежней цены, и в подсказке видна цена, до которой товар поднимали.',
+	methodology_example_title: 'Пример: как одна цена получает два процента',
+	methodology_example_series: '{days1} по {price1} → {days2} по {price2} → {days3} по {price3}',
+	methodology_example_painted_before: 'Магазин пишет',
+	methodology_example_painted_after: '— но это процент от нарисованной цены.',
+	methodology_example_median_pumped: 'Медиана за {days} — {price}: именно до неё подняли цену.',
+	methodology_example_median_former: 'Медиана за {days} — {price}: прежний уровень.',
+	methodology_example_drop_before: 'От прежнего уровня снижение всего',
+	methodology_example_drop_after: '→ вердикт «{pumped}».',
+	methodology_coverage_title: 'Минимальное покрытие отрезков',
+	methodology_coverage_text: 'История хранится отрезками между обходами. Вердикт появляется только когда позиция наблюдается {min_days} и дольше: медиана из пары наблюдений — не база сравнения. Покрытие считается по отрезкам, а не по числу точек на графике; графики и история хранятся {retention_days}.',
+	methodology_unknown_title: '{unknown} — это не оценка магазина',
+	methodology_unknown_text: '«{unknown}» значит лишь одно: истории меньше {min_days}, судить рано — ни «хорошо», ни «плохо». Ноль оценок покупателей и пустая история — тоже диагностический показатель, а не вывод о качестве магазина. Скидка без подтверждения не попадает в «реально подешевело», пока история не накопится.',
+	methodology_matching_title: 'Ограничение сопоставления',
+	methodology_matching_text: '«Та же комплектация в других магазинах» сопоставляется только по подтверждённому артикулу производителя: без него сопоставления нет. Доли магазинов на «Магазинах» считаются по всему каталогу v2 и не сравниваются с выборкой витрины: у витрины другая выборка, поэтому на несопоставимых выборках порядковое место не показывается.',
+	methodology_verdicts_title: 'Пять вердиктов',
+	methodology_verdict_honest: '— история подтверждает падение, и оно близко к заявленному.',
+	methodology_verdict_inflated: '— цена правда упала, но заявленный процент выше подтверждённого на {gap}+ п.п.',
+	methodology_verdict_pumped: '— цену подняли перед скидкой; падение считаем от прежнего уровня.',
+	methodology_verdict_painted: '— по истории цена не двигалась: скидка нарисована от старой цены.',
+	methodology_verdict_unknown: '— истории меньше {min_days}, судить рано.',
 } as const;
 
 export type MessageKey = keyof typeof RU;
@@ -376,6 +423,9 @@ export const KK: Record<MessageKey, string> = {
 	time_minutes: '{n} мин бұрын',
 	time_hours: '{n} сағ бұрын',
 	time_days: '{n} күн бұрын',
+	days_one: '{n} күн',
+	days_few: '{n} күн',
+	days_many: '{n} күн',
 
 	group_phones: '📱 Смартфондар',
 	group_computers: '💻 Ноутбуктер',
@@ -625,7 +675,51 @@ export const KK: Record<MessageKey, string> = {
 	palette_close: 'жабу',
 	palette_hint: 'Кез келген уақытта ⌘K басыңыз',
 
-	perk_installment: '0-0-{months} · {payment}/айдан'
+	perk_installment: '0-0-{months} · {payment}/айдан',
+
+	// График цены
+	chart_price: 'Баға',
+	chart_on_label: 'Баға белгісінде',
+	chart_median: 'Медиана',
+	chart_minimum: 'ең төмен',
+	chart_tooltip_on_label: 'баға белгісінде ',
+	chart_aria_empty: 'Баға тарихының графигі: әзірге деректер жоқ',
+	chart_aria_points: 'Баға тарихының графигі: {count} {word}, {min} — {max} аралығында',
+	chart_point_one: 'нүкте',
+	chart_point_few: 'нүкте',
+	chart_point_many: 'нүкте',
+
+	// Методика
+	methodology_title: 'Қалай есептейміз — skidki',
+	methodology_back: 'Дүкендерге',
+	methodology_eyebrow: 'Әдістеме',
+	methodology_heading_before: 'Қалай ',
+	methodology_heading_accent: 'есептейміз',
+	methodology_description: 'Жеңілдік туралы үкім — «шынайы ма?» деген сұрақтың жалғыз жауабы. Төменде нақты есеп: сигналдар мен интерфейс чиптері қолданатын дәл сол шектер.',
+	methodology_median_title: '{days} ішіндегі нақты есеп',
+	methodology_median_text: '«Әдеттегі баға» — {days} ішіндегі уақытқа байланысты өлшенген баға медианасы: бір апта тұрған баға екі сағаттық сатылымнан ауыр. Төмендеу осы медианадан есептеледі, дүкеннің сызылған бағасынан емес. Расталған төмендеу — әділ, ал жарияланған пайыз расталғаннан әлдеқайда жоғары ({gap}+ п.п.) болса — {inflated}.',
+	methodology_pump_title: 'Жалған өсірудің орнына бұрынғы деңгей',
+	methodology_pump_text: 'Дүкендер «жеңілдік» алдында бағаны көтереді. Егер {days} ішіндегі медиана тренд терезесінің медианасынан кемінде {gap}% төмен болса, салыстыру базасы бұрынғы деңгейге айналады, ал үкім — «{pumped}»: төмендеу бұрынғы бағадан есептеледі және кеңесте тауар көтерілген баға көрсетіледі.',
+	methodology_example_title: 'Мысал: бір баға қалай екі пайызға ие болады',
+	methodology_example_series: '{days1} — {price1} → {days2} — {price2} → {days3} — {price3}',
+	methodology_example_painted_before: 'Дүкен жазады',
+	methodology_example_painted_after: '— бірақ бұл қолдан жасалған бағадан есептелген пайыз.',
+	methodology_example_median_pumped: '{days} ішіндегі медиана — {price}: баға дәл осы деңгейге көтерілген.',
+	methodology_example_median_former: '{days} ішіндегі медиана — {price}: бұрынғы деңгей.',
+	methodology_example_drop_before: 'Бұрынғы деңгейден төмендеуі бар болғаны',
+	methodology_example_drop_after: '→ үкім «{pumped}».',
+	methodology_coverage_title: 'Сегменттердің ең аз қамтуы',
+	methodology_coverage_text: 'Тарих сапарлар арасындағы сегменттер түрінде сақталады. Үкім позиция {min_days} және одан көп бақыланғанда ғана пайда болады: бірнеше бақылаудан алынған медиана салыстыру базасы емес. Қамту графиктегі нүктелер санымен емес, сегменттер бойынша есептеледі; графиктер мен тарих {retention_days} сақталады.',
+	methodology_unknown_title: '{unknown} — дүкенді бағалау емес',
+	methodology_unknown_text: '«{unknown}» тек бір нәрсені білдіреді: тарих {min_days} аз, қорытынды жасау ерте — не «жақсы», не «жаман». Сатып алушылар бағасының нөл болуы мен бос тарих та диагностикалық көрсеткіш, дүкен сапасы туралы қорытынды емес. Расталмаған жеңілдік тарих жинақталғанша «шынымен арзандады» қатарына кірмейді.',
+	methodology_matching_title: 'Сәйкестендіру шектеуі',
+	methodology_matching_text: '«Басқа дүкендердегі дәл осы жинақ» тек өндірушінің расталған артикулы бойынша салыстырылады: онсыз сәйкестендіру жоқ. «Дүкендердегі» дүкен үлестері бүкіл v2 каталогы бойынша есептеледі және витрина іріктемесімен салыстырылмайды: витринада басқа іріктеме, сондықтан салыстыруға келмейтін іріктемелерде реттік орын көрсетілмейді.',
+	methodology_verdicts_title: 'Бес үкім',
+	methodology_verdict_honest: '— тарих төмендеуді растайды және ол жарияланғанға жақын.',
+	methodology_verdict_inflated: '— баға шынымен төмендеді, бірақ жарияланған пайыз расталғаннан {gap}+ п.п. жоғары.',
+	methodology_verdict_pumped: '— баға жеңілдік алдында көтерілді; төмендеуді бұрынғы деңгейден есептейміз.',
+	methodology_verdict_painted: '— тарих бойынша баға қозғалмаған: жеңілдік ескі бағадан қолдан жасалған.',
+	methodology_verdict_unknown: '— тарих {min_days} аз, қорытынды жасау ерте.'
 };
 
 const DICTIONARIES: Record<Locale, Record<string, string>> = { ru: RU, kk: KK };

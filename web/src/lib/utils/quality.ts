@@ -111,3 +111,16 @@ export function ruDays(n: number): string {
 	else if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) word = 'дня';
 	return `${n} ${word}`;
 }
+
+/** Подпись окна на выбранном языке: RU склоняет «день/дня/дней», KK — «күн». */
+export function daysLabel(n: number, lang: Locale = 'ru'): string {
+	if (lang === 'kk') return t('days_many', lang, { n });
+	const mod10 = n % 10;
+	const mod100 = n % 100;
+	const key = mod10 === 1 && mod100 !== 11
+		? 'days_one'
+		: mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)
+			? 'days_few'
+			: 'days_many';
+	return t(key, lang, { n });
+}

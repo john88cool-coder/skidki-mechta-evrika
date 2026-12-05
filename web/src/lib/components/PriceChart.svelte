@@ -2,6 +2,8 @@
 	import type { EChartsOption } from 'echarts';
 	import type { EChartsType } from 'echarts/core';
 	import { theme } from '#lib/stores/theme.svelte.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
+	import { t, type Locale } from '#lib/i18n/messages.js';
 	import { formatPrice } from '#lib/utils/format.js';
 	import type { PricePoint } from '#lib/types.js';
 
@@ -16,13 +18,19 @@
 
 	/** Текстовый эквивалент графика: canvas/скринридер сам по себе не читаем. */
 	let ariaLabel = $derived.by(() => {
+		const lang = locale.current;
 		const prices = data.map((p) => p.price).filter((v) => Number.isFinite(v));
-		if (!prices.length) return 'График истории цены: данных пока нет';
+		if (!prices.length) return t('chart_aria_empty', lang);
 		const min = Math.min(...prices);
 		const max = Math.max(...prices);
 		const n = data.length;
-		const word = n === 1 ? 'точка' : n >= 2 && n <= 4 ? 'точки' : 'точек';
-		return `График истории цены: ${n} ${word}, от ${formatPrice(min)} до ${formatPrice(max)}`;
+		const word = t(n === 1 ? 'chart_point_one' : n >= 2 && n <= 4 ? 'chart_point_few' : 'chart_point_many', lang);
+		return t('chart_aria_points', lang, {
+			count: n,
+			word,
+			min: formatPrice(min),
+			max: formatPrice(max)
+		});
 	});
 
 	type GradientCtor = typeof import('echarts/core').graphic.LinearGradient;
@@ -54,10 +62,15 @@
 		LinearGradient: GradientCtor,
 		dark: boolean,
 		points: PricePoint[],
-		fmt?: (label: string) => string,
-		animation = true
+		fmt: ((label: string) => string) | undefined,
+		animation: boolean,
+		lang: Locale
 	): EChartsOption {
 		const labels = points.map((p) => (fmt ? fmt(p.date) : p.date));
+		const priceLabel = t('chart_price', lang);
+		const onLabel = t('chart_on_label', lang);
+		const minimumLabel = t('chart_minimum', lang);
+		const tooltipOnLabel = t('chart_tooltip_on_label', lang);
 		const prices = points.map((p) => p.price);
 		const lowest = prices.length ? Math.min(...prices) : 0;
 		const olds = points.map((p) => (p.old_price && p.old_price > p.price ? p.old_price : null));
@@ -76,7 +89,7 @@
 			animationDuration: animation ? 400 : 0,
 			grid: { top: hasOld ? 30 : 14, right: 16, bottom: 28, left: 56 },
 			legend: hasOld
-				? { top: 0, right: 0, itemWidth: 14, itemHeight: 2, textStyle: { color: ink, fontSize: 11 }, data: ['Цена', 'На ценнике'] }
+				? { top: 0, right: 0, itemWidth: 14, itemHeight: 2, textStyle: { color: ink, fontSize: 11 }, data: [priceLabel, onLabel] }
 				: undefined,
 			xAxis: {
 				type: 'category',
@@ -96,7 +109,7 @@
 			},
 			series: [
 				{
-					name: 'Цена',
+					name: priceLabel,
 					type: 'line',
 					data: prices,
 					step: 'end',
@@ -109,7 +122,7 @@
 						silent: true,
 						symbol: 'none',
 						lineStyle: { color: dark ? '#3a5a4a' : '#b8c8bd', type: 'dashed', width: 1 },
-						label: { color: ink, fontSize: 10, formatter: 'минимум', position: 'insideStartTop' },
+						label: { color: ink, fontSize: 10, formatter: minimumLabel, position: 'insideStartTop' },
 						data: [{ yAxis: lowest }]
 					},
 					areaStyle: {
@@ -122,7 +135,7 @@
 				...(hasOld
 					? [
 							{
-								name: 'На ценнике',
+								name: onLabel,
 								type: 'line' as const,
 								data: olds,
 								step: 'end' as const,
@@ -145,7 +158,7 @@
 					const list = (Array.isArray(params) ? params : [params]) as Array<{ name?: string; seriesName?: string; value?: number | null }>;
 					const rows = list
 						.filter((p) => p.value != null)
-						.map((p) => `${p.seriesName === 'На ценнике' ? 'на ценнике ' : ''}<b>${formatPrice(p.value as number)}</b>`);
+						.map((p) => `${p.seriesName === onLabel ? tooltipOnLabel : ''}<b>${formatPrice(p.value as number)}</b>`);
 					return `${list[0]?.name ?? ''}<br/>${rows.join('<br/>')}`;
 				}
 			}
@@ -157,6 +170,7 @@
 		const dark = theme.current === 'dark';
 		const points = data;
 		const fmt = labelFormatter;
+		const lang = locale.current;
 		if (!el) return;
 		let cancelled = false;
 		void loadECharts().then((rt) => {
@@ -164,7 +178,7 @@
 			chart = chart ?? rt.init(el);
 			const reduced = typeof window !== 'undefined'
 				&& window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-			chart.setOption(buildOption(rt.LinearGradient, dark, points, fmt, !reduced), true);
+			chart.setOption(buildOption(rt.LinearGradient, dark, points, fmt, !reduced, lang), true);
 		}).catch((error) => {
 			// Чанк графика не догрузился: сбрасываем промис, чтобы следующий
 			// прогон эффекта (смена темы/данных) повторил попытку.

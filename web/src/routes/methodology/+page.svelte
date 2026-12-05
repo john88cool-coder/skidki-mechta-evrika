@@ -1,15 +1,16 @@
 <script lang="ts">
 	import { base } from '#lib/utils/paths.js';
 	import { formatPrice } from '#lib/utils/format.js';
-	import { VERDICT_LABELS, INFLATION_GAP } from '#lib/utils/verdict.js';
+	import { INFLATION_GAP, verdictLabel } from '#lib/utils/verdict.js';
 	import {
 		LOW_WINDOW_DAYS,
 		MIN_HISTORY_DAYS,
 		PUMP_GAP,
 		RETENTION_DAYS,
 		TREND_WINDOW_DAYS,
-		ruDays
+		daysLabel
 	} from '#lib/utils/quality.js';
+	import { locale } from '#lib/stores/locale.svelte.js';
 	import { ArrowLeft } from '@lucide/svelte';
 
 	/**
@@ -31,101 +32,110 @@
 	const pumpGapPct = Math.round(PUMP_GAP * 100);
 </script>
 
-<svelte:head><title>Как мы считаем — skidki</title></svelte:head>
+<svelte:head><title>{locale.t('methodology_title')}</title></svelte:head>
 
 <a href="{base}/shops" class="inline-flex items-center gap-1.5 text-sm font-medium mb-5" style="color:var(--ink-3)">
-	<ArrowLeft size={14} /> К магазинам
+	<ArrowLeft size={14} /> {locale.t('methodology_back')}
 </a>
 
 <div class="mb-6">
-	<p class="page-eyebrow">Методика</p>
-	<h1 class="page-heading">Как мы <em>считаем</em></h1>
+	<p class="page-eyebrow">{locale.t('methodology_eyebrow')}</p>
+	<h1 class="page-heading">{locale.t('methodology_heading_before')}<em>{locale.t('methodology_heading_accent')}</em></h1>
 	<p class="page-description">
-		Вердикт о скидке — единственный ответ на вопрос «настоящая ли она». Ниже — реальный расчёт:
-		те же пороги, что используют сигналы и чипы интерфейса.
+		{locale.t('methodology_description')}
 	</p>
 </div>
 
 <div class="grid gap-4">
 	<section class="m-card">
-		<h2>Реальный расчёт за {ruDays(TREND_WINDOW_DAYS)}</h2>
+		<h2>{locale.t('methodology_median_title', { days: daysLabel(TREND_WINDOW_DAYS, locale.current) })}</h2>
 		<p>
-			«Обычная цена» — это медиана цены за {ruDays(TREND_WINDOW_DAYS)}, взвешенная по времени:
-			цена, державшаяся неделю, весит больше, чем распродажа на два часа. Снижение считается
-			от этой медианы, а не от зачёркнутой цены магазина. Подтверждённое падение — честное,
-			заявленный процент сильно выше подтверждённого (на {INFLATION_GAP}+ п.п.) — {VERDICT_LABELS.inflated.toLowerCase()}.
+			{locale.t('methodology_median_text', {
+				days: daysLabel(TREND_WINDOW_DAYS, locale.current),
+				gap: INFLATION_GAP,
+				inflated: verdictLabel('inflated', locale.current).toLowerCase()
+			})}
 		</p>
 	</section>
 
 	<section class="m-card">
-		<h2>Прежний уровень вместо накрутки</h2>
+		<h2>{locale.t('methodology_pump_title')}</h2>
 		<p>
-			Магазины поднимают цену перед «скидкой». Если медиана за {ruDays(LOW_WINDOW_DAYS)} ниже
-			медианы окна тренда хотя бы на {pumpGapPct}%, базой сравнения становится прежний уровень,
-			а вердикт — «{VERDICT_LABELS.pumped}»: падение считается от прежней цены, и в подсказке видна
-			цена, до которой товар поднимали.
+			{locale.t('methodology_pump_text', {
+				days: daysLabel(LOW_WINDOW_DAYS, locale.current),
+				gap: pumpGapPct,
+				pumped: verdictLabel('pumped', locale.current)
+			})}
 		</p>
 		<div class="m-example">
-			<p class="m-example-title">Пример: как одна цена получает два процента</p>
+			<p class="m-example-title">{locale.t('methodology_example_title')}</p>
 			<p class="m-line">
-				{ruDays(example.daysFormer)} по {formatPrice(example.former)}
-				→ {ruDays(example.daysPumped)} по {formatPrice(example.pumped)}
-				→ {ruDays(example.daysSale)} по {formatPrice(example.sale)}
+				{locale.t('methodology_example_series', {
+					days1: daysLabel(example.daysFormer, locale.current),
+					price1: formatPrice(example.former),
+					days2: daysLabel(example.daysPumped, locale.current),
+					price2: formatPrice(example.pumped),
+					days3: daysLabel(example.daysSale, locale.current),
+					price3: formatPrice(example.sale)
+				})}
 			</p>
 			<p class="m-line">
-				Магазин пишет <del>{formatPrice(example.paintedOld)}</del>
-				<strong>−{claimedPct}%</strong> — но это процент от нарисованной цены.
+				{locale.t('methodology_example_painted_before')} <del>{formatPrice(example.paintedOld)}</del>
+				<strong>−{claimedPct}%</strong> {locale.t('methodology_example_painted_after')}
 			</p>
 			<p class="m-line">
-				Медиана за {ruDays(TREND_WINDOW_DAYS)} — {formatPrice(example.pumped)}: именно до неё подняли цену.
+				{locale.t('methodology_example_median_pumped', {
+					days: daysLabel(TREND_WINDOW_DAYS, locale.current),
+					price: formatPrice(example.pumped)
+				})}
 			</p>
 			<p class="m-line">
-				Медиана за {ruDays(LOW_WINDOW_DAYS)} — {formatPrice(example.former)}: прежний уровень.
+				{locale.t('methodology_example_median_former', {
+					days: daysLabel(LOW_WINDOW_DAYS, locale.current),
+					price: formatPrice(example.former)
+				})}
 			</p>
 			<p class="m-line">
-				От прежнего уровня снижение всего <strong>−{realPct}%</strong> → вердикт «{VERDICT_LABELS.pumped}».
+				{locale.t('methodology_example_drop_before')} <strong>−{realPct}%</strong> {locale.t('methodology_example_drop_after', { pumped: verdictLabel('pumped', locale.current) })}
 			</p>
 		</div>
 	</section>
 
 	<section class="m-card">
-		<h2>Минимальное покрытие отрезков</h2>
+		<h2>{locale.t('methodology_coverage_title')}</h2>
 		<p>
-			История хранится отрезками между обходами. Вердикт появляется только когда позиция
-			наблюдается {ruDays(MIN_HISTORY_DAYS)} и дольше: медиана из пары наблюдений — не база
-			сравнения. Покрытие считается по отрезкам, а не по числу точек на графике; графики
-			и история хранятся {ruDays(RETENTION_DAYS)}.
+			{locale.t('methodology_coverage_text', {
+				min_days: daysLabel(MIN_HISTORY_DAYS, locale.current),
+				retention_days: daysLabel(RETENTION_DAYS, locale.current)
+			})}
 		</p>
 	</section>
 
 	<section class="m-card">
-		<h2>{VERDICT_LABELS.unknown} — это не оценка магазина</h2>
+		<h2>{locale.t('methodology_unknown_title', { unknown: verdictLabel('unknown', locale.current) })}</h2>
 		<p>
-			«{VERDICT_LABELS.unknown}» значит лишь одно: истории меньше {ruDays(MIN_HISTORY_DAYS)}, судить
-			рано — ни «хорошо», ни «плохо». Ноль оценок покупателей и пустая история — тоже
-			диагностический показатель, а не вывод о качестве магазина. Скидка без подтверждения
-			не попадает в «реально подешевело», пока история не накопится.
+			{locale.t('methodology_unknown_text', {
+				unknown: verdictLabel('unknown', locale.current),
+				min_days: daysLabel(MIN_HISTORY_DAYS, locale.current)
+			})}
 		</p>
 	</section>
 
 	<section class="m-card">
-		<h2>Ограничение сопоставления</h2>
+		<h2>{locale.t('methodology_matching_title')}</h2>
 		<p>
-			«Та же комплектация в других магазинах» сопоставляется только по подтверждённому артикулу
-			производителя: без него сопоставления нет. Доли магазинов на «Магазинах» считаются по всему
-			каталогу v2 и не сравниваются с выборкой витрины: у витрины другая выборка, поэтому
-			на несопоставимых выборках порядковое место не показывается.
+			{locale.t('methodology_matching_text')}
 		</p>
 	</section>
 
 	<section class="m-card">
-		<h2>Пять вердиктов</h2>
+		<h2>{locale.t('methodology_verdicts_title')}</h2>
 		<ul class="m-verdicts">
-			<li><b>{VERDICT_LABELS.honest}</b> — история подтверждает падение, и оно близко к заявленному.</li>
-			<li><b>{VERDICT_LABELS.inflated}</b> — цена правда упала, но заявленный процент выше подтверждённого на {INFLATION_GAP}+ п.п.</li>
-			<li><b>{VERDICT_LABELS.pumped}</b> — цену подняли перед скидкой; падение считаем от прежнего уровня.</li>
-			<li><b>{VERDICT_LABELS.painted}</b> — по истории цена не двигалась: скидка нарисована от старой цены.</li>
-			<li><b>{VERDICT_LABELS.unknown}</b> — истории меньше {ruDays(MIN_HISTORY_DAYS)}, судить рано.</li>
+			<li><b>{verdictLabel('honest', locale.current)}</b> {locale.t('methodology_verdict_honest')}</li>
+			<li><b>{verdictLabel('inflated', locale.current)}</b> {locale.t('methodology_verdict_inflated', { gap: INFLATION_GAP })}</li>
+			<li><b>{verdictLabel('pumped', locale.current)}</b> {locale.t('methodology_verdict_pumped')}</li>
+			<li><b>{verdictLabel('painted', locale.current)}</b> {locale.t('methodology_verdict_painted')}</li>
+			<li><b>{verdictLabel('unknown', locale.current)}</b> {locale.t('methodology_verdict_unknown', { min_days: daysLabel(MIN_HISTORY_DAYS, locale.current) })}</li>
 		</ul>
 	</section>
 </div>

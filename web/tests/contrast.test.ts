@@ -189,9 +189,9 @@ test('текстовые акцентные бейджи используют к
 test('PriceChart: график — role="img" с информативным aria-label', () => {
 	assert.match(priceChart, /role="img"/, 'нет role="img"');
 	assert.match(priceChart, /aria-label=\{ariaLabel\}/, 'aria-label не привязан к сводке');
-	assert.match(priceChart, /График истории цены/, 'в сводке нет описания графика');
-	// Склонение: «1 точка», «2 точки», «5 точек» — без «1 точек».
-	assert.match(priceChart, /точка.*точки.*точек/s, 'нет склонения для числа точек');
+	assert.match(priceChart, /chart_aria_points/, 'в сводке нет локализованного описания графика');
+	// Склонение: «1 точка», «2 точки», «5 точек» — ключи в messages.ts.
+	assert.match(priceChart, /chart_point_one.*chart_point_few.*chart_point_many/s, 'нет склонения для числа точек');
 });
 
 test('PriceChart: prefers-reduced-motion отключает анимацию', () => {

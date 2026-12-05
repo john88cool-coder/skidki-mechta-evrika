@@ -42,7 +42,10 @@ export default defineConfig({
 			adapter: adapter({
 				pages: 'build',
 				assets: 'build',
-				fallback: 'index.html',
+				// 404.html — SPA-оболочка для GitHub Pages: неизвестный путь
+				// получает её и клиентский роутер открывает нужный маршрут.
+				// index.html остаётся пререндеренной главной (без overwrite).
+				fallback: '404.html',
 				precompress: false,
 				strict: true
 			})
