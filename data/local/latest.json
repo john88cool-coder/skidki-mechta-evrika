@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:14:21.396283+00:00",
+  "updated_at": "2026-12-05T13:22:27.713306+00:00",
   "deals": [
     {
       "product": {
@@ -2730,7 +2730,7 @@
         "category": "Смартфоны",
         "group": "phones",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "осталось мало",
         "discount_pct": 41,
         "image": "https://pi.mdev.kz/c8c80e68-7966-4f72-93a7-c74d15a213cc?w=400",
         "mpn": "TAYLOR-L49D",
@@ -2745,7 +2745,7 @@
       "fair_discount": 7.5,
       "base_price": 159890,
       "pump_price": null,
-      "value_score": 45,
+      "value_score": 39,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2826,7 +2826,7 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-05T13:14:09+00:00",
+      "last_crawl": "2026-12-05T13:22:15+00:00",
       "item_count": 8078,
       "status": "ok"
     }
