@@ -14,6 +14,13 @@ from skidki import cli, trigger
 TOKEN = "github_pat_SECRET_VALUE"
 
 
+@pytest.fixture(autouse=True)
+def _isolate_github_env(monkeypatch):
+    """GitHub Actions сам выставляет GITHUB_WORKFLOW/GITHUB_REF — тесты не должны их подхватывать."""
+    for name in ("GITHUB_REPO", "GITHUB_WORKFLOW", "GITHUB_REF"):
+        monkeypatch.delenv(name, raising=False)
+
+
 def _client(handler) -> httpx.Client:
     return httpx.Client(transport=httpx.MockTransport(handler))
 
