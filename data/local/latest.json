@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:21:25.941515+00:00",
+  "updated_at": "2026-12-06T17:21:48.529474+00:00",
   "deals": [
     {
       "product": {
@@ -2286,7 +2286,7 @@
         "category": "Телевизоры",
         "group": "tv",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": "осталось мало",
         "discount_pct": 40,
         "image": "https://pi.mdev.kz/fc2ebe6c-f365-46c2-aaa7-5acabf2cb03c?w=400",
         "mpn": null,
@@ -2587,13 +2587,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-06T15:20:58+00:00",
-      "item_count": 8046,
+      "last_crawl": "2026-12-06T17:21:28+00:00",
+      "item_count": 8043,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8046,
+    "total_products": 8043,
     "total_deals": 75,
     "avg_discount": 45.5
   }
