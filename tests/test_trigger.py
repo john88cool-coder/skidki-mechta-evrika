@@ -33,6 +33,21 @@ def _run(status: str, minutes_ago: int | None) -> dict:
     return run
 
 
+def _expiry_header(days: int) -> dict[str, str]:
+    expires = datetime.now(UTC) + timedelta(days=days)
+    return {
+        trigger.TOKEN_EXPIRY_HEADER: expires.strftime("%Y-%m-%d %H:%M:%S UTC"),
+    }
+
+
+class FakeNotifier:
+    def __init__(self) -> None:
+        self.sent: list[str] = []
+
+    def send(self, text: str, buttons=None) -> None:
+        self.sent.append(text)
+
+
 def test_trigger_skips_without_token(monkeypatch, caplog):
     monkeypatch.delenv("GITHUB_DISPATCH_TOKEN", raising=False)
     calls: list[httpx.Request] = []
@@ -207,10 +222,172 @@ def test_cli_trigger_cloud_exit_codes(monkeypatch):
 
     monkeypatch.setattr(trigger, "trigger_cloud_crawl", fake)
     assert cli.main(["trigger-cloud", "--min-interval-minutes", "45"]) == 0
-    assert seen == {"min_interval_minutes": 45}
+    assert seen["min_interval_minutes"] == 45
+    assert "notifier" in seen
 
     monkeypatch.setattr(trigger, "trigger_cloud_crawl", lambda **kwargs: "error")
     assert cli.main(["trigger-cloud"]) == 1
 
     monkeypatch.setattr(trigger, "trigger_cloud_crawl", lambda **kwargs: "triggered")
     assert cli.main(["trigger-cloud"]) == 0
+
+
+# ==================== напоминание об истечении PAT ====================
+
+
+def test_parse_token_expiration_formats():
+    expected = datetime(2027, 3, 6, 9, 47, tzinfo=UTC)
+    assert trigger._parse_token_expiration("2027-03-06 09:47:00 UTC") == expected
+    assert trigger._parse_token_expiration("2027-03-06T09:47:00Z") == expected
+    assert trigger._parse_token_expiration("2027-03-06 09:47:00 +0000") == expected
+    assert trigger._parse_token_expiration("2027-03-06 09:47:00+00:00") == expected
+    assert trigger._parse_token_expiration(None) is None
+    assert trigger._parse_token_expiration("   ") is None
+    assert trigger._parse_token_expiration("вчера") is None
+    assert trigger._parse_token_expiration("2027-99-99 99:99:99 UTC") is None
+
+
+def test_token_expiring_soon_alerts_once_per_day(tmp_path):
+    state = tmp_path / "pat_alert.ts"
+    notifier = FakeNotifier()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "GET":
+            return httpx.Response(
+                200,
+                json={"workflow_runs": [_run("completed", 120)]},
+                headers=_expiry_header(5),
+            )
+        return httpx.Response(204)
+
+    with _client(handler) as client:
+        first = trigger.trigger_cloud_crawl(
+            token=TOKEN, notifier=notifier, state_path=state, client=client
+        )
+        second = trigger.trigger_cloud_crawl(
+            token=TOKEN, notifier=notifier, state_path=state, client=client
+        )
+
+    assert first == second == "triggered"
+    assert len(notifier.sent) == 1
+    text = notifier.sent[0]
+    assert "истекает через 5 дн." in text
+    assert "Обновите его в .env" in text
+    assert TOKEN not in text
+    assert state.exists()
+
+
+def test_token_refreshed_resets_alert_marker(tmp_path):
+    state = tmp_path / "pat_alert.ts"
+    state.write_text(datetime.now(UTC).isoformat(), encoding="utf-8")
+    notifier = FakeNotifier()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "GET":
+            return httpx.Response(
+                200,
+                json={"workflow_runs": [_run("completed", 120)]},
+                headers=_expiry_header(30),
+            )
+        return httpx.Response(204)
+
+    with _client(handler) as client:
+        result = trigger.trigger_cloud_crawl(
+            token=TOKEN, notifier=notifier, state_path=state, client=client
+        )
+
+    assert result == "triggered"
+    assert notifier.sent == []
+    assert not state.exists()
+
+
+@pytest.mark.parametrize("status_code", [401, 403])
+def test_token_rejected_alerts_once_per_day(status_code, tmp_path):
+    state = tmp_path / "pat_alert.ts"
+    notifier = FakeNotifier()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(status_code)
+
+    with _client(handler) as client:
+        first = trigger.trigger_cloud_crawl(
+            token=TOKEN, notifier=notifier, state_path=state, client=client
+        )
+        second = trigger.trigger_cloud_crawl(
+            token=TOKEN, notifier=notifier, state_path=state, client=client
+        )
+
+    assert first == second == "error"
+    assert len(notifier.sent) == 1
+    text = notifier.sent[0]
+    assert f"HTTP {status_code}" in text
+    assert "GITHUB_DISPATCH_TOKEN" in text
+    assert "Actions: Read and write" in text
+    assert TOKEN not in text
+
+
+def test_dispatch_rejected_alerts_and_does_not_spam(tmp_path):
+    state = tmp_path / "pat_alert.ts"
+    notifier = FakeNotifier()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "GET":
+            return httpx.Response(200, json={"workflow_runs": [_run("completed", 120)]})
+        return httpx.Response(403)
+
+    with _client(handler) as client:
+        result = trigger.trigger_cloud_crawl(
+            token=TOKEN, notifier=notifier, state_path=state, client=client
+        )
+
+    assert result == "error"
+    assert len(notifier.sent) == 1
+    assert "HTTP 403" in notifier.sent[0]
+    assert TOKEN not in notifier.sent[0]
+
+
+def test_expiry_header_on_dispatch_alerts(tmp_path):
+    state = tmp_path / "pat_alert.ts"
+    notifier = FakeNotifier()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "GET":
+            return httpx.Response(200, json={"workflow_runs": [_run("completed", 120)]})
+        return httpx.Response(204, headers=_expiry_header(3))
+
+    with _client(handler) as client:
+        result = trigger.trigger_cloud_crawl(
+            token=TOKEN, notifier=notifier, state_path=state, client=client
+        )
+
+    assert result == "triggered"
+    assert len(notifier.sent) == 1
+    assert "через 3 дн." in notifier.sent[0]
+
+
+def test_notifier_failure_does_not_break_trigger(tmp_path, caplog):
+    state = tmp_path / "pat_alert.ts"
+
+    class BrokenNotifier:
+        def send(self, text: str, buttons=None) -> None:
+            raise RuntimeError("telegram down")
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "GET":
+            return httpx.Response(
+                200,
+                json={"workflow_runs": [_run("completed", 120)]},
+                headers=_expiry_header(5),
+            )
+        return httpx.Response(204)
+
+    with caplog.at_level(logging.WARNING, logger="skidki.trigger"):
+        with _client(handler) as client:
+            result = trigger.trigger_cloud_crawl(
+                token=TOKEN, notifier=BrokenNotifier(), state_path=state, client=client
+            )
+
+    assert result == "triggered"
+    assert not state.exists()
+    assert "напоминание не отправлено" in caplog.text
+    assert TOKEN not in caplog.text

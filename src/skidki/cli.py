@@ -142,7 +142,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "trigger-cloud":
         from .trigger import trigger_cloud_crawl
 
-        result = trigger_cloud_crawl(min_interval_minutes=args.min_interval_minutes)
+        result = trigger_cloud_crawl(
+            min_interval_minutes=args.min_interval_minutes,
+            notifier=_build_notifier(args.console),
+        )
         logging.info("trigger-cloud: %s", result)
         return 0 if result != "error" else 1
 
