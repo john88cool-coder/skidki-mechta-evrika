@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:41:44.917365+00:00",
+  "updated_at": "2026-12-06T19:41:37.942623+00:00",
   "deals": [
     {
       "product": {
@@ -608,6 +608,40 @@
       "drop_pct": 63,
       "fair_discount": 0.0,
       "base_price": 11990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "623239",
+        "title": "Гарнитура HyperX Cirro Buds Pro Blue 727A6AA",
+        "price": 19297,
+        "old_price": 51990,
+        "url": "https://www.sulpak.kz/g/naushniki-hyperx-83-2467",
+        "brand": "HyperX",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 63,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2467_3_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 19297,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -1674,41 +1708,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "631574",
-        "title": "Системный блок ARG Office Y01, I5-16-1024-Win11",
-        "price": 252990,
-        "old_price": 557690,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-office-y01-i5-16-1024-win11",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 55,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_367_0_6_zBWbmJ_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-24T18:09:21+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 55,
-      "fair_discount": 25.6,
-      "base_price": 339990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 29.4
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1728440",
         "title": "Чайник Kitfort KT-616, Silver Metallic (SN:3601400176)",
@@ -2250,6 +2249,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 54.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "637575",
+        "title": "Портативный блендер Moulinex Lightmix LM1C0210",
+        "price": 20990,
+        "old_price": 44990,
+        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-tefal-lm1c0210",
+        "brand": "Moulinex",
+        "category": "stacionarniye_blenderiy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 53,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_299_0_1_CBvy5G_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 5,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-10T19:01:09+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 53,
+      "fair_discount": 0.0,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 53.0
     },
     {
       "product": {
@@ -3070,40 +3103,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "654089",
-        "title": "Ручной отпариватель Tefal DT1R04F1",
-        "price": 16990,
-        "old_price": 33990,
-        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
-        "brand": "Tefal",
-        "category": "otparivateli",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-25T08:14:54+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "39817",
         "title": "Кондиционер Klima KAC-H12A4/JPR1DI B",
@@ -3616,6 +3615,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "654089",
+        "title": "Ручной отпариватель Tefal DT1R04F1",
+        "price": 16990,
+        "old_price": 33990,
+        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
+        "brand": "Tefal",
+        "category": "otparivateli",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-25T08:14:54+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 16990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "622142",
         "title": "Наушники ARG F6 Black",
         "price": 19990,
@@ -3878,6 +3911,40 @@
       "drop_pct": 50,
       "fair_discount": 0.0,
       "base_price": 50390,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "647539",
+        "title": "Кухонная машина Moulinex Bake Easy QA140AF1",
+        "price": 54990,
+        "old_price": 108990,
+        "url": "https://www.sulpak.kz/g/kuhonniye-kombajniy-moulinex-qa140af1",
+        "brand": "Moulinex",
+        "category": "kuhonniye_kombajniy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_33_255_0_1_Yqk5ht_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 5,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 65990,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -4809,74 +4876,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "633300",
-        "title": "Чайник Moulinex BY6R5130",
-        "price": 22990,
-        "old_price": 43990,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-moulinex-by6r5130",
-        "brand": "Moulinex",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 48,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_952_0_1_4LmCZT_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 86,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 22990,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "44290",
-        "title": "Фен щетка Rowenta UB9520F0",
-        "price": 29990,
-        "old_price": 56990,
-        "url": "https://evrika.com/catalog/fen-shchetka-rowenta-ub9520f0/p44290",
-        "brand": null,
-        "category": "Фены",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/6GI9Rir8oJelrE4wJ0TslXgxf35Qtmcq9u7f2LUD.png.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-06T15:34:30+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 29990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1468987",
         "title": "Смарт часы Huawei Watch GT 7 NSU-B39 41mm Blue Fluoroelastomer Strap",
@@ -4960,7 +4959,7 @@
         "image": "https://s3s.alser.kz/uploads/products/huawei-naushniki/jeOv0SaDK/nausniki-besprovodnye-huawei-freebuds-se-3-ulc-ct020-black-w160.webp",
         "mpn": "ULC-CT020",
         "rating": 4.95,
-        "reviews_count": 216,
+        "reviews_count": 220,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-11-11T18:14:24+00:00"
@@ -5037,7 +5036,7 @@
       "signal": "deal",
       "drop_pct": 27,
       "fair_discount": 0.0,
-      "base_price": 36190,
+      "base_price": 39990,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -5071,7 +5070,7 @@
       "signal": "deal",
       "drop_pct": 27,
       "fair_discount": 0.0,
-      "base_price": 36190,
+      "base_price": 39990,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -6416,40 +6415,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "654550",
-        "title": "Системный блок ARG Office I5-12400 / 16GB / 1024 GB / T01",
-        "price": 252990,
-        "old_price": 339990,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-officet01-i5-16-1024",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 26,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_425_0_6_1TxuZX_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 25.6,
-      "base_price": 339990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "253044",
         "title": "Принтер струйный Epson L121 для фото СНПЧ А4",
@@ -6827,40 +6792,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "649369",
-        "title": "Системный блок ARG Game Y05, 3060-I5-16-1024-DOS",
-        "price": 459990,
-        "old_price": 662990,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-game-y05-3060-i5-16-1024-dos",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 31,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_394_0_6_GE7sHQ_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 23.3,
-      "base_price": 599990,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.7
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "44783",
         "title": "Беспроводная колонка JBL JBLGO4BLK",
@@ -7134,40 +7065,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "657262",
-        "title": "Системный блок ARG Nomad H501 / Ryzen 3 3200G / Radeon Vega 8 / 16 ГБ DDR4 / SSD 256 ГБ / без ОС",
-        "price": 139990,
-        "old_price": 180990,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-nomad-h501-ryzen-3-3200g-radeon-vega-8-16-gb-ddr4-ssd-256-gb-bez-os",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_457_0_6_SAr2rk_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-02T16:29:23+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 22.2,
-      "base_price": 179990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.8
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "263124",
         "title": "Кисточка силиконовая Profi Plus WMF 1874986030",
@@ -7339,6 +7236,41 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "650763",
+        "title": "TWS Наушники Samsung Galaxy Buds 4 Pro Black",
+        "price": 109890,
+        "old_price": 139990,
+        "url": "https://www.sulpak.kz/g/naushniki-samsung-galaxy-buds-4-pro-black",
+        "brand": "Samsung",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3899_0_1_VmJD6b_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 18,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 21.4,
+      "base_price": 139890,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "655034",
         "title": "Планшет Huawei MatePad Air 8/256GB WiFi AG inbox keyboard airy blue",
         "price": 352531,
@@ -7369,6 +7301,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 7.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "630035",
+        "title": "Планшет Huawei MatePad SE Agassi6-W19DP Crystal Blue",
+        "price": 142437,
+        "old_price": 199890,
+        "url": "https://www.sulpak.kz/g/planshetiy-agassi6-w09dp-crystal-blue",
+        "brand": "HUAWEI",
+        "category": "planshetiy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1319_0_6_NPsfjV_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 26,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-05T23:00:21+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 20.8,
+      "base_price": 179890,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 8.2
     },
     {
       "product": {
@@ -7497,7 +7463,7 @@
       "signal": "drop",
       "drop_pct": 28,
       "fair_discount": 19.3,
-      "base_price": 491928,
+      "base_price": 491927,
       "pump_price": null,
       "value_score": 63,
       "is_pick": false,
@@ -7915,6 +7881,41 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "632614",
+        "title": "Холодильник Samsung RS90F65D1FWT",
+        "price": 886190,
+        "old_price": 1124990,
+        "url": "https://www.sulpak.kz/g/holodilniki-samsung-rs90f65d1fwt",
+        "brand": "Samsung",
+        "category": "holodilniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1671_0_1_JXeIet_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 17.3,
+      "base_price": 1071990,
+      "pump_price": null,
+      "value_score": 63,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 3.7
     },
     {
       "product": {
@@ -8394,6 +8395,38 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1578019",
+        "title": "Утюг Scarlett SC-SI30K57, Black-Violet",
+        "price": 13790,
+        "old_price": 15990,
+        "url": "https://shop.kz/offer/utyug-scarlett-sc-si30k57-black-violet/",
+        "brand": "Scarlett",
+        "category": "Утюги, отпариватели",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 14,
+        "image": "https://static.shop.kz/upload/iblock/b70/cogt51scfutywaewbcm0xs0gso5lwyte/170339_01.jpg",
+        "mpn": "SC-SI30K57",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 138,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 14,
+      "fair_discount": 13.8,
+      "base_price": 15990,
+      "pump_price": null,
+      "value_score": 47,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "257131",
         "title": "Встраиваемый холодильник Beko BCNA306E2S",
@@ -8588,6 +8621,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "650281",
+        "title": "Ноутбук Acer Gadget ET APN21S Ryzen 5 3500U 8 GB / SSD 256GB / AMD Radeon Graphics / NO OS / ZL.OTH11.03U",
+        "price": 183990,
+        "old_price": 259990,
+        "url": "https://www.sulpak.kz/g/noutbuki-acer-gadget-e10-r582sun",
+        "brand": "Acer Gadget",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 29,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9434_0_1_3Ri5JN_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 8.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 34,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 21.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1615399",
         "title": "Вытяжка Centek CT-1801-60, White",
@@ -8619,6 +8686,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "653383",
+        "title": "NeoQLED телевизор Samsung QE75QN80HAUXCE",
+        "price": 929990,
+        "old_price": 1299990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe75qn80hauxce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 28,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_21158_0_6_wneX5w_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 7.0,
+      "base_price": 999990,
+      "pump_price": 1174462,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 28.0
     }
   ],
   "shops": [
@@ -8632,42 +8734,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-06T17:41:23+00:00",
-      "item_count": 2772,
+      "last_crawl": "2026-12-06T19:41:21+00:00",
+      "item_count": 2770,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-06T17:41:23+00:00",
-      "item_count": 13099,
+      "last_crawl": "2026-12-06T19:41:21+00:00",
+      "item_count": 13070,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-06T17:41:23+00:00",
-      "item_count": 3442,
+      "last_crawl": "2026-12-06T19:41:21+00:00",
+      "item_count": 3479,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-06T17:41:23+00:00",
-      "item_count": 10220,
+      "last_crawl": "2026-12-06T19:41:21+00:00",
+      "item_count": 10219,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-06T17:41:23+00:00",
-      "item_count": 2375,
+      "last_crawl": "2026-12-06T19:41:21+00:00",
+      "item_count": 2372,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31908,
-    "total_deals": 253,
-    "avg_discount": 23.3
+    "total_products": 31910,
+    "total_deals": 256,
+    "avg_discount": 23.1
   }
 }
