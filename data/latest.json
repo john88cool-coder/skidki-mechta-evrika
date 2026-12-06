@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:39:38.624588+00:00",
+  "updated_at": "2026-12-06T17:41:44.917365+00:00",
   "deals": [
     {
       "product": {
@@ -190,7 +190,7 @@
         "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/Q1ZoKfgd0/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-rozovyj-w160.webp",
         "mpn": null,
         "rating": 5.0,
-        "reviews_count": 32,
+        "reviews_count": 37,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-11-11T18:14:24+00:00"
@@ -914,16 +914,15 @@
       },
       "signal": "deal",
       "drop_pct": 60,
-      "fair_discount": 20.0,
-      "base_price": 99990,
+      "fair_discount": 0.0,
+      "base_price": 79990,
       "pump_price": null,
-      "value_score": 64,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 40.0
+      "inflated_gap": 60.0
     },
     {
       "product": {
@@ -3276,6 +3275,41 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "45067",
+        "title": "Смартфон Samsung Galaxy A17 128GB Black (SM-A175FZKCSKZ)",
+        "price": 69990,
+        "old_price": 139990,
+        "url": "https://evrika.com/catalog/smartfon-samsung-galaxy-a17-128gb-black-sm-a175fzkcskz/p45067",
+        "brand": "Samsung",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/4JA8TscCxqjeoeJ2TVUx3o9fENRc7yRpVZPIT5Ru.jpg.webp",
+        "mpn": "SM-A175FZKCSKZ",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-25T15:24:01+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 69990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "43430",
         "title": "Аэрогриль Nutribullet NBA081B",
         "price": 79990,
@@ -4833,40 +4867,6 @@
       "drop_pct": 47,
       "fair_discount": 0.0,
       "base_price": 29990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47851",
-        "title": "Внешний аккумулятор ttec ReCharger LCD 10.000mAh PD 20W Powerbank Black (2BB233S)",
-        "price": 12190,
-        "old_price": 22990,
-        "url": "https://evrika.com/catalog/vneshniy-akkumulyator-ttec-recharger-lcd-10-000mah-pd-20w-powerbank-black-2bb233s/p47851",
-        "brand": null,
-        "category": "Внешние аккумуляторы",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/BNslF5ziPDGsr7IAxRHbiT0Ef6esmptD0xRAwdk0.jpg.webp",
-        "mpn": "2BB233S",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 12190,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -8632,41 +8632,41 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-06T15:39:21+00:00",
+      "last_crawl": "2026-12-06T17:41:23+00:00",
       "item_count": 2772,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-06T15:39:21+00:00",
-      "item_count": 13071,
+      "last_crawl": "2026-12-06T17:41:23+00:00",
+      "item_count": 13099,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-06T15:39:21+00:00",
-      "item_count": 3412,
+      "last_crawl": "2026-12-06T17:41:23+00:00",
+      "item_count": 3442,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-06T15:39:21+00:00",
-      "item_count": 10221,
+      "last_crawl": "2026-12-06T17:41:23+00:00",
+      "item_count": 10220,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-06T15:39:21+00:00",
+      "last_crawl": "2026-12-06T17:41:23+00:00",
       "item_count": 2375,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31851,
+    "total_products": 31908,
     "total_deals": 253,
     "avg_discount": 23.3
   }
