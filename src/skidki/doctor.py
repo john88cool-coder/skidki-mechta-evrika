@@ -2,9 +2,9 @@
 
 Проверяет то, что чаще всего ломается на домашнем ПК и в Actions:
 целостность SQLite и её индексы, свежесть обходов, наличие секретов
-Telegram (только «задан/не задан», без значений!) и размеры индексов
-catalog-v2 относительно лимита читателя. Команда только читает: ни
-обходов, ни экспорта, ни VACUUM.
+Telegram и опционального GitHub PAT (только «задан/не задан», без значений!)
+и размеры индексов catalog-v2 относительно лимита читателя. Команда только
+читает: ни обходов, ни экспорта, ни VACUUM.
 """
 
 from __future__ import annotations
@@ -117,6 +117,14 @@ def _check_secrets() -> list[Check]:
         checks.append(
             Check(env, OK if present else WARN, "задан" if present else "не задан")
         )
+    dispatch = bool(os.environ.get("GITHUB_DISPATCH_TOKEN"))
+    checks.append(
+        Check(
+            "GITHUB_DISPATCH_TOKEN",
+            OK,
+            "задан" if dispatch else "не задан (опционально)",
+        )
+    )
     return checks
 
 

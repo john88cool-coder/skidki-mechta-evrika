@@ -133,6 +133,20 @@ def test_doctor_reports_missing_secrets_as_warn(tmp_path, monkeypatch):
     assert "[WARN] TELEGRAM_CHAT_ID: не задан" in text
 
 
+def test_doctor_github_dispatch_token_is_optional_and_not_printed(tmp_path, monkeypatch):
+    monkeypatch.delenv("GITHUB_DISPATCH_TOKEN", raising=False)
+    code, text = _report(_seed_db(tmp_path / "no-token.sqlite3"))
+    assert code == 0
+    assert "[OK  ] GITHUB_DISPATCH_TOKEN: не задан (опционально)" in text
+
+    dispatch_secret = "github_pat_DISPATCH_SECRET"
+    monkeypatch.setenv("GITHUB_DISPATCH_TOKEN", dispatch_secret)
+    code, text = _report(_seed_db(tmp_path / "with-token.sqlite3"))
+    assert code == 0
+    assert "[OK  ] GITHUB_DISPATCH_TOKEN: задан" in text
+    assert dispatch_secret not in text
+
+
 def test_cli_doctor_returns_exit_code(tmp_path, monkeypatch, capsys):
     from skidki import cli
 

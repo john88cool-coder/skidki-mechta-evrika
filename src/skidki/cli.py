@@ -1,4 +1,4 @@
-"""Точка входа: skidki crawl | watchdog | sample | bot."""
+"""Точка входа: skidki crawl | watchdog | sample | bot | trigger-cloud."""
 
 from __future__ import annotations
 
@@ -84,13 +84,17 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "command",
-        choices=("crawl", "watchdog", "sample", "bot", "export", "publish-local", "doctor"),
+        choices=(
+            "crawl", "watchdog", "sample", "bot", "export", "publish-local",
+            "trigger-cloud", "doctor",
+        ),
         help=(
             "crawl — обход и уведомления; watchdog — тревога, если обходы перестали приходить; "
             "sample — пример сводки на текущих скидках из базы; "
             "bot — слушатель кнопок и команд Telegram (группы уведомлений); "
             "export — JSON-срез для веб-панели на GitHub Pages; "
             "publish-local — срез домашнего ПК (mechta) в gh-pages/data/local; "
+            "trigger-cloud — запуск crawl.yml в GitHub Actions; "
             "doctor — диагностика базы, обходов, секретов и размеров индексов"
         ),
     )
@@ -124,9 +128,23 @@ def main(argv: list[str] | None = None) -> int:
         choices=sorted(REGISTRY),
         help="watchdog: какие магазины проверять в --remote-url (по умолчанию mechta)",
     )
+    parser.add_argument(
+        "--min-interval-minutes",
+        type=int,
+        default=90,
+        metavar="N",
+        help="trigger-cloud: не запускать, если последний запуск моложе N минут",
+    )
     args = parser.parse_args(argv)
 
     _configure_logging(args.verbose)
+
+    if args.command == "trigger-cloud":
+        from .trigger import trigger_cloud_crawl
+
+        result = trigger_cloud_crawl(min_interval_minutes=args.min_interval_minutes)
+        logging.info("trigger-cloud: %s", result)
+        return 0 if result != "error" else 1
 
     if args.command == "bot":
         if not (settings.telegram_token and settings.telegram_chat_id):

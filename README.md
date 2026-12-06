@@ -28,6 +28,18 @@ mechta блокирует IP дата-центров GitHub (Cloudflare «Attent
 3. `powershell -ExecutionPolicy Bypass -File deploy\install_task.ps1` — задача
    `skidki-crawl`: каждые 2 часа (в :17), пока вы в системе; пропущенный запуск
    выполняется при первой возможности.
+4. Чтобы облачные обходы запускались каждые 2 часа даже когда GitHub
+   пропускает scheduled-запуски, создайте fine-grained PAT
+   (Settings → Developer settings → Personal access tokens → Fine-grained
+   tokens) с правом **Actions: Read and write** только на репозиторий
+   `john88cool-coder/skidki-mechta-evrika` и впишите его в `.env`:
+   `GITHUB_DISPATCH_TOKEN=...`. Без токена `skidki trigger-cloud` просто
+   пропускается и завершается с кодом 0.
+
+После локального обхода `deploy\run_crawl.cmd` вызывает
+`python -m skidki.cli trigger-cloud` (best-effort, даже если локальный обход
+или публикация завершились ошибкой): команда проверяет последний запуск
+`crawl.yml` и не создаёт дубль, если он ещё идёт или был менее 90 минут назад.
 
 Логи — `logs\crawl-ДАТА.log` (14 дней), база — `data\skidki.sqlite3`.
 Удалить задачу: `Unregister-ScheduledTask -TaskName skidki-crawl -Confirm:$false`.
@@ -96,7 +108,7 @@ npm run dev
 
 | Workflow | Когда | Что делает |
 |---|---|---|
-| crawl | каждые 2 часа (в :17) | обход 5 магазинов, Telegram, база → кэш Actions, данные → gh-pages |
+| crawl | по schedule (в :17) и `trigger-cloud` с ПК | обход 5 магазинов, Telegram, база → кэш Actions, данные → gh-pages |
 | dashboard | push в `web/**` | сборка панели → gh-pages |
 | watchdog | 06:00 и 18:00 UTC | тревога, если обходов нет дольше 6 часов |
 | tests | push в main и PR | pytest + `npm test` / `npm run check` / `npm run build` |
