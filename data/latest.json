@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:06:51.285981+00:00",
+  "updated_at": "2026-12-06T11:40:02.644986+00:00",
   "deals": [
     {
       "product": {
@@ -225,7 +225,7 @@
         "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/Q1ZoKfgd0/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-rozovyj-w160.webp",
         "mpn": null,
         "rating": 5.0,
-        "reviews_count": 16,
+        "reviews_count": 32,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-11-11T18:14:24+00:00"
@@ -235,7 +235,7 @@
       "fair_discount": 23.3,
       "base_price": 89990,
       "pump_price": null,
-      "value_score": 64,
+      "value_score": 66,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -715,6 +715,40 @@
       "base_price": 19990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "624166",
+        "title": "Кухонная машина Tefal I-Coach Touch QB951DF0",
+        "price": 259990,
+        "old_price": 682990,
+        "url": "https://www.sulpak.kz/g/kuhonniye-kombajniy-tefal-qb951df0",
+        "brand": "Tefal",
+        "category": "kuhonniye_kombajniy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_33_228_0_1_jesKul_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2517,7 +2551,7 @@
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 165955,
+      "base_price": 165941,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -3072,40 +3106,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "654089",
-        "title": "Ручной отпариватель Tefal DT1R04F1",
-        "price": 16990,
-        "old_price": 33990,
-        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
-        "brand": "Tefal",
-        "category": "otparivateli",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-25T08:14:54+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "39817",
         "title": "Кондиционер Klima KAC-H12A4/JPR1DI B",
@@ -3574,6 +3574,40 @@
       "base_price": 23990,
       "pump_price": null,
       "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "654089",
+        "title": "Ручной отпариватель Tefal DT1R04F1",
+        "price": 16990,
+        "old_price": 33990,
+        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
+        "brand": "Tefal",
+        "category": "otparivateli",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-25T08:14:54+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 16990,
+      "pump_price": null,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4264,29 +4298,29 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "300918",
-        "title": "Компьютер NEO Game A19 (R5-7500F/RTX5060/DDR5 16GB/SSD 1TB/A620AM-B/Gamma C50)",
-        "price": 625990,
-        "old_price": 1251990,
-        "url": "https://www.technodom.kz/p/kompyuter-neo-game-a19-r5-7500frtx5060ddr5-16gbssd-1tba620am-bgamma-c50-300918",
+        "sku": "300922",
+        "title": "Компьютер NEO Game A21 (R5-7500F/RTX5060/DDR5 16GB/SSD 1TB/A620AM-B/MA100 MESH)",
+        "price": 609990,
+        "old_price": 1219990,
+        "url": "https://www.technodom.kz/p/kompyuter-neo-game-a21-r5-7500frtx5060ddr5-16gbssd-1tba620am-bma100-mesh-300922",
         "brand": "Neo",
         "category": "Ноутбуки и компьютеры",
         "group": "computers",
         "in_stock": true,
         "stock_note": "на витрине",
         "discount_pct": 50,
-        "image": "https://api.technodom.kz/f3/api/v1/images/300918_1.webp",
+        "image": "https://api.technodom.kz/f3/api/v1/images/300922_1z.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "bonus": 31299,
+        "bonus": 30499,
         "installment_months": 24,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "deal",
       "drop_pct": 50,
       "fair_discount": 0.0,
-      "base_price": 625990,
+      "base_price": 609990,
       "pump_price": null,
       "value_score": 25,
       "is_pick": false,
@@ -4844,40 +4878,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "47851",
-        "title": "Внешний аккумулятор ttec ReCharger LCD 10.000mAh PD 20W Powerbank Black (2BB233S)",
-        "price": 12190,
-        "old_price": 22990,
-        "url": "https://evrika.com/catalog/vneshniy-akkumulyator-ttec-recharger-lcd-10-000mah-pd-20w-powerbank-black-2bb233s/p47851",
-        "brand": null,
-        "category": "Внешние аккумуляторы",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/BNslF5ziPDGsr7IAxRHbiT0Ef6esmptD0xRAwdk0.jpg.webp",
-        "mpn": "2BB233S",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 12190,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1468987",
         "title": "Смарт часы Huawei Watch GT 7 NSU-B39 41mm Blue Fluoroelastomer Strap",
@@ -4901,7 +4901,7 @@
       "signal": "deal",
       "drop_pct": 34,
       "fair_discount": 0.0,
-      "base_price": 111190,
+      "base_price": 109390,
       "pump_price": null,
       "value_score": 41,
       "is_pick": false,
@@ -4935,7 +4935,7 @@
       "signal": "deal",
       "drop_pct": 34,
       "fair_discount": 0.0,
-      "base_price": 111190,
+      "base_price": 109390,
       "pump_price": null,
       "value_score": 41,
       "is_pick": false,
@@ -4960,8 +4960,8 @@
         "discount_pct": 31,
         "image": "https://s3s.alser.kz/uploads/products/huawei-naushniki/jeOv0SaDK/nausniki-besprovodnye-huawei-freebuds-se-3-ulc-ct020-black-w160.webp",
         "mpn": "ULC-CT020",
-        "rating": 4.96,
-        "reviews_count": 185,
+        "rating": 4.95,
+        "reviews_count": 216,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-11-11T18:14:24+00:00"
@@ -5038,7 +5038,7 @@
       "signal": "deal",
       "drop_pct": 27,
       "fair_discount": 0.0,
-      "base_price": 35790,
+      "base_price": 36190,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -5072,7 +5072,7 @@
       "signal": "deal",
       "drop_pct": 27,
       "fair_discount": 0.0,
-      "base_price": 35790,
+      "base_price": 36190,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -6588,40 +6588,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "657341",
-        "title": "Смарт Часы Garmin fenix 9 Pro 43mm (010-04335-26)",
-        "price": 681990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-fenix-9-pro-43mm-010-04335-26",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6456_0_6_Pv848J_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.1,
-      "base_price": 909990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "657351",
         "title": "Смарт Часы Garmin Часы с навигатором fenix 9 Pro 47mm,AMOLED, iR, титан, темные, 010-04336-11",
         "price": 741990,
@@ -6640,40 +6606,6 @@
         "bonus": null,
         "installment_months": null,
         "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.1,
-      "base_price": 989990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "657354",
-        "title": "Смарт Часы Garmin с навигатором Fenix 9 Pro 51mm DLC 010-04337-16 Carbon Gray Black / Pebble Gray",
-        "price": 741990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-s-navigatorom-fenix-9-pro-51mm-dlc-010-04337-16-carbon-gray-black-pebble-gray",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6469_0_1_C1yvO2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T10:49:22+00:00"
       },
       "signal": "drop",
       "drop_pct": null,
@@ -7714,6 +7646,41 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "650763",
+        "title": "TWS Наушники Samsung Galaxy Buds 4 Pro Black",
+        "price": 109890,
+        "old_price": 139990,
+        "url": "https://www.sulpak.kz/g/naushniki-samsung-galaxy-buds-4-pro-black",
+        "brand": "Samsung",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3899_0_1_VmJD6b_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 18,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 21.4,
+      "base_price": 139890,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "655034",
         "title": "Планшет Huawei MatePad Air 8/256GB WiFi AG inbox keyboard airy blue",
         "price": 352531,
@@ -7736,7 +7703,7 @@
       "signal": "drop",
       "drop_pct": 29,
       "fair_discount": 21.2,
-      "base_price": 447357,
+      "base_price": 447356,
       "pump_price": null,
       "value_score": 66,
       "is_pick": false,
@@ -8858,7 +8825,7 @@
       "signal": "drop",
       "drop_pct": 22,
       "fair_discount": 13.3,
-      "base_price": 714824,
+      "base_price": 714819,
       "pump_price": null,
       "value_score": 53,
       "is_pick": false,
@@ -8890,7 +8857,7 @@
       "signal": "drop",
       "drop_pct": 22,
       "fair_discount": 12.5,
-      "base_price": 759397,
+      "base_price": 759392,
       "pump_price": null,
       "value_score": 51,
       "is_pick": false,
@@ -9041,42 +9008,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-06T10:06:27+00:00",
-      "item_count": 2776,
+      "last_crawl": "2026-12-06T11:39:48+00:00",
+      "item_count": 2771,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-06T10:06:27+00:00",
-      "item_count": 13068,
+      "last_crawl": "2026-12-06T11:39:48+00:00",
+      "item_count": 13098,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-06T10:06:27+00:00",
-      "item_count": 3430,
+      "last_crawl": "2026-12-06T11:39:48+00:00",
+      "item_count": 3409,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-06T10:06:27+00:00",
-      "item_count": 10230,
+      "last_crawl": "2026-12-06T11:39:48+00:00",
+      "item_count": 10226,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-06T10:06:27+00:00",
+      "last_crawl": "2026-12-06T11:39:48+00:00",
       "item_count": 2375,
       "status": "ok"
     }
   ],
   "stats": {
     "total_products": 31879,
-    "total_deals": 265,
-    "avg_discount": 23.9
+    "total_deals": 264,
+    "avg_discount": 23.8
   }
 }
