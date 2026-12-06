@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:40:02.644986+00:00",
+  "updated_at": "2026-12-06T13:43:28.650234+00:00",
   "deals": [
     {
       "product": {
@@ -172,41 +172,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 12.2
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "637327",
-        "title": "Вытяжка Hansa OMP6555BGH",
-        "price": 59990,
-        "old_price": 109990,
-        "url": "https://www.sulpak.kz/g/viytyazhki-hansa-omp6555bgh",
-        "brand": "Hansa",
-        "category": "viytyazhki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 45,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_12_2955_0_1_t0RqJJ_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 45,
-      "fair_discount": 45.5,
-      "base_price": 109990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.5
     },
     {
       "product": {
@@ -3106,6 +3071,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "654089",
+        "title": "Ручной отпариватель Tefal DT1R04F1",
+        "price": 16990,
+        "old_price": 33990,
+        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
+        "brand": "Tefal",
+        "category": "otparivateli",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-25T08:14:54+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 16990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "39817",
         "title": "Кондиционер Klima KAC-H12A4/JPR1DI B",
@@ -3574,40 +3573,6 @@
       "base_price": 23990,
       "pump_price": null,
       "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "654089",
-        "title": "Ручной отпариватель Tefal DT1R04F1",
-        "price": 16990,
-        "old_price": 33990,
-        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
-        "brand": "Tefal",
-        "category": "otparivateli",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-25T08:14:54+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4298,29 +4263,29 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "300922",
-        "title": "Компьютер NEO Game A21 (R5-7500F/RTX5060/DDR5 16GB/SSD 1TB/A620AM-B/MA100 MESH)",
-        "price": 609990,
-        "old_price": 1219990,
-        "url": "https://www.technodom.kz/p/kompyuter-neo-game-a21-r5-7500frtx5060ddr5-16gbssd-1tba620am-bma100-mesh-300922",
+        "sku": "295011",
+        "title": "Игровой Компьютер NEO Game 87 (Ci5 12400F/RTX 5060 ОС 8GB/16 GB/SSD 1TB/H610M/Infinity Mini BK)",
+        "price": 536990,
+        "old_price": 1073990,
+        "url": "https://www.technodom.kz/p/igrovoj-kompyuter-neo-game-87-ci5-12400frtx-5060-os-8gb16-gbssd-1tbh610minfinity-mini-bk-295011",
         "brand": "Neo",
         "category": "Ноутбуки и компьютеры",
         "group": "computers",
         "in_stock": true,
         "stock_note": "на витрине",
         "discount_pct": 50,
-        "image": "https://api.technodom.kz/f3/api/v1/images/300922_1z.webp",
+        "image": "https://api.technodom.kz/f3/api/v1/images/295011_1.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "bonus": 30499,
+        "bonus": 26849,
         "installment_months": 24,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "deal",
       "drop_pct": 50,
       "fair_discount": 0.0,
-      "base_price": 609990,
+      "base_price": 536990,
       "pump_price": null,
       "value_score": 25,
       "is_pick": false,
@@ -4868,6 +4833,40 @@
       "drop_pct": 47,
       "fair_discount": 0.0,
       "base_price": 29990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 47.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "47851",
+        "title": "Внешний аккумулятор ttec ReCharger LCD 10.000mAh PD 20W Powerbank Black (2BB233S)",
+        "price": 12190,
+        "old_price": 22990,
+        "url": "https://evrika.com/catalog/vneshniy-akkumulyator-ttec-recharger-lcd-10-000mah-pd-20w-powerbank-black-2bb233s/p47851",
+        "brand": null,
+        "category": "Внешние аккумуляторы",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/BNslF5ziPDGsr7IAxRHbiT0Ef6esmptD0xRAwdk0.jpg.webp",
+        "mpn": "2BB233S",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 0.0,
+      "base_price": 12190,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -6486,74 +6485,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "657356",
-        "title": "Смарт Часы Garmin с навигатором Fenix 9 Pro 51mm iR 010-04337-01",
-        "price": 770990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-s-navigatorom-fenix-9-pro-51mm-ir-010-04337-01",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6471_0_1_ThjJKc_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T10:49:22+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.1,
-      "base_price": 1028990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "657357",
-        "title": "Смарт Часы Garmin с навигатором Fenix 9 Pro 51mm iR 010-04337-11 Carbon Gray Black / Pebble Gray",
-        "price": 800990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-s-navigatorom-fenix-9-pro-51mm-ir-010-04337-11-carbon-gray-black-pebble-gray",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6472_0_1_W48Mbi_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T10:49:22+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.1,
-      "base_price": 1068990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "657340",
         "title": "Смарт Часы Garmin с навигатором Fenix 9 51mm 010-04763-11 Carbon Grey Black",
         "price": 681990,
@@ -6770,40 +6701,6 @@
         "stock_note": null,
         "discount_pct": null,
         "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6468_0_6_wfkGj7_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.0,
-      "base_price": 958990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "657355",
-        "title": "Смарт Часы Garmin с навигатором Fenix 9 Pro 51mm 010-04337-26 Titan Grey",
-        "price": 718990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-s-navigatorom-fenix-9-pro-51mm-010-04337-26-titan-grey",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6470_0_1_ZWyuc9_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
@@ -7646,41 +7543,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "650763",
-        "title": "TWS Наушники Samsung Galaxy Buds 4 Pro Black",
-        "price": 109890,
-        "old_price": 139990,
-        "url": "https://www.sulpak.kz/g/naushniki-samsung-galaxy-buds-4-pro-black",
-        "brand": "Samsung",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 22,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3899_0_1_VmJD6b_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 18,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 22,
-      "fair_discount": 21.4,
-      "base_price": 139890,
-      "pump_price": null,
-      "value_score": 70,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.6
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "655034",
         "title": "Планшет Huawei MatePad Air 8/256GB WiFi AG inbox keyboard airy blue",
         "price": 352531,
@@ -8052,40 +7914,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1741925",
-        "title": "Беспроводной вертикальный пылесос Xiaomi Vacuum Cleaner G30 Max",
-        "price": 179900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/besprovodnoy-vertikalnyy-pylesos-xiaomi-vacuum-cleaner-g30-max/",
-        "brand": null,
-        "category": "Пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/70d/e6hpurpdvqn56m5tchiyzgfg2yy0qo3c/88050_1.jpg",
-        "mpn": "E203",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-16T18:56:32+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 18.0,
-      "base_price": 219500,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -9008,42 +8836,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-06T11:39:48+00:00",
-      "item_count": 2771,
+      "last_crawl": "2026-12-06T13:43:12+00:00",
+      "item_count": 2766,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-06T11:39:48+00:00",
-      "item_count": 13098,
+      "last_crawl": "2026-12-06T13:43:12+00:00",
+      "item_count": 13099,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-06T11:39:48+00:00",
-      "item_count": 3409,
+      "last_crawl": "2026-12-06T13:43:12+00:00",
+      "item_count": 3425,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-06T11:39:48+00:00",
-      "item_count": 10226,
+      "last_crawl": "2026-12-06T13:43:12+00:00",
+      "item_count": 10222,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-06T11:39:48+00:00",
+      "last_crawl": "2026-12-06T13:43:12+00:00",
       "item_count": 2375,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31879,
-    "total_deals": 264,
-    "avg_discount": 23.8
+    "total_products": 31887,
+    "total_deals": 259,
+    "avg_discount": 23.3
   }
 }
