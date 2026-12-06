@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:35:20.046589+00:00",
+  "updated_at": "2026-12-06T10:06:51.285981+00:00",
   "deals": [
     {
       "product": {
@@ -2517,7 +2517,7 @@
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 165970,
+      "base_price": 165955,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -3270,41 +3270,6 @@
       "value_score": 41,
       "is_pick": false,
       "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "45078",
-        "title": "Смартфон Samsung Galaxy A17 128GB Gray (SM-A175FZACSKZ)",
-        "price": 69990,
-        "old_price": 139990,
-        "url": "https://evrika.com/catalog/smartfon-samsung-galaxy-a17-128gb-gray-sm-a175fzacskz/p45078",
-        "brand": "Samsung",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/d1MFJhLzuaR5lce9M3zR1YCed46g2IVKxGIr7ivQ.jpg.webp",
-        "mpn": "SM-A175FZACSKZ",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-14T19:00:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 50.0
@@ -4879,6 +4844,40 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "47851",
+        "title": "Внешний аккумулятор ttec ReCharger LCD 10.000mAh PD 20W Powerbank Black (2BB233S)",
+        "price": 12190,
+        "old_price": 22990,
+        "url": "https://evrika.com/catalog/vneshniy-akkumulyator-ttec-recharger-lcd-10-000mah-pd-20w-powerbank-black-2bb233s/p47851",
+        "brand": null,
+        "category": "Внешние аккумуляторы",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/BNslF5ziPDGsr7IAxRHbiT0Ef6esmptD0xRAwdk0.jpg.webp",
+        "mpn": "2BB233S",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 0.0,
+      "base_price": 12190,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 47.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1468987",
         "title": "Смарт часы Huawei Watch GT 7 NSU-B39 41mm Blue Fluoroelastomer Strap",
@@ -4962,7 +4961,7 @@
         "image": "https://s3s.alser.kz/uploads/products/huawei-naushniki/jeOv0SaDK/nausniki-besprovodnye-huawei-freebuds-se-3-ulc-ct020-black-w160.webp",
         "mpn": "ULC-CT020",
         "rating": 4.96,
-        "reviews_count": 182,
+        "reviews_count": 185,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-11-11T18:14:24+00:00"
@@ -6521,40 +6520,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "657361",
-        "title": "Смарт Часы Garmin с навигатором Fenix 9 Pro 51mm Solar iR 010-04339-01 Titan",
-        "price": 770990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-s-navigatorom-fenix-9-pro-51mm-solar-ir-010-04339-01-titan",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6476_0_1_DgJxHE_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.1,
-      "base_price": 1028990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "657357",
         "title": "Смарт Часы Garmin с навигатором Fenix 9 Pro 51mm iR 010-04337-11 Carbon Gray Black / Pebble Gray",
         "price": 800990,
@@ -6646,40 +6611,6 @@
       "drop_pct": null,
       "fair_discount": 25.1,
       "base_price": 909990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "657344",
-        "title": "Смарт Часы Garmin fenix 9 Pro 43mm (010-04335-11)",
-        "price": 741990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-fenix-9-pro-43mm-010-04335-11",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6459_0_6_zjTNMP_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.1,
-      "base_price": 989990,
       "pump_price": null,
       "value_score": 73,
       "is_pick": false,
@@ -6793,40 +6724,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "657335",
-        "title": "Смарт Часы Garmin fenix 9 43mm (010-04761-01) Beige",
-        "price": 592990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-fenix-9-43mm-amoled-titan-bezheviyj-010-04761-01",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6450_0_6_iQ2zlC_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.0,
-      "base_price": 790990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "657339",
         "title": "Смарт Часы Garmin с навигатором Fenix 9 51mm 010-04763-01 Grey",
         "price": 652990,
@@ -6839,74 +6736,6 @@
         "stock_note": null,
         "discount_pct": null,
         "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6454_0_1_rx475t_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.0,
-      "base_price": 870990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "657342",
-        "title": "Смарт Часы Garmin fenix 9 Pro 43mm (010-04335-86)",
-        "price": 652990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-fenix-9-pro-43mm-010-04335-86",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6457_0_6_s75BWf_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-28T01:45:48+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.0,
-      "base_price": 870990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "657349",
-        "title": "Смарт Часы Garmin Часы с навигатором fenix 9 Pro 47mm,AMOLED, титан, серые 010-04336-26",
-        "price": 652990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-garmin-chasiy-s-navigatorom-fenix-9-pro-47mmamoled-titan-seriye-010-04336-26",
-        "brand": "Garmin",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6464_0_6_VkE1em_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
@@ -7907,7 +7736,7 @@
       "signal": "drop",
       "drop_pct": 29,
       "fair_discount": 21.2,
-      "base_price": 447360,
+      "base_price": 447357,
       "pump_price": null,
       "value_score": 66,
       "is_pick": false,
@@ -8043,7 +7872,7 @@
       "signal": "drop",
       "drop_pct": 28,
       "fair_discount": 19.3,
-      "base_price": 491930,
+      "base_price": 491928,
       "pump_price": null,
       "value_score": 63,
       "is_pick": false,
@@ -8420,40 +8249,6 @@
       "drop_pct": 30,
       "fair_discount": 17.6,
       "base_price": 323000,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 12.4
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47314",
-        "title": "Пылесос Miele SKCR3 Blizzard CX 1 Excellence белый лотос",
-        "price": 206000,
-        "old_price": 293900,
-        "url": "https://evrika.com/catalog/skcr3-blizzard-cx-1-excellence-belyy-lotos/p47314",
-        "brand": null,
-        "category": "Пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 30,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/My4tVWY278hNKttDwBtu2f609MfQwXBwDwIAFPAd.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 17.6,
-      "base_price": 250000,
       "pump_price": null,
       "value_score": 54,
       "is_pick": false,
@@ -9246,42 +9041,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-06T03:34:55+00:00",
-      "item_count": 2746,
+      "last_crawl": "2026-12-06T10:06:27+00:00",
+      "item_count": 2776,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-06T03:34:55+00:00",
-      "item_count": 13066,
+      "last_crawl": "2026-12-06T10:06:27+00:00",
+      "item_count": 13068,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-06T03:34:55+00:00",
-      "item_count": 3429,
+      "last_crawl": "2026-12-06T10:06:27+00:00",
+      "item_count": 3430,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-06T03:34:55+00:00",
-      "item_count": 10233,
+      "last_crawl": "2026-12-06T10:06:27+00:00",
+      "item_count": 10230,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-06T03:34:55+00:00",
+      "last_crawl": "2026-12-06T10:06:27+00:00",
       "item_count": 2375,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31849,
-    "total_deals": 271,
-    "avg_discount": 24.1
+    "total_products": 31879,
+    "total_deals": 265,
+    "avg_discount": 23.9
   }
 }
