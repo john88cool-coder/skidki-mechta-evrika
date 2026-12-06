@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:22:14.203650+00:00",
+  "updated_at": "2026-12-06T09:21:28.278507+00:00",
   "deals": [
     {
       "product": {
@@ -2202,40 +2202,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200002144",
-        "title": "Фен ROWENTA CV 5623 F0",
-        "price": 12490,
-        "old_price": 24990,
-        "url": "https://www.mechta.kz/product/fen-rowenta-cv-5623-f0/",
-        "brand": "Rowenta",
-        "category": "Фены",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 50,
-        "image": "https://pi.mdev.kz/06134f0c-3fa8-11ed-a24a-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 50,
-      "fair_discount": 40.5,
-      "base_price": 20990,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 9.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200010937",
         "title": "Триммер для бороды ROWENTA TN 9118 F0",
         "price": 19490,
@@ -2826,14 +2792,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-06T07:22:06+00:00",
-      "item_count": 8068,
+      "last_crawl": "2026-12-06T09:21:21+00:00",
+      "item_count": 8062,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8068,
-    "total_deals": 82,
+    "total_products": 8062,
+    "total_deals": 81,
     "avg_discount": 43.5
   }
 }
