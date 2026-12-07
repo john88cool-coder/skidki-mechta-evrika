@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:39:14.169820+00:00",
+  "updated_at": "2026-12-07T03:50:40.312811+00:00",
   "deals": [
     {
       "product": {
@@ -7715,40 +7715,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1745414",
-        "title": "Холодильник Mijia Refrigerator Side-by-Side 603L",
-        "price": 429900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/kholodilnik-mijia-refrigerator-side-by-side-603l/",
-        "brand": null,
-        "category": "Холодильники",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/fb7/khvzxoi6d0cs4mpc5428e1120vlqod2o/95896_1.jpg",
-        "mpn": "MRS62ESSMPAKZ",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-24T18:09:21+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 18.0,
-      "base_price": 524500,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1525053",
         "title": "Электрощипцы для завивки Scarlett SC-HS60010, Black",
         "price": 11490,
@@ -8460,36 +8426,36 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "294950",
-        "title": "Ноутбук Apple MacBook Pro 14'' M5 10C/16G 512 Space Black (MDE04RU/A)",
-        "price": 1049990,
-        "old_price": 1188990,
-        "url": "https://www.technodom.kz/p/noutbuk-apple-macbook-pro-14-m5-pro-10c16g-512-space-black-mde04ru-294950",
-        "brand": "Apple",
+        "sku": "298767",
+        "title": "Ноутбук 16\" Asus V16 (Ci5 210H-16-512-RTX5050 8-W)(V3607VH-TK255W)",
+        "price": 842990,
+        "old_price": 949990,
+        "url": "https://www.technodom.kz/p/noutbuk-16-asus-v16-ci5-210h-16-512-rtx5050-8-w-v3607vh-tk255w-298767",
+        "brand": "Asus",
         "category": "Ноутбуки и компьютеры",
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 12,
-        "image": "https://api.technodom.kz/f3/api/v1/images/294950_1.webp",
-        "mpn": "MDE04RU/A",
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
+        "discount_pct": 11,
+        "image": "https://api.technodom.kz/f3/api/v1/images/298767_1.webp",
+        "mpn": "V3607VH-TK255W",
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 42149,
         "installment_months": 24,
-        "first_seen": "2026-11-24T18:09:21+00:00"
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 12,
-      "fair_discount": 11.7,
-      "base_price": 1188990,
+      "drop_pct": 11,
+      "fair_discount": 11.3,
+      "base_price": 949990,
       "pump_price": null,
       "value_score": 54,
       "is_pick": false,
       "badges": [
         "Топ-Бренд"
       ],
-      "inflated_gap": 0.3
+      "inflated_gap": -0.3
     },
     {
       "product": {
@@ -8638,42 +8604,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-07T01:38:55+00:00",
-      "item_count": 2767,
+      "last_crawl": "2026-12-07T03:50:26+00:00",
+      "item_count": 2766,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-07T01:38:55+00:00",
+      "last_crawl": "2026-12-07T03:50:26+00:00",
       "item_count": 13098,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-07T01:38:55+00:00",
-      "item_count": 3486,
+      "last_crawl": "2026-12-07T03:50:26+00:00",
+      "item_count": 3477,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-07T01:38:55+00:00",
+      "last_crawl": "2026-12-07T03:50:26+00:00",
       "item_count": 10223,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-07T01:38:55+00:00",
+      "last_crawl": "2026-12-07T03:50:26+00:00",
       "item_count": 2370,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31944,
-    "total_deals": 253,
+    "total_products": 31934,
+    "total_deals": 252,
     "avg_discount": 23.3
   }
 }
