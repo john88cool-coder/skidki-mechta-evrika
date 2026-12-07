@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:21:56.659718+00:00",
+  "updated_at": "2026-12-07T15:21:43.201773+00:00",
   "deals": [
     {
       "product": {
@@ -2100,41 +2100,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200016579",
-        "title": "Комбинированная плита HANSA FCMW 68143",
-        "price": 199990,
-        "old_price": 339990,
-        "url": "https://www.mechta.kz/product/kombinirovannaya-plita-hansa-fcmw-68143/",
-        "brand": "Hansa",
-        "category": "Комбинированные плиты",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 41,
-        "image": "https://pi.mdev.kz/7ffa2d51-986e-451d-87c6-06b393620613?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 41,
-      "fair_discount": 37.5,
-      "base_price": 319990,
-      "pump_price": null,
-      "value_score": 86,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200021227",
         "title": "Монитор Samsung LS24F330EAIXCI 24 FHD/VA/5ms/100Hz",
         "price": 29990,
@@ -2164,41 +2129,6 @@
       "badges": [
         "Честная скидка",
         "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 15.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200012003",
-        "title": "Стеклокерамическая плита HANSA FCCW 64103",
-        "price": 179990,
-        "old_price": 299990,
-        "url": "https://www.mechta.kz/product/steklokeramicheskaya-plita-hansa-fccw-64103/",
-        "brand": "Hansa",
-        "category": "Электрические плиты",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 40,
-        "image": "https://pi.mdev.kz/4b5288e8-2ebc-11ef-a266-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-10-28T04:44:53+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 40,
-      "fair_discount": 25.0,
-      "base_price": 239990,
-      "pump_price": null,
-      "value_score": 67,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
       "inflated_gap": 15.0
@@ -2656,14 +2586,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-07T13:21:22+00:00",
-      "item_count": 8049,
+      "last_crawl": "2026-12-07T15:21:32+00:00",
+      "item_count": 8045,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8049,
-    "total_deals": 77,
+    "total_products": 8045,
+    "total_deals": 75,
     "avg_discount": 43.5
   }
 }
