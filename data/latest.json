@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:03:45.488832+00:00",
+  "updated_at": "2026-12-07T18:03:23.088701+00:00",
   "deals": [
     {
       "product": {
@@ -2500,15 +2500,15 @@
       },
       "signal": "deal",
       "drop_pct": 52,
-      "fair_discount": 11.3,
-      "base_price": 264990,
+      "fair_discount": 0.0,
+      "base_price": 234990,
       "pump_price": null,
-      "value_score": 44,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 40.7
+      "inflated_gap": 52.0
     },
     {
       "product": {
@@ -5720,40 +5720,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "653237",
-        "title": "Кухонный комбайн ARG KM1009",
-        "price": 45990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/kuhonniye-kombajniy-arg-km1009",
-        "brand": "ARG",
-        "category": "kuhonniye_kombajniy",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_33_288_0_1_DJfnxy_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-16T18:56:32+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 23.3,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "649369",
         "title": "Системный блок ARG Game Y05, 3060-I5-16-1024-DOS",
         "price": 459990,
@@ -6476,42 +6442,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-07T16:03:29+00:00",
-      "item_count": 2803,
+      "last_crawl": "2026-12-07T18:03:01+00:00",
+      "item_count": 2802,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-07T16:03:29+00:00",
-      "item_count": 12993,
+      "last_crawl": "2026-12-07T18:03:01+00:00",
+      "item_count": 13049,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-07T16:03:29+00:00",
-      "item_count": 3495,
+      "last_crawl": "2026-12-07T18:03:01+00:00",
+      "item_count": 3447,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-07T16:03:29+00:00",
-      "item_count": 10213,
+      "last_crawl": "2026-12-07T18:03:01+00:00",
+      "item_count": 10210,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-07T16:03:29+00:00",
-      "item_count": 2362,
+      "last_crawl": "2026-12-07T18:03:01+00:00",
+      "item_count": 2358,
       "status": "ok"
     }
   ],
   "stats": {
     "total_products": 31866,
-    "total_deals": 190,
-    "avg_discount": 23.6
+    "total_deals": 189,
+    "avg_discount": 23.8
   }
 }
