@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:43:48.144664+00:00",
+  "updated_at": "2026-12-07T13:44:05.282091+00:00",
   "deals": [
     {
       "product": {
@@ -5172,6 +5172,41 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "622294",
+        "title": "Наушники Huawei FreeBuds 6i White Orca-T100",
+        "price": 24890,
+        "old_price": 46890,
+        "url": "https://www.sulpak.kz/g/naushniki-huawei-freebuds-6i-white-orca-t100",
+        "brand": "HUAWEI",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2223_0_2_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 56,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 32.5,
+      "base_price": 36890,
+      "pump_price": null,
+      "value_score": 61,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 31.6
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "46810",
         "title": "Телевизор Hisense 50\" 50E7Q RU",
@@ -5646,40 +5681,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "650355",
-        "title": "Mini LED телевизор Dreame 65\" Aura 65S100",
-        "price": 499990,
-        "old_price": 659990,
-        "url": "https://www.sulpak.kz/g/televizoriy-dreame-65-aura-mini-led-4k-tv-65s100",
-        "brand": "Dreame",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 24,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20788_0_6_efKgVL_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 24,
-      "fair_discount": 24.2,
-      "base_price": 659990,
-      "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.2
     },
     {
       "product": {
@@ -6366,6 +6367,38 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1745273",
+        "title": "Абонентский терминал Huawei Nova 15 Max CHZ-LX1 8GB RAM 256GB ROM Blush Gold",
+        "price": 164800,
+        "old_price": null,
+        "url": "https://shop.kz/offer/abonentskiy-terminal-huawei-nova-15-max-chz-lx1-8gb-ram-256gb-rom-blush-gold/",
+        "brand": null,
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/00c/xe6jbj1ey5ewx356vemsuks63srt8bjv/90047_1.jpg",
+        "mpn": "51098UAY",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-23T20:34:11+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 13.2,
+      "base_price": 189800,
+      "pump_price": null,
+      "value_score": 46,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "287556",
         "title": "Стиральная машина Beko B3WFR57H2A",
@@ -6680,42 +6713,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-07T11:43:32+00:00",
-      "item_count": 2799,
+      "last_crawl": "2026-12-07T13:43:48+00:00",
+      "item_count": 2804,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-07T11:43:32+00:00",
-      "item_count": 13077,
+      "last_crawl": "2026-12-07T13:43:48+00:00",
+      "item_count": 13021,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-07T11:43:32+00:00",
-      "item_count": 3458,
+      "last_crawl": "2026-12-07T13:43:48+00:00",
+      "item_count": 3441,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-07T11:43:32+00:00",
+      "last_crawl": "2026-12-07T13:43:48+00:00",
       "item_count": 10213,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-07T11:43:32+00:00",
+      "last_crawl": "2026-12-07T13:43:48+00:00",
       "item_count": 2358,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31905,
-    "total_deals": 196,
+    "total_products": 31837,
+    "total_deals": 197,
     "avg_discount": 23.3
   }
 }
