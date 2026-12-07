@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:43:55.953469+00:00",
+  "updated_at": "2026-12-07T08:19:56.061997+00:00",
   "deals": [
     {
       "product": {
@@ -7457,41 +7457,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1730519",
-        "title": "Телевизор Samsung MRE75R95HXUXCE",
-        "price": 1999900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/televizor-samsung-mre75r95hxuxce/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/29c/9en2f11fx21v4135cz404sk7gasmespo/93548_1.jpg",
-        "mpn": "MRE75R95HXUXCE",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-04T16:42:51+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 16.7,
-      "base_price": 2399900,
-      "pump_price": null,
-      "value_score": 62,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "233345",
         "title": "Приборы столовые BOSTON 30пр WMF 1120916040",
@@ -7555,41 +7520,6 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1730522",
-        "title": "Телевизор SAMSUNG MRE85R85HAUXCE",
-        "price": 1599900,
-        "old_price": null,
-        "url": "https://shop.kz/offer/televizor-samsung-mre85r85hauxce/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/ccd/66knch7d5csnpcp4bgn90gl38ujwmb36/94930_1.jpg",
-        "mpn": "MRE85R85HAUXCE",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-04T16:42:51+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 15.8,
-      "base_price": 1899900,
-      "pump_price": null,
-      "value_score": 61,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
       ],
       "inflated_gap": null
     },
@@ -8042,15 +7972,15 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-07T05:43:37+00:00",
-      "item_count": 2785,
+      "last_crawl": "2026-12-07T08:19:41+00:00",
+      "item_count": 2797,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-07T05:43:37+00:00",
-      "item_count": 13069,
+      "last_crawl": "2026-12-07T08:19:41+00:00",
+      "item_count": 13101,
       "status": "ok"
     },
     {
@@ -8063,21 +7993,21 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-07T05:43:37+00:00",
-      "item_count": 10222,
+      "last_crawl": "2026-12-07T08:19:41+00:00",
+      "item_count": 10218,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-07T05:43:37+00:00",
-      "item_count": 2370,
+      "last_crawl": "2026-12-07T08:19:41+00:00",
+      "item_count": 2373,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31944,
-    "total_deals": 236,
+    "total_products": 31987,
+    "total_deals": 234,
     "avg_discount": 23.3
   }
 }
