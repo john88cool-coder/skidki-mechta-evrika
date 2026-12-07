@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-07T04:13:10.430217+00:00",
+  "updated_at": "2026-12-07T05:22:20.723655+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200010986",
+        "title": "Клавиатура Varmilo VA87M LOVEBIRDS-I, CHERRY MX BLUE",
+        "price": 27990,
+        "old_price": 91990,
+        "url": "https://www.mechta.kz/product/klaviatura-varmilo-va87m-lovebirds-i-cherry-mx-blue/",
+        "brand": "Varmilo",
+        "category": "Клавиатуры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 70,
+        "image": "https://pi.mdev.kz/16c12bd9-ed85-11ee-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-07T05:22:07+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 70,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
     {
       "product": {
         "shop": "mechta",
@@ -1102,6 +1134,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200013422",
+        "title": "Кухонная машина TEFAL QB 951DF0",
+        "price": 259990,
+        "old_price": 682990,
+        "url": "https://www.mechta.kz/product/kuhonnaya-mashina-tefal-qb-951df0/",
+        "brand": "Tefal",
+        "category": "Кухонные машины",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/3147ae45-8d3d-4bee-b0f7-4c98def35d4f?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 341490,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200003056",
         "title": "Телевизор LOEWE OLED65Bild I dr+, SmartTV, 4K Ultra",
         "price": 799990,
@@ -1645,75 +1711,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 58.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200019317",
-        "title": "Парогенератор COOLFORT CF-3420 белый/серый",
-        "price": 29990,
-        "old_price": 69990,
-        "url": "https://www.mechta.kz/product/parogenerator-coolfort-cf-3420-belyyseryy/",
-        "brand": "Coolfort",
-        "category": "Парогенераторы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 57,
-        "image": "https://pi.mdev.kz/0b78e865-311c-4eab-a6d7-a8794b5fa0d4?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 57,
-      "fair_discount": 0.0,
-      "base_price": 29990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 57.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200019022",
-        "title": "Портативная колонка LG GRAB",
-        "price": 29990,
-        "old_price": 69990,
-        "url": "https://www.mechta.kz/product/portativnaya-kolonka-lg-grab/",
-        "brand": "LG",
-        "category": "Портативные колонки",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 57,
-        "image": "https://pi.mdev.kz/b3070042-620d-46ce-a675-2995d044bf19?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 4,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 57,
-      "fair_discount": 14.3,
-      "base_price": 34990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 42.7
     },
     {
       "product": {
@@ -2392,7 +2389,7 @@
         "category": "Телевизоры",
         "group": "tv",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": "на витрине",
         "discount_pct": 40,
         "image": "https://pi.mdev.kz/fc2ebe6c-f365-46c2-aaa7-5acabf2cb03c?w=400",
         "mpn": null,
@@ -2693,13 +2690,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-07T04:12:18+00:00",
-      "item_count": 8043,
+      "last_crawl": "2026-12-07T05:22:07+00:00",
+      "item_count": 8045,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8043,
+    "total_products": 8045,
     "total_deals": 78,
     "avg_discount": 43.5
   }
