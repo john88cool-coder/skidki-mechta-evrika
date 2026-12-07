@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:24:07.451356+00:00",
+  "updated_at": "2026-12-07T13:21:56.659718+00:00",
   "deals": [
     {
       "product": {
@@ -687,6 +687,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200017961",
+        "title": "Стиральная машина GRUNDIG GWI P7104 A",
+        "price": 219990,
+        "old_price": 619990,
+        "url": "https://www.mechta.kz/product/stiralnaya-mashina-grundig-gwi-p7104-a/",
+        "brand": "Grundig",
+        "category": "Стиральные машины",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 65,
+        "image": "https://pi.mdev.kz/39ea9909-131e-4f4e-9551-d6176c5de761?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 65,
+      "fair_discount": 12.0,
+      "base_price": 249990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 53.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "12000077979",
         "title": "Тепловентилятор TEFAL SE 9260 F0",
         "price": 14990,
@@ -993,6 +1027,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 28.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012617",
+        "title": "Сушильная машина BEKO B5T 69233",
+        "price": 139990,
+        "old_price": 369990,
+        "url": "https://www.mechta.kz/product/sushilnaya-mashina-beko-b5t-69233/",
+        "brand": "Beko",
+        "category": "Сушильные машины",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5a21f8f0-3a87-11ef-a267-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 30.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 32.0
     },
     {
       "product": {
@@ -1475,40 +1544,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200017961",
-        "title": "Стиральная машина GRUNDIG GWI P7104 A",
-        "price": 249990,
-        "old_price": 619990,
-        "url": "https://www.mechta.kz/product/stiralnaya-mashina-grundig-gwi-p7104-a/",
-        "brand": "Grundig",
-        "category": "Стиральные машины",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 60,
-        "image": "https://pi.mdev.kz/39ea9909-131e-4f4e-9551-d6176c5de761?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 60,
-      "fair_discount": 0.0,
-      "base_price": 249990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 60.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "12000071669",
         "title": "Триммер для бороды PHILIPS MG 5730/15",
         "price": 22990,
@@ -1681,40 +1716,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200023826",
-        "title": "Миксер VITEK VT-1481",
-        "price": 12990,
-        "old_price": 30690,
-        "url": "https://www.mechta.kz/product/mikser-vitek-vt-1481/",
-        "brand": "Vitek",
-        "category": "Ручные миксеры",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 58,
-        "image": "https://pi.mdev.kz/4432e8b2-5912-4b52-8c7d-347ed9781b0f?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 58,
-      "fair_discount": 0.0,
-      "base_price": 12990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 58.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200020297",
         "title": "Портативная колонка TTEC Carnival Pro",
         "price": 89990,
@@ -1850,41 +1851,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200012617",
-        "title": "Сушильная машина BEKO B5T 69233",
-        "price": 199990,
-        "old_price": 369990,
-        "url": "https://www.mechta.kz/product/sushilnaya-mashina-beko-b5t-69233/",
-        "brand": "Beko",
-        "category": "Сушильные машины",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 46,
-        "image": "https://pi.mdev.kz/5a21f8f0-3a87-11ef-a267-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 46,
-      "fair_discount": 45.9,
-      "base_price": 369990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.1
     },
     {
       "product": {
@@ -2690,14 +2656,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-07T11:23:40+00:00",
-      "item_count": 8055,
+      "last_crawl": "2026-12-07T13:21:22+00:00",
+      "item_count": 8049,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8055,
-    "total_deals": 78,
+    "total_products": 8049,
+    "total_deals": 77,
     "avg_discount": 43.5
   }
 }
