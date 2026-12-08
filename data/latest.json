@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:31:53.202438+00:00",
+  "updated_at": "2026-12-08T18:55:59.163286+00:00",
   "deals": [
     {
       "product": {
@@ -5615,6 +5615,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000027482",
+        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
+        "price": 130375,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
+        "brand": "Iiyama",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 16.4,
+      "base_price": 155970,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1724186",
         "title": "Ультрабук ASUS Zenbook 14 UX3405CA, OLED (90NB14W2-M02F50)",
@@ -5653,7 +5687,7 @@
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 218847,
+        "price": 218836,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -5862,42 +5896,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-08T18:31:35+00:00",
+      "last_crawl": "2026-12-08T18:55:42+00:00",
       "item_count": 2810,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-08T18:31:35+00:00",
+      "last_crawl": "2026-12-08T18:55:42+00:00",
       "item_count": 13144,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-08T18:31:35+00:00",
-      "item_count": 3454,
+      "last_crawl": "2026-12-08T18:55:42+00:00",
+      "item_count": 3461,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-08T18:31:35+00:00",
-      "item_count": 10233,
+      "last_crawl": "2026-12-08T18:55:42+00:00",
+      "item_count": 10232,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-08T18:31:35+00:00",
+      "last_crawl": "2026-12-08T18:55:42+00:00",
       "item_count": 2625,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 32266,
-    "total_deals": 172,
-    "avg_discount": 22.8
+    "total_products": 32272,
+    "total_deals": 173,
+    "avg_discount": 22.2
   }
 }
