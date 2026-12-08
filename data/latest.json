@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:25:29.943010+00:00",
+  "updated_at": "2026-12-08T07:42:41.173290+00:00",
   "deals": [
     {
       "product": {
@@ -2499,7 +2499,7 @@
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 164740,
+      "base_price": 164739,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -5066,36 +5066,36 @@
     {
       "product": {
         "shop": "alser",
-        "sku": "1447894",
-        "title": "Мышка игровая Logitech G PRO X Superlight 2 DEX Розовый",
-        "price": 69090,
-        "old_price": 89990,
-        "url": "https://alser.kz/p/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-rozovyj",
-        "brand": "Logitech",
-        "category": "Игровые мыши",
-        "group": "computers",
+        "sku": "1464063",
+        "title": "Умная колонка Яндекс Мини 3 Про, зеленый YNDX-00059",
+        "price": 64990,
+        "old_price": 82990,
+        "url": "https://alser.kz/p/umnaa-kolonka-andeks-mini-3-pro-zelenyj-yndx-00059",
+        "brand": "Яндекс",
+        "category": "Яндекс",
+        "group": "tv",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/Q1ZoKfgd0/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-rozovyj-w160.webp",
+        "discount_pct": 22,
+        "image": "https://s3s.alser.kz/uploads/products/kolonki-yandeks/y8YWnUpxZZ/umnaa-kolonka-andeks-mini-3-pro-zelenyj-yndx-00059-w160.webp",
         "mpn": null,
         "rating": 5.0,
-        "reviews_count": 48,
+        "reviews_count": 2,
         "bonus": null,
         "installment_months": 24,
-        "first_seen": "2026-11-11T18:14:24+00:00"
+        "first_seen": "2026-11-12T18:42:51+00:00"
       },
       "signal": "deal",
-      "drop_pct": 23,
+      "drop_pct": 22,
       "fair_discount": 0.0,
-      "base_price": 69060,
+      "base_price": 64990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 23.0
+      "inflated_gap": 22.0
     },
     {
       "product": {
@@ -5134,72 +5134,37 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "46810",
-        "title": "Телевизор Hisense 50\" 50E7Q RU",
-        "price": 209990,
-        "old_price": 299990,
-        "url": "https://evrika.com/catalog/televizor-hisense-50e7q-ru/p46810",
-        "brand": "Hisense",
-        "category": "Телевизоры",
-        "group": "tv",
+        "shop": "sulpak",
+        "sku": "629540",
+        "title": "Смартфон Huawei Nova 13 12/512G Black",
+        "price": 229890,
+        "old_price": 310990,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-13-12512g-black",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 30,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/JZx2mt5AMsy2IC8nDLqX0zvSxcunZBN8X234L0wE.jpg.webp",
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_6301_0_1_9M00LT_160.webp",
         "mpn": null,
-        "rating": null,
-        "reviews_count": null,
+        "rating": 5.0,
+        "reviews_count": 7,
         "bonus": null,
         "installment_months": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 30.0,
-      "base_price": 299990,
+      "drop_pct": 26,
+      "fair_discount": 26.1,
+      "base_price": 310890,
       "pump_price": null,
-      "value_score": 82,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "295652",
-        "title": "Монитор 24,5\" MSI PRO MP253W IPS 1920x1080 16:9 100Гц (HDMI+DP)",
-        "price": 36990,
-        "old_price": 59990,
-        "url": "https://www.technodom.kz/p/monitor-24-5-msi-pro-mp253w-ips-1920x1080-16-9-100gts-hdmi-dp-295652",
-        "brand": "MSI",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 38,
-        "image": "https://api.technodom.kz/f3/api/v1/images/295652_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": 1849,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 26.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 69,
+      "value_score": 75,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 12.0
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -5410,40 +5375,6 @@
     {
       "product": {
         "shop": "evrika",
-        "sku": "47636",
-        "title": "Телевизор Hisense 75E7S RU",
-        "price": 479990,
-        "old_price": 629990,
-        "url": "https://evrika.com/catalog/televizor-hisense-75e7s-ru/p47636",
-        "brand": "Hisense",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 24,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/YP8zIDiCSc2SYWDsjI950JAQgiFQKTvMPUZRsljv.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 24,
-      "fair_discount": 23.8,
-      "base_price": 629990,
-      "pump_price": null,
-      "value_score": 71,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.2
-    },
-    {
-      "product": {
-        "shop": "evrika",
         "sku": "15856",
         "title": "Модем/Роутер ADSL, Mercusys MW300D, 3 порта + Wi-Fi, 300 Mbps (MW300D)",
         "price": 11090,
@@ -5508,40 +5439,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 7.7
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47632",
-        "title": "Телевизор Hisense 55E66SL RU",
-        "price": 239990,
-        "old_price": 309990,
-        "url": "https://evrika.com/catalog/televizor-hisense-55e66sl-ru/p47632",
-        "brand": "Hisense",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/2jS9D1Y2QJxiNRnEZP8kMlAiZTv0UhR9MnreA1vt.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 22.6,
-      "base_price": 309990,
-      "pump_price": null,
-      "value_score": 69,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
     },
     {
       "product": {
@@ -5610,40 +5507,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 9.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "623513",
-        "title": "Фен-щётка Philips Серии 5000 BHA530/00",
-        "price": 42990,
-        "old_price": 66490,
-        "url": "https://www.sulpak.kz/g/fen-shchetki-philips-bha53000",
-        "brand": "Philips",
-        "category": "fen_shchetki",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 35,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_851_162_0_2_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 15,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 20.4,
-      "base_price": 53990,
-      "pump_price": null,
-      "value_score": 59,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 14.6
     },
     {
       "product": {
@@ -5751,6 +5614,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000027482",
+        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
+        "price": 130375,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
+        "brand": "Iiyama",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 16.4,
+      "base_price": 155970,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1724186",
         "title": "Ультрабук ASUS Zenbook 14 UX3405CA, OLED (90NB14W2-M02F50)",
@@ -5783,75 +5680,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 3.4
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000027482",
-        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
-        "price": 131843,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
-        "brand": "Iiyama",
-        "category": "monitoriy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 15.5,
-      "base_price": 155970,
-      "pump_price": null,
-      "value_score": 50,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "288988",
-        "title": "Монитор 27\" Samsung LS27D300GAIXCI 1920x1080 16:9 100ГЦ (HDMI) Black",
-        "price": 49990,
-        "old_price": 59990,
-        "url": "https://www.technodom.kz/p/monitor-27-samsung-ls27d300gaixci-1920x1080-169-100gc-hdmi-black-288988",
-        "brand": "Samsung",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 17,
-        "image": "https://api.technodom.kz/f3/api/v1/images/288988_1.webp",
-        "mpn": null,
-        "rating": 4.85,
-        "reviews_count": 12,
-        "bonus": 2499,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 15.3,
-      "base_price": 58990,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 1.7
     },
     {
       "product": {
@@ -5923,35 +5751,37 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "306726",
-        "title": "МФУ струйное цветное Epson L3350 СНПЧ A4 Wi-Fi [C11CL62417]",
-        "price": 105990,
-        "old_price": 119990,
-        "url": "https://www.technodom.kz/p/mfu-struynoe-cvetnoe-epson-l3350-snpch-a4-wi-fi-c11cl62417-306726",
-        "brand": "Epson",
-        "category": "Ноутбуки и компьютеры",
+        "shop": "sulpak",
+        "sku": "652786",
+        "title": "Ноутбук Asus Vivobook Go 15 Ryzen 5 40 8GB / SSD 256GB / Radeon Graphics / Win 11 Home / 90NB0ZR2-M08120",
+        "price": 269990,
+        "old_price": 319990,
+        "url": "https://www.sulpak.kz/g/noutbuki-asus-vivobook-go-15-90nb0zr2-m08120-r582suw11p",
+        "brand": "Asus",
+        "category": "noutbuki",
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 12,
-        "image": "https://api.technodom.kz/f3/api/v1/images/306726_1.webp",
-        "mpn": "C11CL62417",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 5299,
-        "installment_months": 24,
-        "first_seen": "2026-11-05T16:49:40+00:00"
+        "discount_pct": 16,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9747_0_6_GdmNAz_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 12,
-      "fair_discount": 11.7,
-      "base_price": 119990,
+      "drop_pct": 16,
+      "fair_discount": 10.0,
+      "base_price": 299990,
       "pump_price": null,
-      "value_score": 44,
+      "value_score": 52,
       "is_pick": false,
-      "badges": [],
-      "inflated_gap": 0.3
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 6.0
     },
     {
       "product": {
@@ -5999,42 +5829,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-08T05:25:05+00:00",
-      "item_count": 2795,
+      "last_crawl": "2026-12-08T07:42:25+00:00",
+      "item_count": 2808,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-08T05:25:05+00:00",
-      "item_count": 13077,
+      "last_crawl": "2026-12-08T07:42:25+00:00",
+      "item_count": 13130,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-08T05:25:05+00:00",
-      "item_count": 3492,
+      "last_crawl": "2026-12-08T07:42:25+00:00",
+      "item_count": 3481,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-08T05:25:05+00:00",
-      "item_count": 10232,
+      "last_crawl": "2026-12-08T07:42:25+00:00",
+      "item_count": 10254,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-08T05:25:05+00:00",
-      "item_count": 2362,
+      "last_crawl": "2026-12-08T07:42:25+00:00",
+      "item_count": 2363,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 31958,
-    "total_deals": 176,
-    "avg_discount": 22.6
+    "total_products": 32036,
+    "total_deals": 171,
+    "avg_discount": 22.8
   }
 }
