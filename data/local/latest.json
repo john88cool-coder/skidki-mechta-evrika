@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:21:53.487135+00:00",
+  "updated_at": "2026-12-08T11:23:00.408296+00:00",
   "deals": [
     {
       "product": {
@@ -1190,15 +1190,16 @@
       },
       "signal": "deal",
       "drop_pct": 62,
-      "fair_discount": 0.0,
+      "fair_discount": 23.9,
       "base_price": 341490,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 65,
       "is_pick": false,
       "badges": [
+        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 62.0
+      "inflated_gap": 38.1
     },
     {
       "product": {
@@ -2240,13 +2241,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-08T09:21:34+00:00",
-      "item_count": 8065,
+      "last_crawl": "2026-12-08T11:22:32+00:00",
+      "item_count": 8074,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8065,
+    "total_products": 8074,
     "total_deals": 65,
     "avg_discount": 43.4
   }
