@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:08:53.318818+00:00",
+  "updated_at": "2026-12-08T18:31:53.202438+00:00",
   "deals": [
     {
       "product": {
@@ -2260,15 +2260,16 @@
       },
       "signal": "deal",
       "drop_pct": 53,
-      "fair_discount": 0.0,
+      "fair_discount": 22.2,
       "base_price": 26990,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 62,
       "is_pick": false,
       "badges": [
+        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 53.0
+      "inflated_gap": 30.8
     },
     {
       "product": {
@@ -5615,75 +5616,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1727414",
-        "title": "Ноутбук ASUS Vivobook S16 M3607HA (90NB16F1-M00KK0)",
-        "price": 549990,
-        "old_price": 699990,
-        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-s16-m3607ha-90nb16f1-m00kk0/",
-        "brand": "ASUS",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/354/kv04jdh3wspfkpjj261aq8sxe2vs34il/198498o1.JPG",
-        "mpn": "90NB16F1-M00KK0",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 5500,
-        "installment_months": null,
-        "first_seen": "2026-10-01T06:19:03+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 17.3,
-      "base_price": 664990,
-      "pump_price": null,
-      "value_score": 63,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 3.7
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000027482",
-        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
-        "price": 130375,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
-        "brand": "Iiyama",
-        "category": "monitoriy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 16.4,
-      "base_price": 155970,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1724186",
         "title": "Ультрабук ASUS Zenbook 14 UX3405CA, OLED (90NB14W2-M02F50)",
         "price": 649990,
@@ -5718,44 +5650,10 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1727396",
-        "title": "Ноутбук ASUS Vivobook S16 S5652MA (90NB1961-M00D80)",
-        "price": 499990,
-        "old_price": 599990,
-        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-s16-s5652ma-90nb1961-m00d80/",
-        "brand": "ASUS",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://static.shop.kz/upload/iblock/af2/h2zj0qzmp9vliflcmf02hao1l0o2xh0k/198478s1.jpg",
-        "mpn": "90NB1961-M00D80",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 5000,
-        "installment_months": null,
-        "first_seen": "2026-09-30T13:01:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 13.8,
-      "base_price": 579790,
-      "pump_price": null,
-      "value_score": 57,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 3.2
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 218902,
+        "price": 218847,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -5815,6 +5713,40 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 3.5
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1727414",
+        "title": "Ноутбук ASUS Vivobook S16 M3607HA (90NB16F1-M00KK0)",
+        "price": 549990,
+        "old_price": 699990,
+        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-s16-m3607ha-90nb16f1-m00kk0/",
+        "brand": "ASUS",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://static.shop.kz/upload/iblock/354/kv04jdh3wspfkpjj261aq8sxe2vs34il/198498o1.JPG",
+        "mpn": "90NB16F1-M00KK0",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 5500,
+        "installment_months": null,
+        "first_seen": "2026-10-01T06:19:03+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 10.3,
+      "base_price": 613390,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 10.7
     },
     {
       "product": {
@@ -5930,42 +5862,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-08T16:08:38+00:00",
-      "item_count": 2809,
+      "last_crawl": "2026-12-08T18:31:35+00:00",
+      "item_count": 2810,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-08T16:08:38+00:00",
+      "last_crawl": "2026-12-08T18:31:35+00:00",
       "item_count": 13144,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-08T16:08:38+00:00",
-      "item_count": 3472,
+      "last_crawl": "2026-12-08T18:31:35+00:00",
+      "item_count": 3454,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-08T16:08:38+00:00",
-      "item_count": 10234,
+      "last_crawl": "2026-12-08T18:31:35+00:00",
+      "item_count": 10233,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-08T16:08:38+00:00",
-      "item_count": 2618,
+      "last_crawl": "2026-12-08T18:31:35+00:00",
+      "item_count": 2625,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 32277,
-    "total_deals": 174,
-    "avg_discount": 22.0
+    "total_products": 32266,
+    "total_deals": 172,
+    "avg_discount": 22.8
   }
 }
