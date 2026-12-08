@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:22:02.868676+00:00",
+  "updated_at": "2026-12-08T07:23:02.758176+00:00",
   "deals": [
     {
       "product": {
@@ -1613,6 +1613,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200011028",
+        "title": "Тостер POLARIS PET 0922 Белый",
+        "price": 14990,
+        "old_price": 35990,
+        "url": "https://www.mechta.kz/product/toster-polaris-pet-0922-belyy/",
+        "brand": "Polaris",
+        "category": "Тостеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 58,
+        "image": "https://pi.mdev.kz/ea9fdf8f-b76f-11ef-a26e-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 58,
+      "fair_discount": 0.0,
+      "base_price": 14990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 58.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200000770",
         "title": "Вертикальный пылесос Tefal X-Force Flex 15.60 Pro TY99F1WO",
         "price": 219990,
@@ -1675,40 +1709,6 @@
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 58.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200023826",
-        "title": "Миксер VITEK VT-1481",
-        "price": 12990,
-        "old_price": 30690,
-        "url": "https://www.mechta.kz/product/mikser-vitek-vt-1481/",
-        "brand": "Vitek",
-        "category": "Ручные миксеры",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 58,
-        "image": "https://pi.mdev.kz/4432e8b2-5912-4b52-8c7d-347ed9781b0f?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 58,
-      "fair_discount": 0.0,
-      "base_price": 12990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 58.0
@@ -1817,6 +1817,146 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200019246",
+        "title": "Фен DREAME Pocket Ultra Purple",
+        "price": 54990,
+        "old_price": 99990,
+        "url": "https://www.mechta.kz/product/fen-dreame-pocket-ultra-purple/",
+        "brand": "Dreame",
+        "category": "Фены",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 45,
+        "image": "https://pi.mdev.kz/9367536d-cf76-4098-9858-bf62c3db8f53?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 45,
+      "fair_discount": 45.0,
+      "base_price": 99990,
+      "pump_price": null,
+      "value_score": 96,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200021963",
+        "title": "Мышка игровая LOGITECH G PRO X SUPERLIGHT 2c, PINK",
+        "price": 50890,
+        "old_price": 89990,
+        "url": "https://www.mechta.kz/product/myshka-igrovaya-logitech-g-pro-x-superlight-2c-pink/",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 43,
+        "image": "https://pi.mdev.kz/9413f3d3-9e40-450e-b95e-306766437685?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 43.4,
+      "base_price": 89990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200021964",
+        "title": "Мышка игровая LOGITECH G PRO X SUPERLIGHT 2c, WHITE",
+        "price": 50890,
+        "old_price": 89990,
+        "url": "https://www.mechta.kz/product/myshka-igrovaya-logitech-g-pro-x-superlight-2c-white/",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 43,
+        "image": "https://pi.mdev.kz/f3429ed5-4f8c-4ded-9541-4c8226c8a9ca?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 43.4,
+      "base_price": 89990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200023958",
+        "title": "Мышка игровая LOGITECH PRO X SUPERLIGHT 2c - BLACK",
+        "price": 50890,
+        "old_price": 89990,
+        "url": "https://www.mechta.kz/product/myshka-igrovaya-logitech-pro-x-superlight-2c---black/",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 43,
+        "image": "https://pi.mdev.kz/77a346dd-d5d1-4840-9412-112c76566213?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 43.4,
+      "base_price": 89990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
     },
     {
       "product": {
@@ -1962,41 +2102,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200017402",
-        "title": "Холодильник MIDEA MDRB 593FGE28",
-        "price": 329990,
-        "old_price": 519990,
-        "url": "https://www.mechta.kz/product/holodilnik-midea-mdrb-593fge28/",
-        "brand": "Midea",
-        "category": "Холодильники",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 37,
-        "image": "https://pi.mdev.kz/f2cf27e6-b4e0-46ea-b63d-fa9fb6c32d98?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 37,
-      "fair_discount": 17.5,
-      "base_price": 399990,
-      "pump_price": null,
-      "value_score": 53,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 19.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200020964",
         "title": "Смартфон HUAWEI Nova 14 12/256 Black (Taylor-L49D)",
         "price": 147890,
@@ -2129,54 +2234,20 @@
         "Рисованная?"
       ],
       "inflated_gap": 33.6
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013378",
-        "title": "Стиральная машина MIDEA MFK03W70B/S-C",
-        "price": 129990,
-        "old_price": 204990,
-        "url": "https://www.mechta.kz/product/stiralnaya-mashina-midea-mfk03w70bs-c/",
-        "brand": "Midea",
-        "category": "Стиральные машины",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 37,
-        "image": "https://pi.mdev.kz/42bc6396-a6b5-4ea4-9c62-7a663911ab13?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 37,
-      "fair_discount": 7.1,
-      "base_price": 139990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 29.9
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-08T05:21:53+00:00",
-      "item_count": 8058,
+      "last_crawl": "2026-12-08T07:22:31+00:00",
+      "item_count": 8067,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8058,
-    "total_deals": 63,
-    "avg_discount": 41.9
+    "total_products": 8067,
+    "total_deals": 65,
+    "avg_discount": 43.4
   }
 }
