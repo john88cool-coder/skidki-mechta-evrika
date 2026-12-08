@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:20:24.355167+00:00",
+  "updated_at": "2026-12-08T05:22:02.868676+00:00",
   "deals": [
     {
       "product": {
@@ -1751,40 +1751,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200015965",
-        "title": "Блендер погружной MIDEA MC-BL502",
-        "price": 14990,
-        "old_price": 27990,
-        "url": "https://www.mechta.kz/product/blender-pogrujnoy-midea-mc-bl502/",
-        "brand": "Midea",
-        "category": "Блендеры погружные",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 46,
-        "image": "https://pi.mdev.kz/f9c69eaf-9d94-40ca-9713-e0700ee1105d?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 46,
-      "fair_discount": 50.0,
-      "base_price": 29990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -4.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200020298",
         "title": "Портативная колонка TTEC Carnival",
         "price": 79990,
@@ -2031,41 +1997,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200019719",
-        "title": "Монитор Samsung Odyssey G5 LS32FG512EIXCI 32 WQHD/VA/1ms/180Hz",
-        "price": 89980,
-        "old_price": 154990,
-        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g5-ls32fg512eixci-32-wqhdva1ms180hz/",
-        "brand": "Samsung",
-        "category": "Мониторы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 42,
-        "image": "https://pi.mdev.kz/736a7984-9b37-4f94-8cf8-22a632be481a?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 42,
-      "fair_discount": 10.0,
-      "base_price": 99980,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 32.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200020964",
         "title": "Смартфон HUAWEI Nova 14 12/256 Black (Taylor-L49D)",
         "price": 147890,
@@ -2202,41 +2133,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200002166",
-        "title": "Монитор Samsung Odyssey G4 LS25BG400EIXCI 25 FHD/IPS/1ms/240Hz",
-        "price": 64980,
-        "old_price": 119990,
-        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g4-ls25bg400eixci-25-fhdips1ms240hz/",
-        "brand": "Samsung",
-        "category": "Мониторы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 46,
-        "image": "https://pi.mdev.kz/4f47a89e-3f03-11ed-a24a-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 46,
-      "fair_discount": 7.1,
-      "base_price": 69980,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 38.9
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200013378",
         "title": "Стиральная машина MIDEA MFK03W70B/S-C",
         "price": 129990,
@@ -2273,14 +2169,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-08T01:20:17+00:00",
-      "item_count": 8043,
+      "last_crawl": "2026-12-08T05:21:53+00:00",
+      "item_count": 8058,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8043,
-    "total_deals": 66,
-    "avg_discount": 47.6
+    "total_products": 8058,
+    "total_deals": 63,
+    "avg_discount": 41.9
   }
 }
