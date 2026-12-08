@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:23:02.758176+00:00",
+  "updated_at": "2026-12-08T09:21:53.487135+00:00",
   "deals": [
     {
       "product": {
@@ -196,40 +196,6 @@
       "drop_pct": 70,
       "fair_discount": 0.0,
       "base_price": 25990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 70.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "30000002306",
-        "title": "Клавиатура STEELSERIES Apex 3 RU 64805",
-        "price": 12990,
-        "old_price": 43900,
-        "url": "https://www.mechta.kz/product/klaviatura-steelseries-apex-3-ru-64805/",
-        "brand": "SteelSeries",
-        "category": "Клавиатуры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/5cc5cf02-3902-11eb-a238-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 0.0,
-      "base_price": 12990,
       "pump_price": null,
       "value_score": 29,
       "is_pick": false,
@@ -1716,6 +1682,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200023826",
+        "title": "Миксер VITEK VT-1481",
+        "price": 12990,
+        "old_price": 30690,
+        "url": "https://www.mechta.kz/product/mikser-vitek-vt-1481/",
+        "brand": "Vitek",
+        "category": "Ручные миксеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 58,
+        "image": "https://pi.mdev.kz/4432e8b2-5912-4b52-8c7d-347ed9781b0f?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 58,
+      "fair_discount": 0.0,
+      "base_price": 12990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 58.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200020297",
         "title": "Портативная колонка TTEC Carnival Pro",
         "price": 89990,
@@ -2240,13 +2240,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-08T07:22:31+00:00",
-      "item_count": 8067,
+      "last_crawl": "2026-12-08T09:21:34+00:00",
+      "item_count": 8065,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8067,
+    "total_products": 8065,
     "total_deals": 65,
     "avg_discount": 43.4
   }
