@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:09:21.850724+00:00",
+  "updated_at": "2026-12-09T07:42:39.781958+00:00",
   "deals": [
     {
       "product": {
@@ -1613,16 +1613,15 @@
       },
       "signal": "deal",
       "drop_pct": 55,
-      "fair_discount": 25.6,
-      "base_price": 339990,
+      "fair_discount": 0.0,
+      "base_price": 252990,
       "pump_price": null,
-      "value_score": 64,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 29.4
+      "inflated_gap": 55.0
     },
     {
       "product": {
@@ -5275,40 +5274,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "654550",
-        "title": "Системный блок ARG Office I5-12400 / 16GB / 1024 GB / T01",
-        "price": 252990,
-        "old_price": 339990,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-officet01-i5-16-1024",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 26,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_425_0_6_1TxuZX_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 25.6,
-      "base_price": 339990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "31647",
         "title": "Маршрутизатор TP-Link Archer C64, 4 порта + 4 антенны",
@@ -5408,74 +5373,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.5
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "649369",
-        "title": "Системный блок ARG Game Y05, 3060-I5-16-1024-DOS",
-        "price": 459990,
-        "old_price": 662990,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-game-y05-3060-i5-16-1024-dos",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 31,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_394_0_6_GE7sHQ_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 23.3,
-      "base_price": 599990,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.7
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "657262",
-        "title": "Системный блок ARG Nomad H501 / Ryzen 3 3200G / Radeon Vega 8 / 16 ГБ DDR4 / SSD 256 ГБ / без ОС",
-        "price": 139990,
-        "old_price": 180990,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-nomad-h501-ryzen-3-3200g-radeon-vega-8-16-gb-ddr4-ssd-256-gb-bez-os",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_457_0_6_SAr2rk_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-02T16:29:23+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 22.2,
-      "base_price": 179990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.8
     },
     {
       "product": {
@@ -5723,7 +5620,7 @@
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 218648,
+        "price": 218615,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -5932,29 +5829,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-09T05:08:59+00:00",
+      "last_crawl": "2026-12-09T07:42:19+00:00",
       "item_count": 2805,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-09T05:08:59+00:00",
-      "item_count": 13092,
+      "last_crawl": "2026-12-09T07:42:19+00:00",
+      "item_count": 13112,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-09T05:08:59+00:00",
-      "item_count": 3465,
+      "last_crawl": "2026-12-09T07:42:19+00:00",
+      "item_count": 3480,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-09T05:08:59+00:00",
-      "item_count": 10236,
+      "last_crawl": "2026-12-09T07:42:19+00:00",
+      "item_count": 10243,
       "status": "ok"
     },
     {
@@ -5966,8 +5863,8 @@
     }
   ],
   "stats": {
-    "total_products": 32223,
-    "total_deals": 174,
-    "avg_discount": 21.8
+    "total_products": 32265,
+    "total_deals": 171,
+    "avg_discount": 19.1
   }
 }
