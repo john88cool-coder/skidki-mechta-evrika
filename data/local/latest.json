@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:22:18.071473+00:00",
+  "updated_at": "2026-12-09T17:58:08.774995+00:00",
   "deals": [
     {
       "product": {
@@ -32,41 +32,6 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013496",
-        "title": "Робот-пылесос TEFAL RG 9475 WH",
-        "price": 79990,
-        "old_price": 517990,
-        "url": "https://www.mechta.kz/product/robot-pylesos-tefal-rg-9475-wh/",
-        "brand": "Tefal",
-        "category": "Роботы-пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 85,
-        "image": "https://pi.mdev.kz/94c5c00a-ae78-4ce0-8d48-a9578339996e?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 85,
-      "fair_discount": 30.4,
-      "base_price": 114990,
-      "pump_price": null,
-      "value_score": 76,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 54.6
     },
     {
       "product": {
@@ -835,7 +800,7 @@
         "category": "Вертикальные пылесосы",
         "group": "home",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": "на витрине",
         "discount_pct": 65,
         "image": "https://pi.mdev.kz/60844a5a-2947-491b-a3f8-d315d80ce3aa?w=400",
         "mpn": null,
@@ -1715,18 +1680,18 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "30000005646",
-        "title": "Проектор Samsung SP-LSP9TUAXCE",
-        "price": 349990,
-        "old_price": 3799990,
-        "url": "https://www.mechta.kz/product/proektor-samsung-sp-lsp9tuaxce/",
+        "sku": "17200018112",
+        "title": "Телевизор Samsung Neo QLED QE75QN900FUXCE 8K SMART",
+        "price": 1399990,
+        "old_price": 3399990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe75qn900fuxce-8k-smart/",
         "brand": "Samsung",
-        "category": "Проекторы",
+        "category": "Телевизоры",
         "group": "tv",
         "in_stock": true,
         "stock_note": "на витрине",
-        "discount_pct": 91,
-        "image": "https://pi.mdev.kz/f25593f8-bd20-11eb-a23e-005056b6dbd7?w=400",
+        "discount_pct": 59,
+        "image": "https://pi.mdev.kz/815afce4-8c78-49a3-9025-ec5e40767121?w=400",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
@@ -1734,20 +1699,18 @@
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
-      "signal": "drop",
-      "drop_pct": 91,
-      "fair_discount": 47.8,
-      "base_price": 669990,
-      "pump_price": 3799990,
-      "value_score": 94,
-      "is_pick": true,
+      "signal": "deal",
+      "drop_pct": 59,
+      "fair_discount": 0.0,
+      "base_price": 1399990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
       "badges": [
-        "Выбор ИС",
-        "Честная скидка",
         "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 43.2
+      "inflated_gap": 59.0
     },
     {
       "product": {
@@ -1948,51 +1911,16 @@
       },
       "signal": "drop",
       "drop_pct": 40,
-      "fair_discount": 34.3,
-      "base_price": 760590,
+      "fair_discount": 39.7,
+      "base_price": 829090,
       "pump_price": null,
-      "value_score": 72,
-      "is_pick": false,
+      "value_score": 78,
+      "is_pick": true,
       "badges": [
+        "Выбор ИС",
         "Честная скидка"
       ],
-      "inflated_gap": 5.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200021227",
-        "title": "Монитор Samsung LS24F330EAIXCI 24 FHD/VA/5ms/100Hz",
-        "price": 29990,
-        "old_price": 49990,
-        "url": "https://www.mechta.kz/product/monitor-samsung-ls24f330eaixci-24-fhdva5ms100hz/",
-        "brand": "Samsung",
-        "category": "Мониторы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 40,
-        "image": "https://pi.mdev.kz/c234b9e1-3f31-444c-9fcd-f21f9f8620d4?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 40,
-      "fair_discount": 25.0,
-      "base_price": 39990,
-      "pump_price": null,
-      "value_score": 71,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 15.0
+      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -2104,14 +2032,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-09T07:22:05+00:00",
-      "item_count": 8084,
+      "last_crawl": "2026-12-09T17:57:43+00:00",
+      "item_count": 8080,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8084,
-    "total_deals": 61,
+    "total_products": 8080,
+    "total_deals": 59,
     "avg_discount": 43.4
   }
 }
