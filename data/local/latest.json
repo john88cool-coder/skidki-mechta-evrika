@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:58:08.774995+00:00",
+  "updated_at": "2026-12-09T19:22:23.375459+00:00",
   "deals": [
     {
       "product": {
@@ -1750,41 +1750,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200019246",
-        "title": "Фен DREAME Pocket Ultra Purple",
-        "price": 54990,
-        "old_price": 99990,
-        "url": "https://www.mechta.kz/product/fen-dreame-pocket-ultra-purple/",
-        "brand": "Dreame",
-        "category": "Фены",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 45,
-        "image": "https://pi.mdev.kz/9367536d-cf76-4098-9858-bf62c3db8f53?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 45,
-      "fair_discount": 45.0,
-      "base_price": 99990,
-      "pump_price": null,
-      "value_score": 96,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200021963",
         "title": "Мышка игровая LOGITECH G PRO X SUPERLIGHT 2c, PINK",
         "price": 50890,
@@ -2032,14 +1997,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-09T17:57:43+00:00",
-      "item_count": 8080,
+      "last_crawl": "2026-12-09T19:21:49+00:00",
+      "item_count": 8081,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8080,
-    "total_deals": 59,
+    "total_products": 8081,
+    "total_deals": 58,
     "avg_discount": 43.4
   }
 }
