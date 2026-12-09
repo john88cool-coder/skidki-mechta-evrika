@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:29:11.054902+00:00",
+  "updated_at": "2026-12-09T23:40:00.765353+00:00",
   "deals": [
     {
       "product": {
@@ -2353,16 +2353,15 @@
       },
       "signal": "deal",
       "drop_pct": 53,
-      "fair_discount": 22.2,
-      "base_price": 26990,
+      "fair_discount": 0.0,
+      "base_price": 20990,
       "pump_price": null,
-      "value_score": 62,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 30.8
+      "inflated_gap": 53.0
     },
     {
       "product": {
@@ -5435,40 +5434,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "623513",
-        "title": "Фен-щётка Philips Серии 5000 BHA530/00",
-        "price": 42990,
-        "old_price": 66490,
-        "url": "https://www.sulpak.kz/g/fen-shchetki-philips-bha53000",
-        "brand": "Philips",
-        "category": "fen_shchetki",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 35,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_851_162_0_2_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 15,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 20.4,
-      "base_price": 53990,
-      "pump_price": null,
-      "value_score": 59,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 14.6
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "298669",
         "title": "Аэрогриль Konka KKZG-6000S",
@@ -5675,6 +5640,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000027482",
+        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
+        "price": 130375,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
+        "brand": "Iiyama",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 16.4,
+      "base_price": 155970,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1724186",
         "title": "Ультрабук ASUS Zenbook 14 UX3405CA, OLED (90NB14W2-M02F50)",
@@ -5810,6 +5809,38 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000035459",
+        "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
+        "price": 218311,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
+        "brand": "Iiyama",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1151_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 14.0,
+      "base_price": 253971,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1741667",
         "title": "Ноутбук ASUS Vivobook Go 15 E1504FA (90NB0ZR1-M080L0)",
@@ -5841,6 +5872,40 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 3.5
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1468930",
+        "title": "Наушники беспроводные AirPods 5 (MKFW4ZE/A)",
+        "price": 72990,
+        "old_price": 82990,
+        "url": "https://alser.kz/p/nausniki-besprovodnye-airpods-5-mkfw4zea",
+        "brand": "Apple",
+        "category": "Apple AirPods",
+        "group": "other",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 12,
+        "image": "https://s3s.alser.kz/uploads/products/apple-airpods-smart/g4eZrURq1/nausniki-besprovodnye-airpods-5-mkfw4zea-w160.webp",
+        "mpn": "MKFW4ZE/A",
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-20T22:08:17+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 12,
+      "fair_discount": 12.0,
+      "base_price": 82990,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -5977,40 +6042,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 16.6
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "650281",
-        "title": "Ноутбук Acer Gadget ET APN21S Ryzen 5 3500U 8 GB / SSD 256GB / AMD Radeon Graphics / NO OS / ZL.OTH11.03U",
-        "price": 183990,
-        "old_price": 259990,
-        "url": "https://www.sulpak.kz/g/noutbuki-acer-gadget-e10-r582sun",
-        "brand": "Acer Gadget",
-        "category": "noutbuki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 29,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9434_0_1_3Ri5JN_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 13,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 8.0,
-      "base_price": 199990,
-      "pump_price": null,
-      "value_score": 34,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.0
     }
   ],
   "shops": [
@@ -6024,42 +6055,42 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-09T21:28:53+00:00",
-      "item_count": 2829,
+      "last_crawl": "2026-12-09T23:39:44+00:00",
+      "item_count": 2828,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-09T21:28:53+00:00",
-      "item_count": 13150,
+      "last_crawl": "2026-12-09T23:39:44+00:00",
+      "item_count": 13153,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-09T21:28:53+00:00",
-      "item_count": 3437,
+      "last_crawl": "2026-12-09T23:39:44+00:00",
+      "item_count": 3477,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-09T21:28:53+00:00",
+      "last_crawl": "2026-12-09T23:39:44+00:00",
       "item_count": 10241,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-09T21:28:53+00:00",
-      "item_count": 2404,
+      "last_crawl": "2026-12-09T23:39:44+00:00",
+      "item_count": 2403,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 32061,
-    "total_deals": 177,
-    "avg_discount": 18.2
+    "total_products": 32102,
+    "total_deals": 178,
+    "avg_discount": 17.6
   }
 }
