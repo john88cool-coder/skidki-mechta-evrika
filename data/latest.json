@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T13:40:57.710882+00:00",
+  "updated_at": "2026-12-10T15:40:40.875355+00:00",
   "deals": [
     {
       "product": {
@@ -29,6 +29,38 @@
       "base_price": null,
       "pump_price": null,
       "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "628652",
+        "title": "Чайник электрический Candy CK-205",
+        "price": 18990,
+        "old_price": 37990,
+        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-candy-ck-205",
+        "brand": "Candy",
+        "category": "elektrochajniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_827_0_1_WCIpdR_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 20,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-10T15:40:24+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 37,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -402,40 +434,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "625187",
-        "title": "Стиральная машина Haier HW100-BD14378S",
-        "price": 259990,
-        "old_price": 719990,
-        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-haier-hw100-bd14378s",
-        "brand": "Haier",
-        "category": "stiralniye_mashiniy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 64,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1531_0_6_wA8avh_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 64,
-      "fair_discount": 0.0,
-      "base_price": 259990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 64.0
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1728503",
         "title": "Увлажнитель воздуха Scarlett SC-AH986E11 (SN:HE05317007560)",
@@ -774,40 +772,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 61.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "624397",
-        "title": "Вытяжка Haier HVX-W682CW",
-        "price": 79990,
-        "old_price": 199990,
-        "url": "https://www.sulpak.kz/g/viytyazhki-haier-hvx-w682cw",
-        "brand": "Haier",
-        "category": "viytyazhki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 60,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_12_1289_0_1_idDYyC_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 60,
-      "fair_discount": 0.0,
-      "base_price": 79990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 60.0
     },
     {
       "product": {
@@ -2172,6 +2136,41 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "637576",
+        "title": "Портативный блендер Moulinex Lightmix LM1C0410",
+        "price": 20990,
+        "old_price": 44990,
+        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-tefal-lm1c0410",
+        "brand": "Moulinex",
+        "category": "stacionarniye_blenderiy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 53,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_300_0_1_UpqPx4_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 53,
+      "fair_discount": 22.2,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 30.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "637575",
         "title": "Портативный блендер Moulinex Lightmix LM1C0210",
         "price": 20990,
@@ -2367,6 +2366,40 @@
       "base_price": 59990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "628343",
+        "title": "OLED телевизор Haier 77 OLED S9 Pro",
+        "price": 999990,
+        "old_price": 2099990,
+        "url": "https://www.sulpak.kz/g/televizoriy-haier-77-oled-s9-pro",
+        "brand": "Haier",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 52,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3154_0_6_gy01JJ_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 0.0,
+      "base_price": 999990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2987,40 +3020,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "624592",
-        "title": "Наушники ARG A046 Black",
-        "price": 14990,
-        "old_price": 29990,
-        "url": "https://www.sulpak.kz/g/naushniki-arg-a046-black",
-        "brand": "ARG",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2246_0_1_oWpucA_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 9,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 14990,
-      "pump_price": null,
-      "value_score": 31,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "39817",
         "title": "Кондиционер Klima KAC-H12A4/JPR1DI B",
@@ -3249,6 +3248,40 @@
       "drop_pct": 50,
       "fair_discount": 0.0,
       "base_price": 59990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "43430",
+        "title": "Аэрогриль Nutribullet NBA081B",
+        "price": 79990,
+        "old_price": 159990,
+        "url": "https://evrika.com/catalog/aerogril-nutribullet-nba081b/p43430",
+        "brand": null,
+        "category": "Грили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/2XXmskhWfZb5aBZMfrIK6rZpgmSTKJbtipwXDu6Z.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 79990,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -3523,6 +3556,40 @@
       "base_price": 23990,
       "pump_price": null,
       "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "624592",
+        "title": "Наушники ARG A046 Black",
+        "price": 14990,
+        "old_price": 29990,
+        "url": "https://www.sulpak.kz/g/naushniki-arg-a046-black",
+        "brand": "ARG",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2246_0_1_oWpucA_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 14990,
+      "pump_price": null,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4826,74 +4893,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "633170",
-        "title": "Смарт-часы Huawei WATCH 5 42mm White",
-        "price": 129390,
-        "old_price": 248890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-white",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 48,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1663_0_1_o3RAVa_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 12,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 129390,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "633300",
-        "title": "Чайник Moulinex BY6R5130",
-        "price": 22990,
-        "old_price": 43990,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-moulinex-by6r5130",
-        "brand": "Moulinex",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 48,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_952_0_1_4LmCZT_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 88,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 22990,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5097,6 +5096,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 27.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "35331",
+        "title": "Кофеварка Delonghi EC685.W",
+        "price": 99990,
+        "old_price": 159990,
+        "url": "https://evrika.com/catalog/kofevarka-delonghi-ec685-w/p35331",
+        "brand": "DeLonghi",
+        "category": "Кофеварки и кофемашины",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 38,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/QAV5k0cMmzQLz5muUjEi65UQ6sS4OurwxD5jtOZX.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-20T17:33:30+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 38,
+      "fair_discount": 37.5,
+      "base_price": 159990,
+      "pump_price": null,
+      "value_score": 92,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -5376,74 +5410,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "298669",
-        "title": "Аэрогриль Konka KKZG-6000S",
-        "price": 35990,
-        "old_price": 44990,
-        "url": "https://www.technodom.kz/p/aerogril-konka-kkzg-6000s-298669",
-        "brand": "Konka",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://api.technodom.kz/f3/api/v1/images/298669_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 1799,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 20.0,
-      "base_price": 44990,
-      "pump_price": null,
-      "value_score": 58,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "642308",
-        "title": "Смарт часы HUAWEI Watch GT 6 (41mm) Gold Konsu-B19M",
-        "price": 119990,
-        "old_price": 175890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-gt-6-41mm-gold-konsu-b19m",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 32,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2235_0_1_TGlUNs_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 34,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 19.9,
-      "base_price": 149890,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 20.9
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1718201",
         "title": "Ноутбук ASUS Vivobook 14 X1407QA (90NB1601-M00760)",
@@ -5476,40 +5442,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 2.8
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47314",
-        "title": "Пылесос Miele SKCR3 Blizzard CX 1 Excellence белый лотос",
-        "price": 206000,
-        "old_price": 293900,
-        "url": "https://evrika.com/catalog/skcr3-blizzard-cx-1-excellence-belyy-lotos/p47314",
-        "brand": null,
-        "category": "Пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 30,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/My4tVWY278hNKttDwBtu2f609MfQwXBwDwIAFPAd.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 17.6,
-      "base_price": 250000,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 12.4
     },
     {
       "product": {
@@ -5719,7 +5651,7 @@
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 217955,
+        "price": 217917,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -6064,29 +5996,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-10T13:40:43+00:00",
-      "item_count": 2823,
+      "last_crawl": "2026-12-10T15:40:24+00:00",
+      "item_count": 2820,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-10T13:40:43+00:00",
+      "last_crawl": "2026-12-10T15:40:24+00:00",
       "item_count": 13183,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-10T13:40:43+00:00",
-      "item_count": 3462,
+      "last_crawl": "2026-12-10T15:40:24+00:00",
+      "item_count": 3479,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-10T13:40:43+00:00",
-      "item_count": 10330,
+      "last_crawl": "2026-12-10T15:40:24+00:00",
+      "item_count": 10370,
       "status": "ok"
     },
     {
@@ -6098,8 +6030,8 @@
     }
   ],
   "stats": {
-    "total_products": 32200,
-    "total_deals": 178,
+    "total_products": 32254,
+    "total_deals": 176,
     "avg_discount": 15.6
   }
 }
