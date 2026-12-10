@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-10T07:25:17.030479+00:00",
+  "updated_at": "2026-12-10T09:22:47.844578+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000005985",
+        "title": "Кондиционер PANASONIC CS-CU-TZ35TKE без инсталляции, комплект",
+        "price": 99990,
+        "old_price": 371990,
+        "url": "https://www.mechta.kz/product/kondicioner-panasonic-cs-cu-tz35tke-bez-installyacii-komplekt/",
+        "brand": "Panasonic",
+        "category": "Кондиционеры (сплит-системы)",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 73,
+        "image": "https://pi.mdev.kz/d7b93d58-d24c-11eb-a23f-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 73,
+      "fair_discount": 60.0,
+      "base_price": 249990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 13.0
+    },
     {
       "product": {
         "shop": "mechta",
@@ -1682,40 +1717,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200018020",
-        "title": "Вертикальный пылесос TINECO Floor One S6 Stretch Pro",
-        "price": 129990,
-        "old_price": 324990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-tineco-floor-one-s6-stretch-pro/",
-        "brand": "Tineco",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 60,
-        "image": "https://pi.mdev.kz/a8b70214-ddf5-4a4f-9fb0-aeb0cd4f98af?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 60,
-      "fair_discount": 0.0,
-      "base_price": 139990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 60.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200014625",
         "title": "Парогенератор PHILIPS PSG 3010/70",
         "price": 69990,
@@ -1996,71 +1997,36 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200008518",
-        "title": "Парогенератор PHILIPS PSG 7030/20",
-        "price": 199990,
-        "old_price": 329990,
-        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-703020/",
-        "brand": "Philips",
-        "category": "Парогенераторы",
-        "group": "home",
+        "sku": "17200007213",
+        "title": "Стеклокерамическая плита HANSA FCCW 53103",
+        "price": 149990,
+        "old_price": 249990,
+        "url": "https://www.mechta.kz/product/steklokeramicheskaya-plita-hansa-fccw-53103/",
+        "brand": "Hansa",
+        "category": "Электрические плиты",
+        "group": "kitchen",
         "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 39,
-        "image": "https://pi.mdev.kz/48117c4d-82a2-11ee-a264-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 39,
-      "fair_discount": 39.4,
-      "base_price": 329990,
-      "pump_price": null,
-      "value_score": 88,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200006255",
-        "title": "Робот-пылесос BORK V830",
-        "price": 499990,
-        "old_price": 829090,
-        "url": "https://www.mechta.kz/product/robot-pylesos-bork-v830/",
-        "brand": "BORK",
-        "category": "Роботы-пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 40,
-        "image": "https://pi.mdev.kz/429e8070-7962-4d98-ab5a-2ea03e31b4e7?w=400",
+        "image": "https://pi.mdev.kz/509d1ef9-3fda-11ee-a25e-005056b6dbd7?w=400",
         "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
+        "rating": 5.0,
+        "reviews_count": 8,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "drop",
       "drop_pct": 40,
-      "fair_discount": 34.3,
-      "base_price": 760590,
+      "fair_discount": 28.6,
+      "base_price": 209990,
       "pump_price": null,
-      "value_score": 72,
+      "value_score": 73,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 5.7
+      "inflated_gap": 11.4
     },
     {
       "product": {
@@ -2172,14 +2138,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-10T07:24:56+00:00",
-      "item_count": 8088,
+      "last_crawl": "2026-12-10T09:22:19+00:00",
+      "item_count": 8086,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8088,
-    "total_deals": 63,
-    "avg_discount": 48.9
+    "total_products": 8086,
+    "total_deals": 62,
+    "avg_discount": 51.4
   }
 }
