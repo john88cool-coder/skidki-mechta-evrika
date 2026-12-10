@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-10T05:21:47.110107+00:00",
+  "updated_at": "2026-12-10T07:25:17.030479+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200010986",
-        "title": "Клавиатура Varmilo VA87M LOVEBIRDS-I, CHERRY MX BLUE",
-        "price": 27990,
-        "old_price": 91990,
-        "url": "https://www.mechta.kz/product/klaviatura-varmilo-va87m-lovebirds-i-cherry-mx-blue/",
-        "brand": "Varmilo",
-        "category": "Клавиатуры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/16c12bd9-ed85-11ee-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-07T05:22:07+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
     {
       "product": {
         "shop": "mechta",
@@ -366,6 +334,40 @@
       "drop_pct": 70,
       "fair_discount": 0.0,
       "base_price": 12990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 70.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200010986",
+        "title": "Клавиатура Varmilo VA87M LOVEBIRDS-I, CHERRY MX BLUE",
+        "price": 27990,
+        "old_price": 91990,
+        "url": "https://www.mechta.kz/product/klaviatura-varmilo-va87m-lovebirds-i-cherry-mx-blue/",
+        "brand": "Varmilo",
+        "category": "Клавиатуры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 70,
+        "image": "https://pi.mdev.kz/16c12bd9-ed85-11ee-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-07T05:22:07+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 70,
+      "fair_discount": 0.0,
+      "base_price": 27990,
       "pump_price": null,
       "value_score": 29,
       "is_pick": false,
@@ -1994,6 +1996,75 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200008518",
+        "title": "Парогенератор PHILIPS PSG 7030/20",
+        "price": 199990,
+        "old_price": 329990,
+        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-703020/",
+        "brand": "Philips",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 39,
+        "image": "https://pi.mdev.kz/48117c4d-82a2-11ee-a264-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 39,
+      "fair_discount": 39.4,
+      "base_price": 329990,
+      "pump_price": null,
+      "value_score": 88,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200006255",
+        "title": "Робот-пылесос BORK V830",
+        "price": 499990,
+        "old_price": 829090,
+        "url": "https://www.mechta.kz/product/robot-pylesos-bork-v830/",
+        "brand": "BORK",
+        "category": "Роботы-пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 40,
+        "image": "https://pi.mdev.kz/429e8070-7962-4d98-ab5a-2ea03e31b4e7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 40,
+      "fair_discount": 34.3,
+      "base_price": 760590,
+      "pump_price": null,
+      "value_score": 72,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 5.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200019699",
         "title": "Смартфон HUAWEI Pura 80 12/256 Gold (HED-LX9)",
         "price": 229890,
@@ -2101,14 +2172,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-10T05:21:29+00:00",
-      "item_count": 8081,
+      "last_crawl": "2026-12-10T07:24:56+00:00",
+      "item_count": 8088,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8081,
-    "total_deals": 61,
-    "avg_discount": 51.4
+    "total_products": 8088,
+    "total_deals": 63,
+    "avg_discount": 48.9
   }
 }
