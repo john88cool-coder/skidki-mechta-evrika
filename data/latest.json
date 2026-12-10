@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:41:32.946350+00:00",
+  "updated_at": "2026-12-10T23:39:18.752974+00:00",
   "deals": [
     {
       "product": {
@@ -5443,40 +5443,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "3000027482",
-        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
-        "price": 130375,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
-        "brand": "Iiyama",
-        "category": "monitoriy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 16.4,
-      "base_price": 155970,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1724186",
         "title": "Ультрабук ASUS Zenbook 14 UX3405CA, OLED (90NB14W2-M02F50)",
@@ -5615,7 +5581,7 @@
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 217736,
+        "price": 217714,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -5780,6 +5746,38 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000027482",
+        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
+        "price": 130375,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
+        "brand": "Iiyama",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 11.9,
+      "base_price": 147907,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1727414",
         "title": "Ноутбук ASUS Vivobook S16 M3607HA (90NB16F1-M00KK0)",
@@ -5926,28 +5924,28 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-10T21:41:17+00:00",
+      "last_crawl": "2026-12-10T23:39:05+00:00",
       "item_count": 2822,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-10T21:41:17+00:00",
+      "last_crawl": "2026-12-10T23:39:05+00:00",
       "item_count": 13125,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-10T21:41:17+00:00",
-      "item_count": 3466,
+      "last_crawl": "2026-12-10T23:39:05+00:00",
+      "item_count": 3498,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-10T21:41:17+00:00",
+      "last_crawl": "2026-12-10T23:39:05+00:00",
       "item_count": 10361,
       "status": "ok"
     },
@@ -5960,7 +5958,7 @@
     }
   ],
   "stats": {
-    "total_products": 32176,
+    "total_products": 32208,
     "total_deals": 174,
     "avg_discount": 15.6
   }
