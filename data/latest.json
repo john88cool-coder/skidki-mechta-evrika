@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:40:00.765353+00:00",
+  "updated_at": "2026-12-10T01:40:01.273666+00:00",
   "deals": [
     {
       "product": {
@@ -2572,7 +2572,7 @@
         "shop": "sulpak",
         "sku": "633168",
         "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 164734,
+        "price": 164739,
         "old_price": 341890,
         "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
         "brand": "HUAWEI",
@@ -5128,7 +5128,7 @@
         "shop": "sulpak",
         "sku": "637439",
         "title": "Смартфон Huawei Pura 80 White",
-        "price": 248149,
+        "price": 248153,
         "old_price": 465890,
         "url": "https://www.sulpak.kz/g/smartfoniy-huawei-pura-80-white",
         "brand": "HUAWEI",
@@ -5606,41 +5606,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "642395",
-        "title": "Смарт часы HUAWEI WATCH GT 6 (41mm) Brown Konsu-B19W",
-        "price": 99990,
-        "old_price": 154990,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-gt-6-41mm-brown-konsu-b19w",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 35,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2252_0_1_SouYLu_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 9,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 16.6,
-      "base_price": 119890,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 18.4
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "3000027482",
         "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
         "price": 130375,
@@ -5812,7 +5777,7 @@
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 218311,
+        "price": 218282,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -5831,7 +5796,7 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 14.0,
+      "fair_discount": 14.1,
       "base_price": 253971,
       "pump_price": null,
       "value_score": 48,
@@ -6042,6 +6007,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 16.6
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "297300",
+        "title": "Монитор Игровой 24,5\" NEO SG245FIW21NB 1920x1080 16:9 IPS 210ГЦ (HDMI+DP) Black",
+        "price": 45790,
+        "old_price": 75990,
+        "url": "https://www.technodom.kz/p/monitor-igrovoj-245-neo-sg245fiw21nb-1920x1080-169-ips-210gc-2hdmidp-black-297300",
+        "brand": "Neo",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 40,
+        "image": "https://api.technodom.kz/f3/api/v1/images/297300_1ss.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": 2289,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 40,
+      "fair_discount": 8.4,
+      "base_price": 49990,
+      "pump_price": null,
+      "value_score": 36,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 31.6
     }
   ],
   "shops": [
@@ -6055,41 +6054,41 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-09T23:39:44+00:00",
-      "item_count": 2828,
+      "last_crawl": "2026-12-10T01:39:44+00:00",
+      "item_count": 2818,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-09T23:39:44+00:00",
-      "item_count": 13153,
+      "last_crawl": "2026-12-10T01:39:44+00:00",
+      "item_count": 13109,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-09T23:39:44+00:00",
-      "item_count": 3477,
+      "last_crawl": "2026-12-10T01:39:44+00:00",
+      "item_count": 3489,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-09T23:39:44+00:00",
-      "item_count": 10241,
+      "last_crawl": "2026-12-10T01:39:44+00:00",
+      "item_count": 10237,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-09T23:39:44+00:00",
-      "item_count": 2403,
+      "last_crawl": "2026-12-10T01:39:44+00:00",
+      "item_count": 2402,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 32102,
+    "total_products": 32055,
     "total_deals": 178,
     "avg_discount": 17.6
   }
