@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:21:20.524940+00:00",
+  "updated_at": "2026-12-10T05:21:47.110107+00:00",
   "deals": [
     {
       "product": {
@@ -32,6 +32,74 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200006867",
+        "title": "Парогенератор GORENJE SGH 2200 LBC",
+        "price": 19990,
+        "old_price": 64990,
+        "url": "https://www.mechta.kz/product/parogenerator-gorenje-sgh-2200-lbc/",
+        "brand": "Gorenje",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 69,
+        "image": "https://pi.mdev.kz/a974f288-3019-11ee-a25e-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 69,
+      "fair_discount": 69.2,
+      "base_price": 64990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012007",
+        "title": "Утюг PHILIPS DST 5040/80",
+        "price": 19990,
+        "old_price": 59990,
+        "url": "https://www.mechta.kz/product/utyug-philips-dst-504080/",
+        "brand": "Philips",
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 67,
+        "image": "https://pi.mdev.kz/32065cd0-1c03-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 4.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 67,
+      "fair_discount": 66.7,
+      "base_price": 59990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -1646,52 +1714,18 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "12000071669",
-        "title": "Триммер для бороды PHILIPS MG 5730/15",
-        "price": 22990,
-        "old_price": 55990,
-        "url": "https://www.mechta.kz/product/trimmer-dlya-borody-philips-mg-573015/",
+        "sku": "17200014625",
+        "title": "Парогенератор PHILIPS PSG 3010/70",
+        "price": 69990,
+        "old_price": 169990,
+        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-301070/",
         "brand": "Philips",
-        "category": "Триммеры",
-        "group": "beauty",
+        "category": "Парогенераторы",
+        "group": "home",
         "in_stock": true,
         "stock_note": "на витрине",
         "discount_pct": 59,
-        "image": "https://pi.mdev.kz/beccbb64-bd4e-11e7-80c1-1866daf08915?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 59,
-      "fair_discount": 0.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 59.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018112",
-        "title": "Телевизор Samsung Neo QLED QE75QN900FUXCE 8K SMART",
-        "price": 1399990,
-        "old_price": 3399990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe75qn900fuxce-8k-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 59,
-        "image": "https://pi.mdev.kz/815afce4-8c78-49a3-9025-ec5e40767121?w=400",
+        "image": "https://pi.mdev.kz/1122428b-9bee-11ef-a26b-005056b6e990?w=400",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
@@ -1699,18 +1733,228 @@
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
-      "signal": "deal",
+      "signal": "drop",
       "drop_pct": 59,
-      "fair_discount": 0.0,
-      "base_price": 1399990,
+      "fair_discount": 58.8,
+      "base_price": 169990,
       "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
+      "value_score": 90,
+      "is_pick": true,
       "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
+        "Выбор ИС",
+        "Честная скидка"
       ],
-      "inflated_gap": 59.0
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200015306",
+        "title": "Утюг PHILIPS DST 8021/30",
+        "price": 49990,
+        "old_price": 109990,
+        "url": "https://www.mechta.kz/product/utyug-philips-dst-802130/",
+        "brand": "Philips",
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 55,
+        "image": "https://pi.mdev.kz/f4983d3b-b2b5-11ef-a26e-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 55,
+      "fair_discount": 54.6,
+      "base_price": 109990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200003795",
+        "title": "Парогенератор PHILIPS PSG 7150/30",
+        "price": 169990,
+        "old_price": 359990,
+        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-715030/",
+        "brand": "Philips",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 53,
+        "image": "https://pi.mdev.kz/fcd96faa-8773-11ed-a251-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 53,
+      "fair_discount": 52.8,
+      "base_price": 359990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200017075",
+        "title": "Утюг PHILIPS DST 7060/20",
+        "price": 39990,
+        "old_price": 79990,
+        "url": "https://www.mechta.kz/product/utyug-philips-dst-706020/",
+        "brand": "Philips",
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/dc5c77d5-77b5-4e36-928c-ccf816796e18?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 50.0,
+      "base_price": 79990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200004950",
+        "title": "Парогенератор PHILIPS PSG 8050/30",
+        "price": 229990,
+        "old_price": 439990,
+        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-805030/",
+        "brand": "Philips",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 48,
+        "image": "https://pi.mdev.kz/37d1621b-bcc3-11ed-a258-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 48,
+      "fair_discount": 47.7,
+      "base_price": 439990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000004827",
+        "title": "Парогенератор PHILIPS PSG 8160/30",
+        "price": 249990,
+        "old_price": 469990,
+        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-816030/",
+        "brand": "Philips",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/99bc3cc5-bde0-11eb-a23e-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 46.8,
+      "base_price": 469990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200004949",
+        "title": "Парогенератор PHILIPS PSG 8130/80",
+        "price": 239990,
+        "old_price": 449990,
+        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-813080/",
+        "brand": "Philips",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/37d16223-bcc3-11ed-a258-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 46.7,
+      "base_price": 449990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -1746,40 +1990,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 6.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200006255",
-        "title": "Робот-пылесос BORK V830",
-        "price": 499990,
-        "old_price": 829090,
-        "url": "https://www.mechta.kz/product/robot-pylesos-bork-v830/",
-        "brand": "BORK",
-        "category": "Роботы-пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 40,
-        "image": "https://pi.mdev.kz/429e8070-7962-4d98-ab5a-2ea03e31b4e7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 40,
-      "fair_discount": 34.3,
-      "base_price": 760590,
-      "pump_price": null,
-      "value_score": 72,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 5.7
     },
     {
       "product": {
@@ -1891,14 +2101,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-10T03:20:59+00:00",
-      "item_count": 8080,
+      "last_crawl": "2026-12-10T05:21:29+00:00",
+      "item_count": 8081,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8080,
-    "total_deals": 55,
-    "avg_discount": 39.9
+    "total_products": 8081,
+    "total_deals": 61,
+    "avg_discount": 51.4
   }
 }
