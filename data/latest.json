@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:44:03.254915+00:00",
+  "updated_at": "2026-12-10T09:44:05.933725+00:00",
   "deals": [
     {
       "product": {
@@ -5446,6 +5446,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "642308",
+        "title": "Смарт часы HUAWEI Watch GT 6 (41mm) Gold Konsu-B19M",
+        "price": 119990,
+        "old_price": 175890,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-gt-6-41mm-gold-konsu-b19m",
+        "brand": "HUAWEI",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 32,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2235_0_1_TGlUNs_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 34,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 19.9,
+      "base_price": 149890,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 20.9
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1718201",
         "title": "Ноутбук ASUS Vivobook 14 X1407QA (90NB1601-M00760)",
@@ -5478,40 +5512,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 2.8
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "629540",
-        "title": "Смартфон Huawei Nova 13 12/512G Black",
-        "price": 229890,
-        "old_price": 310990,
-        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-13-12512g-black",
-        "brand": "HUAWEI",
-        "category": "smartfoniy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_6301_0_1_9M00LT_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 17.9,
-      "base_price": 279890,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 8.1
     },
     {
       "product": {
@@ -5755,7 +5755,7 @@
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 218208,
+        "price": 218056,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -5877,12 +5877,12 @@
       "fair_discount": 12.0,
       "base_price": 82990,
       "pump_price": null,
-      "value_score": 55,
+      "value_score": 48,
       "is_pick": false,
       "badges": [
         "Топ-Бренд"
       ],
-      "inflated_gap": 0.0
+      "inflated_gap": 6.0
     },
     {
       "product": {
@@ -6066,29 +6066,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-10T07:43:42+00:00",
-      "item_count": 2818,
+      "last_crawl": "2026-12-10T09:43:53+00:00",
+      "item_count": 2817,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-10T07:43:42+00:00",
-      "item_count": 13150,
+      "last_crawl": "2026-12-10T09:43:53+00:00",
+      "item_count": 13180,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-10T07:43:42+00:00",
-      "item_count": 3475,
+      "last_crawl": "2026-12-10T09:43:53+00:00",
+      "item_count": 3465,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-10T07:43:42+00:00",
-      "item_count": 10269,
+      "last_crawl": "2026-12-10T09:43:53+00:00",
+      "item_count": 10263,
       "status": "ok"
     },
     {
@@ -6100,8 +6100,8 @@
     }
   ],
   "stats": {
-    "total_products": 32114,
+    "total_products": 32127,
     "total_deals": 178,
-    "avg_discount": 17.0
+    "avg_discount": 16.4
   }
 }
