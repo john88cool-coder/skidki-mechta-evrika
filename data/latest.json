@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:46:24.252443+00:00",
+  "updated_at": "2026-12-10T19:44:44.989006+00:00",
   "deals": [
     {
       "product": {
@@ -5615,7 +5615,7 @@
         "shop": "sulpak",
         "sku": "3000035459",
         "title": "Монитор iiyama ProLite PLT2752M T2752MSC-W1 27\"",
-        "price": 217844,
+        "price": 217801,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1151",
         "brand": "Iiyama",
@@ -5814,40 +5814,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "652786",
-        "title": "Ноутбук Asus Vivobook Go 15 Ryzen 5 40 8GB / SSD 256GB / Radeon Graphics / Win 11 Home / 90NB0ZR2-M08120",
-        "price": 269990,
-        "old_price": 319990,
-        "url": "https://www.sulpak.kz/g/noutbuki-asus-vivobook-go-15-90nb0zr2-m08120-r582suw11p",
-        "brand": "Asus",
-        "category": "noutbuki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 16,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9747_0_6_GdmNAz_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 16,
-      "fair_discount": 10.0,
-      "base_price": 299990,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 6.0
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "286825",
         "title": "Внутренний SSD M.2 2280 1TB Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/1000G]",
@@ -5960,29 +5926,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-10T17:46:04+00:00",
+      "last_crawl": "2026-12-10T19:44:30+00:00",
       "item_count": 2823,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-10T17:46:04+00:00",
-      "item_count": 13183,
+      "last_crawl": "2026-12-10T19:44:30+00:00",
+      "item_count": 13097,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-10T17:46:04+00:00",
-      "item_count": 3494,
+      "last_crawl": "2026-12-10T19:44:30+00:00",
+      "item_count": 3486,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-10T17:46:04+00:00",
-      "item_count": 10365,
+      "last_crawl": "2026-12-10T19:44:30+00:00",
+      "item_count": 10361,
       "status": "ok"
     },
     {
@@ -5994,8 +5960,8 @@
     }
   ],
   "stats": {
-    "total_products": 32267,
-    "total_deals": 175,
+    "total_products": 32169,
+    "total_deals": 174,
     "avg_discount": 15.6
   }
 }
