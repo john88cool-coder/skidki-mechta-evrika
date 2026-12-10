@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:35:35.560084+00:00",
+  "updated_at": "2026-12-10T13:21:17.877754+00:00",
   "deals": [
     {
       "product": {
@@ -1822,76 +1822,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200009574",
-        "title": "Принтер моментальной печати FUJIFILM INSTAX MINI LINK 2 (SPACE BLUE)",
-        "price": 29990,
-        "old_price": 61990,
-        "url": "https://www.mechta.kz/product/printer-momentalnoy-pechati-fujifilm-instax-mini-link-2-space-blue/",
-        "brand": "Fujifilm",
-        "category": "Портативные фотопринтеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 52,
-        "image": "https://pi.mdev.kz/37ef224c-b67a-11ee-a264-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 52,
-      "fair_discount": 51.6,
-      "base_price": 61990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200009696",
-        "title": "Принтер моментальной печати FUJIFILM INSTAX MINI LINK 2 (CLAY WHITE)",
-        "price": 29990,
-        "old_price": 61990,
-        "url": "https://www.mechta.kz/product/printer-momentalnoy-pechati-fujifilm-instax-mini-link-2-clay-white/",
-        "brand": "Fujifilm",
-        "category": "Портативные фотопринтеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 52,
-        "image": "https://pi.mdev.kz/a470745c-bb33-11ee-a264-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 52,
-      "fair_discount": 51.6,
-      "base_price": 61990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200017075",
         "title": "Утюг PHILIPS DST 7060/20",
         "price": 39990,
@@ -2063,6 +1993,41 @@
         "Честная скидка"
       ],
       "inflated_gap": 6.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200008518",
+        "title": "Парогенератор PHILIPS PSG 7030/20",
+        "price": 199990,
+        "old_price": 329990,
+        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-703020/",
+        "brand": "Philips",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 39,
+        "image": "https://pi.mdev.kz/48117c4d-82a2-11ee-a264-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 39,
+      "fair_discount": 39.4,
+      "base_price": 329990,
+      "pump_price": null,
+      "value_score": 88,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
     },
     {
       "product": {
@@ -2242,14 +2207,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-10T11:35:10+00:00",
-      "item_count": 8084,
+      "last_crawl": "2026-12-10T13:21:06+00:00",
+      "item_count": 8085,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8084,
-    "total_deals": 65,
-    "avg_discount": 51.6
+    "total_products": 8085,
+    "total_deals": 64,
+    "avg_discount": 48.9
   }
 }
