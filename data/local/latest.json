@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:20:29.325050+00:00",
+  "updated_at": "2026-12-10T01:20:43.145597+00:00",
   "deals": [
     {
       "product": {
@@ -1750,111 +1750,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200021963",
-        "title": "Мышка игровая LOGITECH G PRO X SUPERLIGHT 2c, PINK",
-        "price": 50890,
-        "old_price": 89990,
-        "url": "https://www.mechta.kz/product/myshka-igrovaya-logitech-g-pro-x-superlight-2c-pink/",
-        "brand": "Logitech",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 43,
-        "image": "https://pi.mdev.kz/9413f3d3-9e40-450e-b95e-306766437685?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 43,
-      "fair_discount": 43.4,
-      "base_price": 89990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200021964",
-        "title": "Мышка игровая LOGITECH G PRO X SUPERLIGHT 2c, WHITE",
-        "price": 50890,
-        "old_price": 89990,
-        "url": "https://www.mechta.kz/product/myshka-igrovaya-logitech-g-pro-x-superlight-2c-white/",
-        "brand": "Logitech",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 43,
-        "image": "https://pi.mdev.kz/f3429ed5-4f8c-4ded-9541-4c8226c8a9ca?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 43,
-      "fair_discount": 43.4,
-      "base_price": 89990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200023958",
-        "title": "Мышка игровая LOGITECH PRO X SUPERLIGHT 2c - BLACK",
-        "price": 50890,
-        "old_price": 89990,
-        "url": "https://www.mechta.kz/product/myshka-igrovaya-logitech-pro-x-superlight-2c---black/",
-        "brand": "Logitech",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 43,
-        "image": "https://pi.mdev.kz/77a346dd-d5d1-4840-9412-112c76566213?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 43,
-      "fair_discount": 43.4,
-      "base_price": 89990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200006255",
         "title": "Робот-пылесос BORK V830",
         "price": 499990,
@@ -1997,14 +1892,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-09T23:20:08+00:00",
+      "last_crawl": "2026-12-10T01:20:21+00:00",
       "item_count": 8080,
       "status": "ok"
     }
   ],
   "stats": {
     "total_products": 8080,
-    "total_deals": 58,
-    "avg_discount": 43.4
+    "total_deals": 55,
+    "avg_discount": 42.6
   }
 }
