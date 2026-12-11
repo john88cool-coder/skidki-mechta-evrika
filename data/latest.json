@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T04:54:55.172328+00:00",
+  "updated_at": "2026-12-11T06:51:05.614625+00:00",
   "deals": [
     {
       "product": {
@@ -124,7 +124,7 @@
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 25,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -156,7 +156,7 @@
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
-      "value_score": 32,
+      "value_score": 28,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -188,7 +188,7 @@
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
-      "value_score": 32,
+      "value_score": 28,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -220,7 +220,7 @@
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
-      "value_score": 32,
+      "value_score": 28,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -4915,7 +4915,7 @@
       "fair_discount": 0.0,
       "base_price": 17890,
       "pump_price": null,
-      "value_score": 42,
+      "value_score": 38,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4949,7 +4949,7 @@
       "fair_discount": 0.0,
       "base_price": 459990,
       "pump_price": null,
-      "value_score": 40,
+      "value_score": 37,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -4984,7 +4984,7 @@
       "fair_discount": 0.0,
       "base_price": 289990,
       "pump_price": null,
-      "value_score": 40,
+      "value_score": 37,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -5019,7 +5019,7 @@
       "fair_discount": 0.0,
       "base_price": 39990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5053,7 +5053,7 @@
       "fair_discount": 0.0,
       "base_price": 39990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5087,7 +5087,7 @@
       "fair_discount": 0.0,
       "base_price": 39990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5337,6 +5337,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "295651",
+        "title": "Монитор 24,5\" MSI PRO MP253 IPS 1920x1080 16:9 100Гц (HDMI+DP)",
+        "price": 40990,
+        "old_price": 50990,
+        "url": "https://www.technodom.kz/p/monitor-24-5-msi-pro-mp253-ips-1920x1080-16-9-100gts-hdmi-dp-295651",
+        "brand": "MSI",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 20,
+        "image": "https://api.technodom.kz/f3/api/v1/images/295651_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 2049,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 19.6,
+      "base_price": 50990,
+      "pump_price": null,
+      "value_score": 63,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1718201",
         "title": "Ноутбук ASUS Vivobook 14 X1407QA (90NB1601-M00760)",
@@ -5403,6 +5437,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 6.4
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "281390",
+        "title": "Микроволновая печь AVA MMWO-2070BM",
+        "price": 25990,
+        "old_price": 30990,
+        "url": "https://www.technodom.kz/p/mikrovolnovaya-pech-ava-mmwo-2070bm-281390",
+        "brand": "Ava",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 16,
+        "image": "https://api.technodom.kz/f3/api/v1/images/mikrovolnovaya_pech_ava_mmwo_2070bm_281390_01_01new.webp",
+        "mpn": null,
+        "rating": 4.9,
+        "reviews_count": 172,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 16,
+      "fair_discount": 16.1,
+      "base_price": 30990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -5702,7 +5770,7 @@
       "fair_discount": 12.0,
       "base_price": 82990,
       "pump_price": null,
-      "value_score": 43,
+      "value_score": 40,
       "is_pick": false,
       "badges": [
         "Топ-Бренд"
@@ -5855,14 +5923,14 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-11T04:54:39+00:00",
-      "item_count": 2806,
+      "last_crawl": "2026-12-11T06:50:55+00:00",
+      "item_count": 2807,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-11T04:54:39+00:00",
+      "last_crawl": "2026-12-11T06:50:55+00:00",
       "item_count": 13153,
       "status": "ok"
     },
@@ -5876,8 +5944,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-11T04:54:39+00:00",
-      "item_count": 10364,
+      "last_crawl": "2026-12-11T06:50:55+00:00",
+      "item_count": 10377,
       "status": "ok"
     },
     {
@@ -5889,8 +5957,8 @@
     }
   ],
   "stats": {
-    "total_products": 32211,
-    "total_deals": 172,
+    "total_products": 32225,
+    "total_deals": 174,
     "avg_discount": 15.6
   }
 }
