@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:51:05.614625+00:00",
+  "updated_at": "2026-12-11T10:34:11.868646+00:00",
   "deals": [
     {
       "product": {
@@ -1123,7 +1123,7 @@
         "category": "Техника для кухни",
         "group": "kitchen",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "на витрине",
         "discount_pct": 58,
         "image": "https://api.technodom.kz/f3/api/v1/images/mikser_moulinex_hm_464110_260969_01.webp",
         "mpn": null,
@@ -1138,7 +1138,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2946,40 +2946,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 51.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "39817",
-        "title": "Кондиционер Klima KAC-H12A4/JPR1DI B",
-        "price": 129950,
-        "old_price": 259990,
-        "url": "https://evrika.com/catalog/kondicioner-klima-kac-h12a4-jpr1di-b/p39817",
-        "brand": null,
-        "category": "Кондиционеры",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/Icu0P7oAP1ijyjJuKca4hy43xKa9B3YXPZkBeL7S.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-12T15:53:08+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 129950,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
     },
     {
       "product": {
@@ -4890,6 +4856,40 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "44290",
+        "title": "Фен щетка Rowenta UB9520F0",
+        "price": 29990,
+        "old_price": 56990,
+        "url": "https://evrika.com/catalog/fen-shchetka-rowenta-ub9520f0/p44290",
+        "brand": null,
+        "category": "Фены",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/6GI9Rir8oJelrE4wJ0TslXgxf35Qtmcq9u7f2LUD.png.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-06T15:34:30+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 0.0,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 47.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5131,39 +5131,72 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1727411",
-        "title": "Ноутбук ASUS Vivobook 15 X1504MA (90NB17I1-M01M00)",
-        "price": 399990,
-        "old_price": 539990,
-        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-15-x1504ma-90nb17i1-m01m00/",
-        "brand": "ASUS",
-        "category": "Ноутбуки",
+        "shop": "sulpak",
+        "sku": "656106",
+        "title": "Ноутбук Acer Nitro V 15 Intel Core 9 270H 16GB / SSD 512GB / GeForce RTX 5060 8GB / Win 11 / NH.QZAER.002",
+        "price": 859990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/noutbuki-acer-nitro-v-15-nhqzaer002-i7165sg56w11p",
+        "brand": "Acer",
+        "category": "noutbuki",
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://static.shop.kz/upload/iblock/f76/ni9zyapmziw8kh9wr9pgadx0t9975wtw/198474s1.jpg",
-        "mpn": "90NB17I1-M01M00",
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9988_0_6_mNhMdP_160.webp",
+        "mpn": null,
         "rating": null,
-        "reviews_count": null,
-        "bonus": 4000,
+        "reviews_count": 0,
+        "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-09-30T13:01:10+00:00"
+        "first_seen": "2026-10-13T16:22:56+00:00"
       },
       "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 25.9,
-      "base_price": 539990,
+      "drop_pct": null,
+      "fair_discount": 28.2,
+      "base_price": 1197990,
       "pump_price": null,
       "value_score": 79,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
+        "Честная скидка"
       ],
-      "inflated_gap": 0.1
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "653486",
+        "title": "Ноутбук Acer Nitro V 15 i7 13620H 16GB / SSD 512GB / RTX 5050 8GB / NO OS / NH.QZ7ER.002",
+        "price": 799990,
+        "old_price": 999990,
+        "url": "https://www.sulpak.kz/g/noutbuki-acer-acer-nitro-v-15-anv15-52-nhqz7er002-i7165sg55n",
+        "brand": "Acer",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 20,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9826_0_6_pgRunq_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 26.1,
+      "base_price": 1082990,
+      "pump_price": null,
+      "value_score": 75,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -6.1
     },
     {
       "product": {
@@ -5371,41 +5404,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1718201",
-        "title": "Ноутбук ASUS Vivobook 14 X1407QA (90NB1601-M00760)",
-        "price": 449990,
-        "old_price": 569990,
-        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-14-x1407qa-90nb1601-m00760/",
-        "brand": "ASUS",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/68a/bh1xccrosogk7qn1ye93blpres2nv1j3/195187o1.jpg",
-        "mpn": "90NB1601-M00760",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 4500,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 18.2,
-      "base_price": 549990,
-      "pump_price": null,
-      "value_score": 65,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 2.8
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "301974",
         "title": "Стиральная машина Dreame DWF09N50TARU",
@@ -5437,6 +5435,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 6.4
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "281391",
+        "title": "Микроволновая печь AVA MMWO-2070SM",
+        "price": 24990,
+        "old_price": 29990,
+        "url": "https://www.technodom.kz/p/mikrovolnovaya-pech-ava-mmwo-2070sm-281391",
+        "brand": "Ava",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 17,
+        "image": "https://api.technodom.kz/f3/api/v1/images/mikrovolnovaya_pech_ava_mmwo_2070sm_281391_01new_01.webp",
+        "mpn": null,
+        "rating": 4.9,
+        "reviews_count": 172,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 16.7,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 47,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -5678,6 +5710,38 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "289205",
+        "title": "Пароочиститель Karcher SC 2 EasyFix Plus EU (1.512-614.0)",
+        "price": 99990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/paroochistitel-karcher-sc-2-easyfix-plus-eu-1512-6140-289205",
+        "brand": "Karcher",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/289205_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 4,
+        "bonus": 4999,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 13.0,
+      "base_price": 114990,
+      "pump_price": null,
+      "value_score": 40,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "302958",
         "title": "Саундбар Xiaomi MDZ-34-DB 2.0",
         "price": 20990,
@@ -5779,72 +5843,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "3000027482",
-        "title": "Монитор iiyama ProLite PL2255M T2255MSC-B1 21.5\"",
-        "price": 130375,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1150",
-        "brand": "Iiyama",
-        "category": "monitoriy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1150_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 11.8,
-      "base_price": 147844,
-      "pump_price": null,
-      "value_score": 44,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1727414",
-        "title": "Ноутбук ASUS Vivobook S16 M3607HA (90NB16F1-M00KK0)",
-        "price": 549990,
-        "old_price": 699990,
-        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-s16-m3607ha-90nb16f1-m00kk0/",
-        "brand": "ASUS",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/354/kv04jdh3wspfkpjj261aq8sxe2vs34il/198498o1.JPG",
-        "mpn": "90NB16F1-M00KK0",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 5500,
-        "installment_months": null,
-        "first_seen": "2026-10-01T06:19:03+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 10.3,
-      "base_price": 613390,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 10.7
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "286825",
         "title": "Внутренний SSD M.2 2280 1TB Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/1000G]",
@@ -5923,29 +5921,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-11T06:50:55+00:00",
-      "item_count": 2807,
+      "last_crawl": "2026-12-11T10:33:53+00:00",
+      "item_count": 2800,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-11T06:50:55+00:00",
-      "item_count": 13153,
+      "last_crawl": "2026-12-11T10:33:53+00:00",
+      "item_count": 13097,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-11T04:54:39+00:00",
-      "item_count": 3486,
+      "last_crawl": "2026-12-11T10:33:53+00:00",
+      "item_count": 3475,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-11T06:50:55+00:00",
-      "item_count": 10377,
+      "last_crawl": "2026-12-11T10:33:53+00:00",
+      "item_count": 10381,
       "status": "ok"
     },
     {
@@ -5957,8 +5955,8 @@
     }
   ],
   "stats": {
-    "total_products": 32225,
+    "total_products": 32155,
     "total_deals": 174,
-    "avg_discount": 15.6
+    "avg_discount": 16.1
   }
 }
