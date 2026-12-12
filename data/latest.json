@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:40:06.721539+00:00",
+  "updated_at": "2026-12-12T07:39:23.251667+00:00",
   "deals": [
     {
       "product": {
@@ -5206,14 +5206,14 @@
         "sku": "656106",
         "title": "Ноутбук Acer Nitro V 15 Intel Core 9 270H 16GB / SSD 512GB / GeForce RTX 5060 8GB / Win 11 / NH.QZAER.002",
         "price": 859990,
-        "old_price": null,
+        "old_price": 1197990,
         "url": "https://www.sulpak.kz/g/noutbuki-acer-nitro-v-15-nhqzaer002-i7165sg56w11p",
         "brand": "Acer",
         "category": "noutbuki",
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": null,
+        "discount_pct": 28,
         "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9988_0_6_mNhMdP_160.webp",
         "mpn": null,
         "rating": null,
@@ -5223,7 +5223,7 @@
         "first_seen": "2026-10-13T16:22:56+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
+      "drop_pct": 28,
       "fair_discount": 28.2,
       "base_price": 1197990,
       "pump_price": null,
@@ -5233,7 +5233,7 @@
         "Выбор ИС",
         "Честная скидка"
       ],
-      "inflated_gap": null
+      "inflated_gap": -0.2
     },
     {
       "product": {
@@ -5266,6 +5266,41 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000020121",
+        "title": "Монитор Samsung 27″ Odyssey G3 LS27DG302EIXCI",
+        "price": 83912,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-samsung-65-999",
+        "brand": "Samsung",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_999_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-05T20:19:57+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.3,
+      "base_price": 109409,
+      "pump_price": null,
+      "value_score": 74,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
       ],
       "inflated_gap": null
     },
@@ -5991,29 +6026,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-12T05:39:52+00:00",
-      "item_count": 2806,
+      "last_crawl": "2026-12-12T07:39:11+00:00",
+      "item_count": 2809,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-12T05:39:52+00:00",
-      "item_count": 13124,
+      "last_crawl": "2026-12-12T07:39:11+00:00",
+      "item_count": 13180,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-12T05:39:52+00:00",
-      "item_count": 3493,
+      "last_crawl": "2026-12-12T07:39:11+00:00",
+      "item_count": 3463,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-12T05:39:52+00:00",
-      "item_count": 10431,
+      "last_crawl": "2026-12-12T07:39:11+00:00",
+      "item_count": 10423,
       "status": "ok"
     },
     {
@@ -6025,8 +6060,8 @@
     }
   ],
   "stats": {
-    "total_products": 32256,
-    "total_deals": 176,
-    "avg_discount": 16.1
+    "total_products": 32277,
+    "total_deals": 177,
+    "avg_discount": 16.4
   }
 }
