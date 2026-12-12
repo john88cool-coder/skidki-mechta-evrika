@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:39:02.400462+00:00",
+  "updated_at": "2026-12-12T05:40:06.721539+00:00",
   "deals": [
     {
       "product": {
@@ -5271,6 +5271,74 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1745810",
+        "title": "Тостер Russell Hobbs 26970-56",
+        "price": 31900,
+        "old_price": null,
+        "url": "https://shop.kz/offer/toster-russell-hobbs-26970-56/",
+        "brand": "Russell Hobbs",
+        "category": "Тостеры, гриль",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/37d/elqv840rjv2r7a2bz62uvow9c7jyjjhu/56748_1.jpg",
+        "mpn": "23996036001",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-24T18:09:21+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.1,
+      "base_price": 39900,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1746272",
+        "title": "Машинка для стрижки Remington HC5155",
+        "price": 13700,
+        "old_price": null,
+        "url": "https://shop.kz/offer/mashinka-dlya-strizhki-remington-hc5155/",
+        "brand": null,
+        "category": "Машинки для стрижки, триммеры",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/7be/akrh70ovwxhfkpeoxbkku1vyrot1bel7/56727_1.jpg",
+        "mpn": "43243560100",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-24T18:09:21+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 19.9,
+      "base_price": 17100,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "295651",
         "title": "Монитор 24,5\" MSI PRO MP253 IPS 1920x1080 16:9 100Гц (HDMI+DP)",
@@ -5880,40 +5948,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "286825",
-        "title": "Внутренний SSD M.2 2280 1TB Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/1000G]",
-        "price": 80990,
-        "old_price": 112990,
-        "url": "https://www.technodom.kz/p/vnutrenniy-ssd-m-2-2280-1tb-kingston-nv3-pcie-4-0-x4-nvme-3d-tlc-[snv3s-1000g]-286825",
-        "brand": "Kingston",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 28,
-        "image": "https://api.technodom.kz/f3/api/v1/images/vnutrenniy_ssd_m_2_2280_1tb_kingston_nv3_pcie_4_0_x4_nvme_3d_tlc__snv3s_1000g__286825_01.webp",
-        "mpn": "SNV3S/1000G",
-        "rating": 4.95,
-        "reviews_count": 395,
-        "bonus": 4049,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 28,
-      "fair_discount": 10.0,
-      "base_price": 89990,
-      "pump_price": null,
-      "value_score": 47,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 18.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "290708",
         "title": "Чехол Smart Folio для iPad (A16), Lemonade (MDEN4)",
         "price": 60490,
@@ -5957,29 +5991,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-12T03:38:50+00:00",
-      "item_count": 2807,
+      "last_crawl": "2026-12-12T05:39:52+00:00",
+      "item_count": 2806,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-12T03:38:50+00:00",
-      "item_count": 13096,
+      "last_crawl": "2026-12-12T05:39:52+00:00",
+      "item_count": 13124,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-12T03:38:50+00:00",
-      "item_count": 3424,
+      "last_crawl": "2026-12-12T05:39:52+00:00",
+      "item_count": 3493,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-12T03:38:50+00:00",
-      "item_count": 10427,
+      "last_crawl": "2026-12-12T05:39:52+00:00",
+      "item_count": 10431,
       "status": "ok"
     },
     {
@@ -5991,8 +6025,8 @@
     }
   ],
   "stats": {
-    "total_products": 32156,
-    "total_deals": 175,
-    "avg_discount": 15.6
+    "total_products": 32256,
+    "total_deals": 176,
+    "avg_discount": 16.1
   }
 }
