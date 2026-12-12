@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:09:59.609107+00:00",
+  "updated_at": "2026-12-12T15:09:48.492079+00:00",
   "deals": [
     {
       "product": {
@@ -5947,40 +5947,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "628664",
-        "title": "Ноутбук ASUS Vivobook S 14 / S5406SA-QD184W / 90NB15R3-M00BM0 / U5161TSUW1",
-        "price": 578324,
-        "old_price": 639990,
-        "url": "https://www.sulpak.kz/g/noutbuki-asus-vivobook-s-14-s5406sa-qd184w-90nb15r3-m00bm0-u5161tsuw1",
-        "brand": "Asus",
-        "category": "noutbuki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 10,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_3411_0_6_Lfr1mi_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 10,
-      "fair_discount": 11.0,
-      "base_price": 649990,
-      "pump_price": 724990,
-      "value_score": 47,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": -1.0
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "290708",
         "title": "Чехол Smart Folio для iPad (A16), Lemonade (MDEN4)",
@@ -6025,29 +5991,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-12T14:09:38+00:00",
-      "item_count": 2815,
+      "last_crawl": "2026-12-12T15:09:33+00:00",
+      "item_count": 2812,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-12T14:09:38+00:00",
+      "last_crawl": "2026-12-12T15:09:33+00:00",
       "item_count": 13140,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-12T14:09:38+00:00",
-      "item_count": 3449,
+      "last_crawl": "2026-12-12T15:09:33+00:00",
+      "item_count": 3472,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-12T14:09:38+00:00",
-      "item_count": 10421,
+      "last_crawl": "2026-12-12T15:09:33+00:00",
+      "item_count": 10417,
       "status": "ok"
     },
     {
@@ -6059,8 +6025,8 @@
     }
   ],
   "stats": {
-    "total_products": 32227,
-    "total_deals": 177,
-    "avg_discount": 16.4
+    "total_products": 32243,
+    "total_deals": 176,
+    "avg_discount": 16.7
   }
 }
