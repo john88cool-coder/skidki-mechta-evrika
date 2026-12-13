@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:34:45.738920+00:00",
+  "updated_at": "2026-12-13T21:40:21.780591+00:00",
   "deals": [
     {
       "product": {
@@ -266,6 +266,40 @@
       "drop_pct": 63,
       "fair_discount": 0.0,
       "base_price": 11990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "623239",
+        "title": "Гарнитура HyperX Cirro Buds Pro Blue 727A6AA",
+        "price": 19477,
+        "old_price": 51990,
+        "url": "https://www.sulpak.kz/g/naushniki-hyperx-83-2467",
+        "brand": "HyperX",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 63,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2467_3_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 19297,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -1294,40 +1328,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 56.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "631574",
-        "title": "Системный блок ARG Office Y01, I5-16-1024-Win11",
-        "price": 252990,
-        "old_price": 557690,
-        "url": "https://www.sulpak.kz/g/personalniye-kompyuteriy-arg-office-y01-i5-16-1024-win11",
-        "brand": "ARG",
-        "category": "sistemniye_bloki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 55,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_66_367_0_6_zBWbmJ_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-24T18:09:21+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 55,
-      "fair_discount": 0.0,
-      "base_price": 252990,
-      "pump_price": null,
-      "value_score": 31,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 55.0
     },
     {
       "product": {
@@ -3406,6 +3406,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "622143",
+        "title": "Наушники ARG F6 Silver",
+        "price": 19990,
+        "old_price": 39990,
+        "url": "https://www.sulpak.kz/g/naushniki-arg-f6-silver",
+        "brand": "ARG",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2221_0_1_MJY8Ra_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 31,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "630933",
         "title": "Стационарный блендер Moulinex BlendForce LM420110",
         "price": 22990,
@@ -4351,40 +4385,6 @@
       "base_price": 17990,
       "pump_price": null,
       "value_score": 31,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 49.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "640157",
-        "title": "Вытяжка Gorenje TH60E7GB",
-        "price": 50590,
-        "old_price": 99990,
-        "url": "https://www.sulpak.kz/g/viytyazhki-gorenje-th60e7gb",
-        "brand": "Gorenje",
-        "category": "viytyazhki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 49,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_12_3025_0_6_DHUI0J_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 19,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 49,
-      "fair_discount": 0.0,
-      "base_price": 50390,
-      "pump_price": null,
-      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5557,40 +5557,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "630034",
-        "title": "Планшет Huawei MatePad SE Agassi6-W19DP Hazy Grey",
-        "price": 129990,
-        "old_price": 199890,
-        "url": "https://www.sulpak.kz/g/planshetiy-agassi6-w09dp-hazy-grey",
-        "brand": "HUAWEI",
-        "category": "planshetiy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 35,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1318_0_6_uXn0lb_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 13.3,
-      "base_price": 149890,
-      "pump_price": null,
-      "value_score": 53,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.7
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "289205",
         "title": "Пароочиститель Karcher SC 2 EasyFix Plus EU (1.512-614.0)",
@@ -5793,74 +5759,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "655034",
-        "title": "Планшет Huawei MatePad Air 8/256GB WiFi AG inbox keyboard airy blue",
-        "price": 352509,
-        "old_price": 499890,
-        "url": "https://www.sulpak.kz/g/planshetiy-huawei-matepad-air-8-256gb-wifi-ag-inbox-keyboard-airy-blue",
-        "brand": "HUAWEI",
-        "category": "planshetiy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 29,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1989_0_1_FDEhxw_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-05T23:00:21+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 11.8,
-      "base_price": 399890,
-      "pump_price": null,
-      "value_score": 50,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 17.2
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "630035",
-        "title": "Планшет Huawei MatePad SE Agassi6-W19DP Crystal Blue",
-        "price": 132931,
-        "old_price": 199890,
-        "url": "https://www.sulpak.kz/g/planshetiy-agassi6-w09dp-crystal-blue",
-        "brand": "HUAWEI",
-        "category": "planshetiy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 33,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1319_0_6_NPsfjV_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 26,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-05T23:00:21+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 11.3,
-      "base_price": 149890,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.7
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "290708",
         "title": "Чехол Smart Folio для iPad (A16), Lemonade (MDEN4)",
@@ -5905,29 +5803,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-13T18:34:31+00:00",
+      "last_crawl": "2026-12-13T21:40:07+00:00",
       "item_count": 2805,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-13T18:34:31+00:00",
-      "item_count": 13154,
+      "last_crawl": "2026-12-13T21:40:07+00:00",
+      "item_count": 13182,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-13T18:34:31+00:00",
-      "item_count": 3466,
+      "last_crawl": "2026-12-13T21:40:07+00:00",
+      "item_count": 3480,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-13T18:34:31+00:00",
-      "item_count": 10380,
+      "last_crawl": "2026-12-13T21:40:07+00:00",
+      "item_count": 10385,
       "status": "ok"
     },
     {
@@ -5939,8 +5837,8 @@
     }
   ],
   "stats": {
-    "total_products": 32207,
-    "total_deals": 173,
+    "total_products": 32254,
+    "total_deals": 170,
     "avg_discount": 19.6
   }
 }
