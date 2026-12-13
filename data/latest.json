@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:40:21.780591+00:00",
+  "updated_at": "2026-12-13T23:41:02.799354+00:00",
   "deals": [
     {
       "product": {
@@ -3406,40 +3406,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "622143",
-        "title": "Наушники ARG F6 Silver",
-        "price": 19990,
-        "old_price": 39990,
-        "url": "https://www.sulpak.kz/g/naushniki-arg-f6-silver",
-        "brand": "ARG",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2221_0_1_MJY8Ra_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 31,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "630933",
         "title": "Стационарный блендер Moulinex BlendForce LM420110",
         "price": 22990,
@@ -4768,6 +4734,42 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "42797",
+        "title": "Миксер Ardesto KSTM-8043",
+        "price": 23900,
+        "old_price": 44950,
+        "url": "https://evrika.com/catalog/mikser-ardesto-kstm-8043-shampan/p42797",
+        "brand": null,
+        "category": "Миксеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/6UKYv2uqtgrBmXBe6qe4q3IlaOtSFS86fcm2kkY3.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 31.7,
+      "base_price": 34990,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 15.3
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5142,42 +5144,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "42797",
-        "title": "Миксер Ardesto KSTM-8043",
-        "price": 23900,
-        "old_price": 44950,
-        "url": "https://evrika.com/catalog/mikser-ardesto-kstm-8043-shampan/p42797",
-        "brand": null,
-        "category": "Миксеры",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/6UKYv2uqtgrBmXBe6qe4q3IlaOtSFS86fcm2kkY3.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 47,
-      "fair_discount": 31.7,
-      "base_price": 34990,
-      "pump_price": null,
-      "value_score": 78,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 15.3
     },
     {
       "product": {
@@ -5803,28 +5769,28 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-13T21:40:07+00:00",
+      "last_crawl": "2026-12-13T23:40:49+00:00",
       "item_count": 2805,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-13T21:40:07+00:00",
-      "item_count": 13182,
+      "last_crawl": "2026-12-13T23:40:49+00:00",
+      "item_count": 13154,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-13T21:40:07+00:00",
-      "item_count": 3480,
+      "last_crawl": "2026-12-13T23:40:49+00:00",
+      "item_count": 3488,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-13T21:40:07+00:00",
+      "last_crawl": "2026-12-13T23:40:49+00:00",
       "item_count": 10385,
       "status": "ok"
     },
@@ -5837,8 +5803,8 @@
     }
   ],
   "stats": {
-    "total_products": 32254,
-    "total_deals": 170,
+    "total_products": 32234,
+    "total_deals": 169,
     "avg_discount": 19.6
   }
 }
