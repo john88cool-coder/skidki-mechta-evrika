@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:28:41.838705+00:00",
+  "updated_at": "2026-12-13T13:42:33.780338+00:00",
   "deals": [
     {
       "product": {
@@ -25,38 +25,6 @@
       },
       "signal": "deal",
       "drop_pct": 53,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "49581",
-        "title": "Фен CV5940F0",
-        "price": 15990,
-        "old_price": 32990,
-        "url": "https://evrika.com/catalog/fen-cv5940f0/p49581",
-        "brand": null,
-        "category": "Фены",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 52,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/ibwXXECeBRVhV3jio912OvJLrtIL4Hu2jYme1iZN.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-10T13:40:43+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
@@ -2175,30 +2143,30 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "628343",
-        "title": "OLED телевизор Haier 77 OLED S9 Pro",
-        "price": 999990,
-        "old_price": 2099990,
-        "url": "https://www.sulpak.kz/g/televizoriy-haier-77-oled-s9-pro",
-        "brand": "Haier",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
+        "shop": "evrika",
+        "sku": "49581",
+        "title": "Фен CV5940F0",
+        "price": 15990,
+        "old_price": 32990,
+        "url": "https://evrika.com/catalog/fen-cv5940f0/p49581",
+        "brand": null,
+        "category": "Фены",
+        "group": "beauty",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 52,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3154_0_6_gy01JJ_160.webp",
+        "image": "https://cdn.evrika.com/storage/products/images/medium/ibwXXECeBRVhV3jio912OvJLrtIL4Hu2jYme1iZN.jpg.webp",
         "mpn": null,
         "rating": null,
-        "reviews_count": 0,
+        "reviews_count": null,
         "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "first_seen": "2026-12-10T13:40:43+00:00"
       },
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 999990,
+      "base_price": 15990,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -2855,6 +2823,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "654089",
+        "title": "Ручной отпариватель Tefal DT1R04F1",
+        "price": 16990,
+        "old_price": 33990,
+        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
+        "brand": "Tefal",
+        "category": "otparivateli",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-25T08:14:54+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 16990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "7184",
         "title": "Блендер Moulinex LM420110",
@@ -3323,40 +3325,6 @@
       "base_price": 23990,
       "pump_price": null,
       "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "654089",
-        "title": "Ручной отпариватель Tefal DT1R04F1",
-        "price": 16990,
-        "old_price": 33990,
-        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-tefal-dt1r04f1",
-        "brand": "Tefal",
-        "category": "otparivateli",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_310_0_1_QK8KH8_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-25T08:14:54+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4762,6 +4730,40 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "47851",
+        "title": "Внешний аккумулятор ttec ReCharger LCD 10.000mAh PD 20W Powerbank Black (2BB233S)",
+        "price": 12190,
+        "old_price": 22990,
+        "url": "https://evrika.com/catalog/vneshniy-akkumulyator-ttec-recharger-lcd-10-000mah-pd-20w-powerbank-black-2bb233s/p47851",
+        "brand": null,
+        "category": "Внешние аккумуляторы",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/BNslF5ziPDGsr7IAxRHbiT0Ef6esmptD0xRAwdk0.jpg.webp",
+        "mpn": "2BB233S",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 0.0,
+      "base_price": 12190,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 47.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5273,6 +5275,41 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000020121",
+        "title": "Монитор Samsung 27″ Odyssey G3 LS27DG302EIXCI",
+        "price": 83912,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-samsung-65-999",
+        "brand": "Samsung",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_999_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-05T20:19:57+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.3,
+      "base_price": 109409,
+      "pump_price": null,
+      "value_score": 74,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
       ],
       "inflated_gap": null
     },
@@ -5966,29 +6003,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-13T11:28:23+00:00",
-      "item_count": 2756,
+      "last_crawl": "2026-12-13T13:42:19+00:00",
+      "item_count": 2811,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-13T11:28:23+00:00",
+      "last_crawl": "2026-12-13T13:42:19+00:00",
       "item_count": 13182,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-13T11:28:23+00:00",
-      "item_count": 3466,
+      "last_crawl": "2026-12-13T13:42:19+00:00",
+      "item_count": 3450,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-13T11:28:23+00:00",
-      "item_count": 10397,
+      "last_crawl": "2026-12-13T13:42:19+00:00",
+      "item_count": 10390,
       "status": "ok"
     },
     {
@@ -6000,8 +6037,8 @@
     }
   ],
   "stats": {
-    "total_products": 32203,
-    "total_deals": 175,
-    "avg_discount": 16.7
+    "total_products": 32235,
+    "total_deals": 176,
+    "avg_discount": 17.1
   }
 }
