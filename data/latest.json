@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:23:39.290924+00:00",
+  "updated_at": "2026-12-13T11:28:41.838705+00:00",
   "deals": [
     {
       "product": {
@@ -28,7 +28,7 @@
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -92,7 +92,7 @@
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
-      "value_score": 32,
+      "value_score": 37,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -466,7 +466,7 @@
       "fair_discount": 0.0,
       "base_price": 259990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1418,7 +1418,7 @@
       "fair_discount": 0.0,
       "base_price": 252990,
       "pump_price": null,
-      "value_score": 26,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1758,7 +1758,7 @@
       "fair_discount": 0.0,
       "base_price": 10990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2030,7 +2030,7 @@
       "fair_discount": 0.0,
       "base_price": 20990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2200,7 +2200,7 @@
       "fair_discount": 0.0,
       "base_price": 999990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2234,7 +2234,7 @@
       "fair_discount": 0.0,
       "base_price": 234990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2246,7 +2246,7 @@
         "shop": "sulpak",
         "sku": "633168",
         "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 164735,
+        "price": 164737,
         "old_price": 341890,
         "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
         "brand": "HUAWEI",
@@ -2268,7 +2268,7 @@
       "fair_discount": 0.0,
       "base_price": 164736,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2754,6 +2754,40 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "44466",
+        "title": "Выпрямитель Rowenta SF1920F0",
+        "price": 13990,
+        "old_price": 27990,
+        "url": "https://evrika.com/catalog/vypryamitel-rowenta-sf1920f0/p44466",
+        "brand": null,
+        "category": "Выпрямители",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/ddUcBxg8VXOKE4dMCis6HGy0S7kuV7LYsnzNwdTk.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 13990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "44460",
         "title": "Ручной отпариватель Tefal DT1R04F1",
         "price": 16990,
@@ -2779,6 +2813,40 @@
       "base_price": 16990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "624592",
+        "title": "Наушники ARG A046 Black",
+        "price": 14990,
+        "old_price": 29990,
+        "url": "https://www.sulpak.kz/g/naushniki-arg-a046-black",
+        "brand": "ARG",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2246_0_1_oWpucA_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 14990,
+      "pump_price": null,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2813,40 +2881,6 @@
       "base_price": 22990,
       "pump_price": null,
       "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "624592",
-        "title": "Наушники ARG A046 Black",
-        "price": 14990,
-        "old_price": 29990,
-        "url": "https://www.sulpak.kz/g/naushniki-arg-a046-black",
-        "brand": "ARG",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2246_0_1_oWpucA_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 9,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 14990,
-      "pump_price": null,
-      "value_score": 26,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3322,7 +3356,7 @@
       "fair_discount": 0.0,
       "base_price": 16990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3356,7 +3390,7 @@
       "fair_discount": 0.0,
       "base_price": 19990,
       "pump_price": null,
-      "value_score": 26,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3390,7 +3424,7 @@
       "fair_discount": 0.0,
       "base_price": 19990,
       "pump_price": null,
-      "value_score": 26,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3424,7 +3458,7 @@
       "fair_discount": 0.0,
       "base_price": 22990,
       "pump_price": null,
-      "value_score": 36,
+      "value_score": 40,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3458,7 +3492,7 @@
       "fair_discount": 0.0,
       "base_price": 23990,
       "pump_price": null,
-      "value_score": 42,
+      "value_score": 46,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3492,7 +3526,7 @@
       "fair_discount": 0.0,
       "base_price": 89990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3526,7 +3560,7 @@
       "fair_discount": 0.0,
       "base_price": 199990,
       "pump_price": null,
-      "value_score": 26,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3560,7 +3594,7 @@
       "fair_discount": 0.0,
       "base_price": 2499990,
       "pump_price": null,
-      "value_score": 34,
+      "value_score": 39,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -3595,7 +3629,7 @@
       "fair_discount": 0.0,
       "base_price": 54990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4319,6 +4353,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1141686",
+        "title": "Колонка портативная 2E SoundXTube (2.0), Blue",
+        "price": 17990,
+        "old_price": 34990,
+        "url": "https://shop.kz/offer/kolonka-portativnaya-2e-soundxtube-2-0-blue/",
+        "brand": "2E",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 49,
+        "image": "https://static.shop.kz/upload/iblock/2ce/155857_1.jpg",
+        "mpn": "2E-BSSXTWBL",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 180,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": 0.0,
+      "base_price": 17990,
+      "pump_price": null,
+      "value_score": 31,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "640157",
         "title": "Вытяжка Gorenje TH60E7GB",
@@ -4344,7 +4412,7 @@
       "fair_discount": 0.0,
       "base_price": 50390,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4378,7 +4446,7 @@
       "fair_discount": 0.0,
       "base_price": 43990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4412,13 +4480,47 @@
       "fair_discount": 0.0,
       "base_price": 1999990,
       "pump_price": null,
-      "value_score": 34,
+      "value_score": 39,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 49.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "25146",
+        "title": "Мультиварка Tefal RK321A32",
+        "price": 54990,
+        "old_price": 105990,
+        "url": "https://evrika.com/catalog/multivarka-tefal-rk321a32/p25146",
+        "brand": "Tefal",
+        "category": "Мультиварки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 48,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/tDrYgihKL7UXnpL6QdPc1SssvQcA7VQ5UiTwDEYv.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-07T05:43:37+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 54990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
     },
     {
       "product": {
@@ -4549,7 +4651,7 @@
       "fair_discount": 0.0,
       "base_price": 33990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 43,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4583,7 +4685,7 @@
       "fair_discount": 0.0,
       "base_price": 129390,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4617,7 +4719,7 @@
       "fair_discount": 0.0,
       "base_price": 22990,
       "pump_price": null,
-      "value_score": 36,
+      "value_score": 40,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4654,111 +4756,6 @@
       "value_score": 35,
       "is_pick": false,
       "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "47851",
-        "title": "Внешний аккумулятор ttec ReCharger LCD 10.000mAh PD 20W Powerbank Black (2BB233S)",
-        "price": 12190,
-        "old_price": 22990,
-        "url": "https://evrika.com/catalog/vneshniy-akkumulyator-ttec-recharger-lcd-10-000mah-pd-20w-powerbank-black-2bb233s/p47851",
-        "brand": null,
-        "category": "Внешние аккумуляторы",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/BNslF5ziPDGsr7IAxRHbiT0Ef6esmptD0xRAwdk0.jpg.webp",
-        "mpn": "2BB233S",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 12190,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "42797",
-        "title": "Миксер Ardesto KSTM-8043",
-        "price": 23900,
-        "old_price": 44950,
-        "url": "https://evrika.com/catalog/mikser-ardesto-kstm-8043-shampan/p42797",
-        "brand": null,
-        "category": "Миксеры",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/6UKYv2uqtgrBmXBe6qe4q3IlaOtSFS86fcm2kkY3.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 31.7,
-      "base_price": 34990,
-      "pump_price": null,
-      "value_score": 78,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 15.3
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "45507",
-        "title": "Портативный внешний аккумулятор Xiaomi 33W Power Bank 10000mAh (Integrated Cable) Ice Blue GL PB1033MI/BHR9341GL",
-        "price": 11990,
-        "old_price": 22490,
-        "url": "https://evrika.com/catalog/portativnyy-vneshniy-akkumulyator-xiaomi-33w-power-bank-10000mah-integrated-cable-ice-blue-gl-pb1033mi-bhr9341gl/p45507",
-        "brand": "Xiaomi",
-        "category": "Внешние аккумуляторы",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/ONhjYdy1e6Xww3pp8oEYKsqGuzU99H4vrVh87M0q.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 0.0,
-      "base_price": 11990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 47.0
@@ -5142,6 +5139,42 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "42797",
+        "title": "Миксер Ardesto KSTM-8043",
+        "price": 23900,
+        "old_price": 44950,
+        "url": "https://evrika.com/catalog/mikser-ardesto-kstm-8043-shampan/p42797",
+        "brand": null,
+        "category": "Миксеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/6UKYv2uqtgrBmXBe6qe4q3IlaOtSFS86fcm2kkY3.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 31.7,
+      "base_price": 34990,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 15.3
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "651707",
         "title": "Кофемашина Delonghi ECAM330.80.BXB",
@@ -5167,7 +5200,7 @@
       "fair_discount": 28.6,
       "base_price": 489990,
       "pump_price": null,
-      "value_score": 69,
+      "value_score": 73,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -5201,9 +5234,10 @@
       "fair_discount": 28.2,
       "base_price": 1197990,
       "pump_price": null,
-      "value_score": 74,
-      "is_pick": false,
+      "value_score": 79,
+      "is_pick": true,
       "badges": [
+        "Выбор ИС",
         "Честная скидка"
       ],
       "inflated_gap": -0.2
@@ -5235,7 +5269,7 @@
       "fair_discount": 27.7,
       "base_price": 30366,
       "pump_price": null,
-      "value_score": 67,
+      "value_score": 72,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -5245,44 +5279,9 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000020121",
-        "title": "Монитор Samsung 27″ Odyssey G3 LS27DG302EIXCI",
-        "price": 83912,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/monitoriy-samsung-65-999",
-        "brand": "Samsung",
-        "category": "monitoriy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_999_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-05T20:19:57+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 23.3,
-      "base_price": 109409,
-      "pump_price": null,
-      "value_score": 69,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "653494",
         "title": "Ноутбук Acer Gadget e10 ETBook Plus M16P Core i5-1235U 16GB / SSD 512GB / Intel UHD Graphics / ZL.OTH11.04N / I5165SUN",
-        "price": 309275,
+        "price": 309269,
         "old_price": 399990,
         "url": "https://www.sulpak.kz/g/noutbuki-acer-e10-etbook-plus-m16p-zloth1104n-i5165suw11p",
         "brand": "Acer Gadget",
@@ -5304,7 +5303,7 @@
       "fair_discount": 22.7,
       "base_price": 399990,
       "pump_price": null,
-      "value_score": 52,
+      "value_score": 57,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -5619,38 +5618,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1607026",
-        "title": "Холодильник торговый Бирюса 521RN, White",
-        "price": 240300,
-        "old_price": null,
-        "url": "https://shop.kz/offer/kholodilnik-torgovyy-biryusa-521rn-white/",
-        "brand": "Бирюса",
-        "category": "Холодильники",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/434/oee8jkzefkg8cz11clofa3m8njkyzx16/173007o4.jpg",
-        "mpn": "521RN",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 2403,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 14.4,
-      "base_price": 280600,
-      "pump_price": null,
-      "value_score": 48,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "630034",
         "title": "Планшет Huawei MatePad SE Agassi6-W19DP Hazy Grey",
@@ -5676,7 +5643,7 @@
       "fair_discount": 13.3,
       "base_price": 149890,
       "pump_price": null,
-      "value_score": 48,
+      "value_score": 53,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5810,7 +5777,7 @@
       "fair_discount": 12.2,
       "base_price": 164890,
       "pump_price": null,
-      "value_score": 48,
+      "value_score": 53,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5844,7 +5811,7 @@
       "fair_discount": 12.2,
       "base_price": 164890,
       "pump_price": null,
-      "value_score": 46,
+      "value_score": 51,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5890,7 +5857,7 @@
         "shop": "sulpak",
         "sku": "655034",
         "title": "Планшет Huawei MatePad Air 8/256GB WiFi AG inbox keyboard airy blue",
-        "price": 352514,
+        "price": 352509,
         "old_price": 499890,
         "url": "https://www.sulpak.kz/g/planshetiy-huawei-matepad-air-8-256gb-wifi-ag-inbox-keyboard-airy-blue",
         "brand": "HUAWEI",
@@ -5912,7 +5879,7 @@
       "fair_discount": 11.8,
       "base_price": 399890,
       "pump_price": null,
-      "value_score": 46,
+      "value_score": 50,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5924,7 +5891,7 @@
         "shop": "sulpak",
         "sku": "630035",
         "title": "Планшет Huawei MatePad SE Agassi6-W19DP Crystal Blue",
-        "price": 132936,
+        "price": 132931,
         "old_price": 199890,
         "url": "https://www.sulpak.kz/g/planshetiy-agassi6-w09dp-crystal-blue",
         "brand": "HUAWEI",
@@ -5946,7 +5913,7 @@
       "fair_discount": 11.3,
       "base_price": 149890,
       "pump_price": null,
-      "value_score": 47,
+      "value_score": 52,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5999,29 +5966,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-13T07:23:28+00:00",
-      "item_count": 2802,
+      "last_crawl": "2026-12-13T11:28:23+00:00",
+      "item_count": 2756,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-13T07:23:28+00:00",
-      "item_count": 13154,
+      "last_crawl": "2026-12-13T11:28:23+00:00",
+      "item_count": 13182,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-12T18:20:39+00:00",
-      "item_count": 3449,
-      "status": "warning"
+      "last_crawl": "2026-12-13T11:28:23+00:00",
+      "item_count": 3466,
+      "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-13T07:23:28+00:00",
-      "item_count": 10405,
+      "last_crawl": "2026-12-13T11:28:23+00:00",
+      "item_count": 10397,
       "status": "ok"
     },
     {
@@ -6033,8 +6000,8 @@
     }
   ],
   "stats": {
-    "total_products": 32212,
-    "total_deals": 176,
+    "total_products": 32203,
+    "total_deals": 175,
     "avg_discount": 16.7
   }
 }
