@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:20:24.727175+00:00",
+  "updated_at": "2026-12-13T23:20:25.800909+00:00",
   "deals": [
     {
       "product": {
@@ -135,6 +135,41 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200013496",
+        "title": "Робот-пылесос TEFAL RG 9475 WH",
+        "price": 79990,
+        "old_price": 517990,
+        "url": "https://www.mechta.kz/product/robot-pylesos-tefal-rg-9475-wh/",
+        "brand": "Tefal",
+        "category": "Роботы-пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 85,
+        "image": "https://pi.mdev.kz/94c5c00a-ae78-4ce0-8d48-a9578339996e?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 85,
+      "fair_discount": 30.4,
+      "base_price": 114990,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 54.6
     },
     {
       "product": {
@@ -1681,40 +1716,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "12000077796",
-        "title": "Тепловентилятор TEFAL SE 9420 F0",
-        "price": 40990,
-        "old_price": 103990,
-        "url": "https://www.mechta.kz/product/teploventilyator-tefal-se-9420-f0/",
-        "brand": "Tefal",
-        "category": "Тепловентиляторы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 61,
-        "image": "https://pi.mdev.kz/d3cfbe28-d73a-11e8-a219-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 61,
-      "fair_discount": 0.0,
-      "base_price": 40990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 61.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200014625",
         "title": "Парогенератор PHILIPS PSG 3010/70",
         "price": 69990,
@@ -3041,13 +3042,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-13T21:20:18+00:00",
-      "item_count": 8110,
+      "last_crawl": "2026-12-13T23:20:10+00:00",
+      "item_count": 8113,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8110,
+    "total_products": 8113,
     "total_deals": 88,
     "avg_discount": 46.8
   }
