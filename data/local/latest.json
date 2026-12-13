@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:21:48.660097+00:00",
+  "updated_at": "2026-12-13T21:20:24.727175+00:00",
   "deals": [
     {
       "product": {
@@ -3035,54 +3035,20 @@
         "Рисованная?"
       ],
       "inflated_gap": 35.9
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200024350",
-        "title": "Планшет HUAWEI MatePad SE 11\" WIFI 8GB/128GB Nebula Gray (Agassi6-W19D)",
-        "price": 109990,
-        "old_price": 189990,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-se-11-wifi-8gb128gb-nebula-gray-agassi6-w19d/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 42,
-        "image": "https://pi.mdev.kz/c8d08f14-da10-4d05-b7e6-f429c31b8fb1?w=400",
-        "mpn": "AGASSI6-W19D",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-10-14T11:22:44+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 42,
-      "fair_discount": 8.3,
-      "base_price": 119890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 42.0
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-13T19:21:23+00:00",
+      "last_crawl": "2026-12-13T21:20:18+00:00",
       "item_count": 8110,
       "status": "ok"
     }
   ],
   "stats": {
     "total_products": 8110,
-    "total_deals": 89,
+    "total_deals": 88,
     "avg_discount": 46.8
   }
 }
