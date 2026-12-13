@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:21:20.527199+00:00",
+  "updated_at": "2026-12-13T11:08:57.768653+00:00",
   "deals": [
     {
       "product": {
@@ -35,6 +35,38 @@
         "Честная скидка"
       ],
       "inflated_gap": 13.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000001948",
+        "title": "Кондиционер MIDEA MSAG-09HRN1 с инсталляцией",
+        "price": 49990,
+        "old_price": 169990,
+        "url": "https://www.mechta.kz/product/kondicioner-midea-msag-09hrn1-s-installyaciey/",
+        "brand": "Midea",
+        "category": "Кондиционеры (сплит-системы)",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 71,
+        "image": "https://pi.mdev.kz/733fbbf4-7b37-11eb-a23a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-13T11:08:32+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 71,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -1453,7 +1485,7 @@
         "category": "Электрогрили",
         "group": "kitchen",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": "осталось мало",
         "discount_pct": 62,
         "image": "https://pi.mdev.kz/7957a1fc-185f-11ed-a24a-005056b6dbd7?w=400",
         "mpn": null,
@@ -1679,40 +1711,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 61.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200016028",
-        "title": "Аэрогриль MIDEA MF-CY110A",
-        "price": 79990,
-        "old_price": 199990,
-        "url": "https://www.mechta.kz/product/aerogril-midea-mf-cy110a/",
-        "brand": "Midea",
-        "category": "Аэрогрили",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 60,
-        "image": "https://pi.mdev.kz/cb20961e-7e9e-4181-8126-8b47a6c505ed?w=400",
-        "mpn": null,
-        "rating": 4.5,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 60,
-      "fair_discount": 0.0,
-      "base_price": 79990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 60.0
     },
     {
       "product": {
@@ -2131,41 +2129,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018764",
-        "title": "Смартфон HONOR X6c (6/128GB) Midnight Black",
-        "price": 49990,
-        "old_price": 99990,
-        "url": "https://www.mechta.kz/product/smartfon-honor-x6c-6128gb-midnight-black/",
-        "brand": "Honor",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 50,
-        "image": "https://pi.mdev.kz/f406f1a2-10a2-4ad4-85f3-aec60d1a804a?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 50,
-      "fair_discount": 44.4,
-      "base_price": 89990,
-      "pump_price": 99990,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 5.6
     },
     {
       "product": {
@@ -2915,7 +2878,7 @@
         "category": "Смартфоны",
         "group": "phones",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": "на витрине",
         "discount_pct": 52,
         "image": "https://pi.mdev.kz/8d94c7a7-92f0-4eeb-9c92-3fe21c02824f?w=400",
         "mpn": "TAYLOR-L49E",
@@ -3112,14 +3075,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-12T19:21:03+00:00",
-      "item_count": 8131,
+      "last_crawl": "2026-12-13T11:08:32+00:00",
+      "item_count": 8121,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8131,
-    "total_deals": 90,
+    "total_products": 8121,
+    "total_deals": 89,
     "avg_discount": 46.8
   }
 }
