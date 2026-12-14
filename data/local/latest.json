@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:20:41.649075+00:00",
+  "updated_at": "2026-12-14T10:19:12.288071+00:00",
   "deals": [
     {
       "product": {
@@ -558,7 +558,7 @@
         "category": "Блендеры погружные",
         "group": "kitchen",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": "осталось мало",
         "discount_pct": 67,
         "image": "https://pi.mdev.kz/7771b28f-9a5e-4003-a1e1-97cf9a697f5f?w=400",
         "mpn": null,
@@ -2134,41 +2134,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200026438",
-        "title": "Ноутбук ACER Gadget ETBook Plus M16P/16 WUXGA/Core i5 1235U 1.3 Ghz/16/SSD512/Dos",
-        "price": 239990,
-        "old_price": 419990,
-        "url": "https://www.mechta.kz/product/noutbuk-acer-gadget-etbook-plus-m16p16-wuxgacore-i5-1235u-1dot3-ghz16ssd512dos/",
-        "brand": "Acer Gadget",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 43,
-        "image": "https://pi.mdev.kz/6dd91a30-4cdc-4d02-baee-8eabef52f980?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-06T11:22:51+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 43,
-      "fair_discount": 40.0,
-      "base_price": 399990,
-      "pump_price": null,
-      "value_score": 88,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200017990",
         "title": "Смартфон HONOR Magic V3 (12/512GB) Black",
         "price": 499990,
@@ -2697,6 +2662,42 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200021227",
+        "title": "Монитор Samsung LS24F330EAIXCI 24 FHD/VA/5ms/100Hz",
+        "price": 24980,
+        "old_price": 49990,
+        "url": "https://www.mechta.kz/product/monitor-samsung-ls24f330eaixci-24-fhdva5ms100hz/",
+        "brand": "Samsung",
+        "category": "Мониторы",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/c234b9e1-3f31-444c-9fcd-f21f9f8620d4?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 16.7,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 33.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200019696",
         "title": "Смартфон HUAWEI Pura 80 PRO 12/512 Red (LMR-LX9)",
         "price": 329990,
@@ -3036,20 +3037,90 @@
         "Рисованная?"
       ],
       "inflated_gap": 35.9
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200019719",
+        "title": "Монитор Samsung Odyssey G5 LS32FG512EIXCI 32 WQHD/VA/1ms/180Hz",
+        "price": 79980,
+        "old_price": 154990,
+        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g5-ls32fg512eixci-32-wqhdva1ms180hz/",
+        "brand": "Samsung",
+        "category": "Мониторы",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 48,
+        "image": "https://pi.mdev.kz/736a7984-9b37-4f94-8cf8-22a632be481a?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 48,
+      "fair_discount": 11.1,
+      "base_price": 89980,
+      "pump_price": null,
+      "value_score": 47,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 36.9
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200002166",
+        "title": "Монитор Samsung Odyssey G4 LS25BG400EIXCI 25 FHD/IPS/1ms/240Hz",
+        "price": 59980,
+        "old_price": 119990,
+        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g4-ls25bg400eixci-25-fhdips1ms240hz/",
+        "brand": "Samsung",
+        "category": "Мониторы",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/4f47a89e-3f03-11ed-a24a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 7.7,
+      "base_price": 64980,
+      "pump_price": null,
+      "value_score": 43,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 42.3
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-14T01:20:15+00:00",
-      "item_count": 8113,
+      "last_crawl": "2026-12-14T10:18:47+00:00",
+      "item_count": 8123,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8113,
-    "total_deals": 88,
-    "avg_discount": 46.8
+    "total_products": 8123,
+    "total_deals": 90,
+    "avg_discount": 47.1
   }
 }
