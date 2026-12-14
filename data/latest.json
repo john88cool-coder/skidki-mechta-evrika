@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:35:09.359272+00:00",
+  "updated_at": "2026-12-14T17:41:33.211112+00:00",
   "deals": [
     {
       "product": {
@@ -335,7 +335,7 @@
       "signal": "deal",
       "drop_pct": 63,
       "fair_discount": 0.0,
-      "base_price": 19297,
+      "base_price": 19477,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -2240,7 +2240,7 @@
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 164736,
+      "base_price": 164737,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -2993,6 +2993,41 @@
       "value_score": 35,
       "is_pick": false,
       "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "45067",
+        "title": "Смартфон Samsung Galaxy A17 128GB Black (SM-A175FZKCSKZ)",
+        "price": 69990,
+        "old_price": 139990,
+        "url": "https://evrika.com/catalog/smartfon-samsung-galaxy-a17-128gb-black-sm-a175fzkcskz/p45067",
+        "brand": "Samsung",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/4JA8TscCxqjeoeJ2TVUx3o9fENRc7yRpVZPIT5Ru.jpg.webp",
+        "mpn": "SM-A175FZKCSKZ",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-25T15:24:01+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 69990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 50.0
@@ -4738,40 +4773,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "633300",
-        "title": "Чайник Moulinex BY6R5130",
-        "price": 22990,
-        "old_price": 43990,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-moulinex-by6r5130",
-        "brand": "Moulinex",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 48,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_952_0_1_4LmCZT_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 88,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 22990,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5146,41 +5147,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "621668",
-        "title": "Гарнитура Razer Kaira for PlayStation - White",
-        "price": 37429,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-razer-83-2335",
-        "brand": "Razer",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2335_2_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-11T10:33:53+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 35.5,
-      "base_price": 57990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -6257,6 +6223,38 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "621668",
+        "title": "Гарнитура Razer Kaira for PlayStation - White",
+        "price": 37363,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-razer-83-2335",
+        "brand": "Razer",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2335_2_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-11T10:33:53+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 14.1,
+      "base_price": 43507,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "922938",
         "title": "Обогреватель SVC OH-2500-11",
@@ -6499,29 +6497,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-14T14:34:54+00:00",
-      "item_count": 2789,
+      "last_crawl": "2026-12-14T17:41:19+00:00",
+      "item_count": 2792,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-14T14:34:54+00:00",
+      "last_crawl": "2026-12-14T17:41:19+00:00",
       "item_count": 13176,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-14T14:34:54+00:00",
-      "item_count": 3462,
+      "last_crawl": "2026-12-14T17:41:19+00:00",
+      "item_count": 3484,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-14T14:34:54+00:00",
-      "item_count": 10432,
+      "last_crawl": "2026-12-14T17:41:19+00:00",
+      "item_count": 10426,
       "status": "ok"
     },
     {
@@ -6533,7 +6531,7 @@
     }
   ],
   "stats": {
-    "total_products": 32261,
+    "total_products": 32280,
     "total_deals": 190,
     "avg_discount": 20.0
   }
