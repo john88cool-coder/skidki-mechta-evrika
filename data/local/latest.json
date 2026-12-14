@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:19:12.288071+00:00",
+  "updated_at": "2026-12-14T11:24:44.093872+00:00",
   "deals": [
     {
       "product": {
@@ -2707,7 +2707,7 @@
         "category": "Смартфоны",
         "group": "phones",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": null,
         "discount_pct": 42,
         "image": "https://pi.mdev.kz/0a96f789-8c31-49fe-90e6-a4853d0d7da8?w=400",
         "mpn": "LMR-LX9",
@@ -2722,7 +2722,7 @@
       "fair_discount": 15.4,
       "base_price": 389890,
       "pump_price": null,
-      "value_score": 50,
+      "value_score": 56,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -3113,13 +3113,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-14T10:18:47+00:00",
-      "item_count": 8123,
+      "last_crawl": "2026-12-14T11:23:35+00:00",
+      "item_count": 8132,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8123,
+    "total_products": 8132,
     "total_deals": 90,
     "avg_discount": 47.1
   }
