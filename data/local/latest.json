@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:24:44.093872+00:00",
+  "updated_at": "2026-12-14T13:22:58.887898+00:00",
   "deals": [
     {
       "product": {
@@ -135,6 +135,76 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000080520",
+        "title": "Массажер BORK D604 для рук",
+        "price": 29990,
+        "old_price": 88090,
+        "url": "https://www.mechta.kz/product/massajer-bork-d604-dlya-ruk/",
+        "brand": "BORK",
+        "category": "Массажёры",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 66,
+        "image": "https://pi.mdev.kz/20c97617-9c49-4acc-becd-5f497e735357?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 66,
+      "fair_discount": 66.0,
+      "base_price": 88090,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "26260002553",
+        "title": "Массажер BORK D610 для шеи",
+        "price": 49990,
+        "old_price": 128090,
+        "url": "https://www.mechta.kz/product/massajer-bork-d610-dlya-shei/",
+        "brand": "BORK",
+        "category": "Массажёры",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 61,
+        "image": "https://pi.mdev.kz/d83fd41e-f4c1-4305-a777-08bf60737aa6?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 61,
+      "fair_discount": 61.0,
+      "base_price": 128090,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -1086,15 +1156,15 @@
       },
       "signal": "deal",
       "drop_pct": 65,
-      "fair_discount": 12.0,
-      "base_price": 249990,
+      "fair_discount": 0.0,
+      "base_price": 219990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 53.0
+      "inflated_gap": 65.0
     },
     {
       "product": {
@@ -1428,16 +1498,15 @@
       },
       "signal": "deal",
       "drop_pct": 62,
-      "fair_discount": 30.0,
-      "base_price": 199990,
+      "fair_discount": 0.0,
+      "base_price": 139990,
       "pump_price": null,
-      "value_score": 76,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 32.0
+      "inflated_gap": 62.0
     },
     {
       "product": {
@@ -1648,74 +1717,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200016905",
-        "title": "Вертикальный пылесос MIDEA P7 Flex",
-        "price": 54990,
-        "old_price": 139990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-midea-p7-flex/",
-        "brand": "Midea",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 61,
-        "image": "https://pi.mdev.kz/4609d732-61bf-4b45-812b-ef3e2f8186a2?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 61,
-      "fair_discount": 8.3,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 61.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200016027",
-        "title": "Аэрогриль MIDEA MF-CY80SA2",
-        "price": 54990,
-        "old_price": 139990,
-        "url": "https://www.mechta.kz/product/aerogril-midea-mf-cy80sa2/",
-        "brand": "Midea",
-        "category": "Аэрогрили",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 61,
-        "image": "https://pi.mdev.kz/4eb4adaa-9f7c-4c68-ab15-704c536a27d2?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 61,
-      "fair_discount": 0.0,
-      "base_price": 54990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 61.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200014625",
         "title": "Парогенератор PHILIPS PSG 3010/70",
         "price": 69990,
@@ -1741,6 +1742,41 @@
       "base_price": 169990,
       "pump_price": null,
       "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012182",
+        "title": "Электрическая зубная щетка BORK F551 gg",
+        "price": 49990,
+        "old_price": 113090,
+        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-bork-f551-gg/",
+        "brand": "BORK",
+        "category": "Электрические зубные щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 56,
+        "image": "https://pi.mdev.kz/a5c30d4c-26eb-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 56,
+      "fair_discount": 55.8,
+      "base_price": 113090,
+      "pump_price": null,
+      "value_score": 80,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -1958,6 +1994,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200011064",
+        "title": "Фен BORK F730 GR (LE)",
+        "price": 99990,
+        "old_price": 197090,
+        "url": "https://www.mechta.kz/product/fen-bork-f730-gr-le/",
+        "brand": "BORK",
+        "category": "Фены",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 49,
+        "image": "https://pi.mdev.kz/35f6c939-f6fb-11ee-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 49,
+      "fair_discount": 49.3,
+      "base_price": 197090,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200004950",
         "title": "Парогенератор PHILIPS PSG 8050/30",
         "price": 229990,
@@ -2130,6 +2201,41 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200014460",
+        "title": "Массажер BORK D604 ch (для рук)",
+        "price": 50050,
+        "old_price": 90090,
+        "url": "https://www.mechta.kz/product/massajer-bork-d604-ch-dlya-ruk/",
+        "brand": "BORK",
+        "category": "Массажёры",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 44,
+        "image": "https://pi.mdev.kz/f8e6f3e2-3a06-4628-99bd-89d2f90d63f4?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 44,
+      "fair_discount": 44.4,
+      "base_price": 90090,
+      "pump_price": null,
+      "value_score": 86,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
     },
     {
       "product": {
@@ -3003,124 +3109,20 @@
         "Рисованная?"
       ],
       "inflated_gap": 35.9
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200020965",
-        "title": "Смартфон HUAWEI Nova 14 12/256 White (Taylor-L49D)",
-        "price": 129990,
-        "old_price": 248990,
-        "url": "https://www.mechta.kz/product/smartfon-huawei-nova-14-12256-white-taylor-l49d/",
-        "brand": "Huawei",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 48,
-        "image": "https://pi.mdev.kz/e4d30445-06a8-43c7-ab85-ed65aacf4511?w=400",
-        "mpn": "TAYLOR-L49D",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 48,
-      "fair_discount": 12.1,
-      "base_price": 147890,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 35.9
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200019719",
-        "title": "Монитор Samsung Odyssey G5 LS32FG512EIXCI 32 WQHD/VA/1ms/180Hz",
-        "price": 79980,
-        "old_price": 154990,
-        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g5-ls32fg512eixci-32-wqhdva1ms180hz/",
-        "brand": "Samsung",
-        "category": "Мониторы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 48,
-        "image": "https://pi.mdev.kz/736a7984-9b37-4f94-8cf8-22a632be481a?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 48,
-      "fair_discount": 11.1,
-      "base_price": 89980,
-      "pump_price": null,
-      "value_score": 47,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 36.9
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200002166",
-        "title": "Монитор Samsung Odyssey G4 LS25BG400EIXCI 25 FHD/IPS/1ms/240Hz",
-        "price": 59980,
-        "old_price": 119990,
-        "url": "https://www.mechta.kz/product/monitor-samsung-odyssey-g4-ls25bg400eixci-25-fhdips1ms240hz/",
-        "brand": "Samsung",
-        "category": "Мониторы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 50,
-        "image": "https://pi.mdev.kz/4f47a89e-3f03-11ed-a24a-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 50,
-      "fair_discount": 7.7,
-      "base_price": 64980,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 42.3
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-14T11:23:35+00:00",
-      "item_count": 8132,
+      "last_crawl": "2026-12-14T13:22:44+00:00",
+      "item_count": 8131,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8132,
+    "total_products": 8131,
     "total_deals": 90,
-    "avg_discount": 47.1
+    "avg_discount": 47.7
   }
 }
