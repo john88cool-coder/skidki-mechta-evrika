@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:40:05.642706+00:00",
+  "updated_at": "2026-12-14T23:40:11.142203+00:00",
   "deals": [
     {
       "product": {
@@ -5324,6 +5324,40 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "47236",
+        "title": "Мышь игровая беспроводная Logitech G PRO X SUPERLIGHT 2c - White (910-007538)",
+        "price": 69990,
+        "old_price": 99990,
+        "url": "https://evrika.com/catalog/mysh-igrovaya-besprovodnaya-logitech-g-pro-x-superlight-2c-white-910-007538/p47236",
+        "brand": "Logitech",
+        "category": "Компьютерные мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 30,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/nA3ce9Hp1Aw2YZlKyevXhSpPa2l6kd4KRGqkoQaU.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 30,
+      "fair_discount": 26.3,
+      "base_price": 94990,
+      "pump_price": null,
+      "value_score": 69,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 3.7
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "3000020121",
         "title": "Монитор Samsung 27″ Odyssey G3 LS27DG302EIXCI",
@@ -6223,6 +6257,38 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "621668",
+        "title": "Гарнитура Razer Kaira for PlayStation - White",
+        "price": 37286,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-razer-83-2335",
+        "brand": "Razer",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2335_2_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-11T10:33:53+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 14.3,
+      "base_price": 43485,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "922938",
         "title": "Обогреватель SVC OH-2500-11",
@@ -6397,28 +6463,28 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-14T21:39:47+00:00",
-      "item_count": 2790,
+      "last_crawl": "2026-12-14T23:39:57+00:00",
+      "item_count": 2789,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-14T21:39:47+00:00",
-      "item_count": 13118,
+      "last_crawl": "2026-12-14T23:39:57+00:00",
+      "item_count": 13146,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-14T21:39:47+00:00",
-      "item_count": 3471,
+      "last_crawl": "2026-12-14T23:39:57+00:00",
+      "item_count": 3502,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-14T21:39:47+00:00",
+      "last_crawl": "2026-12-14T23:39:57+00:00",
       "item_count": 10426,
       "status": "ok"
     },
@@ -6431,8 +6497,8 @@
     }
   ],
   "stats": {
-    "total_products": 32207,
-    "total_deals": 187,
+    "total_products": 32265,
+    "total_deals": 189,
     "avg_discount": 20.0
   }
 }
