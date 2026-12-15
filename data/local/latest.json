@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:25:27.734722+00:00",
+  "updated_at": "2026-12-15T17:08:21.873512+00:00",
   "deals": [
     {
       "product": {
@@ -2481,42 +2481,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "30000001391",
-        "title": "Холодильник Samsung RB 38 T7762SA",
-        "price": 279990,
-        "old_price": 449990,
-        "url": "https://www.mechta.kz/product/holodilnik-samsung-rb-38-t7762sa/",
-        "brand": "Samsung",
-        "category": "Холодильники",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 38,
-        "image": "https://pi.mdev.kz/188d444b-2e86-4583-9910-2b3cb3770b1e?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 37.8,
-      "base_price": 449990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200017990",
         "title": "Смартфон HONOR Magic V3 (12/512GB) Black",
         "price": 499990,
@@ -3092,6 +3056,41 @@
         "stock_note": null,
         "discount_pct": 44,
         "image": "https://pi.mdev.kz/dfc0a1d2-0286-4d57-acc5-fb0cb2e03b93?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-17T05:57:28+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 44,
+      "fair_discount": 33.3,
+      "base_price": 29990,
+      "pump_price": 35990,
+      "value_score": 91,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 10.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200025645",
+        "title": "Чехол для телефона APPLE iPhone 18 Pro Silicone Case with MagSafe - Navy Blue (MK8X4ZM/A)",
+        "price": 19990,
+        "old_price": 35990,
+        "url": "https://www.mechta.kz/product/chehol-dlya-telefona-apple-iphone-18-pro-silicone-case-with-magsafe---navy-blue-mk8x4zma/",
+        "brand": "Apple",
+        "category": "Чехлы для телефонов",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 44,
+        "image": "https://pi.mdev.kz/d221bb86-4fcd-485b-9715-df3195301410?w=400",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
