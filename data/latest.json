@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:53:57.127360+00:00",
+  "updated_at": "2026-12-15T07:41:24.989458+00:00",
   "deals": [
     {
       "product": {
@@ -236,40 +236,6 @@
       "base_price": 17990,
       "pump_price": null,
       "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 65.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "296297",
-        "title": "Компьютер Neo Office A09 (AR5 5500GT/16/SSD 1TB/NOMAD NMD-C6013)",
-        "price": 260990,
-        "old_price": 754990,
-        "url": "https://www.technodom.kz/p/kompyuter-neo-office-a09-ar5-5500gt16ssd-1tbnomad-nmd-c6013-296297",
-        "brand": "Neo",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 65,
-        "image": "https://api.technodom.kz/f3/api/v1/images/296297_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 13049,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 65,
-      "fair_discount": 0.0,
-      "base_price": 260990,
-      "pump_price": null,
-      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4534,6 +4500,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "283246",
+        "title": "Насадка аэрогриль Tefal EY-150830 для мультиварки CY-912832",
+        "price": 35990,
+        "old_price": 70990,
+        "url": "https://www.technodom.kz/p/nasadka-aerogril-tefal-ey-150830-dlya-multivarki-cy-912832-283246",
+        "brand": "Tefal",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 49,
+        "image": "https://api.technodom.kz/f3/api/v1/images/nasadka_aerogril_tefal_ey_150830_dlya_multivarki_cy_912832_283246_01.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": 1799,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": 0.0,
+      "base_price": 35990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "25146",
         "title": "Мультиварка Tefal RK321A32",
@@ -5184,6 +5184,74 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000039666",
+        "title": "Наушники Baseus Bass BH1 NC White (A0203702)",
+        "price": 16990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-baseus-83-3772",
+        "brand": "Baseus",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3772_0_6_aCNsWT_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 32.0,
+      "base_price": 24990,
+      "pump_price": null,
+      "value_score": 79,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "657192",
+        "title": "Наушники Baseus Bass BH1 NC White (A0203702) A0203702",
+        "price": 16990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-baseus-a0203702",
+        "brand": "Baseus",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4654_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-13T16:22:56+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 32.0,
+      "base_price": 24990,
+      "pump_price": null,
+      "value_score": 79,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "42797",
         "title": "Миксер Ardesto KSTM-8043",
@@ -5354,6 +5422,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 3.7
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "36632",
+        "title": "Карта памяти Kingston Canvas Go! Plus (SDCS2/256GBSP)",
+        "price": 24490,
+        "old_price": 32990,
+        "url": "https://evrika.com/catalog/karta-pamyati-kingston-canvas-go-plus-sdcs2256gbsp/p36632",
+        "brand": null,
+        "category": "Карты памяти",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/PEi61Cgx8X7z0RjaY2HKCycPgwZLfAbLEQ7tINFC.jpg.webp",
+        "mpn": "SDCS2/256GBSP",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 25.8,
+      "base_price": 32990,
+      "pump_price": null,
+      "value_score": 69,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
     },
     {
       "product": {
@@ -6086,6 +6188,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "642308",
+        "title": "Смарт часы HUAWEI Watch GT 6 (41mm) Gold Konsu-B19M",
+        "price": 119990,
+        "old_price": 175890,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-gt-6-41mm-gold-konsu-b19m",
+        "brand": "HUAWEI",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 32,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2235_0_1_TGlUNs_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 34,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 19.9,
+      "base_price": 149890,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 20.9
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "295651",
         "title": "Монитор 24,5\" MSI PRO MP253 IPS 1920x1080 16:9 100Гц (HDMI+DP)",
@@ -6151,6 +6287,74 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.5
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "647826",
+        "title": "Холодильник ARG WRF135F",
+        "price": 89590,
+        "old_price": 129990,
+        "url": "https://www.sulpak.kz/g/holodilniki-arg-wrf135f",
+        "brand": "ARG",
+        "category": "holodilniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 31,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_5280_0_1_zOmFOj_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 21,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 18.5,
+      "base_price": 109990,
+      "pump_price": null,
+      "value_score": 53,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 12.5
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000008850",
+        "title": "Машинка для стрижки Remington HC5155",
+        "price": 15208,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/mashinki-dlya-strizhki-remington-28-308",
+        "brand": "Remington",
+        "category": "strizhka_volos",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_28_308_3_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 17.3,
+      "base_price": 18389,
+      "pump_price": null,
+      "value_score": 53,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -6259,7 +6463,7 @@
         "shop": "sulpak",
         "sku": "621668",
         "title": "Гарнитура Razer Kaira for PlayStation - White",
-        "price": 37275,
+        "price": 37220,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-razer-83-2335",
         "brand": "Razer",
@@ -6279,7 +6483,7 @@
       "signal": "drop",
       "drop_pct": null,
       "fair_discount": 14.3,
-      "base_price": 43485,
+      "base_price": 43441,
       "pump_price": null,
       "value_score": 48,
       "is_pick": false,
@@ -6415,6 +6619,38 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000035462",
+        "title": "Монитор iiyama 15.6\" ProLite T1624MSC-B1",
+        "price": 166048,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1152",
+        "brand": "Iiyama",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1152_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 7.6,
+      "base_price": 179723,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     }
   ],
   "shops": [
@@ -6428,29 +6664,29 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-15T05:53:44+00:00",
-      "item_count": 2781,
+      "last_crawl": "2026-12-15T07:41:10+00:00",
+      "item_count": 2784,
       "status": "ok"
     },
     {
       "name": "shopkz",
       "label": "Shop.kz",
-      "last_crawl": "2026-12-15T05:53:44+00:00",
-      "item_count": 13205,
+      "last_crawl": "2026-12-15T07:41:10+00:00",
+      "item_count": 13181,
       "status": "ok"
     },
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-15T01:40:08+00:00",
-      "item_count": 3507,
+      "last_crawl": "2026-12-15T07:41:10+00:00",
+      "item_count": 3501,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-15T05:53:44+00:00",
-      "item_count": 10421,
+      "last_crawl": "2026-12-15T07:41:10+00:00",
+      "item_count": 10414,
       "status": "ok"
     },
     {
@@ -6462,8 +6698,8 @@
     }
   ],
   "stats": {
-    "total_products": 32316,
-    "total_deals": 188,
+    "total_products": 32282,
+    "total_deals": 195,
     "avg_discount": 20.0
   }
 }
