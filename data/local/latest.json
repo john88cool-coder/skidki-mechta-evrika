@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:21:08.636980+00:00",
+  "updated_at": "2026-12-15T23:20:58.603266+00:00",
   "deals": [
     {
       "product": {
@@ -471,15 +471,15 @@
       },
       "signal": "deal",
       "drop_pct": 70,
-      "fair_discount": 10.0,
-      "base_price": 99990,
+      "fair_discount": 0.0,
+      "base_price": 89990,
       "pump_price": null,
-      "value_score": 42,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 60.0
+      "inflated_gap": 70.0
     },
     {
       "product": {
@@ -675,15 +675,15 @@
       },
       "signal": "deal",
       "drop_pct": 68,
-      "fair_discount": 14.3,
-      "base_price": 139990,
+      "fair_discount": 0.0,
+      "base_price": 119990,
       "pump_price": null,
-      "value_score": 48,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 53.7
+      "inflated_gap": 68.0
     },
     {
       "product": {
@@ -950,15 +950,15 @@
       },
       "signal": "deal",
       "drop_pct": 66,
-      "fair_discount": 7.7,
-      "base_price": 129990,
+      "fair_discount": 0.0,
+      "base_price": 119990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 58.3
+      "inflated_gap": 66.0
     },
     {
       "product": {
@@ -984,8 +984,8 @@
       },
       "signal": "deal",
       "drop_pct": 66,
-      "fair_discount": 13.0,
-      "base_price": 229990,
+      "fair_discount": 0.0,
+      "base_price": 199990,
       "pump_price": null,
       "value_score": 29,
       "is_pick": false,
@@ -1053,16 +1053,15 @@
       },
       "signal": "deal",
       "drop_pct": 65,
-      "fair_discount": 16.7,
-      "base_price": 179990,
-      "pump_price": 199990,
-      "value_score": 46,
+      "fair_discount": 0.0,
+      "base_price": 149990,
+      "pump_price": null,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 48.3
+      "inflated_gap": 65.0
     },
     {
       "product": {
@@ -1088,16 +1087,15 @@
       },
       "signal": "deal",
       "drop_pct": 65,
-      "fair_discount": 22.2,
-      "base_price": 89990,
+      "fair_discount": 0.0,
+      "base_price": 69990,
       "pump_price": null,
-      "value_score": 62,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 42.8
+      "inflated_gap": 65.0
     },
     {
       "product": {
@@ -1123,15 +1121,15 @@
       },
       "signal": "deal",
       "drop_pct": 65,
-      "fair_discount": 12.5,
-      "base_price": 159990,
+      "fair_discount": 0.0,
+      "base_price": 139990,
       "pump_price": null,
-      "value_score": 45,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 52.5
+      "inflated_gap": 65.0
     },
     {
       "product": {
@@ -1157,15 +1155,15 @@
       },
       "signal": "deal",
       "drop_pct": 65,
-      "fair_discount": 11.1,
-      "base_price": 89990,
+      "fair_discount": 0.0,
+      "base_price": 79990,
       "pump_price": null,
-      "value_score": 43,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 53.9
+      "inflated_gap": 65.0
     },
     {
       "product": {
@@ -1364,15 +1362,15 @@
       },
       "signal": "deal",
       "drop_pct": 64,
-      "fair_discount": 10.7,
-      "base_price": 279990,
+      "fair_discount": 0.0,
+      "base_price": 249990,
       "pump_price": null,
-      "value_score": 43,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 53.3
+      "inflated_gap": 64.0
     },
     {
       "product": {
@@ -3117,7 +3115,7 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-15T21:20:43+00:00",
+      "last_crawl": "2026-12-15T23:20:40+00:00",
       "item_count": 8118,
       "status": "ok"
     }
