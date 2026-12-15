@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:57:51.146812+00:00",
+  "updated_at": "2026-12-15T12:30:19.981429+00:00",
   "deals": [
     {
       "product": {
@@ -5632,6 +5632,40 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "48441",
+        "title": "МФУ струйное Epson L3356",
+        "price": 100990,
+        "old_price": 136990,
+        "url": "https://evrika.com/catalog/mfu-struynoe-epson-l3356/p48441",
+        "brand": null,
+        "category": "МФУ",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/AcZhv0S6Vhh7QWEffvYYli6qQg42SGg2MMCXztRU.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 22.3,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 3.7
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "49399",
         "title": "Ноутбук Lenovo LOQ 15IRH11E 15.3/Core 5-205H/8GB/512GB SSD/RTX3050 4GB/Win11",
         "price": 479990,
@@ -6636,7 +6670,7 @@
         "shop": "sulpak",
         "sku": "621668",
         "title": "Гарнитура Razer Kaira for PlayStation - White",
-        "price": 37143,
+        "price": 37132,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-razer-83-2335",
         "brand": "Razer",
@@ -6805,8 +6839,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-15T11:57:36+00:00",
-      "item_count": 2783,
+      "last_crawl": "2026-12-15T12:30:10+00:00",
+      "item_count": 2781,
       "status": "ok"
     },
     {
@@ -6819,15 +6853,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-15T11:57:36+00:00",
-      "item_count": 3473,
+      "last_crawl": "2026-12-15T12:30:10+00:00",
+      "item_count": 3468,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-15T11:57:36+00:00",
-      "item_count": 10413,
+      "last_crawl": "2026-12-15T12:30:10+00:00",
+      "item_count": 10423,
       "status": "ok"
     },
     {
@@ -6839,8 +6873,8 @@
     }
   ],
   "stats": {
-    "total_products": 32282,
-    "total_deals": 199,
+    "total_products": 32285,
+    "total_deals": 200,
     "avg_discount": 20.0
   }
 }
