@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:21:54.262453+00:00",
+  "updated_at": "2026-12-15T07:22:37.888089+00:00",
   "deals": [
     {
       "product": {
@@ -2343,6 +2343,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200027162",
+        "title": "Аэрогриль BRAUN HF 5075IBK",
+        "price": 79990,
+        "old_price": 134990,
+        "url": "https://www.mechta.kz/product/aerogril-braun-hf-5075ibk/",
+        "brand": "Braun",
+        "category": "Аэрогрили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/6200bf26-8526-4f9e-b56a-c4520a3f6596?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-11T07:22:22+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 40.7,
+      "base_price": 134990,
+      "pump_price": null,
+      "value_score": 95,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200008518",
         "title": "Парогенератор PHILIPS PSG 7030/20",
         "price": 199990,
@@ -2835,6 +2870,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200018795",
+        "title": "Утюг BRAUN SI 5225 PU",
+        "price": 30990,
+        "old_price": 57990,
+        "url": "https://www.mechta.kz/product/utyug-braun-si-5225-pu/",
+        "brand": "Braun",
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/c4dd3831-30b4-435a-9528-4ad17591b92c?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 14,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 34.0,
+      "base_price": 46990,
+      "pump_price": null,
+      "value_score": 82,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 13.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200012125",
         "title": "Фен Laifen SE Lite Purple",
         "price": 19930,
@@ -3041,83 +3111,13 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 10.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200025645",
-        "title": "Чехол для телефона APPLE iPhone 18 Pro Silicone Case with MagSafe - Navy Blue (MK8X4ZM/A)",
-        "price": 19990,
-        "old_price": 35990,
-        "url": "https://www.mechta.kz/product/chehol-dlya-telefona-apple-iphone-18-pro-silicone-case-with-magsafe---navy-blue-mk8x4zma/",
-        "brand": "Apple",
-        "category": "Чехлы для телефонов",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 44,
-        "image": "https://pi.mdev.kz/d221bb86-4fcd-485b-9715-df3195301410?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-17T05:57:28+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 33.3,
-      "base_price": 29990,
-      "pump_price": 35990,
-      "value_score": 91,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 10.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200025646",
-        "title": "Чехол для телефона APPLE iPhone 18 Pro Silicone Case with MagSafe - Black (MK8Y4ZM/A)",
-        "price": 19990,
-        "old_price": 35990,
-        "url": "https://www.mechta.kz/product/chehol-dlya-telefona-apple-iphone-18-pro-silicone-case-with-magsafe---black-mk8y4zma/",
-        "brand": "Apple",
-        "category": "Чехлы для телефонов",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 44,
-        "image": "https://pi.mdev.kz/e83aee7c-557d-4bfe-9f93-003dd65ae0d6?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-17T05:57:28+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 33.3,
-      "base_price": 29990,
-      "pump_price": 35990,
-      "value_score": 91,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 10.7
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-15T05:21:41+00:00",
+      "last_crawl": "2026-12-15T07:21:42+00:00",
       "item_count": 8129,
       "status": "ok"
     }
