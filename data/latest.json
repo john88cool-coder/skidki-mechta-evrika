@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:51:23.207452+00:00",
+  "updated_at": "2026-12-15T21:52:23.476587+00:00",
   "deals": [
     {
       "product": {
@@ -862,6 +862,41 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "640230",
+        "title": "OLED телевизор Samsung QE77S85FAEXCE",
+        "price": 944990,
+        "old_price": 2299990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe77s85faexce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 59,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20452_0_6_GxvTCk_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 19,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T12:04:05+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 59,
+      "fair_discount": 0.0,
+      "base_price": 1349990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 59.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "640210",
         "title": "Neo QLED телевизор Samsung 8K QE75QN900FUXCE",
         "price": 1399990,
@@ -1341,6 +1376,41 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "640215",
+        "title": "Neo QLED телевизор Samsung QE75QN90FAUXCE",
+        "price": 1224990,
+        "old_price": 2879990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe75qn90fauxce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 57,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20437_0_1_w23aqV_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 57,
+      "fair_discount": 0.0,
+      "base_price": 1749990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 57.0
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "271150",
         "title": "Блендер стационарный AENO ATB-0001",
@@ -1607,7 +1677,7 @@
       "fair_discount": 0.0,
       "base_price": 16990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1820,40 +1890,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "622270",
-        "title": "Чайник Candy CK-203",
-        "price": 10990,
-        "old_price": 23990,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-candy-ck-203",
-        "brand": "Candy",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 54,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_810_0_1_MYDhNR_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 9,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 54,
-      "fair_discount": 0.0,
-      "base_price": 10990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 54.0
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1709177",
         "title": "Проигрыватель виниловых пластинок Pro-Ject VT-E R, Red (SN:185024182)",
@@ -2024,6 +2060,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "622270",
+        "title": "Чайник Candy CK-203",
+        "price": 10990,
+        "old_price": 23990,
+        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-candy-ck-203",
+        "brand": "Candy",
+        "category": "elektrochajniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 54,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_810_0_1_MYDhNR_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 54,
+      "fair_discount": 0.0,
+      "base_price": 10990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 54.0
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "217490",
         "title": "Гриль Tefal Optigrill Elite GC-750D30",
@@ -2092,40 +2162,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "637576",
-        "title": "Портативный блендер Moulinex Lightmix LM1C0410",
-        "price": 20990,
-        "old_price": 44990,
-        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-tefal-lm1c0410",
-        "brand": "Moulinex",
-        "category": "stacionarniye_blenderiy",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 53,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_300_0_1_UpqPx4_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 53,
-      "fair_discount": 0.0,
-      "base_price": 20990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 53.0
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1729841",
         "title": "Самовар Centek CT-0092 A, White-Gold (SN:G020092000459)",
@@ -2152,6 +2188,40 @@
       "base_price": 18990,
       "pump_price": null,
       "value_score": 30,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 53.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "637576",
+        "title": "Портативный блендер Moulinex Lightmix LM1C0410",
+        "price": 20990,
+        "old_price": 44990,
+        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-tefal-lm1c0410",
+        "brand": "Moulinex",
+        "category": "stacionarniye_blenderiy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 53,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_300_0_1_UpqPx4_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 53,
+      "fair_discount": 0.0,
+      "base_price": 20990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4536,7 +4606,7 @@
       "fair_discount": 0.0,
       "base_price": 21990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4682,18 +4752,18 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "631700",
-        "title": "OLED телевизор LG OLED83B5RLA",
-        "price": 1999990,
-        "old_price": 3884990,
-        "url": "https://www.sulpak.kz/g/televizoriy-lg-oled83b5rla",
-        "brand": "LG",
+        "sku": "640221",
+        "title": "OLED телевизор Samsung QE77S95FAUXCE",
+        "price": 1699990,
+        "old_price": 3349990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe77s95fauxce",
+        "brand": "Samsung",
         "category": "led_oled_televizoriy",
         "group": "tv",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 49,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3231_0_1_qB1XkZ_160.webp",
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20443_0_1_A5sthe_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
@@ -4706,81 +4776,13 @@
       "fair_discount": 0.0,
       "base_price": 1999990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 45,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 49.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "283246",
-        "title": "Насадка аэрогриль Tefal EY-150830 для мультиварки CY-912832",
-        "price": 35990,
-        "old_price": 70990,
-        "url": "https://www.technodom.kz/p/nasadka-aerogril-tefal-ey-150830-dlya-multivarki-cy-912832-283246",
-        "brand": "Tefal",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 49,
-        "image": "https://api.technodom.kz/f3/api/v1/images/nasadka_aerogril_tefal_ey_150830_dlya_multivarki_cy_912832_283246_01.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": 1799,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 49,
-      "fair_discount": 0.0,
-      "base_price": 35990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 49.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "25146",
-        "title": "Мультиварка Tefal RK321A32",
-        "price": 54990,
-        "old_price": 105990,
-        "url": "https://evrika.com/catalog/multivarka-tefal-rk321a32/p25146",
-        "brand": "Tefal",
-        "category": "Мультиварки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 48,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/tDrYgihKL7UXnpL6QdPc1SssvQcA7VQ5UiTwDEYv.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-07T05:43:37+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 54990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
     },
     {
       "product": {
@@ -5162,40 +5164,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000039666",
-        "title": "Наушники Baseus Bass BH1 NC White (A0203702)",
-        "price": 16990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-baseus-83-3772",
-        "brand": "Baseus",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3772_0_6_aCNsWT_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 32.0,
-      "base_price": 24990,
-      "pump_price": null,
-      "value_score": 79,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "657192",
         "title": "Наушники Baseus Bass BH1 NC White (A0203702) A0203702",
         "price": 16990,
@@ -5226,42 +5194,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "42797",
-        "title": "Миксер Ardesto KSTM-8043",
-        "price": 23900,
-        "old_price": 44950,
-        "url": "https://evrika.com/catalog/mikser-ardesto-kstm-8043-shampan/p42797",
-        "brand": null,
-        "category": "Миксеры",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/6UKYv2uqtgrBmXBe6qe4q3IlaOtSFS86fcm2kkY3.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 47,
-      "fair_discount": 31.7,
-      "base_price": 34990,
-      "pump_price": null,
-      "value_score": 78,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 15.3
     },
     {
       "product": {
@@ -6466,7 +6398,7 @@
       "fair_discount": 19.9,
       "base_price": 17100,
       "pump_price": null,
-      "value_score": 53,
+      "value_score": 58,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6772,7 +6704,7 @@
       "signal": "drop",
       "drop_pct": 30,
       "fair_discount": 17.8,
-      "base_price": 119877,
+      "base_price": 119876,
       "pump_price": null,
       "value_score": 60,
       "is_pick": false,
@@ -6908,7 +6840,7 @@
       "signal": "drop",
       "drop_pct": null,
       "fair_discount": 14.6,
-      "base_price": 43298,
+      "base_price": 43287,
       "pump_price": null,
       "value_score": 49,
       "is_pick": false,
@@ -6940,7 +6872,7 @@
       "signal": "drop",
       "drop_pct": 26,
       "fair_discount": 13.2,
-      "base_price": 119880,
+      "base_price": 119877,
       "pump_price": null,
       "value_score": 52,
       "is_pick": false,
@@ -7315,8 +7247,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-15T19:51:10+00:00",
-      "item_count": 2793,
+      "last_crawl": "2026-12-15T21:52:10+00:00",
+      "item_count": 2792,
       "status": "ok"
     },
     {
@@ -7329,15 +7261,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-15T19:51:10+00:00",
-      "item_count": 3480,
+      "last_crawl": "2026-12-15T21:52:10+00:00",
+      "item_count": 3483,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-15T19:51:10+00:00",
-      "item_count": 10434,
+      "last_crawl": "2026-12-15T21:52:10+00:00",
+      "item_count": 10438,
       "status": "ok"
     },
     {
@@ -7349,8 +7281,8 @@
     }
   ],
   "stats": {
-    "total_products": 32320,
-    "total_deals": 214,
+    "total_products": 32326,
+    "total_deals": 212,
     "avg_discount": 20.0
   }
 }
