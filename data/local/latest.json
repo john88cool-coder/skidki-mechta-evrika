@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:21:35.423846+00:00",
+  "updated_at": "2026-12-16T14:04:16.800887+00:00",
   "deals": [
     {
       "product": {
@@ -70,6 +70,38 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200004096",
+        "title": "Посудомоечная машина BEKO BDFS 15020 W",
+        "price": 74990,
+        "old_price": 254990,
+        "url": "https://www.mechta.kz/product/posudomoechnaya-mashina-beko-bdfs-15020-w/",
+        "brand": "Beko",
+        "category": "Посудомоечные машины",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 71,
+        "image": "https://pi.mdev.kz/4521f53e-cfdb-464a-8b10-a5469e958e9d?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-16T14:03:42+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 71,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -242,41 +274,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013496",
-        "title": "Робот-пылесос TEFAL RG 9475 WH",
-        "price": 79990,
-        "old_price": 517990,
-        "url": "https://www.mechta.kz/product/robot-pylesos-tefal-rg-9475-wh/",
-        "brand": "Tefal",
-        "category": "Роботы-пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 85,
-        "image": "https://pi.mdev.kz/94c5c00a-ae78-4ce0-8d48-a9578339996e?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 85,
-      "fair_discount": 30.4,
-      "base_price": 114990,
-      "pump_price": null,
-      "value_score": 76,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 54.6
     },
     {
       "product": {
@@ -1933,41 +1930,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "12000079308",
-        "title": "Игровая гарнитура LOGITECH Surround Gaming headset G433 7.1 Royal Blue (L981-000687)",
-        "price": 33990,
-        "old_price": 83990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-logitech-surround-gaming-headset-g433-7dot1-royal-blue-l981-000687/",
-        "brand": null,
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 60,
-        "image": "https://pi.mdev.kz/837fc00c-28f4-11e9-a21c-005056b6dbd7?w=400",
-        "mpn": "L981-000687",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 60,
-      "fair_discount": 59.5,
-      "base_price": 83990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200014625",
         "title": "Парогенератор PHILIPS PSG 3010/70",
         "price": 69970,
@@ -3111,20 +3073,55 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200017203",
+        "title": "Смартфон HONOR Magic 7 (12/256GB) Lunar Shadow Grey",
+        "price": 299990,
+        "old_price": 569990,
+        "url": "https://www.mechta.kz/product/smartfon-honor-magic-7-12256gb-lunar-shadow-grey/",
+        "brand": "Honor",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/3fc31fbc-eba8-458a-80bc-b35f5b9688f0?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 47.4,
+      "base_price": 569990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-16T11:21:14+00:00",
-      "item_count": 8111,
+      "last_crawl": "2026-12-16T14:03:42+00:00",
+      "item_count": 8105,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8111,
+    "total_products": 8105,
     "total_deals": 90,
-    "avg_discount": 53.6
+    "avg_discount": 52.8
   }
 }
