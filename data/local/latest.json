@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:23:52.969841+00:00",
+  "updated_at": "2026-12-16T11:21:35.423846+00:00",
   "deals": [
     {
       "product": {
@@ -70,38 +70,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "30000001948",
-        "title": "Кондиционер MIDEA MSAG-09HRN1 с инсталляцией",
-        "price": 49990,
-        "old_price": 169990,
-        "url": "https://www.mechta.kz/product/kondicioner-midea-msag-09hrn1-s-installyaciey/",
-        "brand": "Midea",
-        "category": "Кондиционеры (сплит-системы)",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 71,
-        "image": "https://pi.mdev.kz/733fbbf4-7b37-11eb-a23a-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-13T11:08:32+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 71,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -412,6 +380,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 75.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000001948",
+        "title": "Кондиционер MIDEA MSAG-09HRN1 с инсталляцией",
+        "price": 49990,
+        "old_price": 169990,
+        "url": "https://www.mechta.kz/product/kondicioner-midea-msag-09hrn1-s-installyaciey/",
+        "brand": "Midea",
+        "category": "Кондиционеры (сплит-системы)",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 71,
+        "image": "https://pi.mdev.kz/733fbbf4-7b37-11eb-a23a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-13T11:08:32+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 71,
+      "fair_discount": 0.0,
+      "base_price": 49990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 71.0
     },
     {
       "product": {
@@ -3115,13 +3117,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-16T09:23:36+00:00",
-      "item_count": 8113,
+      "last_crawl": "2026-12-16T11:21:14+00:00",
+      "item_count": 8111,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8113,
+    "total_products": 8111,
     "total_deals": 90,
     "avg_discount": 53.6
   }
