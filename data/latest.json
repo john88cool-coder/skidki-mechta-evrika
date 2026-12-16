@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:17:35.469608+00:00",
+  "updated_at": "2026-12-16T03:50:40.218597+00:00",
   "deals": [
     {
       "product": {
@@ -5577,6 +5577,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "3000021170",
+        "title": "Гарнитура Razer Kraken V4 X",
+        "price": 40659,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
+        "brand": "Razer",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4792_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-18T07:54:32+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.3,
+      "base_price": 52990,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "622001",
         "title": "QLED телевизор Haier 50 S4",
         "price": 199990,
@@ -6907,12 +6941,46 @@
       "signal": "drop",
       "drop_pct": null,
       "fair_discount": 14.6,
-      "base_price": 43287,
+      "base_price": 43254,
       "pump_price": null,
       "value_score": 49,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "650030",
+        "title": "Смартфон Huawei Nova 14i 8/256GB Black",
+        "price": 108390,
+        "old_price": 159890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-14i-8256gb-black",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 32,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7555_0_1_atebdQ_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 21,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 13.2,
+      "base_price": 124890,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.8
     },
     {
       "product": {
@@ -7139,6 +7207,40 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "650031",
+        "title": "Смартфон Huawei Nova 14i 8/256GB Blue",
+        "price": 110790,
+        "old_price": 159890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-14i-8256gb-blue",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 31,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7556_0_1_kEv5Gl_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 8,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 11.3,
+      "base_price": 124872,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.7
     },
     {
       "product": {
@@ -7412,7 +7514,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-16T02:17:25+00:00",
+      "last_crawl": "2026-12-16T03:50:29+00:00",
       "item_count": 2769,
       "status": "ok"
     },
@@ -7426,14 +7528,14 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-15T23:50:34+00:00",
+      "last_crawl": "2026-12-16T03:50:29+00:00",
       "item_count": 3556,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-16T02:17:25+00:00",
+      "last_crawl": "2026-12-16T03:50:29+00:00",
       "item_count": 10427,
       "status": "ok"
     },
@@ -7447,7 +7549,7 @@
   ],
   "stats": {
     "total_products": 32365,
-    "total_deals": 217,
+    "total_deals": 220,
     "avg_discount": 20.0
   }
 }
