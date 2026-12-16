@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:54:46.805326+00:00",
+  "updated_at": "2026-12-16T10:20:31.538177+00:00",
   "deals": [
     {
       "product": {
@@ -1197,7 +1197,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1231,7 +1231,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1299,7 +1299,7 @@
       "fair_discount": 0.0,
       "base_price": 36990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1333,7 +1333,7 @@
       "fair_discount": 0.0,
       "base_price": 13990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1677,7 +1677,7 @@
       "fair_discount": 0.0,
       "base_price": 15990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1745,7 +1745,7 @@
       "fair_discount": 0.0,
       "base_price": 14990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1779,7 +1779,7 @@
       "fair_discount": 0.0,
       "base_price": 24990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2051,7 +2051,7 @@
       "fair_discount": 0.0,
       "base_price": 12904,
       "pump_price": null,
-      "value_score": 26,
+      "value_score": 23,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2221,7 +2221,7 @@
       "fair_discount": 0.0,
       "base_price": 18990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2527,7 +2527,7 @@
       "fair_discount": 0.0,
       "base_price": 71990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2561,7 +2561,7 @@
       "fair_discount": 0.0,
       "base_price": 18990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2629,7 +2629,7 @@
       "fair_discount": 0.0,
       "base_price": 11990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3449,7 +3449,7 @@
       "fair_discount": 0.0,
       "base_price": 15990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3483,7 +3483,7 @@
       "fair_discount": 0.0,
       "base_price": 11990,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 30,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3517,7 +3517,7 @@
       "fair_discount": 0.0,
       "base_price": 13990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3585,7 +3585,7 @@
       "fair_discount": 0.0,
       "base_price": 15990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4377,6 +4377,40 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "300918",
+        "title": "Компьютер NEO Game A19 (R5-7500F/RTX5060/DDR5 16GB/SSD 1TB/A620AM-B/Gamma C50)",
+        "price": 625990,
+        "old_price": 1251990,
+        "url": "https://www.technodom.kz/p/kompyuter-neo-game-a19-r5-7500frtx5060ddr5-16gbssd-1tba620am-bgamma-c50-300918",
+        "brand": "Neo",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 50,
+        "image": "https://api.technodom.kz/f3/api/v1/images/300918_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 31299,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 625990,
+      "pump_price": null,
+      "value_score": 25,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "301054",
         "title": "Игровой ПК TechnoGaming 316 (ICU7-265/RTX 5080 16GB/D5 64GB/SSD 2TB/Z890-CREATOR/СЖО/PA602)",
         "price": 2852990,
@@ -4606,7 +4640,7 @@
       "fair_discount": 0.0,
       "base_price": 22990,
       "pump_price": null,
-      "value_score": 26,
+      "value_score": 23,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4708,7 +4742,7 @@
       "fair_discount": 0.0,
       "base_price": 14590,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4742,41 +4776,7 @@
       "fair_discount": 0.0,
       "base_price": 17990,
       "pump_price": null,
-      "value_score": 26,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 49.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "642291",
-        "title": "Электробритва мужская Braun 52-A1000s",
-        "price": 43990,
-        "old_price": 86890,
-        "url": "https://www.sulpak.kz/g/elektrobritviy-braun-52-a1000s",
-        "brand": "Braun",
-        "category": "britviy_i_epilyatoriy",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 49,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_27_463_0_1_4sGMF6_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 16,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 49,
-      "fair_discount": 0.0,
-      "base_price": 43990,
-      "pump_price": null,
-      "value_score": 41,
+      "value_score": 23,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5152,7 +5152,7 @@
       "fair_discount": 33.1,
       "base_price": 253900,
       "pump_price": null,
-      "value_score": 82,
+      "value_score": 78,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -5703,7 +5703,7 @@
       "fair_discount": 23.0,
       "base_price": 36990,
       "pump_price": null,
-      "value_score": 41,
+      "value_score": 37,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -5943,7 +5943,7 @@
       "fair_discount": 20.1,
       "base_price": 28900,
       "pump_price": null,
-      "value_score": 64,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -5978,7 +5978,7 @@
       "fair_discount": 20.1,
       "base_price": 39900,
       "pump_price": null,
-      "value_score": 54,
+      "value_score": 50,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6012,7 +6012,7 @@
       "fair_discount": 20.0,
       "base_price": 44990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6047,7 +6047,7 @@
       "fair_discount": 20.0,
       "base_price": 45990,
       "pump_price": null,
-      "value_score": 44,
+      "value_score": 40,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -6082,7 +6082,7 @@
       "fair_discount": 20.0,
       "base_price": 49990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6117,7 +6117,7 @@
       "fair_discount": 20.0,
       "base_price": 50990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6152,7 +6152,7 @@
       "fair_discount": 20.0,
       "base_price": 52990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6187,7 +6187,7 @@
       "fair_discount": 20.0,
       "base_price": 69990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6222,7 +6222,7 @@
       "fair_discount": 20.0,
       "base_price": 86990,
       "pump_price": null,
-      "value_score": 48,
+      "value_score": 45,
       "is_pick": false,
       "badges": [
         "Топ-Бренд"
@@ -6256,7 +6256,7 @@
       "fair_discount": 20.0,
       "base_price": 94990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6291,7 +6291,7 @@
       "fair_discount": 20.0,
       "base_price": 107990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6326,7 +6326,7 @@
       "fair_discount": 20.0,
       "base_price": 119990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6361,7 +6361,7 @@
       "fair_discount": 20.0,
       "base_price": 164990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6465,7 +6465,7 @@
       "fair_discount": 19.9,
       "base_price": 25690,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6637,7 +6637,7 @@
       "fair_discount": 18.9,
       "base_price": 36990,
       "pump_price": null,
-      "value_score": 56,
+      "value_score": 51,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6875,7 +6875,7 @@
       "fair_discount": 15.7,
       "base_price": 16600,
       "pump_price": null,
-      "value_score": 50,
+      "value_score": 46,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6944,7 +6944,7 @@
       "fair_discount": 15.4,
       "base_price": 779990,
       "pump_price": null,
-      "value_score": 45,
+      "value_score": 42,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7076,7 +7076,7 @@
       "fair_discount": 12.0,
       "base_price": 24990,
       "pump_price": null,
-      "value_score": 45,
+      "value_score": 40,
       "is_pick": false,
       "badges": [],
       "inflated_gap": 3.0
@@ -7306,7 +7306,7 @@
       "fair_discount": 10.9,
       "base_price": 24690,
       "pump_price": null,
-      "value_score": 43,
+      "value_score": 39,
       "is_pick": false,
       "badges": [],
       "inflated_gap": 4.1
@@ -7502,7 +7502,7 @@
       "fair_discount": 9.1,
       "base_price": 109990,
       "pump_price": null,
-      "value_score": 51,
+      "value_score": 46,
       "is_pick": false,
       "badges": [
         "Топ-Бренд"
@@ -7619,8 +7619,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-16T06:54:39+00:00",
-      "item_count": 2770,
+      "last_crawl": "2026-12-16T10:20:23+00:00",
+      "item_count": 2767,
       "status": "ok"
     },
     {
@@ -7640,8 +7640,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-16T06:54:39+00:00",
-      "item_count": 10445,
+      "last_crawl": "2026-12-16T10:20:23+00:00",
+      "item_count": 10439,
       "status": "ok"
     },
     {
@@ -7653,7 +7653,7 @@
     }
   ],
   "stats": {
-    "total_products": 32370,
+    "total_products": 32361,
     "total_deals": 223,
     "avg_discount": 20.0
   }
