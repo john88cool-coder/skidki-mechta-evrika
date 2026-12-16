@@ -1,41 +1,6 @@
 {
-  "updated_at": "2026-12-16T15:22:05.142421+00:00",
+  "updated_at": "2026-12-16T17:21:40.381880+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "30000005985",
-        "title": "Кондиционер PANASONIC CS-CU-TZ35TKE без инсталляции, комплект",
-        "price": 99990,
-        "old_price": 371990,
-        "url": "https://www.mechta.kz/product/kondicioner-panasonic-cs-cu-tz35tke-bez-installyacii-komplekt/",
-        "brand": "Panasonic",
-        "category": "Кондиционеры (сплит-системы)",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 73,
-        "image": "https://pi.mdev.kz/d7b93d58-d24c-11eb-a23f-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 73,
-      "fair_discount": 60.0,
-      "base_price": 249990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 13.0
-    },
     {
       "product": {
         "shop": "mechta",
@@ -1717,6 +1682,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200013422",
+        "title": "Кухонная машина TEFAL QB 951DF0",
+        "price": 259990,
+        "old_price": 682990,
+        "url": "https://www.mechta.kz/product/kuhonnaya-mashina-tefal-qb-951df0/",
+        "brand": "Tefal",
+        "category": "Кухонные машины",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/3147ae45-8d3d-4bee-b0f7-4c98def35d4f?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200011937",
         "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/WZE TWS (White)",
         "price": 49990,
@@ -3114,14 +3113,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-16T15:21:45+00:00",
-      "item_count": 8101,
+      "last_crawl": "2026-12-16T17:21:33+00:00",
+      "item_count": 8098,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8101,
+    "total_products": 8098,
     "total_deals": 90,
-    "avg_discount": 52.8
+    "avg_discount": 52.1
   }
 }
