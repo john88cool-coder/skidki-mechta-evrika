@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:22:18.320779+00:00",
+  "updated_at": "2026-12-17T11:22:24.113112+00:00",
   "deals": [
     {
       "product": {
@@ -239,40 +239,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 75.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "30000001948",
-        "title": "Кондиционер MIDEA MSAG-09HRN1 с инсталляцией",
-        "price": 49990,
-        "old_price": 169990,
-        "url": "https://www.mechta.kz/product/kondicioner-midea-msag-09hrn1-s-installyaciey/",
-        "brand": "Midea",
-        "category": "Кондиционеры (сплит-системы)",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 71,
-        "image": "https://pi.mdev.kz/733fbbf4-7b37-11eb-a23a-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-13T11:08:32+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 71,
-      "fair_discount": 0.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 71.0
     },
     {
       "product": {
@@ -1716,6 +1682,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200003056",
+        "title": "Телевизор LOEWE OLED65Bild I dr+, SmartTV, 4K Ultra",
+        "price": 799990,
+        "old_price": 2099990,
+        "url": "https://www.mechta.kz/product/televizor-loewe-oled65bild-i-drplus-smarttv-4k-ultra/",
+        "brand": "Loewe",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/cc2143cd-6a13-11ed-a24d-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 799990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200011937",
         "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/WZE TWS (White)",
         "price": 49990,
@@ -1925,41 +1925,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "12000079308",
-        "title": "Игровая гарнитура LOGITECH Surround Gaming headset G433 7.1 Royal Blue (L981-000687)",
-        "price": 33990,
-        "old_price": 83990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-logitech-surround-gaming-headset-g433-7dot1-royal-blue-l981-000687/",
-        "brand": null,
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 60,
-        "image": "https://pi.mdev.kz/837fc00c-28f4-11e9-a21c-005056b6dbd7?w=400",
-        "mpn": "L981-000687",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 60,
-      "fair_discount": 59.5,
-      "base_price": 83990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -2376,41 +2341,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200014305",
-        "title": "Хлебопечь Kitfort KT-310",
-        "price": 23390,
-        "old_price": 54690,
-        "url": "https://www.mechta.kz/product/hlebopech-kitfort-kt-310/",
-        "brand": "Kitfort",
-        "category": "Хлебопечки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 57,
-        "image": "https://pi.mdev.kz/2c2bff2e-9bf9-11ef-a26b-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 4.8,
-        "reviews_count": 71,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 57,
-      "fair_discount": 50.5,
-      "base_price": 47290,
-      "pump_price": null,
-      "value_score": 89,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.5
     },
     {
       "product": {
@@ -3107,20 +3037,92 @@
         "Топ-Бренд"
       ],
       "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17000001815",
+        "title": "Дом. кинотеатр SONY HT-S40R Soundbar",
+        "price": 109990,
+        "old_price": 199990,
+        "url": "https://www.mechta.kz/product/dom-kinoteatr-sony-ht-s40r-soundbar/",
+        "brand": "Sony",
+        "category": "Саундбары",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 45,
+        "image": "https://pi.mdev.kz/bc5a77ed-50ce-11ec-a240-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 45,
+      "fair_discount": 45.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200008430",
+        "title": "Игровая гарнитура SONY INZONE H9 Wireless",
+        "price": 69990,
+        "old_price": 125990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-h9-wireless/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 44,
+        "image": "https://pi.mdev.kz/d7d7484a-6c9a-11ee-a262-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 44,
+      "fair_discount": 44.4,
+      "base_price": 125990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.4
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-17T09:22:03+00:00",
-      "item_count": 8100,
+      "last_crawl": "2026-12-17T11:22:01+00:00",
+      "item_count": 8097,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8100,
+    "total_products": 8097,
     "total_deals": 90,
-    "avg_discount": 50.8
+    "avg_discount": 50.3
   }
 }
