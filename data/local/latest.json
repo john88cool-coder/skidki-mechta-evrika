@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:22:46.359226+00:00",
+  "updated_at": "2026-12-17T09:22:18.320779+00:00",
   "deals": [
     {
       "product": {
@@ -32,74 +32,6 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200006867",
-        "title": "Парогенератор GORENJE SGH 2200 LBC",
-        "price": 19970,
-        "old_price": 64990,
-        "url": "https://www.mechta.kz/product/parogenerator-gorenje-sgh-2200-lbc/",
-        "brand": "Gorenje",
-        "category": "Парогенераторы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 69,
-        "image": "https://pi.mdev.kz/a974f288-3019-11ee-a25e-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 69,
-      "fair_discount": 69.3,
-      "base_price": 64990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200012007",
-        "title": "Утюг PHILIPS DST 5040/80",
-        "price": 19970,
-        "old_price": 59990,
-        "url": "https://www.mechta.kz/product/utyug-philips-dst-504080/",
-        "brand": "Philips",
-        "category": "Утюги",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 67,
-        "image": "https://pi.mdev.kz/32065cd0-1c03-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 4.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 67,
-      "fair_discount": 66.7,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -549,6 +481,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200006867",
+        "title": "Парогенератор GORENJE SGH 2200 LBC",
+        "price": 19970,
+        "old_price": 64990,
+        "url": "https://www.mechta.kz/product/parogenerator-gorenje-sgh-2200-lbc/",
+        "brand": "Gorenje",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 69,
+        "image": "https://pi.mdev.kz/a974f288-3019-11ee-a25e-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 69,
+      "fair_discount": 0.0,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 69.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200013345",
         "title": "Триммер для бороды BRAUN BT 5420",
         "price": 19990,
@@ -648,6 +614,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 23.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012007",
+        "title": "Утюг PHILIPS DST 5040/80",
+        "price": 19970,
+        "old_price": 59990,
+        "url": "https://www.mechta.kz/product/utyug-philips-dst-504080/",
+        "brand": "Philips",
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 67,
+        "image": "https://pi.mdev.kz/32065cd0-1c03-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 4.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 67,
+      "fair_discount": 0.0,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 67.0
     },
     {
       "product": {
@@ -1175,7 +1175,7 @@
         "category": "Стиральные машины",
         "group": "home",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 65,
         "image": "https://pi.mdev.kz/39ea9909-131e-4f4e-9551-d6176c5de761?w=400",
         "mpn": null,
@@ -1190,7 +1190,7 @@
       "fair_discount": 0.0,
       "base_price": 219990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1929,19 +1929,19 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200014625",
-        "title": "Парогенератор PHILIPS PSG 3010/70",
-        "price": 69970,
-        "old_price": 169990,
-        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-301070/",
-        "brand": "Philips",
-        "category": "Парогенераторы",
-        "group": "home",
+        "sku": "12000079308",
+        "title": "Игровая гарнитура LOGITECH Surround Gaming headset G433 7.1 Royal Blue (L981-000687)",
+        "price": 33990,
+        "old_price": 83990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-logitech-surround-gaming-headset-g433-7dot1-royal-blue-l981-000687/",
+        "brand": null,
+        "category": "Наушники",
+        "group": "tv",
         "in_stock": true,
         "stock_note": "на витрине",
-        "discount_pct": 59,
-        "image": "https://pi.mdev.kz/1122428b-9bee-11ef-a26b-005056b6e990?w=400",
-        "mpn": null,
+        "discount_pct": 60,
+        "image": "https://pi.mdev.kz/837fc00c-28f4-11e9-a21c-005056b6dbd7?w=400",
+        "mpn": "L981-000687",
         "rating": null,
         "reviews_count": 0,
         "bonus": null,
@@ -1949,17 +1949,17 @@
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "drop",
-      "drop_pct": 59,
-      "fair_discount": 58.8,
-      "base_price": 169990,
+      "drop_pct": 60,
+      "fair_discount": 59.5,
+      "base_price": 83990,
       "pump_price": null,
-      "value_score": 90,
+      "value_score": 84,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
         "Честная скидка"
       ],
-      "inflated_gap": 0.2
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -2171,41 +2171,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200015306",
-        "title": "Утюг PHILIPS DST 8021/30",
-        "price": 49970,
-        "old_price": 109990,
-        "url": "https://www.mechta.kz/product/utyug-philips-dst-802130/",
-        "brand": "Philips",
-        "category": "Утюги",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 55,
-        "image": "https://pi.mdev.kz/f4983d3b-b2b5-11ef-a26e-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 55,
-      "fair_discount": 54.6,
-      "base_price": 109990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000006275",
         "title": "Игровая гарнитура RAZER Kraken Ultimate (RZ04-03180100-R3M1)",
         "price": 29990,
@@ -2272,41 +2237,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200003795",
-        "title": "Парогенератор PHILIPS PSG 7150/30",
-        "price": 169970,
-        "old_price": 359990,
-        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-715030/",
-        "brand": "Philips",
-        "category": "Парогенераторы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 53,
-        "image": "https://pi.mdev.kz/fcd96faa-8773-11ed-a251-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 53,
-      "fair_discount": 52.8,
-      "base_price": 359990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.2
     },
     {
       "product": {
@@ -2517,41 +2447,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200017075",
-        "title": "Утюг PHILIPS DST 7060/20",
-        "price": 39970,
-        "old_price": 79990,
-        "url": "https://www.mechta.kz/product/utyug-philips-dst-706020/",
-        "brand": "Philips",
-        "category": "Утюги",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 50,
-        "image": "https://pi.mdev.kz/dc5c77d5-77b5-4e36-928c-ccf816796e18?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 50,
-      "fair_discount": 50.0,
-      "base_price": 79990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -3106,20 +3001,126 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200018958",
+        "title": "Хлебопечь REDMOND RBM-M1920",
+        "price": 31390,
+        "old_price": 63990,
+        "url": "https://www.mechta.kz/product/hlebopech-redmond-rbm-m1920/",
+        "brand": "Redmond",
+        "category": "Хлебопечки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 51,
+        "image": "https://pi.mdev.kz/3423a3f1-b7b3-44cd-9389-09cf0e27e0fb?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-05T09:22:16+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 51,
+      "fair_discount": 47.7,
+      "base_price": 59990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 3.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200017203",
+        "title": "Смартфон HONOR Magic 7 (12/256GB) Lunar Shadow Grey",
+        "price": 299990,
+        "old_price": 569990,
+        "url": "https://www.mechta.kz/product/smartfon-honor-magic-7-12256gb-lunar-shadow-grey/",
+        "brand": "Honor",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/3fc31fbc-eba8-458a-80bc-b35f5b9688f0?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 47.4,
+      "base_price": 569990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200009200",
+        "title": "Дом. кинотеатр LG LHD457",
+        "price": 89990,
+        "old_price": 169980,
+        "url": "https://www.mechta.kz/product/domdot-kinoteatr-lg-lhd457/",
+        "brand": "LG",
+        "category": "Саундбары",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/316e0f0f-9e2c-11ee-a264-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 47.1,
+      "base_price": 169980,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.1
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-17T07:21:45+00:00",
-      "item_count": 8103,
+      "last_crawl": "2026-12-17T09:22:03+00:00",
+      "item_count": 8100,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8103,
+    "total_products": 8100,
     "total_deals": 90,
-    "avg_discount": 51.4
+    "avg_discount": 50.8
   }
 }
