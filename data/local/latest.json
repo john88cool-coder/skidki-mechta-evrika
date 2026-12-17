@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:22:24.113112+00:00",
+  "updated_at": "2026-12-17T13:21:54.846880+00:00",
   "deals": [
     {
       "product": {
@@ -136,6 +136,42 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011937",
+        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/WZE TWS (White)",
+        "price": 49990,
+        "old_price": 129990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nwze-tws-white/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5879b6e5-17fe-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 61.5,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -443,40 +479,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 70.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200006867",
-        "title": "Парогенератор GORENJE SGH 2200 LBC",
-        "price": 19970,
-        "old_price": 64990,
-        "url": "https://www.mechta.kz/product/parogenerator-gorenje-sgh-2200-lbc/",
-        "brand": "Gorenje",
-        "category": "Парогенераторы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 69,
-        "image": "https://pi.mdev.kz/a974f288-3019-11ee-a25e-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 69,
-      "fair_discount": 0.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 69.0
     },
     {
       "product": {
@@ -1141,7 +1143,7 @@
         "category": "Стиральные машины",
         "group": "home",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "осталось мало",
         "discount_pct": 65,
         "image": "https://pi.mdev.kz/39ea9909-131e-4f4e-9551-d6176c5de761?w=400",
         "mpn": null,
@@ -1156,7 +1158,7 @@
       "fair_discount": 0.0,
       "base_price": 219990,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1712,42 +1714,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011937",
-        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/WZE TWS (White)",
-        "price": 49990,
-        "old_price": 129990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nwze-tws-white/",
-        "brand": "Sony",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5879b6e5-17fe-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 62,
-      "fair_discount": 61.5,
-      "base_price": 129990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -3109,20 +3075,55 @@
         "Топ-Бренд"
       ],
       "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200014460",
+        "title": "Массажер BORK D604 ch (для рук)",
+        "price": 50050,
+        "old_price": 90090,
+        "url": "https://www.mechta.kz/product/massajer-bork-d604-ch-dlya-ruk/",
+        "brand": "BORK",
+        "category": "Массажёры",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 44,
+        "image": "https://pi.mdev.kz/f8e6f3e2-3a06-4628-99bd-89d2f90d63f4?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 44,
+      "fair_discount": 44.4,
+      "base_price": 90090,
+      "pump_price": null,
+      "value_score": 86,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-17T11:22:01+00:00",
-      "item_count": 8097,
+      "last_crawl": "2026-12-17T13:21:31+00:00",
+      "item_count": 8087,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8097,
+    "total_products": 8087,
     "total_deals": 90,
-    "avg_discount": 50.3
+    "avg_discount": 50.1
   }
 }
