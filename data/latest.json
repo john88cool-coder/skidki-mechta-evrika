@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:53:03.937557+00:00",
+  "updated_at": "2026-12-17T11:54:18.058706+00:00",
   "deals": [
     {
       "product": {
@@ -36,6 +36,38 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 14.5
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "49579",
+        "title": "Аэрогриль EY245GE0",
+        "price": 54990,
+        "old_price": 108990,
+        "url": "https://evrika.com/catalog/aerogril-ey245ge0/p49579",
+        "brand": null,
+        "category": "Грили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/DTfzxI7kadFXB0XxCwJ4Ec93PjYv9OR6N72nJlUS.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-17T11:54:03+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -311,35 +343,34 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "640209",
-        "title": "Neo QLED телевизор Samsung 8K QE85QN900FUXCE",
-        "price": 1749990,
-        "old_price": 4999990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85qn900fuxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
+        "shop": "technodom",
+        "sku": "296297",
+        "title": "Компьютер Neo Office A09 (AR5 5500GT/16/SSD 1TB/NOMAD NMD-C6013)",
+        "price": 260990,
+        "old_price": 754990,
+        "url": "https://www.technodom.kz/p/kompyuter-neo-office-a09-ar5-5500gt16ssd-1tbnomad-nmd-c6013-296297",
+        "brand": "Neo",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 65,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20431_0_1_wWOC0p_160.webp",
+        "image": "https://api.technodom.kz/f3/api/v1/images/296297_1.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
+        "bonus": 13049,
+        "installment_months": 24,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "deal",
       "drop_pct": 65,
       "fair_discount": 0.0,
-      "base_price": 2499990,
+      "base_price": 260990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
-        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 65.0
@@ -687,42 +718,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "640233",
-        "title": "Neo QLED телевизор Samsung QE85QN85FAUXCE",
-        "price": 1049990,
-        "old_price": 2649990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85qn85fauxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 60,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20455_0_1_CgoJsC_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 60,
-      "fair_discount": 30.0,
-      "base_price": 1499990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 43.2
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "276523",
         "title": "Соковыжималка прессовая Rondell RDE-1503",
@@ -893,41 +888,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "640210",
-        "title": "Neo QLED телевизор Samsung 8K QE75QN900FUXCE",
-        "price": 1399990,
-        "old_price": 3399990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe75qn900fuxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 59,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20432_0_1_Umddlz_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 59,
-      "fair_discount": 0.0,
-      "base_price": 1999990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 59.0
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "264305",
         "title": "Кухонная машина Polaris PKM-1104",
@@ -1027,43 +987,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 59.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "640211",
-        "title": "Neo QLED телевизор Samsung 8K QE65QN900FUXCE",
-        "price": 909990,
-        "old_price": 2149990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe65qn900fuxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 58,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20433_0_1_uVTn08_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 58,
-      "fair_discount": 30.0,
-      "base_price": 1299990,
-      "pump_price": null,
-      "value_score": 86,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 28.0
     },
     {
       "product": {
@@ -1374,41 +1297,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "640215",
-        "title": "Neo QLED телевизор Samsung QE75QN90FAUXCE",
-        "price": 1224990,
-        "old_price": 2879990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe75qn90fauxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 57,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20437_0_1_w23aqV_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 57,
-      "fair_discount": 0.0,
-      "base_price": 1749990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 57.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "628343",
         "title": "OLED телевизор Haier 77 OLED S9 Pro",
         "price": 899990,
@@ -1541,43 +1429,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 56.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "640255",
-        "title": "QLED телевизор Samsung QE85Q8FAAUXCE",
-        "price": 839990,
-        "old_price": 1899990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85q8faauxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 56,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20477_0_1_rAO8jB_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 16,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 56,
-      "fair_discount": 30.0,
-      "base_price": 1199990,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 26.0
     },
     {
       "product": {
@@ -1786,6 +1637,40 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "270598",
+        "title": "Саундбар B&O Beosound Theatre 65, Gold Tone",
+        "price": 2733990,
+        "old_price": 6076990,
+        "url": "https://www.technodom.kz/p/saundbar-b-o-beosound-theatre-65-gold-tone-270598",
+        "brand": "Bang & Olufsen",
+        "category": "ТВ, аудио, фото, видео",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 55,
+        "image": "https://api.technodom.kz/f3/api/v1/images/270598_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 136699,
+        "installment_months": null,
+        "first_seen": "2026-11-03T16:39:06+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 55,
+      "fair_discount": 0.0,
+      "base_price": 2733990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 55.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "280981",
         "title": "Насадка противень для запекания Tefal XA-735810 на OptiGrill 2in1 XL",
         "price": 22990,
@@ -1913,6 +1798,40 @@
       "base_price": 12990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 54.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "622270",
+        "title": "Чайник Candy CK-203",
+        "price": 10990,
+        "old_price": 23990,
+        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-candy-ck-203",
+        "brand": "Candy",
+        "category": "elektrochajniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 54,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_810_0_1_MYDhNR_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 54,
+      "fair_discount": 0.0,
+      "base_price": 10990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2091,40 +2010,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "622270",
-        "title": "Чайник Candy CK-203",
-        "price": 10990,
-        "old_price": 23990,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-candy-ck-203",
-        "brand": "Candy",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 54,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_810_0_1_MYDhNR_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 9,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 54,
-      "fair_discount": 0.0,
-      "base_price": 10990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 54.0
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "217490",
         "title": "Гриль Tefal Optigrill Elite GC-750D30",
@@ -2193,40 +2078,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1729841",
-        "title": "Самовар Centek CT-0092 A, White-Gold (SN:G020092000459)",
-        "price": 18990,
-        "old_price": 39990,
-        "url": "https://shop.kz/offer/samovar-centek-ct-0092-a-white-gold-sn-g020092000459/",
-        "brand": "Centek",
-        "category": "Чайники, термопоты",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 53,
-        "image": "https://static.shop.kz/upload/iblock/fbe/jn1bk7dca7p5iit1v3skgqp0f52drhn9/174027o200.jpg",
-        "mpn": "CT-0092 A",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 190,
-        "installment_months": null,
-        "first_seen": "2026-11-03T16:39:06+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 53,
-      "fair_discount": 0.0,
-      "base_price": 18990,
-      "pump_price": null,
-      "value_score": 27,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 53.0
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "637576",
         "title": "Портативный блендер Moulinex Lightmix LM1C0410",
@@ -2287,6 +2138,40 @@
       "base_price": 20990,
       "pump_price": null,
       "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 53.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1729841",
+        "title": "Самовар Centek CT-0092 A, White-Gold (SN:G020092000459)",
+        "price": 18990,
+        "old_price": 39990,
+        "url": "https://shop.kz/offer/samovar-centek-ct-0092-a-white-gold-sn-g020092000459/",
+        "brand": "Centek",
+        "category": "Чайники, термопоты",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 53,
+        "image": "https://static.shop.kz/upload/iblock/fbe/jn1bk7dca7p5iit1v3skgqp0f52drhn9/174027o200.jpg",
+        "mpn": "CT-0092 A",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 190,
+        "installment_months": null,
+        "first_seen": "2026-11-03T16:39:06+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 53,
+      "fair_discount": 0.0,
+      "base_price": 18990,
+      "pump_price": null,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2421,6 +2306,74 @@
       "drop_pct": 52,
       "fair_discount": 0.0,
       "base_price": 15990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "635731",
+        "title": "Стиральная машина Haier HW105-BP14406S",
+        "price": 234990,
+        "old_price": 489990,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-haier-hw105-bp14406s",
+        "brand": "Haier",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 52,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1625_0_1_gBtL5N_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 5,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 0.0,
+      "base_price": 234990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "633168",
+        "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
+        "price": 164737,
+        "old_price": 341890,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
+        "brand": "HUAWEI",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 52,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1661_0_1_HD2fgs_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 11,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 0.0,
+      "base_price": 164737,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -2626,115 +2579,12 @@
       "fair_discount": 0.0,
       "base_price": 11990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 52.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "635731",
-        "title": "Стиральная машина Haier HW105-BP14406S",
-        "price": 234990,
-        "old_price": 489990,
-        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-haier-hw105-bp14406s",
-        "brand": "Haier",
-        "category": "stiralniye_mashiniy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 52,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1625_0_1_gBtL5N_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 5,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
-      "fair_discount": 0.0,
-      "base_price": 234990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 52.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "633168",
-        "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 164737,
-        "old_price": 341890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 52,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1661_0_1_HD2fgs_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 11,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
-      "fair_discount": 0.0,
-      "base_price": 164737,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 52.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "631703",
-        "title": "OLED телевизор LG OLED83M59LA",
-        "price": 2339990,
-        "old_price": 4849990,
-        "url": "https://www.sulpak.kz/g/televizoriy-lg-oled83m59la",
-        "brand": "LG",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 52,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3234_0_1_ou9Kkj_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
-      "fair_discount": 10.0,
-      "base_price": 2599990,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 42.0
     },
     {
       "product": {
@@ -2834,41 +2684,6 @@
       "value_score": 41,
       "is_pick": false,
       "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 51.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "641704",
-        "title": "QNED телевизор LG 85QNED92A6A",
-        "price": 1349990,
-        "old_price": 2729990,
-        "url": "https://www.sulpak.kz/g/televizoriy-lg-85qned92a6a",
-        "brand": "LG",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 51,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20527_0_1_8mHaDI_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 51,
-      "fair_discount": 0.0,
-      "base_price": 1499990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 51.0
@@ -3042,6 +2857,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 51.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "624592",
+        "title": "Наушники ARG A046 Black",
+        "price": 14990,
+        "old_price": 29990,
+        "url": "https://www.sulpak.kz/g/naushniki-arg-a046-black",
+        "brand": "ARG",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2246_0_1_oWpucA_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 14990,
+      "pump_price": null,
+      "value_score": 31,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
     },
     {
       "product": {
@@ -3626,40 +3475,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "624592",
-        "title": "Наушники ARG A046 Black",
-        "price": 14990,
-        "old_price": 29990,
-        "url": "https://www.sulpak.kz/g/naushniki-arg-a046-black",
-        "brand": "ARG",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2246_0_1_oWpucA_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 9,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 14990,
-      "pump_price": null,
-      "value_score": 31,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "654089",
         "title": "Ручной отпариватель Tefal DT1R04F1",
         "price": 16990,
@@ -3925,6 +3740,41 @@
       "value_score": 31,
       "is_pick": false,
       "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "640209",
+        "title": "Neo QLED телевизор Samsung 8K QE85QN900FUXCE",
+        "price": 2499990,
+        "old_price": 4999990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85qn900fuxce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 50,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20431_0_1_wWOC0p_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 2499990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 50.0
@@ -4407,74 +4257,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "301054",
-        "title": "Игровой ПК TechnoGaming 316 (ICU7-265/RTX 5080 16GB/D5 64GB/SSD 2TB/Z890-CREATOR/СЖО/PA602)",
-        "price": 2852990,
-        "old_price": 5705990,
-        "url": "https://www.technodom.kz/p/igrovoy-pk-technogaming-316-icu7-265-rtx-5080-16gb-d5-64gb-ssd-2tb-z890-creator-szho-pa602-301054",
-        "brand": "TechnoGaming",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://api.technodom.kz/f3/api/v1/images/301054_1z.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 142649,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 2852990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "286793",
-        "title": "Кулер для кейса Formula V AIR BRIDGE WH 3in1 ARGB White [AIR BRIDGE WH]",
-        "price": 29999,
-        "old_price": 59990,
-        "url": "https://www.technodom.kz/p/kuler-dlya-kejsa-formula-v-air-bridge-wh-3in1-argb-white-air-bridge-wh-286793",
-        "brand": "Formula V",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://api.technodom.kz/f3/api/v1/images/kuler_dlya_kejsa_formula_v_air_bridge_wh_3in1_argb_white_air_bridge_wh_286793_01new.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 1499,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 29999,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "43365",
         "title": "Стайлер волос Dreame AirStyle Gold Titanium AMF17A",
@@ -4773,12 +4555,217 @@
       "fair_discount": 0.0,
       "base_price": 17990,
       "pump_price": null,
-      "value_score": 26,
+      "value_score": 23,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 49.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "642291",
+        "title": "Электробритва мужская Braun 52-A1000s",
+        "price": 43990,
+        "old_price": 86890,
+        "url": "https://www.sulpak.kz/g/elektrobritviy-braun-52-a1000s",
+        "brand": "Braun",
+        "category": "britviy_i_epilyatoriy",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 49,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_27_463_0_1_4sGMF6_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 16,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": 0.0,
+      "base_price": 43990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "631700",
+        "title": "OLED телевизор LG OLED83B5RLA",
+        "price": 1999990,
+        "old_price": 3884990,
+        "url": "https://www.sulpak.kz/g/televizoriy-lg-oled83b5rla",
+        "brand": "LG",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 49,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3231_0_1_qB1XkZ_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": 0.0,
+      "base_price": 1999990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "25146",
+        "title": "Мультиварка Tefal RK321A32",
+        "price": 54990,
+        "old_price": 105990,
+        "url": "https://evrika.com/catalog/multivarka-tefal-rk321a32/p25146",
+        "brand": "Tefal",
+        "category": "Мультиварки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 48,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/tDrYgihKL7UXnpL6QdPc1SssvQcA7VQ5UiTwDEYv.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-07T05:43:37+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 54990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "40668",
+        "title": "Электрический утюг Weber EI-9506",
+        "price": 10990,
+        "old_price": 20990,
+        "url": "https://evrika.com/catalog/utyug-weber-ei-9506/p40668",
+        "brand": null,
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 48,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/59r5GGjIJXhBl2mcRbsXSSJjByVwUVcjf7yJzMNE.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 10990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1570452",
+        "title": "Гриль Redmond SteakMaster RGM-M822",
+        "price": 37990,
+        "old_price": 72990,
+        "url": "https://shop.kz/offer/gril-redmond-steakmaster-rgm-m822/",
+        "brand": "REDMOND",
+        "category": "Тостеры, гриль",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 48,
+        "image": "https://static.shop.kz/upload/iblock/bdc/g836tv0lesxlm8k0rvekqawtmna4r9g5/169780_1.JPG",
+        "mpn": "RGM-M822",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 380,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 37990,
+      "pump_price": null,
+      "value_score": 27,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1522914",
+        "title": "Чайник Scarlett SC-EK27G79, Red",
+        "price": 10990,
+        "old_price": 20990,
+        "url": "https://shop.kz/offer/chaynik-scarlett-sc-ek27g79-red/",
+        "brand": "Scarlett",
+        "category": "Чайники, термопоты",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 48,
+        "image": "https://static.shop.kz/upload/iblock/18b/7ddrs5usfrd9rfrqv8ey0ihvc8ro9vu9/167265o4.jpg",
+        "mpn": "SC-EK27G79",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 110,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 10990,
+      "pump_price": null,
+      "value_score": 27,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
     },
     {
       "product": {
@@ -5229,111 +5216,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "657192",
-        "title": "Наушники Baseus Bass BH1 NC White (A0203702) A0203702",
-        "price": 16990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-baseus-a0203702",
-        "brand": "Baseus",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4654_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-13T16:22:56+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 32.0,
-      "base_price": 24990,
-      "pump_price": null,
-      "value_score": 79,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "640213",
-        "title": "Neo QLED телевизор Samsung QE98QN90FAUXCE",
-        "price": 3499990,
-        "old_price": 5999990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe98qn90fauxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 42,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20435_0_1_SuRrDD_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 42,
-      "fair_discount": 30.0,
-      "base_price": 4999990,
-      "pump_price": null,
-      "value_score": 67,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 22.4
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "640206",
-        "title": "Neo QLED телевизор Samsung 8K QE85QN950FUXCE",
-        "price": 4899990,
-        "old_price": 7199990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85qn950fuxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 32,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20428_0_1_mlpvn3_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 30.0,
-      "base_price": 6999990,
-      "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 10.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "651707",
         "title": "Кофемашина Delonghi ECAM330.80.BXB",
         "price": 349990,
@@ -5496,12 +5378,12 @@
       "fair_discount": 26.4,
       "base_price": 101709,
       "pump_price": null,
-      "value_score": 58,
+      "value_score": 70,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": -2.8
+      "inflated_gap": -9.4
     },
     {
       "product": {
@@ -5680,6 +5562,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "3000021170",
+        "title": "Гарнитура Razer Kraken V4 X",
+        "price": 40505,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
+        "brand": "Razer",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4792_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-18T07:54:32+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.6,
+      "base_price": 52990,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "636833",
         "title": "Смартфон Samsung Galaxy Z Fold7 5G 12/256GB Silver Shadow RDU (Витрина)",
         "price": 649890,
@@ -5747,40 +5663,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.5
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000021170",
-        "title": "Гарнитура Razer Kraken V4 X",
-        "price": 40527,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
-        "brand": "Razer",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4792_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-18T07:54:32+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 23.5,
-      "base_price": 52990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -6992,40 +6874,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "656106",
-        "title": "Ноутбук Acer Nitro V 15 Intel Core 9 270H 16GB / SSD 512GB / GeForce RTX 5060 8GB / Win 11 / NH.QZAER.002",
-        "price": 859990,
-        "old_price": 1197990,
-        "url": "https://www.sulpak.kz/g/noutbuki-acer-nitro-v-15-nhqzaer002-i7165sg56w11p",
-        "brand": "Acer",
-        "category": "noutbuki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 28,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9988_0_6_mNhMdP_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-13T16:22:56+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 28,
-      "fair_discount": 18.9,
-      "base_price": 1059990,
-      "pump_price": null,
-      "value_score": 62,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 9.1
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "631736",
         "title": "Смартфон Honor Magic 7 Pro 12/512GB Black",
         "price": 589990,
@@ -7056,40 +6904,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "647826",
-        "title": "Холодильник ARG WRF135F",
-        "price": 89590,
-        "old_price": 129990,
-        "url": "https://www.sulpak.kz/g/holodilniki-arg-wrf135f",
-        "brand": "ARG",
-        "category": "holodilniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 31,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_5280_0_1_zOmFOj_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 21,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 18.5,
-      "base_price": 109990,
-      "pump_price": null,
-      "value_score": 53,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 12.5
     },
     {
       "product": {
@@ -7255,7 +7069,7 @@
       "fair_discount": 16.7,
       "base_price": 16800,
       "pump_price": null,
-      "value_score": 48,
+      "value_score": 44,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7500,6 +7314,41 @@
         "Честная скидка"
       ],
       "inflated_gap": 2.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "653371",
+        "title": "Mini-LED телевизор Samsung UE43M70HAUXCE",
+        "price": 212390,
+        "old_price": 299990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-ue43m70hauxce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_21146_0_1_AmoFdT_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 15.0,
+      "base_price": 249990,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.3
     },
     {
       "product": {
@@ -7835,7 +7684,7 @@
         "category": "Техника для кухни",
         "group": "kitchen",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "на витрине",
         "discount_pct": 29,
         "image": "https://api.technodom.kz/f3/api/v1/images/303176_1.webp",
         "mpn": null,
@@ -7850,7 +7699,7 @@
       "fair_discount": 8.0,
       "base_price": 499990,
       "pump_price": null,
-      "value_score": 46,
+      "value_score": 40,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -7869,7 +7718,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-17T09:52:52+00:00",
+      "last_crawl": "2026-12-17T11:54:03+00:00",
       "item_count": 2760,
       "status": "ok"
     },
@@ -7883,15 +7732,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-17T09:52:52+00:00",
-      "item_count": 3515,
+      "last_crawl": "2026-12-17T11:54:03+00:00",
+      "item_count": 3533,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-17T09:52:52+00:00",
-      "item_count": 10467,
+      "last_crawl": "2026-12-17T11:54:03+00:00",
+      "item_count": 10470,
       "status": "ok"
     },
     {
@@ -7903,8 +7752,8 @@
     }
   ],
   "stats": {
-    "total_products": 32355,
-    "total_deals": 230,
+    "total_products": 32376,
+    "total_deals": 226,
     "avg_discount": 20.0
   }
 }
