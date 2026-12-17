@@ -1,41 +1,6 @@
 {
-  "updated_at": "2026-12-17T05:25:42.826672+00:00",
+  "updated_at": "2026-12-17T07:22:46.359226+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200005126",
-        "title": "Дом. кинотеатр JBL BAR 800 PRO BLACK (JBLBAR800PRO)",
-        "price": 159990,
-        "old_price": 579990,
-        "url": "https://www.mechta.kz/product/dom-kinoteatr-jbl-bar-800-pro-black-jblbar800pro/",
-        "brand": "JBL",
-        "category": "Саундбары",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 72,
-        "image": "https://pi.mdev.kz/c65cb8ee-c4ad-11ed-a259-005056b6dbd7?w=400",
-        "mpn": "JBLBAR800PRO",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 72,
-      "fair_discount": 72.4,
-      "base_price": 579990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
     {
       "product": {
         "shop": "mechta",
@@ -648,6 +613,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 68.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200006667",
+        "title": "Мультиварка RED SOLUTION RMC-M225S",
+        "price": 19690,
+        "old_price": 59990,
+        "url": "https://www.mechta.kz/product/multivarka-red-solution-rmc-m225s/",
+        "brand": "RED Solution",
+        "category": "Мультиварки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 67,
+        "image": "https://pi.mdev.kz/8a6a0c24-2b8b-11ee-a25d-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-11T05:23:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 67,
+      "fair_discount": 43.7,
+      "base_price": 34990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.3
     },
     {
       "product": {
@@ -2450,6 +2450,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200014305",
+        "title": "Хлебопечь Kitfort KT-310",
+        "price": 23390,
+        "old_price": 54690,
+        "url": "https://www.mechta.kz/product/hlebopech-kitfort-kt-310/",
+        "brand": "Kitfort",
+        "category": "Хлебопечки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 57,
+        "image": "https://pi.mdev.kz/2c2bff2e-9bf9-11ef-a26b-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 4.8,
+        "reviews_count": 71,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 57,
+      "fair_discount": 50.5,
+      "base_price": 47290,
+      "pump_price": null,
+      "value_score": 89,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 6.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200014043",
         "title": "Монитор LG 27MS500-B 27 FHD/IPS/5ms/100Hz",
         "price": 39980,
@@ -2868,6 +2903,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200016413",
+        "title": "Кухонный комбайн Galaxy LINE GL 2314",
+        "price": 14090,
+        "old_price": 34990,
+        "url": "https://www.mechta.kz/product/kuhonnyy-kombayn-galaxy-line-gl-2314/",
+        "brand": "Galaxy LINE",
+        "category": "Кухонные комбайны",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 60,
+        "image": "https://pi.mdev.kz/1ff34ad9-2ebe-4042-967d-17e0cb0a555e?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 60,
+      "fair_discount": 49.7,
+      "base_price": 27990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 10.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200011064",
         "title": "Фен BORK F730 GR (LE)",
         "price": 99990,
@@ -3037,90 +3106,20 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200004950",
-        "title": "Парогенератор PHILIPS PSG 8050/30",
-        "price": 229970,
-        "old_price": 439990,
-        "url": "https://www.mechta.kz/product/parogenerator-philips-psg-805030/",
-        "brand": "Philips",
-        "category": "Парогенераторы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 48,
-        "image": "https://pi.mdev.kz/37d1621b-bcc3-11ed-a258-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 48,
-      "fair_discount": 47.7,
-      "base_price": 439990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200017203",
-        "title": "Смартфон HONOR Magic 7 (12/256GB) Lunar Shadow Grey",
-        "price": 299990,
-        "old_price": 569990,
-        "url": "https://www.mechta.kz/product/smartfon-honor-magic-7-12256gb-lunar-shadow-grey/",
-        "brand": "Honor",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 47,
-        "image": "https://pi.mdev.kz/3fc31fbc-eba8-458a-80bc-b35f5b9688f0?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 47,
-      "fair_discount": 47.4,
-      "base_price": 569990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-17T05:25:07+00:00",
-      "item_count": 8108,
+      "last_crawl": "2026-12-17T07:21:45+00:00",
+      "item_count": 8103,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8108,
+    "total_products": 8103,
     "total_deals": 90,
-    "avg_discount": 52.1
+    "avg_discount": 51.4
   }
 }
