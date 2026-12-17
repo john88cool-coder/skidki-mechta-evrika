@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:26:18.085015+00:00",
+  "updated_at": "2026-12-17T21:20:42.115642+00:00",
   "deals": [
     {
       "product": {
@@ -71,41 +71,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200005125",
-        "title": "Дом. кинотеатр JBL BAR 500 PRO BLACK (JBLBAR500PRO)",
-        "price": 129990,
-        "old_price": 359990,
-        "url": "https://www.mechta.kz/product/dom-kinoteatr-jbl-bar-500-pro-black-jblbar500pro/",
-        "brand": "JBL",
-        "category": "Саундбары",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 64,
-        "image": "https://pi.mdev.kz/408aefe5-c473-11ed-a259-005056b6dbd7?w=400",
-        "mpn": "JBLBAR500PRO",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 64,
-      "fair_discount": 63.9,
-      "base_price": 359990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000002112",
         "title": "Игровая гарнитура STEELSERIES Arctis 3 Console (PS5)",
         "price": 15990,
@@ -155,6 +120,42 @@
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 61.5,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011938",
+        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
+        "price": 49990,
+        "old_price": 129990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
@@ -1513,40 +1514,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200012617",
-        "title": "Сушильная машина BEKO B5T 69233",
-        "price": 139990,
-        "old_price": 369990,
-        "url": "https://www.mechta.kz/product/sushilnaya-mashina-beko-b5t-69233/",
-        "brand": "Beko",
-        "category": "Сушильные машины",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5a21f8f0-3a87-11ef-a267-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 139990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200018090",
         "title": "Телевизор Samsung Neo QLED QE75QN70FAUXCE UHD SMART",
         "price": 549990,
@@ -1718,42 +1685,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011938",
-        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
-        "price": 49990,
-        "old_price": 129990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
-        "brand": "Sony",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 62,
-      "fair_discount": 61.5,
-      "base_price": 129990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200004083",
         "title": "Дом. кинотеатр Samsung HW-S801B Soundbar",
         "price": 99990,
@@ -1773,7 +1704,7 @@
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
-      "signal": "drop",
+      "signal": "deal",
       "drop_pct": 62,
       "fair_discount": 61.5,
       "base_price": 259990,
@@ -3110,13 +3041,83 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012750",
+        "title": "Портативная колонка SONY SRS-XB100 (black)",
+        "price": 15990,
+        "old_price": 27990,
+        "url": "https://www.mechta.kz/product/portativnaya-kolonka-sony-srs-xb100-black/",
+        "brand": "Sony",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 43,
+        "image": "https://pi.mdev.kz/f5dd31af-7bb5-11ef-a269-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 42.9,
+      "base_price": 27990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012751",
+        "title": "Портативная колонка SONY SRS-XB100 (light grey)",
+        "price": 15990,
+        "old_price": 27990,
+        "url": "https://www.mechta.kz/product/portativnaya-kolonka-sony-srs-xb100-light-grey/",
+        "brand": "Sony",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 43,
+        "image": "https://pi.mdev.kz/f5dd31b9-7bb5-11ef-a269-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 42.9,
+      "base_price": 27990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.1
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-17T19:23:46+00:00",
+      "last_crawl": "2026-12-17T21:20:16+00:00",
       "item_count": 8076,
       "status": "ok"
     }
@@ -3124,6 +3125,6 @@
   "stats": {
     "total_products": 8076,
     "total_deals": 90,
-    "avg_discount": 50.1
+    "avg_discount": 50.0
   }
 }
