@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:41:20.648966+00:00",
+  "updated_at": "2026-12-17T05:39:46.228820+00:00",
   "deals": [
     {
       "product": {
@@ -1676,7 +1676,7 @@
       "fair_discount": 0.0,
       "base_price": 16990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2640,7 +2640,7 @@
         "shop": "sulpak",
         "sku": "633168",
         "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 164739,
+        "price": 164737,
         "old_price": 341890,
         "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
         "brand": "HUAWEI",
@@ -3448,7 +3448,7 @@
       "fair_discount": 0.0,
       "base_price": 11990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5301,41 +5301,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "640206",
-        "title": "Neo QLED телевизор Samsung 8K QE85QN950FUXCE",
-        "price": 4899990,
-        "old_price": 7199990,
-        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe85qn950fuxce",
-        "brand": "Samsung",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 32,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20428_0_1_mlpvn3_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 30.0,
-      "base_price": 6999990,
-      "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 10.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "651707",
         "title": "Кофемашина Delonghi ECAM330.80.BXB",
         "price": 349990,
@@ -5471,6 +5436,76 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "652738",
+        "title": "Ноутбук Lenovo IdeaPad Slim 3 15AMN8 / AMD Ryzen 5 40 / 16GB / SSD 512GB / Radeon Graphics 610M / Win 11 / 82XQ01SLRK",
+        "price": 379990,
+        "old_price": 515990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-ideapad-slim-3-15amn8-82xq01slrk-r5165sun",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9699_0_6_LcrXZe_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 32,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 26.4,
+      "base_price": 515990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 12.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "655639",
+        "title": "Ноутбук Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5 13420H 8GB / SSD 512GB / Intel UHD Graphics / Win 11 Home / 83K101M2RK / I585SUW11H",
+        "price": 349990,
+        "old_price": 472990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-ideapad-slim-3-15irh10-83k101m2rk-i585suw11h",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9967_0_1_NB93t3_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-01T19:51:13+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 26.0,
+      "base_price": 472990,
+      "pump_price": null,
+      "value_score": 79,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "36632",
         "title": "Карта памяти Kingston Canvas Go! Plus (SDCS2/256GBSP)",
@@ -5576,6 +5611,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "3000021170",
+        "title": "Гарнитура Razer Kraken V4 X",
+        "price": 40571,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
+        "brand": "Razer",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4792_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-18T07:54:32+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 23.4,
+      "base_price": 52990,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "3000020121",
         "title": "Монитор Samsung 27″ Odyssey G3 LS27DG302EIXCI",
         "price": 83912,
@@ -5605,40 +5674,6 @@
       "badges": [
         "Честная скидка",
         "Топ-Бренд"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000021170",
-        "title": "Гарнитура Razer Kraken V4 X",
-        "price": 40648,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
-        "brand": "Razer",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4792_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-18T07:54:32+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 23.3,
-      "base_price": 52990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
       ],
       "inflated_gap": null
     },
@@ -6465,7 +6500,7 @@
       "fair_discount": 19.9,
       "base_price": 17100,
       "pump_price": null,
-      "value_score": 53,
+      "value_score": 58,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6577,6 +6612,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "652736",
+        "title": "Ноутбук Lenovo IdeaPad Slim 3 15ABR8 AMD Ryzen 7 5825U 16GB / SSD 512GB / Integrated AMD Radeon Graphics / Win 11 / 82XM0126RK / R7165SUN",
+        "price": 419990,
+        "old_price": 546990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-ideapad-slim-3-15abr8-82xm0126rk-r7165sun",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 23,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9697_0_6_5QcCiz_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 19.5,
+      "base_price": 521990,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 10.1
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1572144",
         "title": "Гарнитура SteelSeries Arctis Nova 1P, Black",
@@ -6602,7 +6671,7 @@
       "fair_discount": 18.9,
       "base_price": 36990,
       "pump_price": null,
-      "value_score": 51,
+      "value_score": 48,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6815,40 +6884,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "281391",
-        "title": "Микроволновая печь AVA MMWO-2070SM",
-        "price": 24990,
-        "old_price": 29990,
-        "url": "https://www.technodom.kz/p/mikrovolnovaya-pech-ava-mmwo-2070sm-281391",
-        "brand": "Ava",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 17,
-        "image": "https://api.technodom.kz/f3/api/v1/images/mikrovolnovaya_pech_ava_mmwo_2070sm_281391_01new_01.webp",
-        "mpn": null,
-        "rating": 4.9,
-        "reviews_count": 172,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 16.7,
-      "base_price": 29990,
-      "pump_price": null,
-      "value_score": 47,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1608310",
         "title": "Гарнитура A4Tech Bloody M590i, Sports Lime",
@@ -6908,7 +6943,7 @@
       "fair_discount": 15.7,
       "base_price": 16600,
       "pump_price": null,
-      "value_score": 46,
+      "value_score": 42,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7180,38 +7215,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "289205",
-        "title": "Пароочиститель Karcher SC 2 EasyFix Plus EU (1.512-614.0)",
-        "price": 99990,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/paroochistitel-karcher-sc-2-easyfix-plus-eu-1512-6140-289205",
-        "brand": "Karcher",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/289205_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 4,
-        "bonus": 4999,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 13.0,
-      "base_price": 114990,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1711454",
         "title": "Гарнитура A4Tech Bloody G585, White",
@@ -7269,7 +7272,7 @@
       "fair_discount": 12.0,
       "base_price": 24990,
       "pump_price": null,
-      "value_score": 40,
+      "value_score": 37,
       "is_pick": false,
       "badges": [],
       "inflated_gap": 3.0
@@ -7450,8 +7453,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-17T00:41:07+00:00",
-      "item_count": 2763,
+      "last_crawl": "2026-12-17T05:39:31+00:00",
+      "item_count": 2721,
       "status": "ok"
     },
     {
@@ -7464,15 +7467,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-17T00:41:07+00:00",
-      "item_count": 3499,
+      "last_crawl": "2026-12-17T05:39:31+00:00",
+      "item_count": 3521,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-17T00:41:07+00:00",
-      "item_count": 10416,
+      "last_crawl": "2026-12-17T05:39:31+00:00",
+      "item_count": 10411,
       "status": "ok"
     },
     {
@@ -7484,7 +7487,7 @@
     }
   ],
   "stats": {
-    "total_products": 32291,
+    "total_products": 32266,
     "total_deals": 218,
     "avg_discount": 20.0
   }
