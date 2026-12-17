@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:09:07.250331+00:00",
+  "updated_at": "2026-12-17T17:52:53.101938+00:00",
   "deals": [
     {
       "product": {
@@ -1322,7 +1322,7 @@
       "fair_discount": 0.0,
       "base_price": 42990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1934,7 +1934,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1968,7 +1968,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3432,7 +3432,7 @@
       "fair_discount": 0.0,
       "base_price": 10990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5115,7 +5115,7 @@
         "shop": "sulpak",
         "sku": "3000051906",
         "title": "Гарнитура Thermaltake Argent H5 Stereo",
-        "price": 31160,
+        "price": 31148,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-83-4820",
         "brand": null,
@@ -5134,7 +5134,7 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 43.3,
+      "fair_discount": 43.4,
       "base_price": 54990,
       "pump_price": null,
       "value_score": 90,
@@ -5595,7 +5595,7 @@
         "shop": "sulpak",
         "sku": "3000021170",
         "title": "Гарнитура Razer Kraken V4 X",
-        "price": 40439,
+        "price": 40406,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
         "brand": "Razer",
@@ -5687,41 +5687,6 @@
       "base_price": 849890,
       "pump_price": null,
       "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000020121",
-        "title": "Монитор Samsung 27″ Odyssey G3 LS27DG302EIXCI",
-        "price": 83912,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/monitoriy-samsung-65-999",
-        "brand": "Samsung",
-        "category": "monitoriy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_999_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-05T20:19:57+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 23.3,
-      "base_price": 109409,
-      "pump_price": null,
-      "value_score": 74,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6070,6 +6035,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 3.9
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1016832",
+        "title": "Гарнитура A4Tech Bloody G570, Black-Grey",
+        "price": 10990,
+        "old_price": 15990,
+        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-g570-black-grey/",
+        "brand": "A4Tech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 31,
+        "image": "https://static.shop.kz/upload/iblock/b73/152434_1.jpg",
+        "mpn": "G570 BLACK-GREY",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 110,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 20.4,
+      "base_price": 13800,
+      "pump_price": null,
+      "value_score": 59,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 10.6
     },
     {
       "product": {
@@ -7141,37 +7140,37 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "3000008850",
-        "title": "Машинка для стрижки Remington HC5155",
-        "price": 15208,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/mashinki-dlya-strizhki-remington-28-308",
-        "brand": "Remington",
-        "category": "strizhka_volos",
-        "group": "beauty",
+        "shop": "shopkz",
+        "sku": "1623817",
+        "title": "Bluetooth гарнитура A4Tech Bloody MR590 Sports White",
+        "price": 20990,
+        "old_price": 26990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-a4tech-bloody-mr590-sports-white/",
+        "brand": "A4Tech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_28_308_3_2_160.webp",
-        "mpn": null,
+        "discount_pct": 22,
+        "image": "https://static.shop.kz/upload/iblock/633/deypoxa06ljhctejtzif7y9oe7zex0zn/175960S1.jpg",
+        "mpn": "MR590/SPORTS WHITE",
         "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
+        "reviews_count": null,
+        "bonus": 210,
         "installment_months": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
+      "drop_pct": 22,
       "fair_discount": 17.3,
-      "base_price": 18389,
+      "base_price": 25390,
       "pump_price": null,
       "value_score": 53,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": null
+      "inflated_gap": 4.7
     },
     {
       "product": {
@@ -7516,74 +7515,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1503060",
-        "title": "Bluetooth гарнитура A4Tech 2Drumtek B25, IcyBlue",
-        "price": 10990,
-        "old_price": 13990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-a4tech-2drumtek-b25-icyblue/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/804/ph1at98hmhpxs5y5u3j37m8xtbvb41qj/166618o3.jpg",
-        "mpn": "B25/ICYBLUE",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 110,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 15.4,
-      "base_price": 12990,
-      "pump_price": null,
-      "value_score": 50,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 5.6
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1710245",
-        "title": "Гарнитура A4Tech Bloody G565, Energy Black",
-        "price": 10990,
-        "old_price": 14990,
-        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-g565-energy-black/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 27,
-        "image": "https://static.shop.kz/upload/iblock/7c3/n4z0u87gws99pmaaup9dy8xx1w9qjvdg/192408d1.jpg",
-        "mpn": "G565/ENERGY BLACK",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 110,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 15.4,
-      "base_price": 12990,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 11.6
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1468930",
         "title": "Наушники беспроводные AirPods 5 (MKFW4ZE/A)",
@@ -7726,8 +7657,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-17T16:08:58+00:00",
-      "item_count": 2748,
+      "last_crawl": "2026-12-17T17:52:42+00:00",
+      "item_count": 2752,
       "status": "ok"
     },
     {
@@ -7740,15 +7671,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-17T16:08:58+00:00",
-      "item_count": 3507,
+      "last_crawl": "2026-12-17T17:52:42+00:00",
+      "item_count": 3529,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-17T16:08:58+00:00",
-      "item_count": 10467,
+      "last_crawl": "2026-12-17T17:52:42+00:00",
+      "item_count": 10466,
       "status": "ok"
     },
     {
@@ -7760,8 +7691,8 @@
     }
   ],
   "stats": {
-    "total_products": 32335,
-    "total_deals": 226,
+    "total_products": 32360,
+    "total_deals": 224,
     "avg_discount": 20.0
   }
 }
