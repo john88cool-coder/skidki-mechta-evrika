@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:54:53.527878+00:00",
+  "updated_at": "2026-12-18T05:59:51.558161+00:00",
   "deals": [
     {
       "product": {
@@ -5115,7 +5115,7 @@
         "shop": "sulpak",
         "sku": "3000051906",
         "title": "Гарнитура Thermaltake Argent H5 Stereo",
-        "price": 31052,
+        "price": 31040,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-83-4820",
         "brand": null,
@@ -5134,7 +5134,7 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 43.5,
+      "fair_discount": 43.6,
       "base_price": 54990,
       "pump_price": null,
       "value_score": 90,
@@ -5596,7 +5596,7 @@
         "shop": "sulpak",
         "sku": "3000021170",
         "title": "Гарнитура Razer Kraken V4 X",
-        "price": 40274,
+        "price": 40263,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
         "brand": "Razer",
@@ -7174,6 +7174,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "635806",
+        "title": "Пылесос для сбора золы Karcher AD 4 PREMIUM",
+        "price": 82990,
+        "old_price": 99990,
+        "url": "https://www.sulpak.kz/g/piylesosiy-karcher-ad-4-premium",
+        "brand": "Karcher",
+        "category": "piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_24_1257_0_1_o79LIb_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 17.0,
+      "base_price": 99990,
+      "pump_price": null,
+      "value_score": 53,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1107789",
         "title": "Колонка портативная Defender G32 (2.0), Black",
@@ -7379,40 +7413,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "658130",
-        "title": "Монитор iiyama ProLite XB2797QSU-W1 27\"",
-        "price": 91234,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/monitoriy-iiyama-65-1322",
-        "brand": "Iiyama",
-        "category": "monitoriy",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1322_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-15T17:32:16+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 15.5,
-      "base_price": 107933,
-      "pump_price": null,
-      "value_score": 50,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1468930",
         "title": "Наушники беспроводные AirPods 5 (MKFW4ZE/A)",
@@ -7555,8 +7555,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-18T04:54:43+00:00",
-      "item_count": 2737,
+      "last_crawl": "2026-12-18T05:59:41+00:00",
+      "item_count": 2739,
       "status": "ok"
     },
     {
@@ -7569,15 +7569,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-18T04:54:43+00:00",
-      "item_count": 3537,
+      "last_crawl": "2026-12-18T05:59:41+00:00",
+      "item_count": 3548,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-18T04:54:43+00:00",
-      "item_count": 10482,
+      "last_crawl": "2026-12-18T05:59:41+00:00",
+      "item_count": 10478,
       "status": "ok"
     },
     {
@@ -7589,7 +7589,7 @@
     }
   ],
   "stats": {
-    "total_products": 32369,
+    "total_products": 32378,
     "total_deals": 221,
     "avg_discount": 20.0
   }
