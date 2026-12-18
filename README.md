@@ -20,8 +20,10 @@
 
 ## Запуск на домашнем ПК (Планировщик Windows)
 
-mechta блокирует IP дата-центров GitHub (Cloudflare «Attention Required»), поэтому
-обход идёт с домашнего ПК — оттуда проходят оба магазина.
+mechta и alser блокируют IP дата-центров GitHub: Cloudflare отвечает 403 на
+mechta, а сайтмап alser с 2026-12-10 стабильно отдаёт 403 раннерам Actions.
+Поэтому с домашнего ПК обходятся **mechta и alser**, а остальные четыре
+магазина (evrika, shop.kz, sulpak, technodom) — в GitHub Actions.
 
 1. Скопировать `.env.example` в `.env` и вписать `TELEGRAM_BOT_TOKEN`.
 2. `pip install -e ".[dev]"` и `python -m playwright install chromium`.
@@ -108,7 +110,7 @@ npm run dev
 
 | Workflow | Когда | Что делает |
 |---|---|---|
-| crawl | по schedule (в :17) и `trigger-cloud` с ПК | обход 5 магазинов, Telegram, база → кэш Actions, данные → gh-pages |
+| crawl | по schedule (в :17) и `trigger-cloud` с ПК | обход 4 магазинов (evrika, shopkz, sulpak, technodom), Telegram, база → кэш Actions, данные → gh-pages |
 | dashboard | push в `web/**` | сборка панели → gh-pages |
 | watchdog | 06:00 и 18:00 UTC | тревога, если обходов нет дольше 6 часов |
 | tests | push в main и PR | pytest + `npm test` / `npm run check` / `npm run build` |
@@ -129,7 +131,7 @@ pip install -e ".[dev]"
 python -m playwright install chromium
 pytest -q                       # бэкенд
 skidki doctor                   # диагностика: база, обходы, секреты, индексы
-skidki crawl --console --shop mechta
+skidki crawl --console --shop mechta --shop alser
 ```
 
 Фронтенд проверяется отдельно:

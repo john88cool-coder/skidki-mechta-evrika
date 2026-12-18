@@ -1,3 +1,4 @@
+import asyncio
 import json
 
 import pytest
@@ -387,3 +388,148 @@ def test_sulpak_no_stars_means_no_rating(sulpak_html):
     products = sulpak.parse_blocks(sulpak_html, "phones")
     assert any(p.rating is None for p in products)
     assert all(p.rating is None or p.rating > 0 for p in products)
+
+
+# ==================== устойчивость парсеров к зависаниям и лимитам ====================
+
+
+def test_mechta_get_aborts_hanging_evaluate_and_reloads(monkeypatch):
+    """page.evaluate завис → обрыв по timeout_s, reload и успех со 2-й попытки."""
+    sleeps: list[float] = []
+
+    async def fake_sleep(delay: float) -> None:
+        sleeps.append(delay)
+
+    monkeypatch.setattr(mechta.asyncio, "sleep", fake_sleep)
+    never = asyncio.Event()
+
+    class FakePage:
+        def __init__(self) -> None:
+            self.evaluations = 0
+            self.reloads: list[dict] = []
+
+        async def evaluate(self, script, arg):
+            self.evaluations += 1
+            if self.evaluations == 1:
+                await never.wait()
+            return {"status": 200, "body": json.dumps({"meta": {"totalPages": 1}, "products": []})}
+
+        async def reload(self, **kwargs):
+            self.reloads.append(kwargs)
+
+    page = FakePage()
+    result = asyncio.run(
+        mechta._get(page, "/api/v3/catalog/products?slug=test&page=1", "device", attempts=2, timeout_s=0.05)
+    )
+
+    assert result["meta"]["totalPages"] == 1
+    assert page.evaluations == 2
+    assert page.reloads == [{"wait_until": "domcontentloaded", "timeout": 30_000}]
+    assert sleeps == [5]
+    assert "AbortController" in mechta.FETCH_JS and "30000" in mechta.FETCH_JS
+
+
+def test_shopkz_load_handles_429_retry_after(monkeypatch, caplog):
+    """429 c Retry-After: пауза из заголовка и успешная загрузка со 2-й попытки."""
+    delays: list[float] = []
+
+    async def fake_sleep(delay: float) -> None:
+        delays.append(delay)
+
+    class FakeResponse:
+        def __init__(self, status: int, body: str = "", headers: dict | None = None) -> None:
+            self.status = status
+            self._body = body
+            self.headers = headers or {}
+
+        async def text(self) -> str:
+            return self._body
+
+    class FakePage:
+        def __init__(self) -> None:
+            self.calls = 0
+
+        async def goto(self, url, **kwargs):
+            self.calls += 1
+            if self.calls == 1:
+                return FakeResponse(429, headers={"retry-after": "7"})
+            return FakeResponse(200, "<html>ok</html>")
+
+    page = FakePage()
+    with caplog.at_level("WARNING"):
+        html = asyncio.run(
+            shopkz._load(page, "https://shop.kz/offers/kofemolki/", 1000, sleep=fake_sleep)
+        )
+
+    assert html == "<html>ok</html>"
+    assert page.calls == 2
+    assert delays == [7]
+    assert "HTTP 429" in caplog.text and "7" in caplog.text
+    assert shopkz.SHOPKZ_CONCURRENCY == 2 and shopkz.REQUEST_PAUSE_S == 0.4
+
+
+def test_shopkz_load_429_fallback_backoff_and_clamp():
+    """Без числового Retry-After — 10*(attempt+1), число зажимается в 5..60."""
+    delays: list[float] = []
+
+    async def fake_sleep(delay: float) -> None:
+        delays.append(delay)
+
+    class FakeResponse:
+        def __init__(self, status: int, headers: dict | None = None) -> None:
+            self.status = status
+            self.headers = headers or {}
+
+        async def text(self) -> str:
+            return "ok"
+
+    class FakePage:
+        def __init__(self, headers_list: list[dict]) -> None:
+            self.headers_list = headers_list
+            self.calls = 0
+
+        async def goto(self, url, **kwargs):
+            headers = self.headers_list[self.calls]
+            self.calls += 1
+            if headers is None:
+                return FakeResponse(200)
+            return FakeResponse(429, headers=headers)
+
+    page = FakePage([{"Retry-After": "120"}, {"retry-after": "Wed, 21 Oct 2026 07:28:00 GMT"}, {"retry-after": "1"}, None])
+    asyncio.run(shopkz._load(page, "https://shop.kz/offers/x/", 1000, attempts=4, sleep=fake_sleep))
+    assert delays == [60, 20, 5]
+
+
+def test_alser_categories_falls_back_to_browser_fetch_on_403(alser_sitemap):
+    """403 от context.request.get — читаем сайтмап fetch'ем из страницы браузера."""
+    class Response:
+        status = 403
+
+        async def text(self) -> str:
+            return ""
+
+    class Request:
+        async def get(self, url, timeout=0):
+            return Response()
+
+    class Context:
+        request = Request()
+
+    class Page:
+        def __init__(self) -> None:
+            self.calls: list[tuple[str, str]] = []
+
+        async def evaluate(self, script, arg):
+            self.calls.append((script, arg))
+            return {"status": 200, "body": alser_sitemap}
+
+    page = Page()
+    keywords = asyncio.run(alser._categories(Context(), page))
+
+    assert len(keywords) == 170
+    assert "vse-smartfony" in keywords
+    assert page.calls and page.calls[0][1] == alser.CATEGORIES_SITEMAP
+    assert page.calls[0][0].startswith("async (u) =>")
+
+    with pytest.raises(RuntimeError, match="HTTP 403"):
+        asyncio.run(alser._categories(Context()))

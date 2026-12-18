@@ -32,7 +32,7 @@ from ..matching import bracket_article
 from ..models import PartialCrawl, Product, new_products
 
 if TYPE_CHECKING:
-    from playwright.async_api import BrowserContext
+    from playwright.async_api import BrowserContext, Page
 
     from ..config import Settings
 
@@ -46,6 +46,17 @@ MAX_PAGES = 50  # предохранитель: категорийный мак�
 CATEGORIES_SITEMAP = f"{BASE}/uploads/sitemap/categories/root-categories.xml"
 CATEGORY_URL = re.compile(f"{BASE}/c/([a-z0-9-]+)</loc>")
 REQUEST_PAUSE_S = 0.3
+
+# Запасной путь, если context.request.get получает 403 (IP GitHub Actions):
+# fetch из самой страницы идёт с cookies и TLS браузера.
+SITEMAP_FETCH_JS = """async (u) => {
+    try {
+        const r = await fetch(u, {credentials: 'include'});
+        return {status: r.status, body: await r.text()};
+    } catch (e) {
+        return {status: 0, body: String(e)};
+    }
+}"""
 
 log = logging.getLogger(__name__)
 
@@ -133,14 +144,29 @@ def parse(data: dict, group: str, category: str | None = None) -> list[Product]:
     return products
 
 
-async def _categories(context: BrowserContext) -> list[str]:
-    response = await context.request.get(CATEGORIES_SITEMAP, timeout=45_000)
-    if response.status != 200:
-        raise RuntimeError(f"сайтмап категорий: HTTP {response.status}")
-    keywords = parse_categories(await response.text())
+def _parse_sitemap(text: str) -> list[str]:
+    keywords = parse_categories(text)
     if not keywords:
         raise RuntimeError("сайтмап категорий пуст — сменилась разметка?")
     return keywords
+
+
+async def _categories(context: BrowserContext, page: Page | None = None) -> list[str]:
+    response = await context.request.get(CATEGORIES_SITEMAP, timeout=45_000)
+    if response.status == 200:
+        return _parse_sitemap(await response.text())
+    if response.status == 403 and page is not None:
+        log.warning("alser: сайтмап категорий HTTP 403 — пробую fetch из браузера")
+        try:
+            result = await page.evaluate(SITEMAP_FETCH_JS, CATEGORIES_SITEMAP)
+        except Exception as exc:  # noqa: BLE001 — браузерный fetch не должен маскировать 403
+            log.warning("alser: браузерный fetch сайтмапа: %s", type(exc).__name__)
+        else:
+            if isinstance(result, dict) and result.get("status") == 200:
+                return _parse_sitemap(str(result.get("body") or ""))
+            status = result.get("status") if isinstance(result, dict) else "?"
+            log.warning("alser: браузерный fetch сайтмапа: HTTP %s", status)
+    raise RuntimeError(f"сайтмап категорий: HTTP {response.status}")
 
 
 async def _post_page(context: BrowserContext, keyword: str, page: int, attempts: int = 3) -> dict:
@@ -172,15 +198,16 @@ async def _post_page(context: BrowserContext, keyword: str, page: int, attempts:
 
 async def fetch(context: BrowserContext, config: Settings) -> list[Product]:
     # Cookies сайта: без них POST на /api/v2/... отдаёт 404 Nitro-роута.
+    # Страницу держим открытой до чтения сайтмапа: через неё же идёт
+    # запасной браузерный fetch категорий, если context.request получил 403.
     page = await context.new_page()
     try:
         await goto_with_retry(
             page, BASE, wait_until="domcontentloaded", timeout=config.page_timeout_ms
         )
+        keywords = await _categories(context, page)
     finally:
         await page.close()
-
-    keywords = await _categories(context)
     log.info("alser: %d категорий из сайтмапа", len(keywords))
 
     seen: set[str] = set()

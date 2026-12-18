@@ -1,10 +1,12 @@
 """Публикация среза домашнего ПК на GitHub Pages.
 
 Гибрид 2026-09-18: mechta обходится с домашнего ПК (Cloudflare режет IP
-дата-центров), остальные магазины — в Actions. Облачный срез панели mechta
-не видел вовсе: на сайте она горела «требует проверки», хотя данные были.
-Теперь ПК после обхода кладёт свой срез в `data/local/` ветки gh-pages, а
-панель подмешивает его к облачному (web/src/lib/stores/data.svelte.ts).
+дата-центров), остальные магазины — в Actions. С 2026-12-18 на домашний ПК
+перенесён и alser: с IP GitHub он 8 дней отвечал 403 на сайтмап категорий.
+Облачный срез панели mechta не видел вовсе: на сайте она горела «требует
+проверки», хотя данные были. Теперь ПК после обхода кладёт свой срез в
+`data/local/` ветки gh-pages, а панель подмешивает его к облачному
+(web/src/lib/stores/data.svelte.ts).
 
 Ветка правится через отдельный worktree (`.pages/`), рабочая копия
 репозитория не трогается. Облачный обход публикует с `keep_files: true`,
@@ -33,7 +35,7 @@ TARGET = Path("data") / "local"
 # чужие сети: разовый локальный обход всех магазинов 2026-11-27 оставил там
 # 4-дневный срез, который перекрывал свежий облачный (CRIT-01). Переопределяется
 # через SKIDKI_LOCAL_SHOPS (через запятую) или явным списком `shops`.
-DEFAULT_LOCAL_SHOPS = ("mechta",)
+DEFAULT_LOCAL_SHOPS = ("mechta", "alser")
 LOCAL_SHOPS_ENV = "SKIDKI_LOCAL_SHOPS"
 
 
@@ -44,7 +46,7 @@ def _git(*args: str, cwd: Path = ROOT, check: bool = True) -> subprocess.Complet
 
 
 def local_shops(shops: list[str] | None = None) -> tuple[str, ...]:
-    """Магазины локальной публикации: аргумент, SKIDKI_LOCAL_SHOPS или mechta."""
+    """Магазины локальной публикации: аргумент, SKIDKI_LOCAL_SHOPS или mechta, alser."""
     if shops:
         return tuple(shops)
     raw = os.environ.get(LOCAL_SHOPS_ENV, "")
@@ -67,7 +69,7 @@ def publish_local(
     """Выгружает срез локальной базы и публикует его. True — опубликовано.
 
     `shops` ограничивает выгрузку магазинами, которые обходит ПК (по
-    умолчанию — SKIDKI_LOCAL_SHOPS или mechta): остальные сети публикует
+    умолчанию — SKIDKI_LOCAL_SHOPS или mechta, alser): остальные сети публикует
     облако, и локальный срез не должен их перекрывать.
     """
     selected = local_shops(list(shops) if shops else None)

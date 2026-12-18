@@ -35,16 +35,28 @@ REQUEST_PAUSE_S = 0.5
 log = logging.getLogger(__name__)
 
 # Заголовки — из бандла mechta (/_nuxt/*.js, функция sae).
+# Зависший fetch обрывается через 30 с, иначе page.evaluate ждал бы вечно
+# и один запрос съедал весь 55-минутный бюджет магазина.
 FETCH_JS = """async ({url, deviceId}) => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 30000);
     try {
-        const r = await fetch(url, {headers: {
-            'Accept': 'application/json, text/plain, */*',
-            'X-Mechta-App': 'site',
-            'X-Mechta-Device-Id': deviceId,
-        }});
+        const r = await fetch(url, {
+            headers: {
+                'Accept': 'application/json, text/plain, */*',
+                'X-Mechta-App': 'site',
+                'X-Mechta-Device-Id': deviceId,
+            },
+            signal: controller.signal,
+        });
         return {status: r.status, body: await r.text()};
     } catch (e) {
+        if (e && e.name === 'AbortError') {
+            return {status: 0, body: 'timeout'};
+        }
         return {status: 0, body: String(e)};
+    } finally {
+        clearTimeout(timer);
     }
 }"""
 
@@ -123,19 +135,39 @@ def total_pages(data: dict) -> int:
     return int((data.get("meta") or {}).get("totalPages") or 0)
 
 
-async def _get(page: Page, url: str, device_id: str, attempts: int = 3) -> dict:
+async def _get(
+    page: Page,
+    url: str,
+    device_id: str,
+    attempts: int = 3,
+    timeout_s: float = 45.0,
+) -> dict:
     detail = ""
     for attempt in range(attempts):
-        result = await page.evaluate(FETCH_JS, {"url": url, "deviceId": device_id})
-        if result["status"] == 200:
+        result: dict
+        try:
+            result = await asyncio.wait_for(
+                page.evaluate(FETCH_JS, {"url": url, "deviceId": device_id}),
+                timeout=timeout_s,
+            )
+        except TimeoutError:
+            result = {"status": 0, "body": "timeout"}
+        status = int(result.get("status") or 0)
+        if status == 200:
             return json.loads(result["body"])
-        detail = f"HTTP {result['status']}: {result['body'][:120]}"
+        body = str(result.get("body") or "")
+        detail = f"HTTP {status}: {body[:120]}"
         log.warning("mechta %s: %s (попытка %d)", url, detail, attempt + 1)
         if attempt < attempts - 1:
             await asyncio.sleep(5 * (attempt + 1))
-            if result["status"] == 403:
-                # Cloudflare переспросил челлендж — перезагрузка проходит его заново.
-                await page.reload(wait_until="domcontentloaded")
+            if status == 403 or status == 0:
+                # 403 — Cloudflare переспросил челлендж; 0/таймаут — запрос
+                # завис или оборвался. Перезагрузка проходит челлендж заново;
+                # её обрыв не должен ломать цикл попыток.
+                try:
+                    await page.reload(wait_until="domcontentloaded", timeout=30_000)
+                except Exception as exc:  # noqa: BLE001 — повторяем дальше
+                    log.warning("mechta reload после %s: %s", detail, type(exc).__name__)
     raise RuntimeError(f"{url} — {detail}")
 
 

@@ -1,5 +1,6 @@
 @echo off
-rem Обход из Планировщика Windows (задача skidki-crawl).
+rem Обход из Планировщика Windows (задача skidki-crawl): по умолчанию
+rem домашние магазины mechta и alser.
 setlocal
 cd /d "%~dp0.."
 if not exist logs mkdir logs
@@ -18,8 +19,8 @@ for /f %%d in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd"') d
 set "LOG=logs\crawl-%TODAY%.log"
 set "SHOP_ARGS="
 set "PUB_RC=0"
-if not "%~1"=="" call :shops %~1
-echo ===== %DATE% %TIME% start shops=%~1 >> "%LOG%"
+if not "%~1"=="" call :shops %*
+echo ===== %DATE% %TIME% start shops=%* >> "%LOG%"
 %PY% -m skidki.cli crawl %SHOP_ARGS% >> "%LOG%" 2>&1
 set "CRAWL_RC=%ERRORLEVEL%"
 echo ===== %DATE% %TIME% exit %CRAWL_RC% >> "%LOG%"
@@ -32,7 +33,7 @@ if not %CRAWL_RC% EQU 0 goto :after_publish
 set "PUB_RC=%ERRORLEVEL%"
 echo ===== %DATE% %TIME% publish-local exit %PUB_RC% >> "%LOG%"
 :after_publish
-rem Облачный trigger best-effort и независимо от локального mechta:
+rem Облачный trigger best-effort и независимо от локальных mechta/alser:
 rem его ошибка не должна менять CRAWL_RC/PUB_RC и статус задачи.
 %PY% -m skidki.cli trigger-cloud >> "%LOG%" 2>&1
 echo ===== %DATE% %TIME% trigger-cloud exit %ERRORLEVEL% best effort >> "%LOG%"

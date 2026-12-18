@@ -1,6 +1,8 @@
 import asyncio
+import logging
 from datetime import timedelta
 
+import pytest
 from conftest import T0, product
 
 from skidki import crawler, storage
@@ -186,3 +188,71 @@ def test_breakage_send_failure_does_not_block_digest(tmp_path, monkeypatch):
     assert "Новые скидки" in sent[0]
     with storage.connect(db) as conn:
         assert storage.queue_size(conn) == 1  # находка в очереди
+
+
+# ==================== наблюдаемость поломок парсеров (OBS-01) ====================
+
+
+class _SilentNotifier:
+    confirms_delivery = False
+
+    def send(self, text, buttons=None):
+        pass
+
+
+def test_run_once_logs_shop_statuses_and_github_annotation(tmp_path, monkeypatch, capsys, caplog):
+    db = tmp_path / "observability.sqlite3"
+
+    async def fake_collect(shops, config):
+        return [
+            ("evrika", [product(100_000, shop="evrika", sku="1")], None),
+            ("shopkz", [], "не загрузилось страниц: 10 из 10"),
+            ("sulpak", [], None),
+        ]
+
+    monkeypatch.setattr(crawler, "collect", fake_collect)
+    monkeypatch.setattr(crawler, "load_rules", lambda: Rules())
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+
+    with caplog.at_level(logging.INFO, logger="skidki"):
+        crawler.run_once(
+            _SilentNotifier(), shops=["evrika", "shopkz", "sulpak"], db_path=db
+        )
+
+    assert "итог обхода: evrika=OK, shopkz=FAIL, sulpak=FAIL" in caplog.text
+    out = capsys.readouterr().out
+    assert "::warning title=Сбой парсера::shopkz: не загрузилось страниц: 10 из 10" in out
+    assert "::warning title=Сбой парсера::sulpak: 0 позиций" in out
+    assert "evrika" not in out
+
+
+def test_run_once_without_github_actions_does_not_print_annotations(tmp_path, monkeypatch, capsys):
+    db = tmp_path / "no_annotation.sqlite3"
+
+    async def fake_collect(shops, config):
+        return [("alser", [], "RuntimeError: HTTP 403")]
+
+    monkeypatch.setattr(crawler, "collect", fake_collect)
+    monkeypatch.setattr(crawler, "load_rules", lambda: Rules())
+
+    crawler.run_once(_SilentNotifier(), shops=["alser"], db_path=db)
+    assert capsys.readouterr().out == ""
+
+
+def test_run_once_fail_on_error_raises_only_after_recording(tmp_path, monkeypatch):
+    db = tmp_path / "fail_on_error.sqlite3"
+
+    async def fake_collect(shops, config):
+        return [("alser", [], "RuntimeError: HTTP 403")]
+
+    monkeypatch.setattr(crawler, "collect", fake_collect)
+    monkeypatch.setattr(crawler, "load_rules", lambda: Rules())
+
+    with pytest.raises(crawler.CrawlFailed, match="alser: RuntimeError: HTTP 403"):
+        crawler.run_once(
+            _SilentNotifier(), shops=["alser"], db_path=db, fail_on_error=True
+        )
+
+    with storage.connect(db) as conn:
+        assert storage.last_crawl_ok(conn, "alser") is False
+        assert storage.last_crawl_ok(conn, "alser") is not None

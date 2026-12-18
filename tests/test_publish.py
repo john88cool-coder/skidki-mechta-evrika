@@ -3,7 +3,7 @@
 `publish_local` не должен экспортировать чужие сети: разовый локальный обход
 2026-11-27 оставил в базе ПК 4-дневный срез 5 облачных магазинов, и
 `data/local/` перекрывал свежий облачный срез. Список магазинов берётся из
-аргумента, переменной SKIDKI_LOCAL_SHOPS или по умолчанию — mechta.
+аргумента, переменной SKIDKI_LOCAL_SHOPS или по умолчанию — mechta, alser.
 """
 
 import json
@@ -36,16 +36,16 @@ def _prepare(tmp_path, monkeypatch, *, stdout: str = "M data/local/latest.json\n
 
 
 def _seed_two_shops(db: Path) -> None:
-    """Локальная база ПК: свой mechta и чужой evrika с успешными обходами."""
+    """Локальная база ПК: свои mechta/alser и чужая evrika с успешными обходами."""
     with storage.connect(db) as conn:
-        for shop in ("mechta", "evrika"):
+        for shop in ("mechta", "alser", "evrika"):
             seed(conn, product(50_000, old_price=100_000, sku="1", shop=shop), hours=4)
             storage.record_crawl(conn, shop, 1, True, None, T0 + timedelta(hours=4))
 
 
-def test_local_shops_defaults_to_mechta(monkeypatch):
+def test_local_shops_defaults_to_mechta_and_alser(monkeypatch):
     monkeypatch.delenv(publish.LOCAL_SHOPS_ENV, raising=False)
-    assert publish.local_shops() == ("mechta",)
+    assert publish.local_shops() == ("mechta", "alser")
 
 
 def test_local_shops_reads_env_csv(monkeypatch):
@@ -65,10 +65,10 @@ def test_publish_local_exports_only_selected_shops(tmp_path, monkeypatch):
     assert publish.publish_local(db) is True
 
     latest = json.loads((out / "latest.json").read_text(encoding="utf-8"))
-    assert [s["name"] for s in latest["shops"]] == ["mechta"]
-    assert {d["product"]["shop"] for d in latest["deals"]} == {"mechta"}
+    assert [s["name"] for s in latest["shops"]] == ["mechta", "alser"]
+    assert {d["product"]["shop"] for d in latest["deals"]} == {"mechta", "alser"}
     manifest = json.loads((out / "catalog-v2" / "manifest.json").read_text(encoding="utf-8"))
-    assert list(manifest["shops"]) == ["mechta"]
+    assert list(manifest["shops"]) == ["mechta", "alser"]
     assert (out / "prefs.json").is_file()
 
 

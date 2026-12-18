@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 from .config import ROOT, settings
-from .crawler import run_once, send_sample, send_watchdog
+from .crawler import CrawlFailed, run_once, send_sample, send_watchdog
 from .notify import ConsoleNotifier, Notifier, TelegramNotifier
 from .parsers import REGISTRY
 
@@ -93,7 +93,7 @@ def main(argv: list[str] | None = None) -> int:
             "sample — пример сводки на текущих скидках из базы; "
             "bot — слушатель кнопок и команд Telegram (группы уведомлений); "
             "export — JSON-срез для веб-панели на GitHub Pages; "
-            "publish-local — срез домашнего ПК (mechta) в gh-pages/data/local; "
+            "publish-local — срез домашнего ПК (mechta, alser) в gh-pages/data/local; "
             "trigger-cloud — запуск crawl.yml в GitHub Actions; "
             "doctor — диагностика базы, обходов, секретов и размеров индексов"
         ),
@@ -101,6 +101,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--shop", action="append", choices=sorted(REGISTRY), help="только эти магазины")
     parser.add_argument("--console", action="store_true", help="печатать вместо отправки в Telegram")
     parser.add_argument("--verbose", action="store_true")
+    parser.add_argument(
+        "--fail-on-error",
+        action="store_true",
+        help="crawl: вернуть код 1, если хотя бы один магазин завершился с ошибкой или пустым результатом",
+    )
     parser.add_argument(
         "--log-file",
         metavar="PATH",
@@ -126,7 +131,7 @@ def main(argv: list[str] | None = None) -> int:
         "--remote-shop",
         action="append",
         choices=sorted(REGISTRY),
-        help="watchdog: какие магазины проверять в --remote-url (по умолчанию mechta)",
+        help="watchdog: какие магазины проверять в --remote-url (по умолчанию mechta, alser)",
     )
     parser.add_argument(
         "--min-interval-minutes",
@@ -200,7 +205,11 @@ def main(argv: list[str] | None = None) -> int:
             logging.info("все обходы свежи — тревоги нет")
         return 0
 
-    count = run_once(notifier, shops=args.shop)
+    try:
+        count = run_once(notifier, shops=args.shop, fail_on_error=args.fail_on_error)
+    except CrawlFailed as exc:
+        logging.error("%s", exc)
+        return 1
     if count == 0:
         logging.info("находок нет")
     return 0

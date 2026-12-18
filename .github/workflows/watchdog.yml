@@ -3,9 +3,9 @@ name: watchdog
 # Cloudflare закрыл доступ, workflow отключили) — тишина в Telegram неотличима
 # от «скидок нет». Сторож читает базу и сам будит владельца. Дважды в сутки:
 # 06:00 и 18:00 UTC (11:00 и 23:00 по Алматы).
-# Гибрид 2026-09-18: обход пяти магазинов идёт в Actions (crawl.yml).
-# mechta в облачной базе нет — её свежесть проверяется отдельно по
-# опубликованному data/local/latest.json (--remote-url).
+# Гибрид 2026-09-18: облачный обход четырёх магазинов идёт в Actions (crawl.yml).
+# mechta и alser (с 2026-12-18) в облачной базе не обходятся — их свежесть
+# проверяется отдельно по опубликованному data/local/latest.json (--remote-url).
 on:
   schedule:
     - cron: '0 6,18 * * *'
@@ -68,6 +68,6 @@ jobs:
         run: |
           REPO_NAME="${GITHUB_REPOSITORY#*/}"
           skidki watchdog --max-age-hours 6 \
-            --shop evrika --shop shopkz --shop sulpak --shop technodom --shop alser \
+            --shop evrika --shop shopkz --shop sulpak --shop technodom \
             --remote-url "https://${{ github.repository_owner }}.github.io/${REPO_NAME}/data/local/latest.json" \
-            --remote-shop mechta
+            --remote-shop mechta --remote-shop alser

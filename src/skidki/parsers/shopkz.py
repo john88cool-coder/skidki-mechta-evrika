@@ -22,6 +22,7 @@ import json
 import logging
 import re
 import time
+from collections.abc import Awaitable, Callable
 from html import unescape
 from typing import TYPE_CHECKING
 
@@ -37,6 +38,11 @@ SHOP = "shopkz"
 BASE = "https://shop.kz"
 MAX_PAGES = 200  # предохранитель: самая большая категория — ~100 страниц
 FAILURE_TOLERANCE = 0.1  # доля незагрузившихся страниц, после которой PartialCrawl
+# Снижаем нагрузку на сайт: в Actions (IP дата-центров) 4 воркера ловят 429
+# уже на первых страницах разделов, поэтому не больше двух воркеров и пауза
+# между страницами в каждом.
+SHOPKZ_CONCURRENCY = 2
+REQUEST_PAUSE_S = 0.4
 
 DATA_PRODUCT = re.compile(r"data-product='([^']+)'")
 CARD_URL = re.compile(r'<link itemprop="url" href="(/offer/[^"]+)"')
@@ -151,19 +157,46 @@ async def _new_page(context: BrowserContext) -> Page:
     return page
 
 
-async def _load(page: Page, url: str, timeout_ms: int, attempts: int = 3) -> str:
+async def _load(
+    page: Page,
+    url: str,
+    timeout_ms: int,
+    attempts: int = 4,
+    sleep: Callable[[float], Awaitable[object]] | None = None,
+) -> str:
+    pause = sleep or asyncio.sleep
     last_error: Exception | None = None
     for attempt in range(attempts):
+        delay: float | None = None
         try:
             response = await page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
             status = response.status if response else 0
             if status == 200:
                 return await response.text()
             last_error = RuntimeError(f"HTTP {status}")
+            if status == 429:
+                headers = getattr(response, "headers", None) or {}
+                raw = headers.get("retry-after") if hasattr(headers, "get") else None
+                if raw is None:
+                    for key, value in headers.items():
+                        if str(key).lower() == "retry-after":
+                            raw = value
+                            break
+                if raw is not None:
+                    try:
+                        delay = min(max(int(str(raw).strip()), 5), 60)
+                    except (TypeError, ValueError):
+                        delay = None
+                if delay is None:
+                    delay = 10 * (attempt + 1)
+                log.warning(
+                    "shopkz %s: HTTP 429 — пауза %.0f с (попытка %d)",
+                    url, delay, attempt + 1,
+                )
         except Exception as exc:  # noqa: BLE001 — таймаут, обрыв: повторяем
             last_error = exc
         if attempt < attempts - 1:
-            await asyncio.sleep(5 * (attempt + 1))
+            await pause(delay if delay is not None else 5 * (attempt + 1))
     raise last_error or RuntimeError(f"{url}: не загрузилось")
 
 
@@ -205,11 +238,17 @@ async def fetch(context: BrowserContext, config: Settings) -> list[Product]:
                             queue.put_nowait((slug, extra))
                             queued += 1
                 finally:
+                    # Пауза между страницами и после ошибок: щадим сайт и
+                    # снижаем шанс снова получить 429.
+                    await asyncio.sleep(REQUEST_PAUSE_S)
                     queue.task_done()
         finally:
             await page.close()
 
-    workers = [asyncio.create_task(worker()) for _ in range(max(1, config.evrika_concurrency))]
+    workers = [
+        asyncio.create_task(worker())
+        for _ in range(min(max(1, config.evrika_concurrency), SHOPKZ_CONCURRENCY))
+    ]
     drained = asyncio.create_task(queue.join())
     # Если все воркеры упали (браузер умер), join не дождётся никогда.
     all_dead = asyncio.gather(*workers, return_exceptions=True)

@@ -6,6 +6,7 @@ import asyncio
 import httpx
 import json
 import logging
+import os
 import re
 import sqlite3
 import time
@@ -63,6 +64,10 @@ _HTTPX_GET = httpx.get
 
 class ResponseTooLarge(ValueError):
     """Ответ превысил лимит: читать остаток тела незачем."""
+
+
+class CrawlFailed(RuntimeError):
+    """Хотя бы один магазин завершился с ошибкой или пустым результатом."""
 
 
 def _read_capped(response: httpx.Response, limit: int) -> bytes:
@@ -271,11 +276,32 @@ def run_once(
     shops: Sequence[str] | None = None,
     config: Settings | None = None,
     db_path: Path | None = None,
+    fail_on_error: bool = False,
 ) -> int:
-    """Полный обход. Возвращает число находок (показанных и нет)."""
+    """Полный обход. Возвращает число находок (показанных и нет).
+
+    `fail_on_error=True` поднимает CrawlFailed в самом конце (после записи
+    базы, уведомлений и алертов), чтобы CLI мог вернуть код 1 для мониторинга.
+    """
     config = config or default_settings
     names = list(shops or REGISTRY)
     results = asyncio.run(collect(names, config))
+    statuses: list[str] = []
+    failed: list[tuple[str, str]] = []
+    for name, products, error in results:
+        if error is not None or not products:
+            statuses.append(f"{name}=FAIL")
+            detail = " ".join(str(error or "0 позиций").splitlines())[:300]
+            failed.append((name, detail))
+        else:
+            statuses.append(f"{name}=OK")
+    log.info("итог обхода: %s", ", ".join(statuses))
+    # GitHub Actions прочитает аннотацию из журнала шага и покажет предупреждение
+    # в интерфейсе, но шаг останется успешным: экспорт здоровых магазинов,
+    # публикация gh-pages и сохранение базы не должны срываться.
+    if failed and os.environ.get("GITHUB_ACTIONS"):
+        for name, detail in failed:
+            print(f"::warning title=Сбой парсера::{name}: {detail}", flush=True)
     rules = load_rules()
 
     with connect(db_path) as conn:
@@ -341,6 +367,9 @@ def run_once(
                 record_alert(conn, identity, _primary(verdict).value, verdict.product.price)
                 dequeue(conn, identity)
             mark_alerts_delivered(conn, [verdict.product.identity for verdict in shown])
+    if fail_on_error and failed:
+        summary = ", ".join(f"{name}: {detail}" for name, detail in failed)
+        raise CrawlFailed(f"обход завершился с ошибками: {summary}")
     return len(findings)
 
 
@@ -395,8 +424,8 @@ def send_sample(
     min_price = (
         rules.deal_min_price if rules.deal_min_price is not None else thresholds.deal_min_price
     )
-    # Гибрид 2026-09-18: база ноутбука — только mechta, база Actions — всё,
-    # кроме mechta; пример из облачной базы не должен показывать чужие скидки.
+    # Гибрид: база ноутбука — mechta и alser, база Actions — четыре остальных;
+    # пример из облачной базы не должен показывать чужие скидки.
     with connect(db_path) as conn:
         products = [
             product
@@ -436,7 +465,7 @@ def send_watchdog(
                 stale.append((shop, age))
 
     if remote_url:
-        targets = list(remote_shops or ("mechta",))
+        targets = list(remote_shops or ("mechta", "alser"))
         remote_map: dict[str, str | None] = {}
         try:
             data = _bounded_json(remote_url, WATCHDOG_REMOTE_MAX_BYTES, timeout=15.0)
