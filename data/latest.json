@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-18T12:15:01.175831+00:00",
+  "updated_at": "2026-12-18T13:44:57.829304+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "224204",
+        "title": "Паровой шкаф LG S3-MFCALMPCOM",
+        "price": 510990,
+        "old_price": 1143990,
+        "url": "https://www.technodom.kz/p/parovoj-shkaf-lg-s3-mfcalmpcom-224204",
+        "brand": "LG",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 55,
+        "image": "https://api.technodom.kz/f3/api/v1/images/224204_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 25549,
+        "installment_months": 24,
+        "first_seen": "2026-11-19T21:00:39+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 55,
+      "fair_discount": 48.9,
+      "base_price": 999990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 6.1
+    },
     {
       "product": {
         "shop": "evrika",
@@ -3100,40 +3136,6 @@
     {
       "product": {
         "shop": "evrika",
-        "sku": "48236",
-        "title": "Клавиатура игровая Logitech G515 Rapid Black (920-013861)",
-        "price": 59990,
-        "old_price": 119990,
-        "url": "https://evrika.com/catalog/klaviatura-igrovaya-logitech-g515-rapid-black-920-013861/p48236",
-        "brand": "Logitech",
-        "category": "Клавиатуры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/4OMA9vnjUcPvB3pvCVSH2Phek5hmzzo6w1qvcZby.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
         "sku": "43430",
         "title": "Аэрогриль Nutribullet NBA081B",
         "price": 79990,
@@ -4258,40 +4260,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "300918",
-        "title": "Компьютер NEO Game A19 (R5-7500F/RTX5060/DDR5 16GB/SSD 1TB/A620AM-B/Gamma C50)",
-        "price": 625990,
-        "old_price": 1251990,
-        "url": "https://www.technodom.kz/p/kompyuter-neo-game-a19-r5-7500frtx5060ddr5-16gbssd-1tba620am-bgamma-c50-300918",
-        "brand": "Neo",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 50,
-        "image": "https://api.technodom.kz/f3/api/v1/images/300918_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 31299,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 625990,
-      "pump_price": null,
-      "value_score": 25,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "43365",
         "title": "Стайлер волос Dreame AirStyle Gold Titanium AMF17A",
@@ -4770,6 +4738,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1522914",
+        "title": "Чайник Scarlett SC-EK27G79, Red",
+        "price": 10990,
+        "old_price": 20990,
+        "url": "https://shop.kz/offer/chaynik-scarlett-sc-ek27g79-red/",
+        "brand": "Scarlett",
+        "category": "Чайники, термопоты",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 48,
+        "image": "https://static.shop.kz/upload/iblock/18b/7ddrs5usfrd9rfrqv8ey0ihvc8ro9vu9/167265o4.jpg",
+        "mpn": "SC-EK27G79",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 110,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 48,
+      "fair_discount": 0.0,
+      "base_price": 10990,
+      "pump_price": null,
+      "value_score": 27,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 48.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5115,7 +5117,7 @@
         "shop": "sulpak",
         "sku": "3000051906",
         "title": "Гарнитура Thermaltake Argent H5 Stereo",
-        "price": 30992,
+        "price": 30980,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-83-4820",
         "brand": "Thermaltake",
@@ -5134,7 +5136,7 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 43.6,
+      "fair_discount": 43.7,
       "base_price": 54990,
       "pump_price": null,
       "value_score": 90,
@@ -5144,6 +5146,77 @@
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "270083",
+        "title": "Встраиваемая посудомоечная машина Hansa ZIM446KH",
+        "price": 159990,
+        "old_price": 249990,
+        "url": "https://www.technodom.kz/p/vstraivaemaya-posudomoechnaya-mashina-hansa-zim446kh-270083",
+        "brand": "Hansa",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 36,
+        "image": "https://api.technodom.kz/f3/api/v1/images/vstraivaemaya_posudomoechnaya_mashina_hansa_zim446kh_270083_1.webp",
+        "mpn": null,
+        "rating": 4.85,
+        "reviews_count": 36,
+        "bonus": 7999,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 36,
+      "fair_discount": 36.0,
+      "base_price": 249990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "291107",
+        "title": "Стиральная машина LG F2T9FW9P",
+        "price": 264990,
+        "old_price": 449990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-lg-f2t9fw9p-291107",
+        "brand": "LG",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://api.technodom.kz/f3/api/v1/images/291107_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": 13249,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 35.4,
+      "base_price": 409990,
+      "pump_price": null,
+      "value_score": 88,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 5.6
     },
     {
       "product": {
@@ -5287,36 +5360,72 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "657192",
-        "title": "Наушники Baseus Bass BH1 NC White (A0203702) A0203702",
-        "price": 16990,
+        "sku": "3000030164",
+        "title": "Чайник электрический Kitfort КТ-6701 КТ-6701",
+        "price": 13990,
         "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-baseus-a0203702",
-        "brand": "Baseus",
-        "category": "naushniki",
-        "group": "phones",
+        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-kitfort-35-990",
+        "brand": "Kitfort",
+        "category": "elektrochajniki",
+        "group": "kitchen",
         "in_stock": true,
         "stock_note": null,
         "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4654_0_2_160.webp",
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_990_0_2_160.webp",
         "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
+        "rating": 5.0,
+        "reviews_count": 2,
         "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-10-13T16:22:56+00:00"
+        "first_seen": "2026-12-06T03:34:55+00:00"
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 32.0,
-      "base_price": 24990,
+      "fair_discount": 31.5,
+      "base_price": 20413,
       "pump_price": null,
-      "value_score": 79,
+      "value_score": 78,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "279243",
+        "title": "Стиральная машина Samsung Bespoke WW11CGP44CSBLD",
+        "price": 299990,
+        "old_price": 434990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-ww11cgp44csbld-279243",
+        "brand": "Samsung",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 31,
+        "image": "https://api.technodom.kz/f3/api/v1/images/stiralnaya_mashina_ww11cgp44csbld_279243_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": 14999,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 31.0,
+      "base_price": 434990,
+      "pump_price": null,
+      "value_score": 81,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -5351,6 +5460,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 12.7
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "270082",
+        "title": "Встраиваемая посудомоечная машина Hansa ZIM635KH",
+        "price": 139990,
+        "old_price": 199990,
+        "url": "https://www.technodom.kz/p/vstraivaemaya-posudomoechnaya-mashina-hansa-zim635kh-270082",
+        "brand": "Hansa",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 30,
+        "image": "https://api.technodom.kz/f3/api/v1/images/vstraivaemaya_posudomoechnaya_mashina_hansa_zim635kh_270082_1.webp",
+        "mpn": null,
+        "rating": 4.75,
+        "reviews_count": 32,
+        "bonus": 6999,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 30,
+      "fair_discount": 30.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 7.5
     },
     {
       "product": {
@@ -5425,6 +5568,74 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "287548",
+        "title": "Стиральная машина Hansa WHB10140G",
+        "price": 199990,
+        "old_price": 299990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hansa-whb10140g-287548",
+        "brand": "Hansa",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 33,
+        "image": "https://api.technodom.kz/f3/api/v1/images/287548_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": 9999,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 33,
+      "fair_discount": 28.6,
+      "base_price": 279990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.4
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "287546",
+        "title": "Стиральная машина с сушкой Hansa WDHB8140G",
+        "price": 229990,
+        "old_price": 319990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-hansa-wdhb8140g-287546",
+        "brand": "Hansa",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 28,
+        "image": "https://api.technodom.kz/f3/api/v1/images/287546_1.webp",
+        "mpn": null,
+        "rating": 4.95,
+        "reviews_count": 41,
+        "bonus": 11499,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 28.1,
+      "base_price": 319990,
+      "pump_price": null,
+      "value_score": 69,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "48829",
         "title": "Ноутбук Lenovo IPS 3 15IWC11 15.3/Core 5-320/16GB/512GB SSD/Intel UHD Graphics/Win11",
@@ -5492,6 +5703,40 @@
         "Выбор ИС",
         "Честная скидка",
         "Топ-Бренд"
+      ],
+      "inflated_gap": 0.1
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "288874",
+        "title": "Стиральная машина Hotpoint WSH8291VBX",
+        "price": 189990,
+        "old_price": 259990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hotpoint-wsh8291vbx-288874",
+        "brand": "Hotpoint",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 27,
+        "image": "https://api.technodom.kz/f3/api/v1/images/288874_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": 9499,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 27,
+      "fair_discount": 26.9,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
       ],
       "inflated_gap": 0.1
     },
@@ -6013,6 +6258,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "270076",
+        "title": "Посудомоечная машина Hansa ZWM447WH",
+        "price": 159990,
+        "old_price": 229990,
+        "url": "https://www.technodom.kz/p/posudomoechnaya-mashina-hansa-zwm447wh-270076",
+        "brand": "Hansa",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 30,
+        "image": "https://api.technodom.kz/f3/api/v1/images/posudomoechnaya_mashina_hansa_zwm447wh_270076_1z.webp",
+        "mpn": null,
+        "rating": 4.75,
+        "reviews_count": 26,
+        "bonus": 7999,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 30,
+      "fair_discount": 23.8,
+      "base_price": 209990,
+      "pump_price": null,
+      "value_score": 61,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 6.2
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1625872",
         "title": "Фен Redmond HD1700, Red",
@@ -6390,6 +6669,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "301691",
+        "title": "Стиральная машина с сушкой Toshiba TWD-T21BU90UWUZ(MG)",
+        "price": 249990,
+        "old_price": 319990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-toshiba-twd-t21bu90uwuzmg-301691",
+        "brand": "Toshiba",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 22,
+        "image": "https://api.technodom.kz/f3/api/v1/images/301691_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 12499,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 21.9,
+      "base_price": 319990,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.1
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "655784",
         "title": "Ноутбук Lenovo LOQ 15IRH11E intel i5 8GB / SSD 512GB / GeForce RTX 3050 4GB / Win 11 / 83Y90001RK",
@@ -6558,6 +6871,38 @@
         "Честная скидка"
       ],
       "inflated_gap": -2.4
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "47924",
+        "title": "Кофемашина Delonghi ECAM290.83.TB",
+        "price": 314990,
+        "old_price": 399990,
+        "url": "https://evrika.com/catalog/kofemashina-delonghi-ecam290-83-tb/p47924",
+        "brand": "DeLonghi",
+        "category": "Кофеварки и кофемашины",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/p2sGysNgrstCDgQWAUmSITSRktxagFA10vSYSvPN.webp.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 21.3,
+      "base_price": 399990,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 10.3
     },
     {
       "product": {
@@ -7426,6 +7771,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "633340",
+        "title": "Отпариватель вертикальный Kitfort КТ-9111",
+        "price": 40790,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-kitfort-1466-283",
+        "brand": "Kitfort",
+        "category": "otparivateli",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_283_3_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.0,
+      "base_price": 50990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "642308",
         "title": "Смарт часы HUAWEI Watch GT 6 (41mm) Gold Konsu-B19M",
         "price": 119990,
@@ -7524,6 +7903,41 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 10.1
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "291066",
+        "title": "Стиральная машина Samsung WW90DG6G94LBLD",
+        "price": 289990,
+        "old_price": 389990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-samsung-ww90dg6g94lbld-291066",
+        "brand": "Samsung",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://api.technodom.kz/f3/api/v1/images/291066_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": 14499,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 19.4,
+      "base_price": 359990,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 6.6
     },
     {
       "product": {
@@ -7767,38 +8181,105 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "49396",
-        "title": "Ноутбук Lenovo IPS 3 14IWC11 14/Core 5-320/8GB/512GB SSD/Intel UHD Graphics/Win11",
-        "price": 349990,
-        "old_price": 419990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-14iwc11-14-core-5-320-8gb-512gb-ssd-intel-uhd-graphics-win11/p49396",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
+        "shop": "technodom",
+        "sku": "277728",
+        "title": "Стиральная машина Hansa WHE6100WL",
+        "price": 99990,
+        "old_price": 119990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hansa-whe6100wl-277728",
+        "brand": "Hansa",
+        "category": "Бытовая техника",
+        "group": "home",
         "in_stock": true,
         "stock_note": null,
         "discount_pct": 17,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/Vy8Xgj3sQU5gYF53UlIjceyPfgylYmQMIkITrXZ8.jpg.webp",
+        "image": "https://api.technodom.kz/f3/api/v1/images/stiralnaya_mashina_hansa_whe6100wl_277728_4.webp",
         "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-20T13:16:38+00:00"
+        "rating": 4.9,
+        "reviews_count": 206,
+        "bonus": 4999,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
       "drop_pct": 17,
       "fair_discount": 16.7,
-      "base_price": 419990,
+      "base_price": 119990,
       "pump_price": null,
-      "value_score": 62,
+      "value_score": 57,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
+        "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "288869",
+        "title": "Стиральная машина Hotpoint WSH6090VBB",
+        "price": 174990,
+        "old_price": 209990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hotpoint-wsh6090vbb-288869",
+        "brand": "Hotpoint",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://api.technodom.kz/f3/api/v1/images/288869_1.webp",
+        "mpn": null,
+        "rating": 4.0,
+        "reviews_count": 2,
+        "bonus": 8749,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 16.7,
+      "base_price": 209990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "288871",
+        "title": "Стиральная машина Hotpoint WSH7291VWX",
+        "price": 189990,
+        "old_price": 224990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-hotpoint-wsh7291vwx-288871",
+        "brand": "Hotpoint",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 16,
+        "image": "https://api.technodom.kz/f3/api/v1/images/288871_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": 9499,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 16,
+      "fair_discount": 15.6,
+      "base_price": 224990,
+      "pump_price": null,
+      "value_score": 44,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.4
     },
     {
       "product": {
@@ -7836,6 +8317,110 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "286161",
+        "title": "Стиральная машина с сушкой Samsung WD18DB8995BZLD",
+        "price": 844990,
+        "old_price": 1449990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-samsung-wd18db8995bzld-286161",
+        "brand": "Samsung",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 42,
+        "image": "https://api.technodom.kz/f3/api/v1/images/286161_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": 42249,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 42,
+      "fair_discount": 15.5,
+      "base_price": 999990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 42.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000034068",
+        "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
+        "price": 440537,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-s90ver",
+        "brand": "Roborock",
+        "category": "robotiy_piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_244_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 15.3,
+      "base_price": 519990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "295805",
+        "title": "Стиральная машина с сушкой Gressel UWS603",
+        "price": 169990,
+        "old_price": 319990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-gressel-uws603-295805",
+        "brand": "Gressel",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 47,
+        "image": "https://api.technodom.kz/f3/api/v1/images/295805_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 8499,
+        "installment_months": 24,
+        "first_seen": "2026-10-12T15:53:08+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 15.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 43,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 32.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "622006",
         "title": "QLED телевизор Haier 75 S6",
@@ -7867,38 +8452,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 18.5
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000014428",
-        "title": "Гарнитура Razer BlackShark V2 HyperSpeed - White Edition BlackShark V2 HyperSpeed White Edition RZ04-04960200-R3M1",
-        "price": 56095,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-83-3741",
-        "brand": "Razer",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3741_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-21T08:02:36+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 13.1,
-      "base_price": 64539,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -7965,6 +8518,72 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "289883",
+        "title": "Стиральная машина Toshiba TW-T21BU80UWUZ(MG)",
+        "price": 169990,
+        "old_price": 224990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-toshiba-tw-t21bu80uwuzmg-289883",
+        "brand": "Toshiba",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 24,
+        "image": "https://api.technodom.kz/f3/api/v1/images/289883_1c.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 8,
+        "bonus": 8499,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 24,
+      "fair_discount": 10.5,
+      "base_price": 189990,
+      "pump_price": 224990,
+      "value_score": 43,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 13.5
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "295802",
+        "title": "Стиральная машина с сушкой Gressel USS602",
+        "price": 179990,
+        "old_price": 319990,
+        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-gressel-uss602-295802",
+        "brand": "Gressel",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 44,
+        "image": "https://api.technodom.kz/f3/api/v1/images/295802_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 8999,
+        "installment_months": 24,
+        "first_seen": "2026-10-12T15:53:08+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 44,
+      "fair_discount": 10.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 42,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 34.0
     },
     {
       "product": {
@@ -8044,8 +8663,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-18T12:14:51+00:00",
-      "item_count": 2742,
+      "last_crawl": "2026-12-18T13:44:42+00:00",
+      "item_count": 2749,
       "status": "ok"
     },
     {
@@ -8058,15 +8677,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-18T12:14:51+00:00",
-      "item_count": 3531,
+      "last_crawl": "2026-12-18T13:44:42+00:00",
+      "item_count": 3507,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-18T12:14:51+00:00",
-      "item_count": 10499,
+      "last_crawl": "2026-12-18T13:44:42+00:00",
+      "item_count": 10501,
       "status": "ok"
     },
     {
@@ -8078,8 +8697,8 @@
     }
   ],
   "stats": {
-    "total_products": 32385,
-    "total_deals": 235,
-    "avg_discount": 21.8
+    "total_products": 32370,
+    "total_deals": 253,
+    "avg_discount": 21.9
   }
 }
