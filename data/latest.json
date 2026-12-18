@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:44:57.829304+00:00",
+  "updated_at": "2026-12-18T16:15:19.758602+00:00",
   "deals": [
     {
       "product": {
@@ -2966,6 +2966,40 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "44466",
+        "title": "Выпрямитель Rowenta SF1920F0",
+        "price": 13990,
+        "old_price": 27990,
+        "url": "https://evrika.com/catalog/vypryamitel-rowenta-sf1920f0/p44466",
+        "brand": null,
+        "category": "Выпрямители",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/ddUcBxg8VXOKE4dMCis6HGy0S7kuV7LYsnzNwdTk.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 13990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "44460",
         "title": "Ручной отпариватель Tefal DT1R04F1",
         "price": 16990,
@@ -4738,40 +4772,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1522914",
-        "title": "Чайник Scarlett SC-EK27G79, Red",
-        "price": 10990,
-        "old_price": 20990,
-        "url": "https://shop.kz/offer/chaynik-scarlett-sc-ek27g79-red/",
-        "brand": "Scarlett",
-        "category": "Чайники, термопоты",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 48,
-        "image": "https://static.shop.kz/upload/iblock/18b/7ddrs5usfrd9rfrqv8ey0ihvc8ro9vu9/167265o4.jpg",
-        "mpn": "SC-EK27G79",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 110,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 10990,
-      "pump_price": null,
-      "value_score": 27,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5117,7 +5117,7 @@
         "shop": "sulpak",
         "sku": "3000051906",
         "title": "Гарнитура Thermaltake Argent H5 Stereo",
-        "price": 30980,
+        "price": 30956,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-83-4820",
         "brand": "Thermaltake",
@@ -5217,6 +5217,40 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 5.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "637482",
+        "title": "Чайник электрический Kitfort КТ-6611 КТ-6611",
+        "price": 17490,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-kitfort-kt-6611",
+        "brand": "Kitfort",
+        "category": "elektrochajniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_1034_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-04T16:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 34.4,
+      "base_price": 26660,
+      "pump_price": null,
+      "value_score": 82,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -5344,6 +5378,40 @@
         "bonus": null,
         "installment_months": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 32.0,
+      "base_price": 24990,
+      "pump_price": null,
+      "value_score": 79,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "657192",
+        "title": "Наушники Baseus Bass BH1 NC White (A0203702) A0203702",
+        "price": 16990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-baseus-a0203702",
+        "brand": "Baseus",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4654_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-13T16:22:56+00:00"
       },
       "signal": "drop",
       "drop_pct": null,
@@ -5777,6 +5845,41 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "630034",
+        "title": "Планшет Huawei MatePad SE Agassi6-W19DP Hazy Grey",
+        "price": 109990,
+        "old_price": 199890,
+        "url": "https://www.sulpak.kz/g/planshetiy-agassi6-w09dp-hazy-grey",
+        "brand": "HUAWEI",
+        "category": "planshetiy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 45,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1318_0_6_uXn0lb_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 45,
+      "fair_discount": 26.6,
+      "base_price": 149890,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.4
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "653431",
         "title": "Ноутбук Lenovo IdeaPad Slim 3 15IWC11 Intel Core i5 320 16GB / SSD 512GB / Intel Graphics Xe3 / Win 11 / 83RR00HKRK / I5165SUW1",
         "price": 419990,
@@ -6067,40 +6170,6 @@
         "stock_note": null,
         "discount_pct": 25,
         "image": "https://cdn.evrika.com/storage/products/images/medium/hgsFWMOGAOEG86vLd7mN6zoXbx47sMtI5Zz5qbrx.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 25,
-      "fair_discount": 25.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "37753",
-        "title": "Наушники беспроводные JBL JBLT520BTBLUEU синий",
-        "price": 14990,
-        "old_price": 19990,
-        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt520btblueu-siniy/p37753",
-        "brand": "JBL",
-        "category": "Наушники",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 25,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/t15097oXET9KiD0e57HUvGEBfjjtsSmWCvFL73V1.jpg.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": null,
@@ -6563,6 +6632,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 1.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "652568",
+        "title": "Смартфон Huawei Nova Y74 8/128GB Black",
+        "price": 84890,
+        "old_price": 109890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-y74-8128gb-black",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 23,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_12592_0_1_TNCy6z_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 43,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 22.8,
+      "base_price": 109890,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
     },
     {
       "product": {
@@ -7771,6 +7874,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "3000027245",
+        "title": "Отпариватель вертикальный Kitfort КТ-9111",
+        "price": 40790,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-kitfort-1466-240",
+        "brand": "Kitfort",
+        "category": "otparivateli",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_240_0_2_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-05T20:19:57+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.0,
+      "base_price": 50990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "633340",
         "title": "Отпариватель вертикальный Kitfort КТ-9111",
         "price": 40790,
@@ -7931,13 +8068,47 @@
       "fair_discount": 19.4,
       "base_price": 359990,
       "pump_price": null,
-      "value_score": 67,
+      "value_score": 48,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
+        "Топ-Бренд",
+        "Рисованная?"
       ],
-      "inflated_gap": 6.6
+      "inflated_gap": 19.4
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "637180",
+        "title": "Перкуссионный массажер Kitfort КТ-2965",
+        "price": 43690,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/priboriy-dlya-massazha-i-spa-kitfort-kt-2965",
+        "brand": "Kitfort",
+        "category": "masszh_i_spa",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_331_786_0_1_3D9bWB_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-28T17:02:47+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 19.1,
+      "base_price": 53990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8045,18 +8216,18 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "649836",
-        "title": "TWS Наушники HUAWEI FreeBuds 7i White Conch-T010",
-        "price": 32674,
-        "old_price": 49890,
-        "url": "https://www.sulpak.kz/g/naushniki-huawei-freebuds-7i-white-conch-t010",
+        "sku": "650032",
+        "title": "Смартфон Huawei Nova 14i 8/128GB Black",
+        "price": 98490,
+        "old_price": 139890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-14i-8128gb-black",
         "brand": "HUAWEI",
-        "category": "naushniki",
+        "category": "smartfoniy",
         "group": "phones",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 35,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3627_0_1_JiSm7x_160.webp",
+        "discount_pct": 30,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7557_0_1_JwbIuM_160.webp",
         "mpn": null,
         "rating": 5.0,
         "reviews_count": 19,
@@ -8065,16 +8236,50 @@
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 18.1,
-      "base_price": 39890,
+      "drop_pct": 30,
+      "fair_discount": 17.8,
+      "base_price": 119879,
       "pump_price": null,
-      "value_score": 43,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
-        "Рисованная?"
+        "Честная скидка"
       ],
-      "inflated_gap": 30.5
+      "inflated_gap": 12.2
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000034068",
+        "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
+        "price": 428138,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-s90ver",
+        "brand": "Roborock",
+        "category": "robotiy_piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_244_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 17.7,
+      "base_price": 519990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8147,6 +8352,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "649743",
+        "title": "Массажер для рук Kitfort КТ-2931",
+        "price": 36390,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/priboriy-dlya-massazha-i-spa-kitfort-kt-2931",
+        "brand": "Kitfort",
+        "category": "masszh_i_spa",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_331_787_0_1_7jBGxv_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-04T16:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 16.9,
+      "base_price": 43790,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "37760",
         "title": "Наушники беспроводные JBL JBLT720BTWHT белый",
@@ -8176,6 +8415,41 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "49396",
+        "title": "Ноутбук Lenovo IPS 3 14IWC11 14/Core 5-320/8GB/512GB SSD/Intel UHD Graphics/Win11",
+        "price": 349990,
+        "old_price": 419990,
+        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-14iwc11-14-core-5-320-8gb-512gb-ssd-intel-uhd-graphics-win11/p49396",
+        "brand": "Lenovo",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/Vy8Xgj3sQU5gYF53UlIjceyPfgylYmQMIkITrXZ8.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-20T13:16:38+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 16.7,
+      "base_price": 419990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
       ],
       "inflated_gap": 0.3
     },
@@ -8284,6 +8558,41 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "626286",
+        "title": "Стиральная машина с сушкой Samsung WD18DB8995BZLD",
+        "price": 844990,
+        "old_price": 1449990,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-samsung-wd18db8995bzld",
+        "brand": "Samsung",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 42,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1540_0_6_NZ1wND_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 11,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 42,
+      "fair_discount": 15.5,
+      "base_price": 999990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 42.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "3000041188",
         "title": "Монитор iiyama ProLite XB2797QSU-W1 27\"",
         "price": 91234,
@@ -8349,40 +8658,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 42.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000034068",
-        "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
-        "price": 440537,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-s90ver",
-        "brand": "Roborock",
-        "category": "robotiy_piylesosiy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_244_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 15.3,
-      "base_price": 519990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -8455,6 +8730,72 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "650030",
+        "title": "Смартфон Huawei Nova 14i 8/256GB Black",
+        "price": 108390,
+        "old_price": 159890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-14i-8256gb-black",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 32,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7555_0_1_atebdQ_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 24,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 13.2,
+      "base_price": 124890,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "650033",
+        "title": "Смартфон Huawei Nova 14i 8/128GB Blue",
+        "price": 104090,
+        "old_price": 139890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-14i-8128gb-blue",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7558_0_1_0bQOTQ_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 5,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 13.2,
+      "base_price": 119881,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 12.8
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1468930",
         "title": "Наушники беспроводные AirPods 5 (MKFW4ZE/A)",
@@ -8518,6 +8859,40 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "650031",
+        "title": "Смартфон Huawei Nova 14i 8/256GB Blue",
+        "price": 110790,
+        "old_price": 159890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-14i-8256gb-blue",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 31,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7556_0_1_kEv5Gl_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 11.3,
+      "base_price": 124872,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.7
     },
     {
       "product": {
@@ -8650,6 +9025,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 21.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "635713",
+        "title": "Стиральная машина Samsung WW90DG6G94LBLD",
+        "price": 289990,
+        "old_price": 389990,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-samsung-ww90dg6g94lbld",
+        "brand": "Samsung",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1662_0_1_bcfjzc_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 7.4,
+      "base_price": 313290,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 26.0
     }
   ],
   "shops": [
@@ -8663,8 +9073,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-18T13:44:42+00:00",
-      "item_count": 2749,
+      "last_crawl": "2026-12-18T16:15:04+00:00",
+      "item_count": 2753,
       "status": "ok"
     },
     {
@@ -8677,15 +9087,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-18T13:44:42+00:00",
-      "item_count": 3507,
+      "last_crawl": "2026-12-18T16:15:04+00:00",
+      "item_count": 3504,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-18T13:44:42+00:00",
-      "item_count": 10501,
+      "last_crawl": "2026-12-18T16:15:04+00:00",
+      "item_count": 10509,
       "status": "ok"
     },
     {
@@ -8697,8 +9107,8 @@
     }
   ],
   "stats": {
-    "total_products": 32370,
-    "total_deals": 253,
-    "avg_discount": 21.9
+    "total_products": 32379,
+    "total_deals": 265,
+    "avg_discount": 21.8
   }
 }
