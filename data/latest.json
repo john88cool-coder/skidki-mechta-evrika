@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:17:29.360325+00:00",
+  "updated_at": "2026-12-18T00:47:55.029230+00:00",
   "deals": [
     {
       "product": {
@@ -2354,7 +2354,7 @@
         "shop": "sulpak",
         "sku": "633168",
         "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 164737,
+        "price": 164736,
         "old_price": 341890,
         "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
         "brand": "HUAWEI",
@@ -5112,6 +5112,41 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000051906",
+        "title": "Гарнитура Thermaltake Argent H5 Stereo",
+        "price": 31088,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-83-4820",
+        "brand": null,
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4820_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-12T01:38:55+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 43.5,
+      "base_price": 54990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1734629",
         "title": "Планшет Huawei MatePad SE 4G LTE AGS6-L09 8GB RAM 128GB ROM Nebula Gray",
@@ -5492,7 +5527,7 @@
         "shop": "sulpak",
         "sku": "3000021170",
         "title": "Гарнитура Razer Kraken V4 X",
-        "price": 40362,
+        "price": 40307,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
         "brand": "Razer",
@@ -5511,7 +5546,7 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 23.8,
+      "fair_discount": 23.9,
       "base_price": 52990,
       "pump_price": null,
       "value_score": 65,
@@ -6028,7 +6063,7 @@
       "fair_discount": 20.1,
       "base_price": 28900,
       "pump_price": null,
-      "value_score": 64,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6375,7 +6410,7 @@
       "fair_discount": 20.0,
       "base_price": 94990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -7519,7 +7554,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-18T00:17:25+00:00",
+      "last_crawl": "2026-12-18T00:47:45+00:00",
       "item_count": 2748,
       "status": "ok"
     },
@@ -7533,15 +7568,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-17T21:50:37+00:00",
-      "item_count": 3507,
+      "last_crawl": "2026-12-18T00:47:45+00:00",
+      "item_count": 3525,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-17T21:50:37+00:00",
-      "item_count": 10466,
+      "last_crawl": "2026-12-18T00:47:45+00:00",
+      "item_count": 10460,
       "status": "ok"
     },
     {
@@ -7553,8 +7588,8 @@
     }
   ],
   "stats": {
-    "total_products": 32334,
-    "total_deals": 220,
+    "total_products": 32346,
+    "total_deals": 221,
     "avg_discount": 20.0
   }
 }
