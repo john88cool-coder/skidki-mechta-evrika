@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:15:19.758602+00:00",
+  "updated_at": "2026-12-18T19:54:26.208184+00:00",
   "deals": [
     {
       "product": {
@@ -3170,6 +3170,41 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "45067",
+        "title": "Смартфон Samsung Galaxy A17 128GB Black (SM-A175FZKCSKZ)",
+        "price": 69990,
+        "old_price": 139990,
+        "url": "https://evrika.com/catalog/smartfon-samsung-galaxy-a17-128gb-black-sm-a175fzkcskz/p45067",
+        "brand": "Samsung",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/4JA8TscCxqjeoeJ2TVUx3o9fENRc7yRpVZPIT5Ru.jpg.webp",
+        "mpn": "SM-A175FZKCSKZ",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-25T15:24:01+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 69990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "43430",
         "title": "Аэрогриль Nutribullet NBA081B",
         "price": 79990,
@@ -4730,40 +4765,6 @@
       "base_price": 10990,
       "pump_price": null,
       "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1570452",
-        "title": "Гриль Redmond SteakMaster RGM-M822",
-        "price": 37990,
-        "old_price": 72990,
-        "url": "https://shop.kz/offer/gril-redmond-steakmaster-rgm-m822/",
-        "brand": "REDMOND",
-        "category": "Тостеры, гриль",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 48,
-        "image": "https://static.shop.kz/upload/iblock/bdc/g836tv0lesxlm8k0rvekqawtmna4r9g5/169780_1.JPG",
-        "mpn": "RGM-M822",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 380,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 48,
-      "fair_discount": 0.0,
-      "base_price": 37990,
-      "pump_price": null,
-      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -8420,41 +8421,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "49396",
-        "title": "Ноутбук Lenovo IPS 3 14IWC11 14/Core 5-320/8GB/512GB SSD/Intel UHD Graphics/Win11",
-        "price": 349990,
-        "old_price": 419990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-14iwc11-14-core-5-320-8gb-512gb-ssd-intel-uhd-graphics-win11/p49396",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/Vy8Xgj3sQU5gYF53UlIjceyPfgylYmQMIkITrXZ8.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-20T13:16:38+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 16.7,
-      "base_price": 419990,
-      "pump_price": null,
-      "value_score": 62,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "277728",
         "title": "Стиральная машина Hansa WHE6100WL",
@@ -8938,7 +8904,7 @@
         "category": "Бытовая техника",
         "group": "home",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "на витрине",
         "discount_pct": 44,
         "image": "https://api.technodom.kz/f3/api/v1/images/295802_1.webp",
         "mpn": null,
@@ -8953,7 +8919,7 @@
       "fair_discount": 10.0,
       "base_price": 199990,
       "pump_price": null,
-      "value_score": 42,
+      "value_score": 36,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -9073,8 +9039,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-18T16:15:04+00:00",
-      "item_count": 2753,
+      "last_crawl": "2026-12-18T19:54:15+00:00",
+      "item_count": 2752,
       "status": "ok"
     },
     {
@@ -9094,8 +9060,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-18T16:15:04+00:00",
-      "item_count": 10509,
+      "last_crawl": "2026-12-18T19:54:15+00:00",
+      "item_count": 10497,
       "status": "ok"
     },
     {
@@ -9107,8 +9073,8 @@
     }
   ],
   "stats": {
-    "total_products": 32379,
-    "total_deals": 265,
+    "total_products": 32366,
+    "total_deals": 264,
     "avg_discount": 21.8
   }
 }
