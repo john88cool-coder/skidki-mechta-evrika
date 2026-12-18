@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:23:55.997369+00:00",
+  "updated_at": "2026-12-18T05:22:09.153368+00:00",
   "deals": [
     {
       "product": {
@@ -1514,41 +1514,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200018090",
-        "title": "Телевизор Samsung Neo QLED QE75QN70FAUXCE UHD SMART",
-        "price": 549990,
-        "old_price": 1449990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe75qn70fauxce-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/1f1fb841-eff0-489f-9afa-65c15cf8c44e?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 549990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200010998",
         "title": "Клавиатура Varmilo VEM87 Dreams On Board EC V2 Sakura",
         "price": 29990,
@@ -1718,6 +1683,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 15.9
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011442",
+        "title": "Телевизор Samsung QLED QE55LS03DAUXCE The Frame UHD SMART",
+        "price": 299990,
+        "old_price": 779990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe55ls03dauxce-the-frame-uhd-smart/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/1e3da8e6-1437-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 299990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
     },
     {
       "product": {
@@ -3117,13 +3117,13 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-18T01:20:14+00:00",
-      "item_count": 8079,
+      "last_crawl": "2026-12-18T05:21:50+00:00",
+      "item_count": 8077,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 8079,
+    "total_products": 8077,
     "total_deals": 90,
     "avg_discount": 50.0
   }
