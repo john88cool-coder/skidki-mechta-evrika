@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:59:51.558161+00:00",
+  "updated_at": "2026-12-18T08:32:41.095235+00:00",
   "deals": [
     {
       "product": {
@@ -1186,7 +1186,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 27,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1628,7 +1628,7 @@
       "fair_discount": 0.0,
       "base_price": 24990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5285,6 +5285,183 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1232310",
+        "title": "Bluetooth гарнитура A4Tech Bloody M30 TWS, Black",
+        "price": 11990,
+        "old_price": 20990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-a4tech-bloody-m30-tws-black/",
+        "brand": "A4Tech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 43,
+        "image": "https://static.shop.kz/upload/iblock/b10/158475o2_min.jpg",
+        "mpn": "M30 TWS BLACK",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 120,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 30.3,
+      "base_price": 17190,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 12.7
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "652737",
+        "title": "Ноутбук Lenovo IdeaPad Slim 3 15AMN8 AMD Ryzen 5 40 8 GB / SSD 512GB / Integrated AMD Radeon 610M Graphics / Win 11 Home / 82XQ01SJRK",
+        "price": 299990,
+        "old_price": 420990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-ideapad-slim-3-15amn8-82xq01sjrk-r585sun",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9698_0_1_1R9blm_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 28.7,
+      "base_price": 420990,
+      "pump_price": null,
+      "value_score": 68,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 8.7
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "48198",
+        "title": "Ноутбук Lenovo IPS 3 15AMN8 15.6/Ryzen 5-40/8GB/512GB SSD/Radeon 610M/Win11",
+        "price": 299990,
+        "old_price": 419990,
+        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-15amn8-15-6-ryzen-5-40-8gb-512gb-ssd-radeon-610m-win11/p48198",
+        "brand": "Lenovo",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/C9zhd9HZgpPCGvpfYPuwTpwQUQdsqeyTpNA1ZPc1.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 28.6,
+      "base_price": 419990,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "48829",
+        "title": "Ноутбук Lenovo IPS 3 15IWC11 15.3/Core 5-320/16GB/512GB SSD/Intel UHD Graphics/Win11",
+        "price": 419990,
+        "old_price": 579990,
+        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-15iwc11-15-3-core-5-320-16gb-512gb-ssd-intel-uhd-graphics-win11/p48829",
+        "brand": "Lenovo",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 28,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/XheX4IJFzu2dHahlYzAupqUvzPIP0YxX2WKG3CQC.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-08T13:56:04+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 27.6,
+      "base_price": 579990,
+      "pump_price": null,
+      "value_score": 82,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "48199",
+        "title": "Ноутбук Lenovo IPS 3 15AMN8 15.6/Ryzen 5-40/16GB/512GB SSD/Radeon 610M/Win11",
+        "price": 379990,
+        "old_price": 519990,
+        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-15amn8-15-6-ryzen-5-40-16gb-512gb-ssd-radeon-610m-win11/p48199",
+        "brand": "Lenovo",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 27,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/plA5rjjzOTLbBeN5exkrqmwycRK2VfxqkW5YubWh.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-12T18:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 27,
+      "fair_discount": 26.9,
+      "base_price": 519990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.1
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "622002",
         "title": "QLED телевизор Haier 55 S4",
@@ -5316,6 +5493,42 @@
         "Честная скидка"
       ],
       "inflated_gap": 10.3
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "653431",
+        "title": "Ноутбук Lenovo IdeaPad Slim 3 15IWC11 Intel Core i5 320 16GB / SSD 512GB / Intel Graphics Xe3 / Win 11 / 83RR00HKRK / I5165SUW1",
+        "price": 419990,
+        "old_price": 553990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-ideapad-slim-3-15iwc11-83rr00hkrk-i5165suw1",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 24,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9818_0_1_DLRlKB_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 11,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 24,
+      "fair_discount": 26.4,
+      "base_price": 570990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -2.4
     },
     {
       "product": {
@@ -5457,6 +5670,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1449974",
+        "title": "Ноутбук Acer Extensa EX215-52 (NX.EG8ER.013)",
+        "price": 199990,
+        "old_price": 279990,
+        "url": "https://shop.kz/offer/noutbuk-acer-extensa-ex215-52-nx-eg8er-013/",
+        "brand": "Acer",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://static.shop.kz/upload/iblock/a83/3mlu9brylpf6u9hjhyabxgjahekhd06t/164494_01.jpg",
+        "mpn": "NX.EG8ER.013",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 2000,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 25.9,
+      "base_price": 269990,
+      "pump_price": null,
+      "value_score": 75,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 3.1
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "36632",
         "title": "Карта памяти Kingston Canvas Go! Plus (SDCS2/256GBSP)",
@@ -5486,6 +5733,42 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "656302",
+        "title": "Ноутбук Lenovo LOQ 15ARP10E AMD Ryzen 5 150 16GB / SSD 512GB / RTX 3050 6GB / Win 11 Home / 83S000HPRK / R5165SG35W11H",
+        "price": 549990,
+        "old_price": 740990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-loq-15arp10e-83s000hprk-r5165sg35w11h",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_10005_0_1_zfuand_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-04T16:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 25.8,
+      "base_price": 740990,
+      "pump_price": null,
+      "value_score": 79,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
       ],
       "inflated_gap": 0.2
     },
@@ -5593,6 +5876,74 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "939834",
+        "title": "Гарнитура A4Tech RH-200, Silver-Grey",
+        "price": 10490,
+        "old_price": 13990,
+        "url": "https://shop.kz/offer/garnitura-a4tech-rh-200-silver-grey/",
+        "brand": "A4Tech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 25,
+        "image": "https://static.shop.kz/upload/iblock/8e2/91995_1.jpg",
+        "mpn": "RH-200",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 105,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 25,
+      "fair_discount": 25.0,
+      "base_price": 13990,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1475744",
+        "title": "Гарнитура A4Tech Bloody G330P, Black",
+        "price": 11990,
+        "old_price": 15990,
+        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-g330p-black/",
+        "brand": "A4Tech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 25,
+        "image": "https://static.shop.kz/upload/iblock/d65/d74web8xax2jrg6hijj7w47om43wpac9/00000165421_1.jpg",
+        "mpn": "G330P/BLACK",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 120,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 25,
+      "fair_discount": 25.0,
+      "base_price": 15990,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "3000021170",
         "title": "Гарнитура Razer Kraken V4 X",
@@ -5659,6 +6010,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 16.4
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "985509",
+        "title": "Гарнитура A4Tech Bloody G500, Black-Red",
+        "price": 12990,
+        "old_price": 18900,
+        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-g500-black-red/",
+        "brand": "A4Tech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 31,
+        "image": "https://static.shop.kz/upload/iblock/837/137557_4.jpg",
+        "mpn": "G500/BLACK-RED",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 130,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 23.5,
+      "base_price": 16990,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 7.5
     },
     {
       "product": {
@@ -5737,7 +6122,7 @@
         "price": 252700,
         "old_price": null,
         "url": "https://shop.kz/offer/besprovodnoy-moyushchiy-vertikalnyy-pylesos-tineco-floor-one-switch-s6-stretch-plus/",
-        "brand": null,
+        "brand": "Tineco",
         "category": "Пылесосы",
         "group": "home",
         "in_stock": true,
@@ -5805,7 +6190,7 @@
         "price": 198400,
         "old_price": null,
         "url": "https://shop.kz/offer/besprovodnoy-moyushchiy-vertikalnyy-pylesos-tineco-floor-one-s6-stretch-max/",
-        "brand": null,
+        "brand": "Tineco",
         "category": "Пылесосы",
         "group": "home",
         "in_stock": true,
@@ -5902,6 +6287,41 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "655784",
+        "title": "Ноутбук Lenovo LOQ 15IRH11E intel i5 8GB / SSD 512GB / GeForce RTX 3050 4GB / Win 11 / 83Y90001RK",
+        "price": 479990,
+        "old_price": 613990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-loq-15irh11e-83y90001rk-i585sg35w11h",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9955_0_6_bLbPPC_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-04T16:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 21.8,
+      "base_price": 613990,
+      "pump_price": null,
+      "value_score": 71,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "263809",
         "title": "Мышка беспроводная USB/BT Logitech MX Master 3S, Pale Grey (910-006560)",
@@ -5937,12 +6357,148 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1651832",
+        "title": "Гарнитура Hidizs MS1 Galaxy, Red",
+        "price": 10990,
+        "old_price": 13990,
+        "url": "https://shop.kz/offer/garnitura-hidizs-ms1-galaxy-red/",
+        "brand": "Hidizs",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://static.shop.kz/upload/iblock/b92/a7pf82tac1tsvcwr0pe8n6i9t2iaifgn/180187n200.jpg",
+        "mpn": "MS1 GALAXY/ RED",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 110,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 21.4,
+      "base_price": 13990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1595017",
+        "title": "Bluetooth гарнитура Logitech G Pro X2 Lightspeed, Black",
+        "price": 109990,
+        "old_price": 149990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-logitech-g-pro-x2-lightspeed-black/",
+        "brand": "Logitech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 27,
+        "image": "https://static.shop.kz/upload/iblock/2e5/s4jsjkuef0ggkdp85bcg4avvp7gs56l7/171866z200.JPG",
+        "mpn": "981-001263",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 1100,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 27,
+      "fair_discount": 21.4,
+      "base_price": 139990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 5.6
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1624948",
+        "title": "Bluetooth гарнитура Logitech G Pro X2 Lightspeed, Magenta",
+        "price": 109990,
+        "old_price": 149990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-logitech-g-pro-x2-lightspeed-magenta/",
+        "brand": "Logitech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 27,
+        "image": "https://static.shop.kz/upload/iblock/d32/elkyiplytz4y2iwtr36ptyeke4cwx5hg/176220o200.jpg",
+        "mpn": "981-001275",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 1100,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 27,
+      "fair_discount": 21.4,
+      "base_price": 139990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 5.6
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1655939",
+        "title": "Гарнитура Logitech G333, White",
+        "price": 25990,
+        "old_price": 32990,
+        "url": "https://shop.kz/offer/garnitura-logitech-g333-white/",
+        "brand": "Logitech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://static.shop.kz/upload/iblock/0e7/5lqanfly19gpxz78mz6nplgzen7lb4fl/181129n200.jpg",
+        "mpn": "981-000930",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 260,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 21.2,
+      "base_price": 32990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.2
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "1741940",
         "title": "Беспроводной моющий вертикальный пылесос Tineco Floor One S9 Artist",
         "price": 221100,
         "old_price": null,
         "url": "https://shop.kz/offer/besprovodnoy-moyushchiy-vertikalnyy-pylesos-tineco-floor-one-s9-artist/",
-        "brand": null,
+        "brand": "Tineco",
         "category": "Пылесосы",
         "group": "home",
         "in_stock": true,
@@ -6030,12 +6586,82 @@
       "fair_discount": 21.1,
       "base_price": 37990,
       "pump_price": null,
-      "value_score": 55,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
       "inflated_gap": 3.9
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "655785",
+        "title": "Ноутбук LENOVO LOQ 15IRH11E Intel Core i5-205H 16 GB / SSD 512GB / GeForce RTX 3050 4GB / Win 11 / 83Y90041RU",
+        "price": 559990,
+        "old_price": 705990,
+        "url": "https://www.sulpak.kz/g/noutbuki-lenovo-loq-15irh11e-83y90041ru-i5165sg35w11h",
+        "brand": "Lenovo",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 21,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9956_0_1_6hGtjy_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-22T12:23:32+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 20.7,
+      "base_price": 705990,
+      "pump_price": null,
+      "value_score": 63,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1694792",
+        "title": "Bluetooth гарнитура Xiaomi Buds 5 Pro M2437E1, Titanium Gray",
+        "price": 69990,
+        "old_price": 89990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-xiaomi-buds-5-pro-m2437e1-titanium-gray/",
+        "brand": "Xiaomi",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://static.shop.kz/upload/iblock/6c5/raimvuinr2imdr2t7091uyiprirtmr9w/186513S200.jpg",
+        "mpn": "BHR9640GL",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 700,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 20.5,
+      "base_price": 87990,
+      "pump_price": null,
+      "value_score": 69,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 1.5
     },
     {
       "product": {
@@ -6064,7 +6690,7 @@
       "fair_discount": 20.4,
       "base_price": 13800,
       "pump_price": null,
-      "value_score": 54,
+      "value_score": 59,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6132,7 +6758,7 @@
       "fair_discount": 20.1,
       "base_price": 28900,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6177,6 +6803,40 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1590304",
+        "title": "Гарнитура Edifier G30 II, Black",
+        "price": 15990,
+        "old_price": 21990,
+        "url": "https://shop.kz/offer/garnitura-edifier-g30-ii-black/",
+        "brand": "Edifier",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 27,
+        "image": "https://static.shop.kz/upload/iblock/b8f/98uac36ok7olhjbt2wrkyb5rdbbe5jw5/171310_Edifier-G30-II_200_200_1.jpg",
+        "mpn": "G30 II/BLACK",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 160,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 27,
+      "fair_discount": 20.0,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 7.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "1608340",
         "title": "Гарнитура A4Tech Bloody MC750, Grey",
         "price": 19990,
@@ -6201,7 +6861,7 @@
       "fair_discount": 20.0,
       "base_price": 24990,
       "pump_price": null,
-      "value_score": 50,
+      "value_score": 58,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6235,7 +6895,7 @@
       "fair_discount": 20.0,
       "base_price": 44990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6270,7 +6930,7 @@
       "fair_discount": 20.0,
       "base_price": 45990,
       "pump_price": null,
-      "value_score": 44,
+      "value_score": 48,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -6305,7 +6965,7 @@
       "fair_discount": 20.0,
       "base_price": 49990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6340,7 +7000,7 @@
       "fair_discount": 20.0,
       "base_price": 50990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6410,13 +7070,47 @@
       "fair_discount": 20.0,
       "base_price": 69990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
         "Топ-Бренд"
       ],
       "inflated_gap": 7.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1192488",
+        "title": "Наушники FiiO FH3, Black",
+        "price": 59990,
+        "old_price": 74990,
+        "url": "https://shop.kz/offer/naushniki-fiio-fh3-black/",
+        "brand": "FiiO",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 20,
+        "image": "https://static.shop.kz/upload/iblock/132/157479o18.jpg",
+        "mpn": "FH3/BLACK",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 600,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 20.0,
+      "base_price": 74990,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -6445,7 +7139,7 @@
       "fair_discount": 20.0,
       "base_price": 86990,
       "pump_price": null,
-      "value_score": 48,
+      "value_score": 53,
       "is_pick": false,
       "badges": [
         "Топ-Бренд"
@@ -6514,7 +7208,7 @@
       "fair_discount": 20.0,
       "base_price": 107990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6549,7 +7243,7 @@
       "fair_discount": 20.0,
       "base_price": 119990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6584,7 +7278,7 @@
       "fair_discount": 20.0,
       "base_price": 164990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6703,7 +7397,7 @@
         "price": 313800,
         "old_price": null,
         "url": "https://shop.kz/offer/besprovodnoy-moyushchiy-vertikalnyy-pylesos-tineco-floor-one-s9-artist-steam-pro/",
-        "brand": null,
+        "brand": "Tineco",
         "category": "Пылесосы",
         "group": "home",
         "in_stock": true,
@@ -6762,6 +7456,40 @@
         "Честная скидка"
       ],
       "inflated_gap": -4.6
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1073736",
+        "title": "Гарнитура Logitech G733, Black",
+        "price": 69990,
+        "old_price": 86990,
+        "url": "https://shop.kz/offer/garnitura-logitech-g733-black/",
+        "brand": "Logitech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 20,
+        "image": "https://static.shop.kz/upload/iblock/f80/154209_1.jpg",
+        "mpn": "981-000864",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 700,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 19.5,
+      "base_price": 86990,
+      "pump_price": null,
+      "value_score": 57,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -6824,80 +7552,12 @@
       "fair_discount": 19.4,
       "base_price": 35990,
       "pump_price": null,
-      "value_score": 52,
+      "value_score": 49,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
       "inflated_gap": 4.6
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1572144",
-        "title": "Гарнитура SteelSeries Arctis Nova 1P, Black",
-        "price": 29990,
-        "old_price": 37990,
-        "url": "https://shop.kz/offer/garnitura-steelseries-arctis-nova-1p-black/",
-        "brand": "SteelSeries",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/379/n015jp5tezd46v04tu115xdgl86kj8tk/169937o1.JPG",
-        "mpn": "61611",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 300,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 18.9,
-      "base_price": 36990,
-      "pump_price": null,
-      "value_score": 48,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 2.1
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1728083",
-        "title": "Колонки Edifier R1100 (2.0), Black",
-        "price": 29990,
-        "old_price": 39990,
-        "url": "https://shop.kz/offer/kolonki-edifier-r1100-2-0-black/",
-        "brand": "Edifier",
-        "category": "Акустические системы и колонки",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 25,
-        "image": "https://static.shop.kz/upload/iblock/0ed/90rudnirrgv4lx3vju5ui73crhgqo0c4/198739d1.jpg",
-        "mpn": "R1100 BLACK",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 300,
-        "installment_months": null,
-        "first_seen": "2026-10-17T16:02:29+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 25,
-      "fair_discount": 18.9,
-      "base_price": 36990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.1
     },
     {
       "product": {
@@ -6935,71 +7595,37 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1496556",
-        "title": "Bluetooth гарнитура JBL Tune 760NC, Blue",
-        "price": 52990,
-        "old_price": 66990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-jbl-tune-760nc-blue/",
-        "brand": "JBL",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
+        "shop": "technodom",
+        "sku": "277684",
+        "title": "Кофемашина Delonghi ECAM-220.60.B",
+        "price": 289990,
+        "old_price": 354990,
+        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-22060b-277684",
+        "brand": "Delonghi",
+        "category": "Техника для кухни",
+        "group": "kitchen",
         "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/bf0/zvrjxvix7m3ejfhx1z0vi3t6b44opiaw/166340o1.jpg",
-        "mpn": "JBLT760NCBLU",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 530,
-        "installment_months": null,
+        "stock_note": "на витрине",
+        "discount_pct": 18,
+        "image": "https://api.technodom.kz/f3/api/v1/images/kofemashina_delonghi_ecam_22060b_277684_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 23,
+        "bonus": 14499,
+        "installment_months": 24,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 18.5,
-      "base_price": 64990,
+      "drop_pct": 18,
+      "fair_discount": 18.3,
+      "base_price": 354990,
       "pump_price": null,
       "value_score": 57,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 2.5
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1741949",
-        "title": "Беспроводной моющий вертикальный пылесос Tineco Floor One Switch S7 Stretch",
-        "price": 288700,
-        "old_price": null,
-        "url": "https://shop.kz/offer/besprovodnoy-moyushchiy-vertikalnyy-pylesos-tineco-floor-one-switch-s7-stretch/",
-        "brand": null,
-        "category": "Пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/335/j0lxwlb2h9bdn92hvkmfo03kd3jr2fpx/88096_1.jpg",
-        "mpn": "FW351500RU",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-16T18:56:32+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 18.4,
-      "base_price": 353800,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
+      "inflated_gap": -0.3
     },
     {
       "product": {
@@ -7038,139 +7664,38 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1521984",
-        "title": "Bluetooth гарнитура Edifier Hecate G5BT, Black",
-        "price": 29990,
-        "old_price": 39990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-edifier-hecate-g5bt-black/",
-        "brand": "Edifier",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 25,
-        "image": "https://static.shop.kz/upload/iblock/a7d/7n6y31oh1tzxoto3hu0hq9ygziz2tgit/167427o2.jpg",
-        "mpn": "G5BT/BLACK",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 300,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 25,
-      "fair_discount": 18.1,
-      "base_price": 36600,
-      "pump_price": null,
-      "value_score": 50,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.9
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1607509",
-        "title": "Гарнитура OneOdio Studio Pro 10, Grey",
-        "price": 13990,
-        "old_price": 16990,
-        "url": "https://shop.kz/offer/garnitura-oneodio-studio-pro-10-grey/",
-        "brand": "OneOdio",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 18,
-        "image": "https://static.shop.kz/upload/iblock/cc0/gp10ighjscmzf9j4p7bxibdlaf358d1s/173115a1.jpg",
-        "mpn": "STUDIO PRO 10 GREY",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 140,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 18,
-      "fair_discount": 17.7,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1709699",
-        "title": "Ноутбук Acer Aspire 3 A315-57G (NX.HZRER.005 WW)",
-        "price": 199990,
-        "old_price": 242490,
-        "url": "https://shop.kz/offer/noutbuk-acer-aspire-3-a315-57g-nx-hzrer-005-ww/",
-        "brand": "Acer",
+        "shop": "evrika",
+        "sku": "49398",
+        "title": "Ноутбук Lenovo LOQ 15IRH11E 15.3/Core 5-205H/16GB/512GB SSD/RTX3050 4GB/Win11",
+        "price": 559990,
+        "old_price": 679990,
+        "url": "https://evrika.com/catalog/noutbuk-lenovo-loq-15irh11e-15-3-core-5-205h-16gb-512gb-ssd-rtx3050-4gb-win11/p49398",
+        "brand": "Lenovo",
         "category": "Ноутбуки",
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
         "discount_pct": 18,
-        "image": "https://static.shop.kz/upload/iblock/9c3/ji9on6mta0wwupffp2a2vd06lmi9idx1/191851o1.jpg",
-        "mpn": "NX.HZRER.005 WW",
+        "image": "https://cdn.evrika.com/storage/products/images/medium/ZTI5UaA9MlVFo4T9AsBCiSnImv3MXwRiq2dbK9lX.jpg.webp",
+        "mpn": null,
         "rating": null,
         "reviews_count": null,
-        "bonus": 2000,
+        "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "first_seen": "2026-11-20T13:16:38+00:00"
       },
       "signal": "drop",
       "drop_pct": 18,
-      "fair_discount": 17.5,
-      "base_price": 242490,
+      "fair_discount": 17.6,
+      "base_price": 679990,
       "pump_price": null,
-      "value_score": 59,
+      "value_score": 64,
       "is_pick": false,
       "badges": [
-        "Честная скидка"
+        "Честная скидка",
+        "Топ-Бренд"
       ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1623817",
-        "title": "Bluetooth гарнитура A4Tech Bloody MR590 Sports White",
-        "price": 20990,
-        "old_price": 26990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-a4tech-bloody-mr590-sports-white/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 22,
-        "image": "https://static.shop.kz/upload/iblock/633/deypoxa06ljhctejtzif7y9oe7zex0zn/175960S1.jpg",
-        "mpn": "MR590/SPORTS WHITE",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 210,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 22,
-      "fair_discount": 17.3,
-      "base_price": 25390,
-      "pump_price": null,
-      "value_score": 49,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 4.7
+      "inflated_gap": 0.4
     },
     {
       "product": {
@@ -7208,168 +7733,66 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1107789",
-        "title": "Колонка портативная Defender G32 (2.0), Black",
-        "price": 13990,
-        "old_price": 18990,
-        "url": "https://shop.kz/offer/kolonka-portativnaya-defender-g32-2-0-black/",
-        "brand": "Defender",
-        "category": "Портативные колонки",
-        "group": "tv",
+        "shop": "evrika",
+        "sku": "37760",
+        "title": "Наушники беспроводные JBL JBLT720BTWHT белый",
+        "price": 24990,
+        "old_price": 29990,
+        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt720btwht-belyy/p37760",
+        "brand": "JBL",
+        "category": "Наушники",
+        "group": "phones",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://static.shop.kz/upload/iblock/702/154935_4.jpg",
-        "mpn": "65232",
+        "discount_pct": 17,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/FIciHePm0iKBETZ5Y7uNrebKpc48aDBVxCyYiWpT.jpg.webp",
+        "mpn": null,
         "rating": null,
         "reviews_count": null,
-        "bonus": 140,
+        "bonus": null,
         "installment_months": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 26,
+      "drop_pct": 17,
       "fair_discount": 16.7,
-      "base_price": 16800,
+      "base_price": 29990,
       "pump_price": null,
-      "value_score": 44,
+      "value_score": 58,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 9.3
+      "inflated_gap": 0.3
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1507473",
-        "title": "Bluetooth гарнитура Edifier NeoBuds Pro, Black",
-        "price": 39990,
-        "old_price": 49990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-edifier-neobuds-pro-black/",
-        "brand": "Edifier",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://static.shop.kz/upload/iblock/3f7/1ugblxmtz2sfl69atq8kxir3l1l1xeva/166782o3.jpg",
-        "mpn": "NEOBUDS PRO/BLACK",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 400,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 16.7,
-      "base_price": 47990,
-      "pump_price": null,
-      "value_score": 48,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1608310",
-        "title": "Гарнитура A4Tech Bloody M590i, Sports Lime",
-        "price": 14990,
-        "old_price": 19990,
-        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-m590i-sports-lime/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 25,
-        "image": "https://static.shop.kz/upload/iblock/b41/xsij6a6an1t5qbvqomgm0ikrctf5276y/173282o1.JPG",
-        "mpn": "M590I SPORTS/LIME",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 150,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 25,
-      "fair_discount": 16.3,
-      "base_price": 17900,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 8.7
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1584529",
-        "title": "Bluetooth гарнитура Edifier Hecate G2BT, White",
-        "price": 13990,
-        "old_price": 17990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-edifier-hecate-g2bt-white/",
-        "brand": "Edifier",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 22,
-        "image": "https://static.shop.kz/upload/iblock/3fc/jj31rcotj64ysyv8b9r3wagqkx83dqs6/170854o4.jpg",
-        "mpn": "G2BT/WHITE",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 140,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 22,
-      "fair_discount": 15.7,
-      "base_price": 16600,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1641826",
-        "title": "Ноутбук Apple MacBook Air A3114 с дисплеем Retina Liquid (MRYR3)",
-        "price": 699990,
-        "old_price": 829990,
-        "url": "https://shop.kz/offer/noutbuk-apple-macbook-air-a3114-s-displeem-retina-liquid-mryr3/",
-        "brand": "Apple",
+        "shop": "evrika",
+        "sku": "49396",
+        "title": "Ноутбук Lenovo IPS 3 14IWC11 14/Core 5-320/8GB/512GB SSD/Intel UHD Graphics/Win11",
+        "price": 349990,
+        "old_price": 419990,
+        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-14iwc11-14-core-5-320-8gb-512gb-ssd-intel-uhd-graphics-win11/p49396",
+        "brand": "Lenovo",
         "category": "Ноутбуки",
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 16,
-        "image": "https://static.shop.kz/upload/iblock/12c/40ongwl7m9xd86itfxk0m4pqj8zjvi1b/178420o200o.jpg",
-        "mpn": "MRYR3RU/A",
+        "discount_pct": 17,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/Vy8Xgj3sQU5gYF53UlIjceyPfgylYmQMIkITrXZ8.jpg.webp",
+        "mpn": null,
         "rating": null,
         "reviews_count": null,
-        "bonus": 7000,
+        "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "first_seen": "2026-11-20T13:16:38+00:00"
       },
       "signal": "drop",
-      "drop_pct": 16,
-      "fair_discount": 15.7,
-      "base_price": 829990,
+      "drop_pct": 17,
+      "fair_discount": 16.7,
+      "base_price": 419990,
       "pump_price": null,
-      "value_score": 52,
+      "value_score": 62,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -7409,6 +7832,72 @@
       "badges": [
         "Честная скидка"
       ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "622006",
+        "title": "QLED телевизор Haier 75 S6",
+        "price": 469990,
+        "old_price": 699990,
+        "url": "https://www.sulpak.kz/g/televizoriy-haier-75-s6",
+        "brand": "Haier",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 33,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3116_0_1_Lefs5n_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 33,
+      "fair_discount": 14.5,
+      "base_price": 549990,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.5
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000014428",
+        "title": "Гарнитура Razer BlackShark V2 HyperSpeed - White Edition BlackShark V2 HyperSpeed White Edition RZ04-04960200-R3M1",
+        "price": 56095,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-83-3741",
+        "brand": "Razer",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3741_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-21T08:02:36+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 13.1,
+      "base_price": 64561,
+      "pump_price": null,
+      "value_score": 46,
+      "is_pick": false,
+      "badges": [],
       "inflated_gap": null
     },
     {
@@ -7555,8 +8044,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-18T05:59:41+00:00",
-      "item_count": 2739,
+      "last_crawl": "2026-12-18T08:32:31+00:00",
+      "item_count": 2740,
       "status": "ok"
     },
     {
@@ -7576,8 +8065,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-18T05:59:41+00:00",
-      "item_count": 10478,
+      "last_crawl": "2026-12-18T08:32:31+00:00",
+      "item_count": 10476,
       "status": "ok"
     },
     {
@@ -7589,8 +8078,8 @@
     }
   ],
   "stats": {
-    "total_products": 32378,
-    "total_deals": 221,
-    "avg_discount": 20.0
+    "total_products": 32377,
+    "total_deals": 235,
+    "avg_discount": 21.4
   }
 }
