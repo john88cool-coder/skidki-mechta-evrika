@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:51:47.568564+00:00",
+  "updated_at": "2026-12-18T04:54:53.527878+00:00",
   "deals": [
     {
       "product": {
@@ -5115,7 +5115,7 @@
         "shop": "sulpak",
         "sku": "3000051906",
         "title": "Гарнитура Thermaltake Argent H5 Stereo",
-        "price": 31076,
+        "price": 31052,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-83-4820",
         "brand": null,
@@ -5387,6 +5387,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1708229",
+        "title": "Ноутбук Acer Aspire 3 A315-57G (NX.HZRER.007 WW)",
+        "price": 199990,
+        "old_price": 280890,
+        "url": "https://shop.kz/offer/noutbuk-acer-aspire-3-a315-57g-nx-hzrer-007-ww/",
+        "brand": "Acer",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://static.shop.kz/upload/iblock/5fa/668t8c8xzezfm4mjxy9bmdj1ckoni4gs/191579o1.jpg",
+        "mpn": "NX.HZRER.007 WW",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 2000,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 26.2,
+      "base_price": 270990,
+      "pump_price": null,
+      "value_score": 75,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 2.8
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "655639",
         "title": "Ноутбук Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5 13420H 8GB / SSD 512GB / Intel UHD Graphics / Win 11 Home / 83K101M2RK / I585SUW11H",
@@ -5562,7 +5596,7 @@
         "shop": "sulpak",
         "sku": "3000021170",
         "title": "Гарнитура Razer Kraken V4 X",
-        "price": 40296,
+        "price": 40274,
         "old_price": null,
         "url": "https://www.sulpak.kz/g/naushniki-razer-83-4792",
         "brand": "Razer",
@@ -7379,40 +7413,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1502040",
-        "title": "Bluetooth гарнитура A4Tech 2Drumtek B20, MintGreen",
-        "price": 10990,
-        "old_price": 13990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-a4tech-2drumtek-b20-mintgreen/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/27c/sma32jlw425tlj7bkc46qsh9f4kjo1zh/166616o6.jpg",
-        "mpn": "B20/MINTGREEN",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 110,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 15.4,
-      "base_price": 12990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 5.6
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1468930",
         "title": "Наушники беспроводные AirPods 5 (MKFW4ZE/A)",
@@ -7555,8 +7555,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-18T01:51:36+00:00",
-      "item_count": 2736,
+      "last_crawl": "2026-12-18T04:54:43+00:00",
+      "item_count": 2737,
       "status": "ok"
     },
     {
@@ -7569,15 +7569,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-18T01:51:36+00:00",
-      "item_count": 3517,
+      "last_crawl": "2026-12-18T04:54:43+00:00",
+      "item_count": 3537,
       "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-18T01:51:36+00:00",
-      "item_count": 10460,
+      "last_crawl": "2026-12-18T04:54:43+00:00",
+      "item_count": 10482,
       "status": "ok"
     },
     {
@@ -7589,7 +7589,7 @@
     }
   ],
   "stats": {
-    "total_products": 32326,
+    "total_products": 32369,
     "total_deals": 221,
     "avg_discount": 20.0
   }
