@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:24:06.398628+00:00",
+  "updated_at": "2026-12-19T17:24:49.633673+00:00",
   "deals": [
     {
       "product": {
@@ -3093,6 +3093,42 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200017202",
+        "title": "Смартфон HONOR Magic 7 (12/256GB) Black",
+        "price": 299990,
+        "old_price": 569990,
+        "url": "https://www.mechta.kz/product/smartfon-honor-magic-7-12256gb-black/",
+        "brand": "Honor",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/bfc17a7f-1377-456e-88bf-fbfaa6cae224?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 47.4,
+      "base_price": 569990,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 15.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200009200",
         "title": "Дом. кинотеатр LG LHD457",
         "price": 89990,
@@ -3372,41 +3408,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200012755",
-        "title": "Портативная колонка SONY SRS-XB100 (orange)",
-        "price": 15990,
-        "old_price": 27990,
-        "url": "https://www.mechta.kz/product/portativnaya-kolonka-sony-srs-xb100-orange/",
-        "brand": "Sony",
-        "category": "Портативные колонки",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 43,
-        "image": "https://pi.mdev.kz/f5dd31be-7bb5-11ef-a269-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 4.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 43,
-      "fair_discount": 42.9,
-      "base_price": 27990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.1
     }
   ],
   "shops": [
@@ -3420,14 +3421,14 @@
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-19T15:23:55+00:00",
-      "item_count": 2277,
+      "last_crawl": "2026-12-19T17:24:21+00:00",
+      "item_count": 2275,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10331,
+    "total_products": 10329,
     "total_deals": 99,
-    "avg_discount": 50.0
+    "avg_discount": 50.1
   }
 }
