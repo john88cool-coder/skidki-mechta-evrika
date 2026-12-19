@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:49:24.471644+00:00",
+  "updated_at": "2026-12-19T13:21:44.213063+00:00",
   "deals": [
     {
       "product": {
@@ -173,38 +173,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1323074",
-        "title": "Игровая гарнитура Razer Kraken X Lite RZ04-02950100-R381",
-        "price": 17851,
-        "old_price": 27533,
-        "url": "https://alser.kz/p/garnitura-razer-kraken-x-lite-rz04-02950100-r381-igrovaa-garnitura-mikrofon-povorotnyj-gibkij-dinamiki-50-mm-71-surround-sound-diapazon-casto",
-        "brand": "Razer",
-        "category": "Проводные",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 35,
-        "image": "https://s3s.alser.kz/uploads/products/igrovye-garnitury/GawadCeEQ/garnitura-razer-kraken-x-lite-rz04-02950100-r381-igrovaa-garnitura-mikrofon-povorotnyj-gibkij-dinamiki-50-mm-71-surround-sound-diapazon-casto-w160.webp",
-        "mpn": null,
-        "rating": 4.88,
-        "reviews_count": 83,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 35,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -3443,21 +3411,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-19T12:31:25+00:00",
+      "last_crawl": "2026-12-19T13:21:20+00:00",
       "item_count": 8056,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-19T12:31:25+00:00",
-      "item_count": 2278,
+      "last_crawl": "2026-12-19T13:21:20+00:00",
+      "item_count": 2277,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10334,
-    "total_deals": 100,
+    "total_products": 10333,
+    "total_deals": 99,
     "avg_discount": 50.0
   }
 }
