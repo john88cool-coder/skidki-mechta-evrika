@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-19T13:21:44.213063+00:00",
+  "updated_at": "2026-12-19T15:24:06.398628+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200004096",
-        "title": "Посудомоечная машина BEKO BDFS 15020 W",
-        "price": 74990,
-        "old_price": 254990,
-        "url": "https://www.mechta.kz/product/posudomoechnaya-mashina-beko-bdfs-15020-w/",
-        "brand": "Beko",
-        "category": "Посудомоечные машины",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 71,
-        "image": "https://pi.mdev.kz/4521f53e-cfdb-464a-8b10-a5469e958e9d?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-16T14:03:42+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 71,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
     {
       "product": {
         "shop": "mechta",
@@ -568,6 +536,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 75.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200004096",
+        "title": "Посудомоечная машина BEKO BDFS 15020 W",
+        "price": 74990,
+        "old_price": 254990,
+        "url": "https://www.mechta.kz/product/posudomoechnaya-mashina-beko-bdfs-15020-w/",
+        "brand": "Beko",
+        "category": "Посудомоечные машины",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 71,
+        "image": "https://pi.mdev.kz/4521f53e-cfdb-464a-8b10-a5469e958e9d?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-16T14:03:42+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 71,
+      "fair_discount": 0.0,
+      "base_price": 74990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 71.0
     },
     {
       "product": {
@@ -3411,20 +3413,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-19T13:21:20+00:00",
-      "item_count": 8056,
+      "last_crawl": "2026-12-19T15:23:55+00:00",
+      "item_count": 8054,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-19T13:21:20+00:00",
+      "last_crawl": "2026-12-19T15:23:55+00:00",
       "item_count": 2277,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10333,
+    "total_products": 10331,
     "total_deals": 99,
     "avg_discount": 50.0
   }
