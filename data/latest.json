@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-19T06:15:22.820890+00:00",
+  "updated_at": "2026-12-19T13:14:46.004560+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "281043",
+        "title": "Сушильный автомат Beko B3T47239",
+        "price": 144990,
+        "old_price": 339990,
+        "url": "https://www.technodom.kz/p/sushilnyj-avtomat-beko-b3t47239-281043",
+        "brand": "Beko",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 57,
+        "image": "https://api.technodom.kz/f3/api/v1/images/sushilnyj_avtomat_beko_b3t47239_281043_01.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": 7249,
+        "installment_months": 24,
+        "first_seen": "2026-10-20T12:05:08+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 57,
+      "fair_discount": 56.1,
+      "base_price": 329990,
+      "pump_price": null,
+      "value_score": 96,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.9
+    },
     {
       "product": {
         "shop": "technodom",
@@ -4260,40 +4295,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "295743",
-        "title": "Игровой Компьютер NEO Game 89 (Ci5-12400F/RTX 3050 8GB/16 GB/SSD 1TB/H610M/Huntkey G35 Black)",
-        "price": 492990,
-        "old_price": 985990,
-        "url": "https://www.technodom.kz/p/igrovoj-kompyuter-neo-game-89-ci5-12400frtx-3050-8gb16-gbssd-1tbh610mhuntkey-g35-black-295743",
-        "brand": "Neo",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 50,
-        "image": "https://api.technodom.kz/f3/api/v1/images/295743_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 24649,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 492990,
-      "pump_price": null,
-      "value_score": 25,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "43365",
         "title": "Стайлер волос Dreame AirStyle Gold Titanium AMF17A",
@@ -5879,6 +5880,74 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1694546",
+        "title": "Микроволновая печь Gorenje MO17E1W, White-Black",
+        "price": 24990,
+        "old_price": null,
+        "url": "https://shop.kz/offer/mikrovolnovaya-pech-gorenje-mo17e1w-white-black/",
+        "brand": "Gorenje",
+        "category": "Микроволновые печи",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/4c5/pq7lnptixr2mhby3oknz48n13y6wv5hj/186455e1.jpg",
+        "mpn": "MO17E1W",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 250,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 26.5,
+      "base_price": 33990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1701371",
+        "title": "Микроволновая печь Gorenje MO17E1BH, Black",
+        "price": 24990,
+        "old_price": null,
+        "url": "https://shop.kz/offer/mikrovolnovaya-pech-gorenje-mo17e1bh-black/",
+        "brand": "Gorenje",
+        "category": "Микроволновые печи",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/bc3/inroxy1a197vwtjr9gd9ol3ul1rkzlgh/188720o200.jpg",
+        "mpn": "MO17E1BH",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 250,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 26.5,
+      "base_price": 33990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "653431",
         "title": "Ноутбук Lenovo IdeaPad Slim 3 15IWC11 Intel Core i5 320 16GB / SSD 512GB / Intel Graphics Xe3 / Win 11 / 83RR00HKRK / I5165SUW1",
@@ -6188,40 +6257,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "37754",
-        "title": "Наушники беспроводные JBL JBLT520BTWHTEU белые",
-        "price": 14990,
-        "old_price": 19990,
-        "url": "https://evrika.com/catalog/naushniki-besprovodnye-jblt520btwhteu-belye/p37754",
-        "brand": "JBL",
-        "category": "Наушники",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 25,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/hclQXfNjNhna2K3Eq8VntR5ZVpNUs5VqOba8Q5XA.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 25,
-      "fair_discount": 25.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "939834",
         "title": "Гарнитура A4Tech RH-200, Silver-Grey",
@@ -6486,7 +6521,7 @@
       "fair_discount": 23.5,
       "base_price": 16990,
       "pump_price": null,
-      "value_score": 64,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6965,7 +7000,7 @@
       "fair_discount": 21.4,
       "base_price": 139990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 56,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7182,14 +7217,14 @@
         "sku": "1694792",
         "title": "Bluetooth гарнитура Xiaomi Buds 5 Pro M2437E1, Titanium Gray",
         "price": 69990,
-        "old_price": 89990,
+        "old_price": null,
         "url": "https://shop.kz/offer/bluetooth-garnitura-xiaomi-buds-5-pro-m2437e1-titanium-gray/",
         "brand": "Xiaomi",
         "category": "Наушники и гарнитуры",
         "group": "phones",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 22,
+        "discount_pct": null,
         "image": "https://static.shop.kz/upload/iblock/6c5/raimvuinr2imdr2t7091uyiprirtmr9w/186513S200.jpg",
         "mpn": "BHR9640GL",
         "rating": null,
@@ -7199,7 +7234,7 @@
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 22,
+      "drop_pct": null,
       "fair_discount": 20.5,
       "base_price": 87990,
       "pump_price": null,
@@ -7209,7 +7244,7 @@
         "Честная скидка",
         "Топ-Бренд"
       ],
-      "inflated_gap": 1.5
+      "inflated_gap": null
     },
     {
       "product": {
@@ -7443,7 +7478,7 @@
       "fair_discount": 20.0,
       "base_price": 44990,
       "pump_price": null,
-      "value_score": 68,
+      "value_score": 63,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -7583,7 +7618,7 @@
       "fair_discount": 20.0,
       "base_price": 52990,
       "pump_price": null,
-      "value_score": 68,
+      "value_score": 63,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -7798,75 +7833,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1726367",
-        "title": "Гарнитура ASUS ROG Kithara A702, Black",
-        "price": 131990,
-        "old_price": 169990,
-        "url": "https://shop.kz/offer/garnitura-asus-rog-kithara-a702-black/",
-        "brand": "ASUS",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 22,
-        "image": "https://static.shop.kz/upload/iblock/26f/eovasn3oduqsxoi7ymwy5vooiz3bruac/198328o1.jpg",
-        "mpn": "90YH0470-BHUA00",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 1320,
-        "installment_months": null,
-        "first_seen": "2026-09-22T12:01:50+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 22,
-      "fair_discount": 20.0,
-      "base_price": 164990,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 2.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "950178",
-        "title": "Ноутбук Acer Aspire 3 A315-56 (NX.HS5ER.00R)",
-        "price": 199990,
-        "old_price": 249990,
-        "url": "https://shop.kz/offer/noutbuk-acer-aspire-3-a315-56-nx-hs5er-00r/",
-        "brand": "Acer",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://static.shop.kz/upload/iblock/af9/150316_1.jpg",
-        "mpn": "NX.HS5ER.00R",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 2000,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 20.0,
-      "base_price": 249990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -8412,6 +8378,41 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "49396",
+        "title": "Ноутбук Lenovo IPS 3 14IWC11 14/Core 5-320/8GB/512GB SSD/Intel UHD Graphics/Win11",
+        "price": 349990,
+        "old_price": 419990,
+        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-14iwc11-14-core-5-320-8gb-512gb-ssd-intel-uhd-graphics-win11/p49396",
+        "brand": "Lenovo",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/Vy8Xgj3sQU5gYF53UlIjceyPfgylYmQMIkITrXZ8.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-20T13:16:38+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 16.7,
+      "base_price": 419990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
       ],
       "inflated_gap": 0.3
     },
@@ -9035,8 +9036,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-19T06:15:11+00:00",
-      "item_count": 2748,
+      "last_crawl": "2026-12-19T13:14:33+00:00",
+      "item_count": 2747,
       "status": "ok"
     },
     {
@@ -9056,8 +9057,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-19T06:15:11+00:00",
-      "item_count": 10492,
+      "last_crawl": "2026-12-19T13:14:33+00:00",
+      "item_count": 10493,
       "status": "ok"
     },
     {
@@ -9071,6 +9072,6 @@
   "stats": {
     "total_products": 32357,
     "total_deals": 264,
-    "avg_discount": 21.8
+    "avg_discount": 21.9
   }
 }
