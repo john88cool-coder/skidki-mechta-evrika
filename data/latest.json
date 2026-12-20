@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:22:34.233671+00:00",
+  "updated_at": "2026-12-20T16:17:32.525248+00:00",
   "deals": [
     {
       "product": {
@@ -5069,7 +5069,7 @@
       "signal": "deal",
       "drop_pct": 23,
       "fair_discount": 0.0,
-      "base_price": 69060,
+      "base_price": 69090,
       "pump_price": null,
       "value_score": 29,
       "is_pick": false,
@@ -5103,7 +5103,7 @@
       "signal": "deal",
       "drop_pct": 23,
       "fair_discount": 0.0,
-      "base_price": 69060,
+      "base_price": 69090,
       "pump_price": null,
       "value_score": 29,
       "is_pick": false,
@@ -8071,6 +8071,41 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "635713",
+        "title": "Стиральная машина Samsung WW90DG6G94LBLD",
+        "price": 289990,
+        "old_price": 389990,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-samsung-ww90dg6g94lbld",
+        "brand": "Samsung",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1662_0_1_bcfjzc_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 19.4,
+      "base_price": 359990,
+      "pump_price": null,
+      "value_score": 40,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.4
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "291066",
         "title": "Стиральная машина Samsung WW90DG6G94LBLD",
@@ -8300,7 +8335,7 @@
       "signal": "drop",
       "drop_pct": 30,
       "fair_discount": 17.8,
-      "base_price": 119880,
+      "base_price": 119881,
       "pump_price": null,
       "value_score": 52,
       "is_pick": false,
@@ -8308,40 +8343,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 12.2
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000034068",
-        "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
-        "price": 428138,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-s90ver",
-        "brand": "Roborock",
-        "category": "robotiy_piylesosiy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_244_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 17.1,
-      "base_price": 516616,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -8376,6 +8377,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000034068",
+        "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
+        "price": 428138,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-s90ver",
+        "brand": "Roborock",
+        "category": "robotiy_piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_244_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 16.9,
+      "base_price": 515387,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8811,7 +8846,7 @@
       "signal": "drop",
       "drop_pct": 31,
       "fair_discount": 11.3,
-      "base_price": 124875,
+      "base_price": 124876,
       "pump_price": null,
       "value_score": 42,
       "is_pick": false,
@@ -8949,41 +8984,6 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": 12.7
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "635713",
-        "title": "Стиральная машина Samsung WW90DG6G94LBLD",
-        "price": 289990,
-        "old_price": 389990,
-        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-samsung-ww90dg6g94lbld",
-        "brand": "Samsung",
-        "category": "stiralniye_mashiniy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1662_0_1_bcfjzc_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 7.4,
-      "base_price": 313290,
-      "pump_price": null,
-      "value_score": 37,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 26.0
     }
   ],
   "shops": [
@@ -8997,7 +8997,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-20T13:22:27+00:00",
+      "last_crawl": "2026-12-20T16:17:25+00:00",
       "item_count": 2740,
       "status": "ok"
     },
@@ -9018,8 +9018,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-20T13:22:27+00:00",
-      "item_count": 10462,
+      "last_crawl": "2026-12-20T16:17:25+00:00",
+      "item_count": 10458,
       "status": "ok"
     },
     {
@@ -9031,7 +9031,7 @@
     }
   ],
   "stats": {
-    "total_products": 32319,
+    "total_products": 32315,
     "total_deals": 263,
     "avg_discount": 22.3
   }
