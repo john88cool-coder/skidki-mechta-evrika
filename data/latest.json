@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:17:32.525248+00:00",
+  "updated_at": "2026-12-20T18:17:47.805641+00:00",
   "deals": [
     {
       "product": {
@@ -8724,6 +8724,40 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "653505",
+        "title": "Монитор Samsung LS25HG400EIXCI",
+        "price": 94990,
+        "old_price": 121990,
+        "url": "https://www.sulpak.kz/g/monitoriy-samsung-ls25hg400eixci",
+        "brand": "Samsung",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1254_0_1_kYPYe7_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 13.6,
+      "base_price": 109990,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 8.4
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "650030",
         "title": "Смартфон Huawei Nova 14i 8/256GB Black",
         "price": 108390,
@@ -8754,6 +8788,38 @@
         "Рисованная?"
       ],
       "inflated_gap": 18.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000014428",
+        "title": "Гарнитура Razer BlackShark V2 HyperSpeed - White Edition BlackShark V2 HyperSpeed White Edition RZ04-04960200-R3M1",
+        "price": 56095,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-83-3741",
+        "brand": "Razer",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3741_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-21T08:02:36+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 12.9,
+      "base_price": 64385,
+      "pump_price": null,
+      "value_score": 38,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8952,38 +9018,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 34.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "621997",
-        "title": "QLED телевизор Haier 55 S2 Pro",
-        "price": 219990,
-        "old_price": 279990,
-        "url": "https://www.sulpak.kz/g/televizoriy-haier-55-s2-pro",
-        "brand": "Haier",
-        "category": "led_oled_televizoriy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3107_0_1_ZL04Ec_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 33,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 8.3,
-      "base_price": 239990,
-      "pump_price": null,
-      "value_score": 40,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 12.7
     }
   ],
   "shops": [
@@ -8997,8 +9031,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-20T16:17:25+00:00",
-      "item_count": 2740,
+      "last_crawl": "2026-12-20T18:17:35+00:00",
+      "item_count": 2739,
       "status": "ok"
     },
     {
@@ -9018,8 +9052,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-20T16:17:25+00:00",
-      "item_count": 10458,
+      "last_crawl": "2026-12-20T18:17:35+00:00",
+      "item_count": 10456,
       "status": "ok"
     },
     {
@@ -9031,8 +9065,8 @@
     }
   ],
   "stats": {
-    "total_products": 32315,
-    "total_deals": 263,
-    "avg_discount": 22.3
+    "total_products": 32312,
+    "total_deals": 264,
+    "avg_discount": 22.1
   }
 }
