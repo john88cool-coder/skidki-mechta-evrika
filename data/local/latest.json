@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:26:26.967681+00:00",
+  "updated_at": "2026-12-20T21:20:25.484619+00:00",
   "deals": [
     {
       "product": {
@@ -1808,6 +1808,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200012617",
+        "title": "Сушильная машина BEKO B5T 69233",
+        "price": 139990,
+        "old_price": 369990,
+        "url": "https://www.mechta.kz/product/sushilnaya-mashina-beko-b5t-69233/",
+        "brand": "Beko",
+        "category": "Сушильные машины",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5a21f8f0-3a87-11ef-a267-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 139990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200010998",
         "title": "Клавиатура Varmilo VEM87 Dreams On Board EC V2 Sakura",
         "price": 29990,
@@ -1867,40 +1901,6 @@
       "base_price": 72290,
       "pump_price": null,
       "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013422",
-        "title": "Кухонная машина TEFAL QB 951DF0",
-        "price": 259990,
-        "old_price": 682990,
-        "url": "https://www.mechta.kz/product/kuhonnaya-mashina-tefal-qb-951df0/",
-        "brand": "Tefal",
-        "category": "Кухонные машины",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/3147ae45-8d3d-4bee-b0f7-4c98def35d4f?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 259990,
-      "pump_price": null,
-      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3202,41 +3202,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200027200",
-        "title": "Смарт-часы HUAWEI GT 6 (41mm) цвет коричневый, (KSU-B19)",
-        "price": 86990,
-        "old_price": 154990,
-        "url": "https://www.mechta.kz/product/smart-chasy-huawei-gt-6-41mm-cvet-korichnevyy-ksu-b19/",
-        "brand": "Huawei",
-        "category": "Смарт-часы",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 44,
-        "image": "https://pi.mdev.kz/141f1eb6-4ca6-47f4-a493-87d864789750?w=400",
-        "mpn": "KSU-B19",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-08T07:22:31+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 43.9,
-      "base_price": 154990,
-      "pump_price": null,
-      "value_score": 96,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200012750",
         "title": "Портативная колонка SONY SRS-XB100 (black)",
         "price": 15990,
@@ -3407,26 +3372,62 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000076159",
+        "title": "Дом. кинотеатр SONY HT ZF9 Soundbar",
+        "price": 169990,
+        "old_price": 289980,
+        "url": "https://www.mechta.kz/product/dom-kinoteatr-sony-ht-zf9-soundbar/",
+        "brand": "Sony",
+        "category": "Саундбары",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/9fb0c921-96d2-11e8-a217-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 41.4,
+      "base_price": 289980,
+      "pump_price": null,
+      "value_score": 93,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.4
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-20T19:24:09+00:00",
-      "item_count": 8023,
+      "last_crawl": "2026-12-20T21:20:13+00:00",
+      "item_count": 8024,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-20T19:24:09+00:00",
+      "last_crawl": "2026-12-20T21:20:13+00:00",
       "item_count": 2268,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10291,
+    "total_products": 10292,
     "total_deals": 99,
     "avg_discount": 50.0
   }
