@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:22:48.384962+00:00",
+  "updated_at": "2026-12-20T15:21:26.212754+00:00",
   "deals": [
     {
       "product": {
@@ -1808,40 +1808,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200012617",
-        "title": "Сушильная машина BEKO B5T 69233",
-        "price": 139990,
-        "old_price": 369990,
-        "url": "https://www.mechta.kz/product/sushilnaya-mashina-beko-b5t-69233/",
-        "brand": "Beko",
-        "category": "Сушильные машины",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5a21f8f0-3a87-11ef-a267-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 139990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200010998",
         "title": "Клавиатура Varmilo VEM87 Dreams On Board EC V2 Sakura",
         "price": 29990,
@@ -2011,6 +1977,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 15.9
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011442",
+        "title": "Телевизор Samsung QLED QE55LS03DAUXCE The Frame UHD SMART",
+        "price": 299990,
+        "old_price": 779990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe55ls03dauxce-the-frame-uhd-smart/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/1e3da8e6-1437-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 299990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
     },
     {
       "product": {
@@ -3412,20 +3413,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-20T13:22:30+00:00",
-      "item_count": 8033,
+      "last_crawl": "2026-12-20T15:21:09+00:00",
+      "item_count": 8026,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-20T13:22:30+00:00",
+      "last_crawl": "2026-12-20T15:21:09+00:00",
       "item_count": 2268,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10301,
+    "total_products": 10294,
     "total_deals": 99,
     "avg_discount": 50.0
   }
