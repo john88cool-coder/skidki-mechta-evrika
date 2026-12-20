@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:19:18.279011+00:00",
+  "updated_at": "2026-12-20T12:19:59.794212+00:00",
   "deals": [
     {
       "product": {
@@ -106,38 +106,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "49579",
-        "title": "Аэрогриль EY245GE0",
-        "price": 54990,
-        "old_price": 108990,
-        "url": "https://evrika.com/catalog/aerogril-ey245ge0/p49579",
-        "brand": null,
-        "category": "Грили",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/DTfzxI7kadFXB0XxCwJ4Ec93PjYv9OR6N72nJlUS.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-17T11:54:03+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -3376,6 +3344,40 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "49579",
+        "title": "Аэрогриль EY245GE0",
+        "price": 54990,
+        "old_price": 108990,
+        "url": "https://evrika.com/catalog/aerogril-ey245ge0/p49579",
+        "brand": null,
+        "category": "Грили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/DTfzxI7kadFXB0XxCwJ4Ec93PjYv9OR6N72nJlUS.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-17T11:54:03+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 54990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1728428",
         "title": "Чайник Centek CT-1005, White (SN:G23051005000023)",
@@ -5706,42 +5708,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "48198",
-        "title": "Ноутбук Lenovo IPS 3 15AMN8 15.6/Ryzen 5-40/8GB/512GB SSD/Radeon 610M/Win11",
-        "price": 299990,
-        "old_price": 419990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-15amn8-15-6-ryzen-5-40-8gb-512gb-ssd-radeon-610m-win11/p48198",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 29,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/C9zhd9HZgpPCGvpfYPuwTpwQUQdsqeyTpNA1ZPc1.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 28.6,
-      "base_price": 419990,
-      "pump_price": null,
-      "value_score": 83,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "287548",
         "title": "Стиральная машина Hansa WHB10140G",
@@ -5807,78 +5773,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.1
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48829",
-        "title": "Ноутбук Lenovo IPS 3 15IWC11 15.3/Core 5-320/16GB/512GB SSD/Intel UHD Graphics/Win11",
-        "price": 419990,
-        "old_price": 579990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-15iwc11-15-3-core-5-320-16gb-512gb-ssd-intel-uhd-graphics-win11/p48829",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 28,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/XheX4IJFzu2dHahlYzAupqUvzPIP0YxX2WKG3CQC.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-08T13:56:04+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 28,
-      "fair_discount": 27.6,
-      "base_price": 579990,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48199",
-        "title": "Ноутбук Lenovo IPS 3 15AMN8 15.6/Ryzen 5-40/16GB/512GB SSD/Radeon 610M/Win11",
-        "price": 379990,
-        "old_price": 519990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-15amn8-15-6-ryzen-5-40-16gb-512gb-ssd-radeon-610m-win11/p48199",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 27,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/plA5rjjzOTLbBeN5exkrqmwycRK2VfxqkW5YubWh.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-12T18:42:51+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 26.9,
-      "base_price": 519990,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.1
     },
     {
       "product": {
@@ -6905,41 +6799,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 3.7
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "49399",
-        "title": "Ноутбук Lenovo LOQ 15IRH11E 15.3/Core 5-205H/8GB/512GB SSD/RTX3050 4GB/Win11",
-        "price": 479990,
-        "old_price": 614990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-loq-15irh11e-15-3-core-5-205h-8gb-512gb-ssd-rtx3050-4gb-win11/p49399",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 22,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/CpjLP3mJVC6COha2hGP2yW2wxQWeI3AVUQmK1bYA.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-20T13:16:38+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 22,
-      "fair_discount": 22.0,
-      "base_price": 614990,
-      "pump_price": null,
-      "value_score": 72,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -8420,41 +8279,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "49398",
-        "title": "Ноутбук Lenovo LOQ 15IRH11E 15.3/Core 5-205H/16GB/512GB SSD/RTX3050 4GB/Win11",
-        "price": 559990,
-        "old_price": 679990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-loq-15irh11e-15-3-core-5-205h-16gb-512gb-ssd-rtx3050-4gb-win11/p49398",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 18,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/ZTI5UaA9MlVFo4T9AsBCiSnImv3MXwRiq2dbK9lX.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-20T13:16:38+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 18,
-      "fair_discount": 17.6,
-      "base_price": 679990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.4
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "3000034068",
         "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
@@ -8477,8 +8301,8 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 17.3,
-      "base_price": 517458,
+      "fair_discount": 17.1,
+      "base_price": 516616,
       "pump_price": null,
       "value_score": 51,
       "is_pick": false,
@@ -8586,41 +8410,6 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "49396",
-        "title": "Ноутбук Lenovo IPS 3 14IWC11 14/Core 5-320/8GB/512GB SSD/Intel UHD Graphics/Win11",
-        "price": 349990,
-        "old_price": 419990,
-        "url": "https://evrika.com/catalog/noutbuk-lenovo-ips-3-14iwc11-14-core-5-320-8gb-512gb-ssd-intel-uhd-graphics-win11/p49396",
-        "brand": "Lenovo",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/Vy8Xgj3sQU5gYF53UlIjceyPfgylYmQMIkITrXZ8.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-20T13:16:38+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 16.7,
-      "base_price": 419990,
-      "pump_price": null,
-      "value_score": 62,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
       ],
       "inflated_gap": 0.3
     },
@@ -9024,7 +8813,7 @@
       "signal": "drop",
       "drop_pct": 31,
       "fair_discount": 11.3,
-      "base_price": 124874,
+      "base_price": 124875,
       "pump_price": null,
       "value_score": 42,
       "is_pick": false,
@@ -9091,7 +8880,7 @@
       "drop_pct": 24,
       "fair_discount": 10.5,
       "base_price": 189990,
-      "pump_price": 224990,
+      "pump_price": null,
       "value_score": 43,
       "is_pick": false,
       "badges": [],
@@ -9210,8 +8999,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-20T10:19:06+00:00",
-      "item_count": 2740,
+      "last_crawl": "2026-12-20T12:19:54+00:00",
+      "item_count": 2739,
       "status": "ok"
     },
     {
@@ -9231,8 +9020,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-20T10:19:06+00:00",
-      "item_count": 10468,
+      "last_crawl": "2026-12-20T12:19:54+00:00",
+      "item_count": 10461,
       "status": "ok"
     },
     {
@@ -9244,8 +9033,8 @@
     }
   ],
   "stats": {
-    "total_products": 32325,
-    "total_deals": 269,
-    "avg_discount": 22.0
+    "total_products": 32317,
+    "total_deals": 263,
+    "avg_discount": 21.9
   }
 }
