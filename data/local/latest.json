@@ -1,41 +1,6 @@
 {
-  "updated_at": "2026-12-20T23:20:29.735244+00:00",
+  "updated_at": "2026-12-21T01:20:47.184295+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "12000080520",
-        "title": "Массажер BORK D604 для рук",
-        "price": 29990,
-        "old_price": 88090,
-        "url": "https://www.mechta.kz/product/massajer-bork-d604-dlya-ruk/",
-        "brand": "BORK",
-        "category": "Массажёры",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 66,
-        "image": "https://pi.mdev.kz/20c97617-9c49-4acc-becd-5f497e735357?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 66,
-      "fair_discount": 66.0,
-      "base_price": 88090,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
     {
       "product": {
         "shop": "mechta",
@@ -141,6 +106,41 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200003215",
+        "title": "Дом. кинотеатр JBL SB 170 Soundbar",
+        "price": 69990,
+        "old_price": 179990,
+        "url": "https://www.mechta.kz/product/dom-kinoteatr-jbl-sb-170-soundbar/",
+        "brand": "JBL",
+        "category": "Саундбары",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 61,
+        "image": "https://pi.mdev.kz/93c29044-6b06-11ed-a24d-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 61,
+      "fair_discount": 61.1,
+      "base_price": 179990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -867,16 +867,15 @@
       },
       "signal": "deal",
       "drop_pct": 67,
-      "fair_discount": 43.7,
-      "base_price": 34990,
+      "fair_discount": 0.0,
+      "base_price": 19690,
       "pump_price": null,
-      "value_score": 84,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 23.3
+      "inflated_gap": 67.0
     },
     {
       "product": {
@@ -1149,6 +1148,40 @@
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 66.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000080520",
+        "title": "Массажер BORK D604 для рук",
+        "price": 29990,
+        "old_price": 88090,
+        "url": "https://www.mechta.kz/product/massajer-bork-d604-dlya-ruk/",
+        "brand": "BORK",
+        "category": "Массажёры",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 66,
+        "image": "https://pi.mdev.kz/20c97617-9c49-4acc-becd-5f497e735357?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 66,
+      "fair_discount": 0.0,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 25,
+      "is_pick": false,
+      "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 66.0
@@ -1808,40 +1841,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200012617",
-        "title": "Сушильная машина BEKO B5T 69233",
-        "price": 139990,
-        "old_price": 369990,
-        "url": "https://www.mechta.kz/product/sushilnaya-mashina-beko-b5t-69233/",
-        "brand": "Beko",
-        "category": "Сушильные машины",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5a21f8f0-3a87-11ef-a267-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 139990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200010998",
         "title": "Клавиатура Varmilo VEM87 Dreams On Board EC V2 Sakura",
         "price": 29990,
@@ -2012,76 +2011,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200003215",
-        "title": "Дом. кинотеатр JBL SB 170 Soundbar",
-        "price": 69990,
-        "old_price": 179990,
-        "url": "https://www.mechta.kz/product/dom-kinoteatr-jbl-sb-170-soundbar/",
-        "brand": "JBL",
-        "category": "Саундбары",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 61,
-        "image": "https://pi.mdev.kz/93c29044-6b06-11ed-a24d-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 61,
-      "fair_discount": 61.1,
-      "base_price": 179990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.1
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "26260002553",
-        "title": "Массажер BORK D610 для шеи",
-        "price": 49990,
-        "old_price": 128090,
-        "url": "https://www.mechta.kz/product/massajer-bork-d610-dlya-shei/",
-        "brand": "BORK",
-        "category": "Массажёры",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 61,
-        "image": "https://pi.mdev.kz/d83fd41e-f4c1-4305-a777-08bf60737aa6?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 61,
-      "fair_discount": 61.0,
-      "base_price": 128090,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
     },
     {
       "product": {
@@ -2851,41 +2780,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011064",
-        "title": "Фен BORK F730 GR (LE)",
-        "price": 99990,
-        "old_price": 197090,
-        "url": "https://www.mechta.kz/product/fen-bork-f730-gr-le/",
-        "brand": "BORK",
-        "category": "Фены",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 49,
-        "image": "https://pi.mdev.kz/35f6c939-f6fb-11ee-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 49,
-      "fair_discount": 49.3,
-      "base_price": 197090,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200006734",
         "title": "Игровая гарнитура ASUS ROG Fusion II 300",
         "price": 33990,
@@ -3167,41 +3061,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200014460",
-        "title": "Массажер BORK D604 ch (для рук)",
-        "price": 50050,
-        "old_price": 90090,
-        "url": "https://www.mechta.kz/product/massajer-bork-d604-ch-dlya-ruk/",
-        "brand": "BORK",
-        "category": "Массажёры",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 44,
-        "image": "https://pi.mdev.kz/f8e6f3e2-3a06-4628-99bd-89d2f90d63f4?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 44.4,
-      "base_price": 90090,
-      "pump_price": null,
-      "value_score": 86,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200012750",
         "title": "Портативная колонка SONY SRS-XB100 (black)",
         "price": 15990,
@@ -3408,26 +3267,166 @@
         "Топ-Бренд"
       ],
       "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200013954",
+        "title": "Портативная колонка SONY SRS-XV800/BCAF1",
+        "price": 199990,
+        "old_price": 339990,
+        "url": "https://www.mechta.kz/product/portativnaya-kolonka-sony-srs-xv800bcaf1/",
+        "brand": "Sony",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/f5dd31c3-7bb5-11ef-a269-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 41.2,
+      "base_price": 339990,
+      "pump_price": null,
+      "value_score": 93,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "26260000036",
+        "title": "Игровая гарнитура A4Tech Bloody MOCI M550",
+        "price": 13990,
+        "old_price": 23580,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-a4tech-bloody-moci-m550/",
+        "brand": "A4Tech",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/c604d2be-d4d2-4253-8869-787df4f074a9?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 40.7,
+      "base_price": 23580,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200020489",
+        "title": "Планетарный миксер Kitfort KT-1328",
+        "price": 71390,
+        "old_price": 152990,
+        "url": "https://www.mechta.kz/product/planetarnyy-mikser-kitfort-kt-1328/",
+        "brand": "Kitfort",
+        "category": "Ручные миксеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 53,
+        "image": "https://pi.mdev.kz/cbc1a262-7a5d-4e8b-ba75-43f9ef9a7a72?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 53,
+      "fair_discount": 40.5,
+      "base_price": 119990,
+      "pump_price": null,
+      "value_score": 82,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 12.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200027161",
+        "title": "Кухонный комбайн KENWOOD FDP23.140GR",
+        "price": 29990,
+        "old_price": 56990,
+        "url": "https://www.mechta.kz/product/kuhonnyy-kombayn-kenwood-fdp23dot140gr/",
+        "brand": "Kenwood",
+        "category": "Кухонные комбайны",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/6cce174b-3bc5-4549-aeac-0a4396aa28ac?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-11T07:22:22+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 40.0,
+      "base_price": 49990,
+      "pump_price": null,
+      "value_score": 51,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 30.7
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-20T23:20:08+00:00",
-      "item_count": 8031,
+      "last_crawl": "2026-12-21T01:20:18+00:00",
+      "item_count": 8030,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-20T23:20:08+00:00",
+      "last_crawl": "2026-12-21T01:20:18+00:00",
       "item_count": 2267,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10298,
+    "total_products": 10297,
     "total_deals": 99,
     "avg_discount": 50.0
   }
