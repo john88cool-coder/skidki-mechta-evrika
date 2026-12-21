@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:17:05.207057+00:00",
+  "updated_at": "2026-12-21T06:41:59.037365+00:00",
   "deals": [
     {
       "product": {
@@ -5238,7 +5238,7 @@
         "image": "https://api.technodom.kz/f3/api/v1/images/vstraivaemaya_posudomoechnaya_mashina_hansa_zim446kh_270083_1.webp",
         "mpn": null,
         "rating": 4.85,
-        "reviews_count": 36,
+        "reviews_count": 37,
         "bonus": 7999,
         "installment_months": 24,
         "first_seen": "2026-09-18T10:11:10+00:00"
@@ -8304,7 +8304,7 @@
       "signal": "drop",
       "drop_pct": 30,
       "fair_discount": 17.8,
-      "base_price": 119881,
+      "base_price": 119880,
       "pump_price": null,
       "value_score": 52,
       "is_pick": false,
@@ -8440,7 +8440,7 @@
       "signal": "drop",
       "drop_pct": null,
       "fair_discount": 16.7,
-      "base_price": 513839,
+      "base_price": 513732,
       "pump_price": null,
       "value_score": 50,
       "is_pick": false,
@@ -8578,13 +8578,14 @@
       "fair_discount": 15.5,
       "base_price": 999990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 52,
       "is_pick": false,
       "badges": [
+        "Честная скидка",
         "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 42.0
+      "inflated_gap": 26.5
     },
     {
       "product": {
@@ -8619,41 +8620,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "286161",
-        "title": "Стиральная машина с сушкой Samsung WD18DB8995BZLD",
-        "price": 844990,
-        "old_price": 1449990,
-        "url": "https://www.technodom.kz/p/stiralnaya-mashina-s-sushkoj-samsung-wd18db8995bzld-286161",
-        "brand": "Samsung",
-        "category": "Бытовая техника",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 42,
-        "image": "https://api.technodom.kz/f3/api/v1/images/286161_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": 42249,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 42,
-      "fair_discount": 15.5,
-      "base_price": 999990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 42.0
     },
     {
       "product": {
@@ -8795,34 +8761,71 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000014428",
-        "title": "Гарнитура Razer BlackShark V2 HyperSpeed - White Edition BlackShark V2 HyperSpeed White Edition RZ04-04960200-R3M1",
-        "price": 56095,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-83-3741",
-        "brand": "Razer",
+        "sku": "651399",
+        "title": "Монитор Samsung LS27HG400EIXCI",
+        "price": 99990,
+        "old_price": 139990,
+        "url": "https://www.sulpak.kz/g/monitoriy-samsung-ls27hg400eixci",
+        "brand": "Samsung",
+        "category": "monitoriy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_65_1176_0_1_oUn0ge_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 13.0,
+      "base_price": 114990,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 16.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "625297",
+        "title": "Наушники Xiaomi Buds 5 Ceramic White",
+        "price": 39990,
+        "old_price": 46990,
+        "url": "https://www.sulpak.kz/g/naushniki-xiaomi-buds-5-ceramic-white",
+        "brand": "Xiaomi",
         "category": "naushniki",
         "group": "phones",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3741_0_2_160.webp",
+        "discount_pct": 15,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2249_0_2_160.webp",
         "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
+        "rating": 5.0,
+        "reviews_count": 31,
         "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-10-21T08:02:36+00:00"
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 12.5,
-      "base_price": 64099,
+      "drop_pct": 15,
+      "fair_discount": 13.0,
+      "base_price": 45960,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 50,
       "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 2.0
     },
     {
       "product": {
@@ -8889,40 +8892,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 6.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "650031",
-        "title": "Смартфон Huawei Nova 14i 8/256GB Blue",
-        "price": 110790,
-        "old_price": 159890,
-        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-14i-8256gb-blue",
-        "brand": "HUAWEI",
-        "category": "smartfoniy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 31,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_7556_0_1_kEv5Gl_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 9,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 11.3,
-      "base_price": 124879,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 19.7
     },
     {
       "product": {
@@ -9055,8 +9024,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-21T02:16:56+00:00",
-      "item_count": 10458,
+      "last_crawl": "2026-12-21T06:41:50+00:00",
+      "item_count": 10454,
       "status": "ok"
     },
     {
@@ -9068,8 +9037,8 @@
     }
   ],
   "stats": {
-    "total_products": 32300,
-    "total_deals": 264,
+    "total_products": 32296,
+    "total_deals": 263,
     "avg_discount": 21.9
   }
 }
