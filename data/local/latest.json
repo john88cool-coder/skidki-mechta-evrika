@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:22:13.406624+00:00",
+  "updated_at": "2026-12-21T11:22:03.302089+00:00",
   "deals": [
     {
       "product": {
@@ -72,40 +72,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200018093",
-        "title": "Телевизор Samsung Neo QLED QE65QN80FAUXCE UHD SMART",
-        "price": 349990,
-        "old_price": 1099990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe65qn80fauxce-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 68,
-        "image": "https://pi.mdev.kz/d4510e01-702f-4ebe-a331-27634517958a?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 68,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000002112",
         "title": "Игровая гарнитура STEELSERIES Arctis 3 Console (PS5)",
         "price": 15990,
@@ -136,6 +102,78 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011937",
+        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/WZE TWS (White)",
+        "price": 49990,
+        "old_price": 129990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nwze-tws-white/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5879b6e5-17fe-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 61.5,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011938",
+        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
+        "price": 49990,
+        "old_price": 129990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 61.5,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -170,43 +208,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011831",
-        "title": "Телевизор Samsung QLED QE75QN900DUXCE 8K SMART",
-        "price": 599990,
-        "old_price": 3999990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe75qn900duxce-8k-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 85,
-        "image": "https://pi.mdev.kz/d0d74543-1662-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 85,
-      "fair_discount": 40.0,
-      "base_price": 999990,
-      "pump_price": null,
-      "value_score": 92,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 45.0
     },
     {
       "product": {
@@ -317,43 +318,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011816",
-        "title": "Телевизор Samsung QLED QE43LS03DAUXCE The Frame UHD SMART",
-        "price": 139990,
-        "old_price": 599990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe43ls03dauxce-the-frame-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 77,
-        "image": "https://pi.mdev.kz/1e3da8e4-1437-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 77,
-      "fair_discount": 30.0,
-      "base_price": 199990,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 47.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000001045",
         "title": "Стайлер BELLISSIMA 11747",
         "price": 14930,
@@ -388,39 +352,38 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011442",
-        "title": "Телевизор Samsung QLED QE55LS03DAUXCE The Frame UHD SMART",
-        "price": 199990,
-        "old_price": 779990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe55ls03dauxce-the-frame-uhd-smart/",
+        "sku": "17200018090",
+        "title": "Телевизор Samsung Neo QLED QE75QN70FAUXCE UHD SMART",
+        "price": 399990,
+        "old_price": 1449990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe75qn70fauxce-uhd-smart/",
         "brand": "Samsung",
         "category": "Телевизоры",
         "group": "tv",
         "in_stock": true,
         "stock_note": "на витрине",
-        "discount_pct": 74,
-        "image": "https://pi.mdev.kz/1e3da8e6-1437-11ef-a265-005056b6e990?w=400",
+        "discount_pct": 72,
+        "image": "https://pi.mdev.kz/1f1fb841-eff0-489f-9afa-65c15cf8c44e?w=400",
         "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
+        "rating": 5.0,
+        "reviews_count": 2,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "deal",
-      "drop_pct": 74,
-      "fair_discount": 33.3,
-      "base_price": 299990,
+      "drop_pct": 72,
+      "fair_discount": 27.3,
+      "base_price": 549990,
       "pump_price": null,
-      "value_score": 85,
-      "is_pick": true,
+      "value_score": 75,
+      "is_pick": false,
       "badges": [
-        "Выбор ИС",
         "Честная скидка",
         "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 40.7
+      "inflated_gap": 44.7
     },
     {
       "product": {
@@ -524,43 +487,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 70.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011437",
-        "title": "Телевизор Samsung QLED QE43QN90DAUXCE UHD SMART",
-        "price": 199990,
-        "old_price": 674990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe43qn90dauxce-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/d0d74562-1662-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 33.3,
-      "base_price": 299990,
-      "pump_price": null,
-      "value_score": 85,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 36.7
     },
     {
       "product": {
@@ -736,43 +662,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011817",
-        "title": "Телевизор Samsung OLED QE55S90DAUXCE",
-        "price": 299990,
-        "old_price": 989990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe55s90dauxce/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/61d896d4-1403-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 33.3,
-      "base_price": 449990,
-      "pump_price": null,
-      "value_score": 85,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 36.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200010986",
         "title": "Клавиатура Varmilo VA87M LOVEBIRDS-I, CHERRY MX BLUE",
         "price": 27990,
@@ -803,42 +692,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 70.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011818",
-        "title": "Телевизор Samsung OLED QE55S95DAUXCE",
-        "price": 399990,
-        "old_price": 1299990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe55s95dauxce/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 69,
-        "image": "https://pi.mdev.kz/873ad8e2-133a-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 69,
-      "fair_discount": 27.3,
-      "base_price": 549990,
-      "pump_price": null,
-      "value_score": 75,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 41.7
     },
     {
       "product": {
@@ -1765,6 +1618,143 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200020499",
+        "title": "Вертикальный пылесос LG A9T LITE",
+        "price": 199990,
+        "old_price": 529990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-lg-a9t-lite/",
+        "brand": "LG",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/4dfa41b4-9898-4ef2-bb32-da3ec52650e5?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200010998",
+        "title": "Клавиатура Varmilo VEM87 Dreams On Board EC V2 Sakura",
+        "price": 29990,
+        "old_price": 78990,
+        "url": "https://www.mechta.kz/product/klaviatura-varmilo-vem87-dreams-on-board-ec-v2-sakura/",
+        "brand": "Varmilo",
+        "category": "Клавиатуры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/6f6e0d93-edb3-11ee-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200001281",
+        "title": "Настольный гриль POLARIS PGP 3002DP Optimal Temp",
+        "price": 72290,
+        "old_price": 189990,
+        "url": "https://www.mechta.kz/product/nastolnyy-gril-polaris-pgp-3002dp-optimal-temp/",
+        "brand": "Polaris",
+        "category": "Электрогрили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/7957a1fc-185f-11ed-a24a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 72290,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200003056",
+        "title": "Телевизор LOEWE OLED65Bild I dr+, SmartTV, 4K Ultra",
+        "price": 799990,
+        "old_price": 2099990,
+        "url": "https://www.mechta.kz/product/televizor-loewe-oled65bild-i-drplus-smarttv-4k-ultra/",
+        "brand": "Loewe",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/cc2143cd-6a13-11ed-a24d-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 799990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1469038",
         "title": "Ноутбук Lenovo 83Y9001RK LOQ 15IRH11E 15.3\" WUXGA (1920x1200) IPS 165Hz/Intel Core 5 205H up to 4.8GHz (P), 3.6GHz (E) (8C)/8GB/512GB/",
@@ -2070,78 +2060,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011937",
-        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/WZE TWS (White)",
-        "price": 49990,
-        "old_price": 129990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nwze-tws-white/",
-        "brand": "Sony",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5879b6e5-17fe-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 62,
-      "fair_discount": 61.5,
-      "base_price": 129990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011938",
-        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
-        "price": 49990,
-        "old_price": 129990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
-        "brand": "Sony",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 62,
-      "fair_discount": 61.5,
-      "base_price": 129990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -3470,26 +3388,98 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000076159",
+        "title": "Дом. кинотеатр SONY HT ZF9 Soundbar",
+        "price": 169990,
+        "old_price": 289980,
+        "url": "https://www.mechta.kz/product/dom-kinoteatr-sony-ht-zf9-soundbar/",
+        "brand": "Sony",
+        "category": "Саундбары",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/9fb0c921-96d2-11e8-a217-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 41.4,
+      "base_price": 289980,
+      "pump_price": null,
+      "value_score": 93,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200013954",
+        "title": "Портативная колонка SONY SRS-XV800/BCAF1",
+        "price": 199990,
+        "old_price": 339990,
+        "url": "https://www.mechta.kz/product/portativnaya-kolonka-sony-srs-xv800bcaf1/",
+        "brand": "Sony",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/f5dd31c3-7bb5-11ef-a269-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 41.2,
+      "base_price": 339990,
+      "pump_price": null,
+      "value_score": 93,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.2
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-21T09:22:01+00:00",
-      "item_count": 8059,
+      "last_crawl": "2026-12-21T11:21:39+00:00",
+      "item_count": 8071,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-21T09:22:01+00:00",
-      "item_count": 2266,
+      "last_crawl": "2026-12-21T11:21:39+00:00",
+      "item_count": 2279,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10325,
+    "total_products": 10350,
     "total_deals": 100,
     "avg_discount": 50.0
   }
