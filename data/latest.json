@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:18:14.912390+00:00",
+  "updated_at": "2026-12-21T14:19:05.200687+00:00",
   "deals": [
     {
       "product": {
@@ -13,7 +13,7 @@
         "category": "Бытовая техника",
         "group": "home",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "на витрине",
         "discount_pct": 57,
         "image": "https://api.technodom.kz/f3/api/v1/images/sushilnyj_avtomat_beko_b3t47239_281043_01.webp",
         "mpn": null,
@@ -28,7 +28,7 @@
       "fair_discount": 56.1,
       "base_price": 329990,
       "pump_price": null,
-      "value_score": 96,
+      "value_score": 90,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -141,6 +141,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 11.9
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "49709",
+        "title": "Телевизор LG 75\" QNED 4K UHD Smart 75QNED92A6A",
+        "price": 899990,
+        "old_price": 1659990,
+        "url": "https://evrika.com/catalog/televizor-75-lg-75qned92a6a-qned-4k-uhd-smart/p49709",
+        "brand": "LG",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 46,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/V4gDrw3g4yjn1lBJIPMD5GMSMHCf5lPQ6u3ZKCnY.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-21T14:18:55+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 46,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -2222,40 +2256,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "25146",
-        "title": "Мультиварка Tefal RK321A32",
-        "price": 49990,
-        "old_price": 105990,
-        "url": "https://evrika.com/catalog/multivarka-tefal-rk321a32/p25146",
-        "brand": "Tefal",
-        "category": "Мультиварки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 53,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/tDrYgihKL7UXnpL6QdPc1SssvQcA7VQ5UiTwDEYv.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-07T05:43:37+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 53,
-      "fair_discount": 9.1,
-      "base_price": 54990,
-      "pump_price": null,
-      "value_score": 47,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 43.9
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "637576",
         "title": "Портативный блендер Moulinex Lightmix LM1C0410",
@@ -2321,6 +2321,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 53.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "25146",
+        "title": "Мультиварка Tefal RK321A32",
+        "price": 49990,
+        "old_price": 105990,
+        "url": "https://evrika.com/catalog/multivarka-tefal-rk321a32/p25146",
+        "brand": "Tefal",
+        "category": "Мультиварки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 53,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/tDrYgihKL7UXnpL6QdPc1SssvQcA7VQ5UiTwDEYv.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-07T05:43:37+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 53,
+      "fair_discount": 9.1,
+      "base_price": 54990,
+      "pump_price": null,
+      "value_score": 47,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 43.9
     },
     {
       "product": {
@@ -4750,40 +4784,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1456697",
-        "title": "Колонка портативная 2E SoundXTube Plus (2.0), Red",
-        "price": 22990,
-        "old_price": 44990,
-        "url": "https://shop.kz/offer/kolonka-portativnaya-2e-soundxtube-plus-2-0-red/",
-        "brand": "2E",
-        "category": "Портативные колонки",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 49,
-        "image": "https://static.shop.kz/upload/iblock/2f8/5yh595onm7efdq9nu27br4r02snojivb/00000164850_123.jpg",
-        "mpn": "2E-BSSXTPWRD",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 230,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 49,
-      "fair_discount": 0.0,
-      "base_price": 22990,
-      "pump_price": null,
-      "value_score": 23,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 49.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1453057",
         "title": "Наушники беспроводные HUAWEI FreeBuds SE 3 (ULC-CT020) Black",
@@ -5263,6 +5263,40 @@
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44397",
+        "title": "Электрическая Зубная Щетка Oral-B D103.413.2K Frozen",
+        "price": 19990,
+        "old_price": 32490,
+        "url": "https://evrika.com/catalog/elektricheskaya-zubnaya-shchetka-oral-b-d103-413-2k-frozen/p44397",
+        "brand": null,
+        "category": "Зубные щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 38,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/UKl5AlHv8nEuO2Kn5gcIKlPZ8cE9ZzAo2SrG9IqA.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 38,
+      "fair_discount": 38.5,
+      "base_price": 32490,
+      "pump_price": null,
+      "value_score": 87,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.5
     },
     {
       "product": {
@@ -5886,6 +5920,41 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "44843",
+        "title": "Триммер для бороды Braun AIO3500",
+        "price": 20990,
+        "old_price": 28990,
+        "url": "https://evrika.com/catalog/trimmer-dlya-borody-braun-aio3500/p44843",
+        "brand": "Braun",
+        "category": "Машинки для стрижки и триммеры",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 28,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/y6KuWbKdHty4ImhdIu7GdPwQtMCsE7gm4n3f1UEk.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-18T13:44:42+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 27.6,
+      "base_price": 28990,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.4
     },
     {
       "product": {
@@ -7563,7 +7632,7 @@
       "fair_discount": 20.0,
       "base_price": 69990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -9614,8 +9683,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-21T12:18:06+00:00",
-      "item_count": 2722,
+      "last_crawl": "2026-12-21T14:18:55+00:00",
+      "item_count": 2734,
       "status": "ok"
     },
     {
@@ -9635,8 +9704,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-21T12:18:06+00:00",
-      "item_count": 10466,
+      "last_crawl": "2026-12-21T14:18:55+00:00",
+      "item_count": 10467,
       "status": "ok"
     },
     {
@@ -9648,8 +9717,8 @@
     }
   ],
   "stats": {
-    "total_products": 32305,
-    "total_deals": 281,
+    "total_products": 32318,
+    "total_deals": 283,
     "avg_discount": 21.4
   }
 }
