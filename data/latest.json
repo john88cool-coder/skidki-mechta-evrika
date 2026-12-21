@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:19:05.200687+00:00",
+  "updated_at": "2026-12-21T16:28:33.097692+00:00",
   "deals": [
     {
       "product": {
@@ -13,7 +13,7 @@
         "category": "Бытовая техника",
         "group": "home",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 57,
         "image": "https://api.technodom.kz/f3/api/v1/images/sushilnyj_avtomat_beko_b3t47239_281043_01.webp",
         "mpn": null,
@@ -28,7 +28,7 @@
       "fair_discount": 56.1,
       "base_price": 329990,
       "pump_price": null,
-      "value_score": 90,
+      "value_score": 96,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -8021,40 +8021,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1741943",
-        "title": "Беспроводной моющий вертикальный пылесос Tineco Floor One S9 Artist Steam Pro",
-        "price": 313800,
-        "old_price": null,
-        "url": "https://shop.kz/offer/besprovodnoy-moyushchiy-vertikalnyy-pylesos-tineco-floor-one-s9-artist-steam-pro/",
-        "brand": "Tineco",
-        "category": "Пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/00b/driuz45xth2xr94nn1y87mezee7frl0x/88086_1.jpg",
-        "mpn": "SW201600RU",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-16T18:56:32+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 19.6,
-      "base_price": 390400,
-      "pump_price": null,
-      "value_score": 57,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "243283",
         "title": "Мышка беспроводная USB/BT Logitech MX Anywhere 3, Rose",
@@ -8086,6 +8052,40 @@
         "Честная скидка"
       ],
       "inflated_gap": -4.6
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1073736",
+        "title": "Гарнитура Logitech G733, Black",
+        "price": 69990,
+        "old_price": 86990,
+        "url": "https://shop.kz/offer/garnitura-logitech-g733-black/",
+        "brand": "Logitech",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 20,
+        "image": "https://static.shop.kz/upload/iblock/f80/154209_1.jpg",
+        "mpn": "981-000864",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 700,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 19.5,
+      "base_price": 86990,
+      "pump_price": null,
+      "value_score": 57,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -8830,8 +8830,8 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 14.4,
-      "base_price": 499918,
+      "fair_discount": 14.3,
+      "base_price": 499811,
       "pump_price": null,
       "value_score": 46,
       "is_pick": false,
@@ -9204,6 +9204,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 19.3
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "49580",
+        "title": "Аэрогриль EY8618E0",
+        "price": 79990,
+        "old_price": 129990,
+        "url": "https://evrika.com/catalog/aerogril-ey8618e0/p49580",
+        "brand": null,
+        "category": "Грили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 38,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/E399spP5yKiLvi9CdKmjawIx0Nv16GNyXzoUSJsK.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-18T16:15:04+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 38,
+      "fair_discount": 11.1,
+      "base_price": 89990,
+      "pump_price": null,
+      "value_score": 43,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 26.9
     },
     {
       "product": {
@@ -9683,8 +9717,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-21T14:18:55+00:00",
-      "item_count": 2734,
+      "last_crawl": "2026-12-21T16:28:24+00:00",
+      "item_count": 2733,
       "status": "ok"
     },
     {
@@ -9704,8 +9738,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-21T14:18:55+00:00",
-      "item_count": 10467,
+      "last_crawl": "2026-12-21T16:28:24+00:00",
+      "item_count": 10469,
       "status": "ok"
     },
     {
@@ -9717,8 +9751,8 @@
     }
   ],
   "stats": {
-    "total_products": 32318,
-    "total_deals": 283,
+    "total_products": 32319,
+    "total_deals": 284,
     "avg_discount": 21.4
   }
 }
