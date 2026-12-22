@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:22:47.895325+00:00",
+  "updated_at": "2026-12-22T05:48:43.587279+00:00",
   "deals": [
     {
       "product": {
@@ -121,42 +121,6 @@
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 61.5,
-      "base_price": 129990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011938",
-        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
-        "price": 49990,
-        "old_price": 129990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
-        "brand": "Sony",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
@@ -308,7 +272,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -445,7 +409,7 @@
       "fair_discount": 0.0,
       "base_price": 25990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -548,7 +512,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -582,7 +546,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -616,7 +580,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -650,12 +614,48 @@
       "fair_discount": 0.0,
       "base_price": 27990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 70.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011818",
+        "title": "Телевизор Samsung OLED QE55S95DAUXCE",
+        "price": 399990,
+        "old_price": 1299990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe55s95dauxce/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 69,
+        "image": "https://pi.mdev.kz/873ad8e2-133a-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 69,
+      "fair_discount": 27.3,
+      "base_price": 549990,
+      "pump_price": null,
+      "value_score": 75,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 41.7
     },
     {
       "product": {
@@ -888,7 +888,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -922,7 +922,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1470,7 +1470,7 @@
       "fair_discount": 25.0,
       "base_price": 1199990,
       "pump_price": null,
-      "value_score": 47,
+      "value_score": 43,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -1642,7 +1642,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 24,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1754,110 +1754,6 @@
     {
       "product": {
         "shop": "alser",
-        "sku": "1469038",
-        "title": "Ноутбук Lenovo 83Y9001RK LOQ 15IRH11E 15.3\" WUXGA (1920x1200) IPS 165Hz/Intel Core 5 205H up to 4.8GHz (P), 3.6GHz (E) (8C)/8GB/512GB/",
-        "price": 459990,
-        "old_price": 655990,
-        "url": "https://alser.kz/p/noutbuk-lenovo-83y9001rk-loq-15irh11e-153-wuxga-1920x1200-ips-165hzintel-core-5-205h-up-to-48ghz-p-36ghz-e-8c8gb512gb",
-        "brand": "Lenovo",
-        "category": "Игровые ноутбуки",
-        "group": "other",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 30,
-        "image": "https://s3s.alser.kz/uploads/products/igrovye/JAPN7hXOY/noutbuk-lenovo-83y9001rk-loq-15irh11e-153-wuxga-1920x1200-ips-165hzintel-core-5-205h-up-to-48ghz-p-36ghz-e-8c8gb512gb-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 30,
-      "fair_discount": 0.0,
-      "base_price": 459990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 30.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1469037",
-        "title": "Ноутбук Lenovo 82XQ01SJRK IdeaPad Slim 3 15AMN8 15.6\" FHD(1920x1080) IPS/AMD Ryzen 5 40 up to 4.3GHz (4Core)/8GB/512GB/AMD Radeon 610M",
-        "price": 289990,
-        "old_price": 399990,
-        "url": "https://alser.kz/p/noutbuk-lenovo-82xq01sjrk-ideapad-slim-3-15amn8-156-fhd1920x1080-ipsamd-ryzen-5-40-up-to-43ghz-4core8gb512gbamd-radeon-610m",
-        "brand": "Lenovo",
-        "category": "Ноутбуки для учебы, офиса и работы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 28,
-        "image": "https://s3s.alser.kz/uploads/products/noutbuki-ucheba-rabota-dom/L1MnRuQX7/noutbuk-lenovo-82xq01sjrk-ideapad-slim-3-15amn8-156-fhd1920x1080-ipsamd-ryzen-5-40-up-to-43ghz-4core8gb512gbamd-radeon-610m-w160.webp",
-        "mpn": "4CORE",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 28,
-      "fair_discount": 0.0,
-      "base_price": 289990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 28.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1447892",
-        "title": "Мышка игровая Logitech G PRO X Superlight 2 DEX Черный",
-        "price": 69090,
-        "old_price": 89990,
-        "url": "https://alser.kz/p/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-cernyj",
-        "brand": "Logitech",
-        "category": "Игровые мыши",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/njbQnf4kl7/myska-igrovaa-logitech-g-pro-x-superlight-2-dex-cernyj-w160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 32,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 23,
-      "fair_discount": 0.0,
-      "base_price": 69090,
-      "pump_price": null,
-      "value_score": 37,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 23.0
-    },
-    {
-      "product": {
-        "shop": "alser",
         "sku": "1468979",
         "title": "Смарт часы Huawei Watch Fit 5 NKI-B19 Purple",
         "price": 79390,
@@ -1888,40 +1784,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 22.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1459355",
-        "title": "Смарт часы HUAWEI WATCH GT 6 (41mm), White",
-        "price": 114755,
-        "old_price": 143581,
-        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-6-41mm-white",
-        "brand": "Huawei",
-        "category": "Все Smart часы",
-        "group": "other",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/x8Z95TAow/smart-casy-huawei-watch-gt-6-41mm-white-w160.webp",
-        "mpn": null,
-        "rating": 4.94,
-        "reviews_count": 17,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 20,
-      "fair_discount": 0.0,
-      "base_price": 114755,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 20.0
     },
     {
       "product": {
@@ -2058,6 +1920,76 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.0
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1459355",
+        "title": "Смарт часы HUAWEI WATCH GT 6 (41mm), White",
+        "price": 119890,
+        "old_price": 143581,
+        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-6-41mm-white",
+        "brand": "Huawei",
+        "category": "Все Smart часы",
+        "group": "other",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/x8Z95TAow/smart-casy-huawei-watch-gt-6-41mm-white-w160.webp",
+        "mpn": null,
+        "rating": 4.94,
+        "reviews_count": 17,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 17,
+      "fair_discount": 0.0,
+      "base_price": 114755,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 17.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011938",
+        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
+        "price": 49990,
+        "old_price": 129990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 62,
+      "fair_discount": 61.5,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.5
     },
     {
       "product": {
@@ -2584,6 +2516,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200014305",
+        "title": "Хлебопечь Kitfort KT-310",
+        "price": 23390,
+        "old_price": 54690,
+        "url": "https://www.mechta.kz/product/hlebopech-kitfort-kt-310/",
+        "brand": "Kitfort",
+        "category": "Хлебопечки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 57,
+        "image": "https://pi.mdev.kz/2c2bff2e-9bf9-11ef-a26b-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 4.8,
+        "reviews_count": 71,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 57,
+      "fair_discount": 50.5,
+      "base_price": 47290,
+      "pump_price": null,
+      "value_score": 89,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 6.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200014043",
         "title": "Монитор LG 27MS500-B 27 FHD/IPS/5ms/100Hz",
         "price": 39980,
@@ -2608,7 +2575,7 @@
       "fair_discount": 50.3,
       "base_price": 80490,
       "pump_price": null,
-      "value_score": 94,
+      "value_score": 90,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -3386,78 +3353,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "12000076159",
-        "title": "Дом. кинотеатр SONY HT ZF9 Soundbar",
-        "price": 169990,
-        "old_price": 289980,
-        "url": "https://www.mechta.kz/product/dom-kinoteatr-sony-ht-zf9-soundbar/",
-        "brand": "Sony",
-        "category": "Саундбары",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 41,
-        "image": "https://pi.mdev.kz/9fb0c921-96d2-11e8-a217-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 41,
-      "fair_discount": 41.4,
-      "base_price": 289980,
-      "pump_price": null,
-      "value_score": 93,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200013954",
-        "title": "Портативная колонка SONY SRS-XV800/BCAF1",
-        "price": 199990,
-        "old_price": 339990,
-        "url": "https://www.mechta.kz/product/portativnaya-kolonka-sony-srs-xv800bcaf1/",
-        "brand": "Sony",
-        "category": "Портативные колонки",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 41,
-        "image": "https://pi.mdev.kz/f5dd31c3-7bb5-11ef-a269-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 41,
-      "fair_discount": 41.2,
-      "base_price": 339990,
-      "pump_price": null,
-      "value_score": 93,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": -0.2
     }
   ],
   "shops": [
@@ -3466,19 +3361,19 @@
       "label": "Мечта",
       "last_crawl": "2026-12-21T13:22:31+00:00",
       "item_count": 8065,
-      "status": "ok"
+      "status": "warning"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-21T13:22:31+00:00",
-      "item_count": 2281,
+      "last_crawl": "2026-12-22T05:45:41+00:00",
+      "item_count": 2258,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10346,
-    "total_deals": 100,
+    "total_products": 10323,
+    "total_deals": 97,
     "avg_discount": 50.0
   }
 }
