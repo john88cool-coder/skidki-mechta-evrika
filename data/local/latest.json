@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:48:43.587279+00:00",
+  "updated_at": "2026-12-22T06:52:59.623429+00:00",
   "deals": [
     {
       "product": {
@@ -121,6 +121,42 @@
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 61.5,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011938",
+        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
+        "price": 49990,
+        "old_price": 129990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
@@ -272,7 +308,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -409,7 +445,7 @@
       "fair_discount": 0.0,
       "base_price": 25990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -512,7 +548,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -546,7 +582,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -580,7 +616,7 @@
       "fair_discount": 0.0,
       "base_price": 12990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -614,48 +650,12 @@
       "fair_discount": 0.0,
       "base_price": 27990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 70.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011818",
-        "title": "Телевизор Samsung OLED QE55S95DAUXCE",
-        "price": 399990,
-        "old_price": 1299990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe55s95dauxce/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 69,
-        "image": "https://pi.mdev.kz/873ad8e2-133a-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 69,
-      "fair_discount": 27.3,
-      "base_price": 549990,
-      "pump_price": null,
-      "value_score": 75,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 41.7
     },
     {
       "product": {
@@ -888,7 +888,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -922,7 +922,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1446,41 +1446,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200018095",
-        "title": "Телевизор Samsung Neo QLED QE85QN80FAUXCE UHD SMART",
-        "price": 899990,
-        "old_price": 2499990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe85qn80fauxce-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 64,
-        "image": "https://pi.mdev.kz/740c55ed-5db0-4ca7-b8e3-36e2d1393558?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 64,
-      "fair_discount": 25.0,
-      "base_price": 1199990,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 53.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "12000071332",
         "title": "Конвектор TEFAL CQ 3031 FO",
         "price": 25990,
@@ -1642,7 +1607,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 24,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1750,6 +1715,43 @@
         "Рисованная?"
       ],
       "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200004083",
+        "title": "Дом. кинотеатр Samsung HW-S801B Soundbar",
+        "price": 99990,
+        "old_price": 259990,
+        "url": "https://www.mechta.kz/product/domdot-kinoteatr-samsung-hw-s801b-soundbar/",
+        "brand": "Samsung",
+        "category": "Саундбары",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/f03aeda5-a795-11ed-a254-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 61.5,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 15.9
     },
     {
       "product": {
@@ -1954,79 +1956,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011938",
-        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
-        "price": 49990,
-        "old_price": 129990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
-        "brand": "Sony",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 62,
-      "fair_discount": 61.5,
-      "base_price": 129990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200004083",
-        "title": "Дом. кинотеатр Samsung HW-S801B Soundbar",
-        "price": 99990,
-        "old_price": 259990,
-        "url": "https://www.mechta.kz/product/domdot-kinoteatr-samsung-hw-s801b-soundbar/",
-        "brand": "Samsung",
-        "category": "Саундбары",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/f03aeda5-a795-11ed-a254-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 62,
-      "fair_discount": 61.5,
-      "base_price": 259990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 15.9
     },
     {
       "product": {
@@ -2575,7 +2504,7 @@
       "fair_discount": 50.3,
       "base_price": 80490,
       "pump_price": null,
-      "value_score": 90,
+      "value_score": 94,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -3353,26 +3282,98 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000076159",
+        "title": "Дом. кинотеатр SONY HT ZF9 Soundbar",
+        "price": 169990,
+        "old_price": 289980,
+        "url": "https://www.mechta.kz/product/dom-kinoteatr-sony-ht-zf9-soundbar/",
+        "brand": "Sony",
+        "category": "Саундбары",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/9fb0c921-96d2-11e8-a217-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 41.4,
+      "base_price": 289980,
+      "pump_price": null,
+      "value_score": 93,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200013954",
+        "title": "Портативная колонка SONY SRS-XV800/BCAF1",
+        "price": 199990,
+        "old_price": 339990,
+        "url": "https://www.mechta.kz/product/portativnaya-kolonka-sony-srs-xv800bcaf1/",
+        "brand": "Sony",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/f5dd31c3-7bb5-11ef-a269-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 41.2,
+      "base_price": 339990,
+      "pump_price": null,
+      "value_score": 93,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.2
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-21T13:22:31+00:00",
-      "item_count": 8065,
-      "status": "warning"
+      "last_crawl": "2026-12-22T06:52:39+00:00",
+      "item_count": 8068,
+      "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-22T05:45:41+00:00",
-      "item_count": 2258,
+      "last_crawl": "2026-12-22T06:52:39+00:00",
+      "item_count": 2260,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10323,
+    "total_products": 10328,
     "total_deals": 97,
     "avg_discount": 50.0
   }
