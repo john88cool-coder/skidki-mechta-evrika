@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:18:47.186359+00:00",
+  "updated_at": "2026-12-22T16:50:31.730232+00:00",
   "deals": [
     {
       "product": {
@@ -2077,7 +2077,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 30,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -8550,38 +8550,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "3000034068",
-        "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
-        "price": 428138,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-s90ver",
-        "brand": "Roborock",
-        "category": "robotiy_piylesosiy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_244_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 14.3,
-      "base_price": 499305,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "293680",
         "title": "Внутренний SSD 2.5\" 512GB Netac SA500 SATA III SATA 3D NAND TLC [NT01SA500-512-S3X]",
@@ -8611,6 +8579,38 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": 5.7
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "3000034068",
+        "title": "Робот-пылесос Roborock S9 MaxV с Док-станцией Черный S90VER",
+        "price": 428138,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-s90ver",
+        "brand": "Roborock",
+        "category": "robotiy_piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_244_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 14.2,
+      "base_price": 499198,
+      "pump_price": null,
+      "value_score": 46,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -8869,8 +8869,8 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 12.3,
-      "base_price": 63934,
+      "fair_discount": 12.2,
+      "base_price": 63923,
       "pump_price": null,
       "value_score": 37,
       "is_pick": false,
@@ -9036,7 +9036,7 @@
       "signal": "drop",
       "drop_pct": 31,
       "fair_discount": 11.3,
-      "base_price": 124875,
+      "base_price": 124874,
       "pump_price": null,
       "value_score": 42,
       "is_pick": false,
@@ -9589,8 +9589,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-22T14:18:37+00:00",
-      "item_count": 2734,
+      "last_crawl": "2026-12-22T16:50:24+00:00",
+      "item_count": 2735,
       "status": "ok"
     },
     {
@@ -9610,8 +9610,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-22T14:18:37+00:00",
-      "item_count": 10476,
+      "last_crawl": "2026-12-22T16:50:24+00:00",
+      "item_count": 10481,
       "status": "ok"
     },
     {
@@ -9623,7 +9623,7 @@
     }
   ],
   "stats": {
-    "total_products": 32327,
+    "total_products": 32333,
     "total_deals": 281,
     "avg_discount": 21.1
   }
