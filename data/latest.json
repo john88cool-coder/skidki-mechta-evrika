@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:20:12.479137+00:00",
+  "updated_at": "2026-12-22T14:18:47.186359+00:00",
   "deals": [
     {
       "product": {
@@ -6302,14 +6302,14 @@
         "sku": "1662620",
         "title": "Наушники FiiO FD15, Silver",
         "price": 59990,
-        "old_price": null,
+        "old_price": 81990,
         "url": "https://shop.kz/offer/naushniki-fiio-fd15-silver/",
         "brand": "FiiO",
         "category": "Наушники и гарнитуры",
         "group": "phones",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": null,
+        "discount_pct": 27,
         "image": "https://static.shop.kz/upload/iblock/52b/33895h41vs0ji6xdefw31n8on5r33wa0/182792o200.jpg",
         "mpn": "FD15/SILVER",
         "rating": null,
@@ -6319,7 +6319,7 @@
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
+      "drop_pct": 27,
       "fair_discount": 25.0,
       "base_price": 79990,
       "pump_price": null,
@@ -6328,7 +6328,7 @@
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": null
+      "inflated_gap": 2.0
     },
     {
       "product": {
@@ -8573,7 +8573,7 @@
       "signal": "drop",
       "drop_pct": null,
       "fair_discount": 14.3,
-      "base_price": 499486,
+      "base_price": 499305,
       "pump_price": null,
       "value_score": 46,
       "is_pick": false,
@@ -9589,8 +9589,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-22T12:20:03+00:00",
-      "item_count": 2728,
+      "last_crawl": "2026-12-22T14:18:37+00:00",
+      "item_count": 2734,
       "status": "ok"
     },
     {
@@ -9610,8 +9610,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-22T12:20:03+00:00",
-      "item_count": 10472,
+      "last_crawl": "2026-12-22T14:18:37+00:00",
+      "item_count": 10476,
       "status": "ok"
     },
     {
@@ -9623,7 +9623,7 @@
     }
   ],
   "stats": {
-    "total_products": 32317,
+    "total_products": 32327,
     "total_deals": 281,
     "avg_discount": 21.1
   }
