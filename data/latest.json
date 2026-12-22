@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:42:47.455588+00:00",
+  "updated_at": "2026-12-22T10:19:14.411508+00:00",
   "deals": [
     {
       "product": {
@@ -13,7 +13,7 @@
         "category": "Бытовая техника",
         "group": "home",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "на витрине",
         "discount_pct": 57,
         "image": "https://api.technodom.kz/f3/api/v1/images/sushilnyj_avtomat_beko_b3t47239_281043_01.webp",
         "mpn": null,
@@ -28,7 +28,7 @@
       "fair_discount": 56.1,
       "base_price": 329990,
       "pump_price": null,
-      "value_score": 96,
+      "value_score": 90,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -7223,111 +7223,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1520412",
-        "title": "Гарнитура ASUS TUF Gaming H1 WL, Black",
-        "price": 36790,
-        "old_price": 49990,
-        "url": "https://shop.kz/offer/garnitura-asus-tuf-gaming-h1-wl-black/",
-        "brand": "ASUS",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://static.shop.kz/upload/iblock/781/4owfq5klthm44d8d7xq1ucxq2fkalkvy/167309_1234.jpg",
-        "mpn": "90YH0391-B3UA00",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 368,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 20.0,
-      "base_price": 45990,
-      "pump_price": null,
-      "value_score": 48,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 19.5
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1565403",
-        "title": "Гарнитура ASUS ROG Delta S Core, Black-Red",
-        "price": 42390,
-        "old_price": 54990,
-        "url": "https://shop.kz/offer/garnitura-asus-rog-delta-s-core-black-red/",
-        "brand": "ASUS",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://static.shop.kz/upload/iblock/671/on21vljp6etnbynre00h1bv8iy0axtlw/169529o2.jpg",
-        "mpn": "90YH03JC-B1UA00",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 424,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 20.0,
-      "base_price": 52990,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 3.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1671230",
-        "title": "Bluetooth гарнитура ASUS ROG Cetra True Wireless, Black",
-        "price": 55990,
-        "old_price": 76990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-asus-rog-cetra-true-wireless-black/",
-        "brand": "ASUS",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 27,
-        "image": "https://static.shop.kz/upload/iblock/da5/l0abjiegaqob1jqxhv0t81z3mmjp4v7n/184253s200.jpg",
-        "mpn": "90YH03G1-B5UA00",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 560,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 20.0,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 7.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1192488",
         "title": "Наушники FiiO FH3, Black",
         "price": 59990,
@@ -7356,75 +7251,6 @@
       "is_pick": false,
       "badges": [
         "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1519827",
-        "title": "Гарнитура ASUS ROG Fusion II 300, Black",
-        "price": 69590,
-        "old_price": 89990,
-        "url": "https://shop.kz/offer/garnitura-asus-rog-fusion-ii-300-black/",
-        "brand": "ASUS",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://static.shop.kz/upload/iblock/6f9/z8c4hafh19u4nq3mx3w05b5p0336zj0z/00000167320_1.jpg",
-        "mpn": "90YH02X3-B2UA00",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 696,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 20.0,
-      "base_price": 86990,
-      "pump_price": null,
-      "value_score": 53,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 12.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1519872",
-        "title": "Гарнитура ASUS ROG Fusion II 500, Black",
-        "price": 86390,
-        "old_price": 107990,
-        "url": "https://shop.kz/offer/garnitura-asus-rog-fusion-ii-500-black/",
-        "brand": "ASUS",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://static.shop.kz/upload/iblock/e70/pph01nsrw1nl1k46oth1swl11bek3oid/00000167321.jpg",
-        "mpn": "90YH02W5-B2UA00",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 864,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 20.0,
-      "base_price": 107990,
-      "pump_price": null,
-      "value_score": 68,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
       ],
       "inflated_gap": 0.0
     },
@@ -8079,6 +7905,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1629478",
+        "title": "Гарнитура OneOdio Studio Pro 10, Pink",
+        "price": 12990,
+        "old_price": 15990,
+        "url": "https://shop.kz/offer/garnitura-oneodio-studio-pro-10-pink/",
+        "brand": "OneOdio",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 19,
+        "image": "https://static.shop.kz/upload/iblock/a14/mtb7pr9inw1m7jivusigoeddqqrnxc0w/16994_Studio-Pro-10_01_1.jpg",
+        "mpn": "STUDIO PRO 10 PINK",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 130,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 19,
+      "fair_discount": 18.8,
+      "base_price": 15990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "631736",
         "title": "Смартфон Honor Magic 7 Pro 12/512GB Black",
@@ -8110,6 +7970,140 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1685822",
+        "title": "Гарнитура Edifier Hecate G50, Black",
+        "price": 21990,
+        "old_price": 27990,
+        "url": "https://shop.kz/offer/garnitura-edifier-hecate-g50-black/",
+        "brand": "Edifier",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://static.shop.kz/upload/iblock/98a/ia01rqda1v13sc3w8e0yf4a79jp17x9j/185477s200.jpg",
+        "mpn": "G50/BLACK",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 220,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 18.5,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 2.5
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1496523",
+        "title": "Bluetooth гарнитура JBL Tune 760NC, Black",
+        "price": 52990,
+        "old_price": 66990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-jbl-tune-760nc-black/",
+        "brand": "JBL",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://static.shop.kz/upload/iblock/a13/73x1ho7ryvysr74cs5k3umig65xkor3d/166338o1.JPG",
+        "mpn": "JBLT760NCBLK",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 530,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 18.5,
+      "base_price": 64990,
+      "pump_price": null,
+      "value_score": 46,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 12.2
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1496556",
+        "title": "Bluetooth гарнитура JBL Tune 760NC, Blue",
+        "price": 52990,
+        "old_price": 66990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-jbl-tune-760nc-blue/",
+        "brand": "JBL",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://static.shop.kz/upload/iblock/bf0/zvrjxvix7m3ejfhx1z0vi3t6b44opiaw/166340o1.jpg",
+        "mpn": "JBLT760NCBLU",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 530,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 18.5,
+      "base_price": 64990,
+      "pump_price": null,
+      "value_score": 61,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 2.5
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1714628",
+        "title": "Bluetooth гарнитура Baseus Bass BH1 Lite, Starlight Off-White",
+        "price": 11990,
+        "old_price": 14990,
+        "url": "https://shop.kz/offer/bluetooth-garnitura-baseus-bass-bh1-lite-starlight-off-white/",
+        "brand": "Baseus",
+        "category": "Наушники и гарнитуры",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 20,
+        "image": "https://static.shop.kz/upload/iblock/87b/hqtfzg75180fdkr4f3v5ilplxtg7l333/194221s1.jpg",
+        "mpn": "A0203C02",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 120,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 18.4,
+      "base_price": 14690,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 1.6
     },
     {
       "product": {
@@ -8546,7 +8540,7 @@
       "signal": "drop",
       "drop_pct": null,
       "fair_discount": 14.3,
-      "base_price": 499669,
+      "base_price": 499486,
       "pump_price": null,
       "value_score": 46,
       "is_pick": false,
@@ -9562,7 +9556,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-22T07:42:39+00:00",
+      "last_crawl": "2026-12-22T10:19:07+00:00",
       "item_count": 2727,
       "status": "ok"
     },
@@ -9583,8 +9577,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-22T07:42:39+00:00",
-      "item_count": 10470,
+      "last_crawl": "2026-12-22T10:19:07+00:00",
+      "item_count": 10469,
       "status": "ok"
     },
     {
@@ -9596,8 +9590,8 @@
     }
   ],
   "stats": {
-    "total_products": 32314,
+    "total_products": 32313,
     "total_deals": 280,
-    "avg_discount": 21.2
+    "avg_discount": 21.1
   }
 }
