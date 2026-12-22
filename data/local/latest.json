@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:21:55.757452+00:00",
+  "updated_at": "2026-12-22T21:21:14.640936+00:00",
   "deals": [
     {
       "product": {
@@ -106,6 +106,43 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200011831",
+        "title": "Телевизор Samsung QLED QE75QN900DUXCE 8K SMART",
+        "price": 599990,
+        "old_price": 3999990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe75qn900duxce-8k-smart/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 85,
+        "image": "https://pi.mdev.kz/d0d74543-1662-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 85,
+      "fair_discount": 40.0,
+      "base_price": 999990,
+      "pump_price": null,
+      "value_score": 92,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 45.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200011819",
         "title": "Телевизор Samsung QLED QE65QN900DUXCE 8K SMART",
         "price": 599990,
@@ -208,6 +245,43 @@
         "Рисованная?"
       ],
       "inflated_gap": 77.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011816",
+        "title": "Телевизор Samsung QLED QE43LS03DAUXCE The Frame UHD SMART",
+        "price": 139990,
+        "old_price": 599990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe43ls03dauxce-the-frame-uhd-smart/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 77,
+        "image": "https://pi.mdev.kz/1e3da8e4-1437-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 77,
+      "fair_discount": 30.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 47.0
     },
     {
       "product": {
@@ -1679,76 +1753,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "17200011938",
-        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/BZE TWS (Black)",
-        "price": 49990,
-        "old_price": 129990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nbze-tws-black/",
-        "brand": "Sony",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/5879b6de-17fe-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200004083",
-        "title": "Дом. кинотеатр Samsung HW-S801B Soundbar",
-        "price": 99990,
-        "old_price": 259990,
-        "url": "https://www.mechta.kz/product/domdot-kinoteatr-samsung-hw-s801b-soundbar/",
-        "brand": "Samsung",
-        "category": "Саундбары",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/f03aeda5-a795-11ed-a254-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 99990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1468979",
         "title": "Смарт часы Huawei Watch Fit 5 NKI-B19 Purple",
@@ -2448,20 +2452,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-22T19:21:42+00:00",
-      "item_count": 8086,
+      "last_crawl": "2026-12-22T21:20:55+00:00",
+      "item_count": 8096,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-22T19:21:42+00:00",
-      "item_count": 2307,
+      "last_crawl": "2026-12-22T21:20:55+00:00",
+      "item_count": 2306,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10393,
+    "total_products": 10402,
     "total_deals": 71,
     "avg_discount": 46.0
   }
