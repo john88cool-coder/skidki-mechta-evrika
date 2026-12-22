@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:25:31.129677+00:00",
+  "updated_at": "2026-12-22T17:21:32.006469+00:00",
   "deals": [
     {
       "product": {
@@ -1989,41 +1989,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200014305",
-        "title": "Хлебопечь Kitfort KT-310",
-        "price": 23390,
-        "old_price": 54690,
-        "url": "https://www.mechta.kz/product/hlebopech-kitfort-kt-310/",
-        "brand": "Kitfort",
-        "category": "Хлебопечки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 57,
-        "image": "https://pi.mdev.kz/2c2bff2e-9bf9-11ef-a26b-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 4.8,
-        "reviews_count": 71,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 57,
-      "fair_discount": 50.5,
-      "base_price": 47290,
-      "pump_price": null,
-      "value_score": 89,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200016413",
         "title": "Кухонный комбайн Galaxy LINE GL 2314",
         "price": 14090,
@@ -2340,6 +2305,42 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200020361",
+        "title": "Вафельница POLARIS PST 1000 Waffle dream Графитовый",
+        "price": 36990,
+        "old_price": 86990,
+        "url": "https://www.mechta.kz/product/vafelnica-polaris-pst-1000-waffle-dream-grafitovyy/",
+        "brand": "Polaris",
+        "category": "Вафельницы",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 57,
+        "image": "https://pi.mdev.kz/71dd9fcc-2a44-47e0-b705-43a3c8772e7f?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 57,
+      "fair_discount": 38.3,
+      "base_price": 59990,
+      "pump_price": null,
+      "value_score": 81,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200026800",
         "title": "Фен DREAME Glory Mix Hair Dryer Black",
         "price": 39990,
@@ -2447,21 +2448,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-22T13:21:14+00:00",
-      "item_count": 8095,
+      "last_crawl": "2026-12-22T17:21:12+00:00",
+      "item_count": 8088,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-22T13:21:14+00:00",
-      "item_count": 2262,
+      "last_crawl": "2026-12-22T17:21:12+00:00",
+      "item_count": 2308,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10357,
+    "total_products": 10396,
     "total_deals": 71,
-    "avg_discount": 47.7
+    "avg_discount": 46.0
   }
 }
