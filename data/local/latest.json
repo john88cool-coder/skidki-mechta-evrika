@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:22:42.061277+00:00",
+  "updated_at": "2026-12-23T19:21:45.160146+00:00",
   "deals": [
     {
       "product": {
@@ -1823,41 +1823,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "12000079308",
-        "title": "Игровая гарнитура LOGITECH Surround Gaming headset G433 7.1 Royal Blue (L981-000687)",
-        "price": 33990,
-        "old_price": 83990,
-        "url": "https://www.mechta.kz/product/igrovaya-garnitura-logitech-surround-gaming-headset-g433-7dot1-royal-blue-l981-000687/",
-        "brand": null,
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 60,
-        "image": "https://pi.mdev.kz/837fc00c-28f4-11e9-a21c-005056b6dbd7?w=400",
-        "mpn": "L981-000687",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 60,
-      "fair_discount": 59.5,
-      "base_price": 83990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200016413",
         "title": "Кухонный комбайн Galaxy LINE GL 2314",
         "price": 14090,
@@ -2175,21 +2140,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-23T17:22:02+00:00",
-      "item_count": 8093,
+      "last_crawl": "2026-12-23T19:21:24+00:00",
+      "item_count": 8091,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-23T17:22:02+00:00",
-      "item_count": 2314,
+      "last_crawl": "2026-12-23T19:21:24+00:00",
+      "item_count": 2437,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10407,
-    "total_deals": 63,
-    "avg_discount": 47.7
+    "total_products": 10528,
+    "total_deals": 62,
+    "avg_discount": 46.7
   }
 }
