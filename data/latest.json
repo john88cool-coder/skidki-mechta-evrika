@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:22:58.371679+00:00",
+  "updated_at": "2026-12-23T05:54:37.443611+00:00",
   "deals": [
     {
       "product": {
@@ -7322,6 +7322,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1743854",
+        "title": "Стационарный блендер Moulinex LM871D10",
+        "price": 72900,
+        "old_price": null,
+        "url": "https://shop.kz/offer/statsionarnyy-blender-moulinex-lm871d10/",
+        "brand": "Moulinex",
+        "category": "Блендеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/68c/ut2mgx1mjesavkhjlo2grtfiqqyus53f/93371_1.jpg",
+        "mpn": "7211004855",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-24T18:09:21+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 19.8,
+      "base_price": 90900,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "243283",
         "title": "Мышка беспроводная USB/BT Logitech MX Anywhere 3, Rose",
@@ -8068,40 +8102,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1298711",
-        "title": "Bluetooth гарнитура Edifier TWS NB2 PRO, Black",
-        "price": 26990,
-        "old_price": 34990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-edifier-tws-nb2-pro-black/",
-        "brand": "Edifier",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://static.shop.kz/upload/iblock/bbc/160391o6.jpg",
-        "mpn": "TWS NB2 PRO",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 270,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 18.2,
-      "base_price": 32990,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 4.8
     },
     {
       "product": {
@@ -9456,8 +9456,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-23T03:22:51+00:00",
-      "item_count": 2714,
+      "last_crawl": "2026-12-23T05:54:28+00:00",
+      "item_count": 2715,
       "status": "ok"
     },
     {
@@ -9477,8 +9477,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-23T03:22:51+00:00",
-      "item_count": 10476,
+      "last_crawl": "2026-12-23T05:54:28+00:00",
+      "item_count": 10477,
       "status": "ok"
     },
     {
@@ -9490,7 +9490,7 @@
     }
   ],
   "stats": {
-    "total_products": 32307,
+    "total_products": 32309,
     "total_deals": 277,
     "avg_discount": 21.2
   }
