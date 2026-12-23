@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:21:46.685914+00:00",
+  "updated_at": "2026-12-23T17:22:42.061277+00:00",
   "deals": [
     {
       "product": {
@@ -137,38 +137,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": -0.1
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1456435",
-        "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
-        "price": 109990,
-        "old_price": 129990,
-        "url": "https://alser.kz/p/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima",
-        "brand": "Dreame",
-        "category": "Стайлеры, электрощипцы и плойки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 15,
-        "image": "https://s3s.alser.kz/uploads/products/stajlery/bxOAjCXNM/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima-w160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 3,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-22T17:21:12+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 15,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -2207,21 +2175,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-23T15:21:21+00:00",
-      "item_count": 8097,
+      "last_crawl": "2026-12-23T17:22:02+00:00",
+      "item_count": 8093,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-23T15:21:21+00:00",
-      "item_count": 2305,
+      "last_crawl": "2026-12-23T17:22:02+00:00",
+      "item_count": 2314,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10402,
-    "total_deals": 64,
+    "total_products": 10407,
+    "total_deals": 63,
     "avg_discount": 47.7
   }
 }
