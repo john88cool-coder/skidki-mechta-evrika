@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:31:40.751954+00:00",
+  "updated_at": "2026-12-23T10:21:23.237960+00:00",
   "deals": [
     {
       "product": {
@@ -1158,7 +1158,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1192,7 +1192,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1226,7 +1226,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1260,7 +1260,7 @@
       "fair_discount": 0.0,
       "base_price": 36990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1635,7 +1635,7 @@
       "fair_discount": 0.0,
       "base_price": 15990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1703,7 +1703,7 @@
       "fair_discount": 0.0,
       "base_price": 14990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2077,7 +2077,7 @@
       "fair_discount": 0.0,
       "base_price": 30990,
       "pump_price": null,
-      "value_score": 30,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2145,7 +2145,7 @@
       "fair_discount": 0.0,
       "base_price": 12904,
       "pump_price": null,
-      "value_score": 23,
+      "value_score": 31,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2383,7 +2383,7 @@
       "fair_discount": 0.0,
       "base_price": 18990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2899,7 +2899,7 @@
       "fair_discount": 0.0,
       "base_price": 71990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2933,7 +2933,7 @@
       "fair_discount": 0.0,
       "base_price": 18990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3753,7 +3753,7 @@
       "fair_discount": 0.0,
       "base_price": 15990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3821,7 +3821,7 @@
       "fair_discount": 0.0,
       "base_price": 13990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3889,7 +3889,7 @@
       "fair_discount": 0.0,
       "base_price": 15990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5227,6 +5227,41 @@
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1749278",
+        "title": "Компьютер офисный WW-KZ (AMD Athlon PRO 300GE, 240 GB SSD, 8 GB DDR-4)",
+        "price": 147890,
+        "old_price": 155790,
+        "url": "https://shop.kz/offer/kompyuter-ofisnyy-ww-kz-amd-athlon-pro-300ge-240-gb-ssd-8-gb-ddr-4/",
+        "brand": "Белый Ветер",
+        "category": "Настольные компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 5,
+        "image": "https://static.shop.kz/upload/iblock/1cc/nga335azxc3afyzfvup4230bfe95ctod/199329o1.jpg",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 1479,
+        "installment_months": null,
+        "first_seen": "2026-12-09T18:17:15+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 5,
+      "fair_discount": 42.8,
+      "base_price": 258690,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -37.8
     },
     {
       "product": {
@@ -7085,6 +7120,40 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1718663",
+        "title": "Колонки Edifier S355DB (2.1), Walnut",
+        "price": 119990,
+        "old_price": 159990,
+        "url": "https://shop.kz/offer/kolonki-edifier-s355db-2-1-walnut/",
+        "brand": "Edifier",
+        "category": "Акустические системы и колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 25,
+        "image": "https://static.shop.kz/upload/iblock/0c0/pzgd66qkqlf4hhv2n9up1cbndeis3rzs/195260o1.jpg",
+        "mpn": "S355DB WALNUT",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 1200,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 25,
+      "fair_discount": 20.0,
+      "base_price": 149990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 5.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "950178",
         "title": "Ноутбук Acer Aspire 3 A315-56 (NX.HS5ER.00R)",
         "price": 199990,
@@ -7529,6 +7598,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1709753",
+        "title": "Тостер Gorenje T1100CLI, Silver-Beige",
+        "price": 22990,
+        "old_price": 29990,
+        "url": "https://shop.kz/offer/toster-gorenje-t1100cli-silver-beige/",
+        "brand": "Gorenje",
+        "category": "Тостеры, гриль",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 23,
+        "image": "https://static.shop.kz/upload/iblock/f81/fudq9dpwjsbxj47bfjn54rtomyw9g9id/192182o2.jpg",
+        "mpn": "T1100CLI",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 230,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 23,
+      "fair_discount": 19.3,
+      "base_price": 28490,
+      "pump_price": null,
+      "value_score": 57,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 3.7
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "24253",
         "title": "Мясорубка Moulinex ME686832",
@@ -7628,40 +7731,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1572144",
-        "title": "Гарнитура SteelSeries Arctis Nova 1P, Black",
-        "price": 29990,
-        "old_price": 37990,
-        "url": "https://shop.kz/offer/garnitura-steelseries-arctis-nova-1p-black/",
-        "brand": "SteelSeries",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/379/n015jp5tezd46v04tu115xdgl86kj8tk/169937o1.JPG",
-        "mpn": "61611",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 300,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 18.9,
-      "base_price": 36990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 2.1
     },
     {
       "product": {
@@ -8188,74 +8257,6 @@
         "discount_pct": 18,
         "image": "https://static.shop.kz/upload/iblock/cc0/gp10ighjscmzf9j4p7bxibdlaf358d1s/173115a1.jpg",
         "mpn": "STUDIO PRO 10 GREY",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 140,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 18,
-      "fair_discount": 17.7,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1642069",
-        "title": "Гарнитура OneOdio Studio Pro 10, Red",
-        "price": 13990,
-        "old_price": 16990,
-        "url": "https://shop.kz/offer/garnitura-oneodio-studio-pro-10-red/",
-        "brand": "OneOdio",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 18,
-        "image": "https://static.shop.kz/upload/iblock/6a5/yw5yppq54vknaglzg7wbqibqibvhdb9a/178436o200.jpg",
-        "mpn": "STUDIO PRO 10 RED",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 140,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 18,
-      "fair_discount": 17.7,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1713836",
-        "title": "Bluetooth гарнитура Soundcore H30i, Red",
-        "price": 13990,
-        "old_price": 16990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-soundcore-h30i-red/",
-        "brand": "Soundcore",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 18,
-        "image": "https://static.shop.kz/upload/iblock/0b3/23nl92tk11zxpyrh7eecg7d3cl6mwtua/193825S1.jpg",
-        "mpn": "A3012G91",
         "rating": null,
         "reviews_count": null,
         "bonus": 140,
@@ -9626,7 +9627,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-23T08:31:30+00:00",
+      "last_crawl": "2026-12-23T10:21:13+00:00",
       "item_count": 2713,
       "status": "ok"
     },
@@ -9647,7 +9648,7 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-23T08:31:30+00:00",
+      "last_crawl": "2026-12-23T10:21:13+00:00",
       "item_count": 10522,
       "status": "ok"
     },
@@ -9662,6 +9663,6 @@
   "stats": {
     "total_products": 32352,
     "total_deals": 282,
-    "avg_discount": 20.1
+    "avg_discount": 20.4
   }
 }
