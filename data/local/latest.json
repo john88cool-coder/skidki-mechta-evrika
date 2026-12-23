@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:33:45.852243+00:00",
+  "updated_at": "2026-12-23T09:23:42.503032+00:00",
   "deals": [
     {
       "product": {
@@ -102,6 +102,41 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.3
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1468920",
+        "title": "Ноутбук Apple 13-inch MacBook Air MDHH4RU/A: Apple M5 chip with 10‑core CPU and 8‑core GPU, 16GB, 512GB SSD - Sky Blue",
+        "price": 699990,
+        "old_price": 843990,
+        "url": "https://alser.kz/p/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue",
+        "brand": "Apple",
+        "category": "Ноутбуки для учебы, офиса и работы",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://s3s.alser.kz/uploads/products/applemacbook/NZgXQSr1G/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue-w160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 17,
+      "fair_discount": 17.1,
+      "base_price": 843990,
+      "pump_price": null,
+      "value_score": 63,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -658,41 +693,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 68.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018093",
-        "title": "Телевизор Samsung Neo QLED QE65QN80FAUXCE UHD SMART",
-        "price": 349990,
-        "old_price": 1099990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe65qn80fauxce-uhd-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 68,
-        "image": "https://pi.mdev.kz/d4510e01-702f-4ebe-a331-27634517958a?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 68,
-      "fair_discount": 30.0,
-      "base_price": 499990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 67.5
     },
     {
       "product": {
@@ -1753,6 +1753,41 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200011937",
+        "title": "Игровая гарнитура SONY INZONE Buds WF-G700N/WZE TWS (White)",
+        "price": 49990,
+        "old_price": 129990,
+        "url": "https://www.mechta.kz/product/igrovaya-garnitura-sony-inzone-buds-wf-g700nwze-tws-white/",
+        "brand": "Sony",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/5879b6e5-17fe-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 49990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1468979",
         "title": "Смарт часы Huawei Watch Fit 5 NKI-B19 Purple",
@@ -2275,21 +2310,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-23T05:25:34+00:00",
-      "item_count": 8097,
+      "last_crawl": "2026-12-23T09:23:05+00:00",
+      "item_count": 8117,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-23T07:31:38+00:00",
-      "item_count": 2310,
+      "last_crawl": "2026-12-23T09:23:05+00:00",
+      "item_count": 2311,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10407,
-    "total_deals": 66,
-    "avg_discount": 49.7
+    "total_products": 10428,
+    "total_deals": 67,
+    "avg_discount": 48.7
   }
 }
