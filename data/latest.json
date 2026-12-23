@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:27:58.908425+00:00",
+  "updated_at": "2026-12-23T16:18:24.181747+00:00",
   "deals": [
     {
       "product": {
@@ -4308,40 +4308,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "281516",
-        "title": "Смарт-часы HONOR CHOICE Watch Black",
-        "price": 14990,
-        "old_price": 29990,
-        "url": "https://www.technodom.kz/p/smart-chasy-honor-choice-watch-black-281516",
-        "brand": "Honor",
-        "category": "Смартфоны и гаджеты",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 50,
-        "image": "https://api.technodom.kz/f3/api/v1/images/smart_chasy_honor_choice_watch_black_281516_1.webp",
-        "mpn": null,
-        "rating": 4.95,
-        "reviews_count": 20,
-        "bonus": 749,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 14990,
-      "pump_price": null,
-      "value_score": 37,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "300079",
         "title": "Утюг Polaris PIR-2478K черный",
         "price": 16490,
@@ -4673,6 +4639,40 @@
       "base_price": 625990,
       "pump_price": null,
       "value_score": 25,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "301054",
+        "title": "Игровой ПК TechnoGaming 316 (ICU7-265/RTX 5080 16GB/D5 64GB/SSD 2TB/Z890-CREATOR/СЖО/PA602)",
+        "price": 2852990,
+        "old_price": 5705990,
+        "url": "https://www.technodom.kz/p/igrovoy-pk-technogaming-316-icu7-265-rtx-5080-16gb-d5-64gb-ssd-2tb-z890-creator-szho-pa602-301054",
+        "brand": "TechnoGaming",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://api.technodom.kz/f3/api/v1/images/301054_1z.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 142649,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 2852990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5475,41 +5475,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "847434",
-        "title": "Ноутбук Acer Predator Helios 300 PH315-52 (NH.Q53ER.01G)",
-        "price": 399990,
-        "old_price": 599990,
-        "url": "https://shop.kz/offer/noutbuk-acer-predator-helios-300-ph315-52-nh-q53er-01g/",
-        "brand": "Acer",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 33,
-        "image": "https://static.shop.kz/upload/iblock/243/145899_01.jpg",
-        "mpn": "NH.Q53ER.01G",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 4000,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 33.3,
-      "base_price": 599990,
-      "pump_price": null,
-      "value_score": 87,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1734629",
         "title": "Планшет Huawei MatePad SE 4G LTE AGS6-L09 8GB RAM 128GB ROM Nebula Gray",
         "price": 169800,
@@ -6152,46 +6117,12 @@
       "fair_discount": 26.2,
       "base_price": 202900,
       "pump_price": null,
-      "value_score": 75,
+      "value_score": 71,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1449974",
-        "title": "Ноутбук Acer Extensa EX215-52 (NX.EG8ER.013)",
-        "price": 199990,
-        "old_price": 279990,
-        "url": "https://shop.kz/offer/noutbuk-acer-extensa-ex215-52-nx-eg8er-013/",
-        "brand": "Acer",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 29,
-        "image": "https://static.shop.kz/upload/iblock/a83/3mlu9brylpf6u9hjhyabxgjahekhd06t/164494_01.jpg",
-        "mpn": "NX.EG8ER.013",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 2000,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 25.9,
-      "base_price": 269990,
-      "pump_price": null,
-      "value_score": 75,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.1
     },
     {
       "product": {
@@ -6226,40 +6157,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1662620",
-        "title": "Наушники FiiO FD15, Silver",
-        "price": 59990,
-        "old_price": 81990,
-        "url": "https://shop.kz/offer/naushniki-fiio-fd15-silver/",
-        "brand": "FiiO",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 27,
-        "image": "https://static.shop.kz/upload/iblock/52b/33895h41vs0ji6xdefw31n8on5r33wa0/182792o200.jpg",
-        "mpn": "FD15/SILVER",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 600,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 25.0,
-      "base_price": 79990,
-      "pump_price": null,
-      "value_score": 63,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 2.0
     },
     {
       "product": {
@@ -6465,40 +6362,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1291868",
-        "title": "Гарнитура A4Tech Bloody G575, Grey",
-        "price": 12990,
-        "old_price": 17990,
-        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-g575-grey/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 28,
-        "image": "https://static.shop.kz/upload/iblock/325/160204o9.jpg",
-        "mpn": "G575/GREY",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 130,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 28,
-      "fair_discount": 23.5,
-      "base_price": 16990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 4.5
     },
     {
       "product": {
@@ -6845,40 +6708,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1521972",
-        "title": "Bluetooth гарнитура Edifier Hecate G4S+dongle, Black",
-        "price": 29990,
-        "old_price": 39990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-edifier-hecate-g4s-dongle-black/",
-        "brand": "Edifier",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 25,
-        "image": "https://static.shop.kz/upload/iblock/57d/qu05y72u0js3v2t1v4qn8jxqnsm5c8ps/167426o5.jpg",
-        "mpn": "G4S",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 300,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 25,
-      "fair_discount": 21.1,
-      "base_price": 37990,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.9
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1694792",
         "title": "Bluetooth гарнитура Xiaomi Buds 5 Pro M2437E1, Titanium Gray",
         "price": 69990,
@@ -7153,40 +6982,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "950178",
-        "title": "Ноутбук Acer Aspire 3 A315-56 (NX.HS5ER.00R)",
-        "price": 199990,
-        "old_price": 249990,
-        "url": "https://shop.kz/offer/noutbuk-acer-aspire-3-a315-56-nx-hs5er-00r/",
-        "brand": "Acer",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://static.shop.kz/upload/iblock/af9/150316_1.jpg",
-        "mpn": "NX.HS5ER.00R",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 2000,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 20.0,
-      "base_price": 249990,
-      "pump_price": null,
-      "value_score": 64,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "3000027245",
         "title": "Отпариватель вертикальный Kitfort КТ-9111",
@@ -7314,7 +7109,7 @@
       "fair_discount": 19.8,
       "base_price": 90900,
       "pump_price": null,
-      "value_score": 58,
+      "value_score": 53,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7382,7 +7177,7 @@
       "fair_discount": 19.5,
       "base_price": 86990,
       "pump_price": null,
-      "value_score": 57,
+      "value_score": 53,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7491,40 +7286,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 4.6
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1369084",
-        "title": "Bluetooth гарнитура A4Tech Bloody MR710, Gray",
-        "price": 24990,
-        "old_price": 33990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-a4tech-bloody-mr710-gray/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://static.shop.kz/upload/iblock/d13/162176o11.JPG",
-        "mpn": "MR710/GRAY",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 250,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 19.4,
-      "base_price": 30990,
-      "pump_price": null,
-      "value_score": 57,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.6
     },
     {
       "product": {
@@ -7769,74 +7530,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1291778",
-        "title": "Гарнитура A4Tech Bloody G573, Black",
-        "price": 12990,
-        "old_price": 17990,
-        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-g573-black/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 28,
-        "image": "https://static.shop.kz/upload/iblock/4df/160205o5.jpg",
-        "mpn": "G573/BLACK",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 130,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 28,
-      "fair_discount": 18.8,
-      "base_price": 15990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 9.2
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1569717",
-        "title": "Гарнитура A4Tech Bloody G575P, Black",
-        "price": 12990,
-        "old_price": 16990,
-        "url": "https://shop.kz/offer/garnitura-a4tech-bloody-g575p-black/",
-        "brand": "A4Tech",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 24,
-        "image": "https://static.shop.kz/upload/iblock/91f/jfrql0e3xfzjc71xzdrbhp112sfz10z1/169763o3.JPG",
-        "mpn": "G575P/BLACK",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 130,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 24,
-      "fair_discount": 18.8,
-      "base_price": 15990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 5.2
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1629478",
         "title": "Гарнитура OneOdio Studio Pro 10, Pink",
         "price": 12990,
@@ -7970,40 +7663,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1496556",
-        "title": "Bluetooth гарнитура JBL Tune 760NC, Blue",
-        "price": 52990,
-        "old_price": 66990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-jbl-tune-760nc-blue/",
-        "brand": "JBL",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 21,
-        "image": "https://static.shop.kz/upload/iblock/bf0/zvrjxvix7m3ejfhx1z0vi3t6b44opiaw/166340o1.jpg",
-        "mpn": "JBLT760NCBLU",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 530,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 21,
-      "fair_discount": 18.5,
-      "base_price": 64990,
-      "pump_price": null,
-      "value_score": 61,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 2.5
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "277684",
         "title": "Кофемашина Delonghi ECAM-220.60.B",
@@ -8035,40 +7694,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1298711",
-        "title": "Bluetooth гарнитура Edifier TWS NB2 PRO, Black",
-        "price": 26990,
-        "old_price": 34990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-edifier-tws-nb2-pro-black/",
-        "brand": "Edifier",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://static.shop.kz/upload/iblock/bbc/160391o6.jpg",
-        "mpn": "TWS NB2 PRO",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 270,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 18.2,
-      "base_price": 32990,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 4.8
     },
     {
       "product": {
@@ -8138,40 +7763,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 19.8
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1521984",
-        "title": "Bluetooth гарнитура Edifier Hecate G5BT, Black",
-        "price": 29990,
-        "old_price": 39990,
-        "url": "https://shop.kz/offer/bluetooth-garnitura-edifier-hecate-g5bt-black/",
-        "brand": "Edifier",
-        "category": "Наушники и гарнитуры",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 25,
-        "image": "https://static.shop.kz/upload/iblock/a7d/7n6y31oh1tzxoto3hu0hq9ygziz2tgit/167427o2.jpg",
-        "mpn": "G5BT/BLACK",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 300,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 25,
-      "fair_discount": 18.1,
-      "base_price": 36600,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 6.9
     },
     {
       "product": {
@@ -8277,6 +7868,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1743851",
+        "title": "Стационарный блендер Moulinex LM420110",
+        "price": 18900,
+        "old_price": null,
+        "url": "https://shop.kz/offer/statsionarnyy-blender-moulinex-lm420110/",
+        "brand": "Moulinex",
+        "category": "Блендеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/672/3c0ngi2wwolyrwset0cl7osyp4vnx15f/89006_1.jpg",
+        "mpn": "7211003001",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-24T18:09:21+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 17.5,
+      "base_price": 22900,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "635806",
         "title": "Пылесос для сбора золы Karcher AD 4 PREMIUM",
@@ -8345,6 +7970,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1107789",
+        "title": "Колонка портативная Defender G32 (2.0), Black",
+        "price": 13990,
+        "old_price": 18990,
+        "url": "https://shop.kz/offer/kolonka-portativnaya-defender-g32-2-0-black/",
+        "brand": "Defender",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://static.shop.kz/upload/iblock/702/154935_4.jpg",
+        "mpn": "65232",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 140,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 16.7,
+      "base_price": 16800,
+      "pump_price": null,
+      "value_score": 44,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 9.3
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "288869",
         "title": "Стиральная машина Hotpoint WSH6090VBB",
@@ -8376,40 +8035,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "45680",
-        "title": "Беспроводной вертикальный пылесоc Dreame R10S Essential",
-        "price": 75990,
-        "old_price": null,
-        "url": "https://evrika.com/catalog/besprovodnoy-vertikalnyy-pylesoc-dreame-r10s/p45680",
-        "brand": "Dreame",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/KWDZYVKGslvDfA3eAHtgs0ZkLG4QVWmx6vVEPvVU.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 15.6,
-      "base_price": 89990,
-      "pump_price": null,
-      "value_score": 56,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -9614,6 +9239,38 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": 12.7
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1750595",
+        "title": "Чайник электрический Tefal BI520D10",
+        "price": 34900,
+        "old_price": null,
+        "url": "https://shop.kz/offer/chaynik-elektricheskiy-tefal-bi520d10/",
+        "brand": "Tefal",
+        "category": "Чайники, термопоты",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://static.shop.kz/upload/iblock/385/7ssqpdf0frudcgbh6cfb093m7if2okzx/55644_1.jpg",
+        "mpn": "1510001898",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-15T21:52:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 7.9,
+      "base_price": 37900,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     }
   ],
   "shops": [
@@ -9627,8 +9284,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-23T12:27:51+00:00",
-      "item_count": 2699,
+      "last_crawl": "2026-12-23T16:18:15+00:00",
+      "item_count": 2657,
       "status": "ok"
     },
     {
@@ -9648,8 +9305,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-23T12:27:51+00:00",
-      "item_count": 10519,
+      "last_crawl": "2026-12-23T16:18:15+00:00",
+      "item_count": 10516,
       "status": "ok"
     },
     {
@@ -9661,8 +9318,8 @@
     }
   ],
   "stats": {
-    "total_products": 32335,
-    "total_deals": 282,
+    "total_products": 32290,
+    "total_deals": 272,
     "avg_discount": 20.4
   }
 }
