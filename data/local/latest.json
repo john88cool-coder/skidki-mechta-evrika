@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:47:49.063765+00:00",
+  "updated_at": "2026-12-24T05:23:31.739314+00:00",
   "deals": [
     {
       "product": {
@@ -317,6 +317,43 @@
         "Рисованная?"
       ],
       "inflated_gap": 76.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011442",
+        "title": "Телевизор Samsung QLED QE55LS03DAUXCE The Frame UHD SMART",
+        "price": 199990,
+        "old_price": 779990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-qled-qe55ls03dauxce-the-frame-uhd-smart/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 74,
+        "image": "https://pi.mdev.kz/1e3da8e6-1437-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 74,
+      "fair_discount": 33.3,
+      "base_price": 299990,
+      "pump_price": null,
+      "value_score": 85,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 40.7
     },
     {
       "product": {
@@ -1724,41 +1761,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "17200020499",
-        "title": "Вертикальный пылесос LG A9T LITE",
-        "price": 199990,
-        "old_price": 529990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-lg-a9t-lite/",
-        "brand": "LG",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/4dfa41b4-9898-4ef2-bb32-da3ec52650e5?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 199990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1153879",
         "title": "Наушники Logitech Corded USB Headset H390 (L981-000406)",
@@ -1824,75 +1826,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200016413",
-        "title": "Кухонный комбайн Galaxy LINE GL 2314",
-        "price": 14090,
-        "old_price": 34990,
-        "url": "https://www.mechta.kz/product/kuhonnyy-kombayn-galaxy-line-gl-2314/",
-        "brand": "Galaxy LINE",
-        "category": "Кухонные комбайны",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 60,
-        "image": "https://pi.mdev.kz/1ff34ad9-2ebe-4042-967d-17e0cb0a555e?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 60,
-      "fair_discount": 49.7,
-      "base_price": 27990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 10.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018958",
-        "title": "Хлебопечь REDMOND RBM-M1920",
-        "price": 31390,
-        "old_price": 63990,
-        "url": "https://www.mechta.kz/product/hlebopech-redmond-rbm-m1920/",
-        "brand": "Redmond",
-        "category": "Хлебопечки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 51,
-        "image": "https://pi.mdev.kz/3423a3f1-b7b3-44cd-9389-09cf0e27e0fb?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-05T09:22:16+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 51,
-      "fair_discount": 47.7,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.3
     },
     {
       "product": {
@@ -2093,16 +2026,16 @@
       },
       "signal": "drop",
       "drop_pct": 50,
-      "fair_discount": 39.4,
-      "base_price": 32990,
+      "fair_discount": 37.5,
+      "base_price": 31990,
       "pump_price": null,
-      "value_score": 70,
+      "value_score": 67,
       "is_pick": false,
       "badges": [
         "Честная скидка",
         "Рисованная?"
       ],
-      "inflated_gap": 23.1
+      "inflated_gap": 25.0
     },
     {
       "product": {
@@ -2803,21 +2736,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-24T01:20:12+00:00",
-      "item_count": 8094,
+      "last_crawl": "2026-12-24T05:23:05+00:00",
+      "item_count": 8099,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-24T01:20:12+00:00",
-      "item_count": 2437,
+      "last_crawl": "2026-12-24T05:23:05+00:00",
+      "item_count": 2438,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10531,
-    "total_deals": 81,
-    "avg_discount": 46.7
+    "total_products": 10537,
+    "total_deals": 79,
+    "avg_discount": 45.0
   }
 }
