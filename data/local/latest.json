@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:21:45.484252+00:00",
+  "updated_at": "2026-12-24T19:38:18.885148+00:00",
   "deals": [
     {
       "product": {
@@ -1959,6 +1959,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200023703",
+        "title": "Кухонный комбайн KENWOOD FDP23.140RD",
+        "price": 29990,
+        "old_price": 56990,
+        "url": "https://www.mechta.kz/product/kuhonnyy-kombayn-kenwood-fdp23dot140rd/",
+        "brand": "Kenwood",
+        "category": "Кухонные комбайны",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/8c398d90-fe90-4453-89ef-b5ed51389c3d?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 40.0,
+      "base_price": 49990,
+      "pump_price": null,
+      "value_score": 61,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 21.9
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200022253",
         "title": "Электрическая зубная щетка TROUVER Fresh 20 Vision Black",
         "price": 19990,
@@ -2099,6 +2134,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200006232",
+        "title": "Фен PHILIPS BHD 530/00",
+        "price": 39990,
+        "old_price": 65990,
+        "url": "https://www.mechta.kz/product/fen-philips-bhd-53000/",
+        "brand": "Philips",
+        "category": "Фены",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 39,
+        "image": "https://pi.mdev.kz/3f6ffd33-13d6-11ee-a25b-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 39,
+      "fair_discount": 27.3,
+      "base_price": 54990,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 11.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "30000003991",
         "title": "Электрическая зубная щетка PHILIPS HX 9914/57",
         "price": 149990,
@@ -2108,7 +2177,7 @@
         "category": "Электрические зубные щетки",
         "group": "beauty",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "осталось мало",
         "discount_pct": 57,
         "image": "https://pi.mdev.kz/51b98f8b-7c97-11eb-a23a-005056b6dbd7?w=400",
         "mpn": null,
@@ -2123,7 +2192,7 @@
       "fair_discount": 25.0,
       "base_price": 199990,
       "pump_price": null,
-      "value_score": 73,
+      "value_score": 67,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -2305,6 +2374,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 27.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200006230",
+        "title": "Фен PHILIPS BHD 504/00",
+        "price": 25990,
+        "old_price": 43790,
+        "url": "https://www.mechta.kz/product/fen-philips-bhd-50400/",
+        "brand": "Philips",
+        "category": "Фены",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/3f6ffd1d-13d6-11ee-a25b-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 21.2,
+      "base_price": 32990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.8
     },
     {
       "product": {
@@ -2697,14 +2801,14 @@
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-24T17:21:38+00:00",
-      "item_count": 2470,
+      "last_crawl": "2026-12-24T19:35:19+00:00",
+      "item_count": 2460,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10550,
-    "total_deals": 78,
-    "avg_discount": 45.0
+    "total_products": 10540,
+    "total_deals": 81,
+    "avg_discount": 44.4
   }
 }
