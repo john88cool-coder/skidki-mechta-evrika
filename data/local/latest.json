@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:24:43.184660+00:00",
+  "updated_at": "2026-12-24T11:26:10.869383+00:00",
   "deals": [
     {
       "product": {
@@ -129,6 +129,70 @@
       "base_price": null,
       "pump_price": null,
       "value_score": 25,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1456435",
+        "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
+        "price": 119990,
+        "old_price": 148990,
+        "url": "https://alser.kz/p/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima",
+        "brand": "Dreame",
+        "category": "Стайлеры, электрощипцы и плойки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 19,
+        "image": "https://s3s.alser.kz/uploads/products/stajlery/bxOAjCXNM/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-22T17:21:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 19,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1470376",
+        "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
+        "price": 199990,
+        "old_price": 243990,
+        "url": "https://alser.kz/p/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj",
+        "brand": "Dreame",
+        "category": "Фены и фен-щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 18,
+        "image": "https://s3s.alser.kz/uploads/products/feny/VXbPghxk7/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj-w160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-22T17:21:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 18,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 41,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -1789,40 +1853,6 @@
     },
     {
       "product": {
-        "shop": "alser",
-        "sku": "1459355",
-        "title": "Смарт часы HUAWEI WATCH GT 6 (41mm), White",
-        "price": 119890,
-        "old_price": 143581,
-        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-6-41mm-white",
-        "brand": "Huawei",
-        "category": "Все Smart часы",
-        "group": "other",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/x8Z95TAow/smart-casy-huawei-watch-gt-6-41mm-white-w160.webp",
-        "mpn": null,
-        "rating": 4.94,
-        "reviews_count": 17,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 17,
-      "fair_discount": 0.0,
-      "base_price": 118016,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 17.0
-    },
-    {
-      "product": {
         "shop": "mechta",
         "sku": "17200024428",
         "title": "Электрическая зубная щетка BRAUN D103.423.3H тип 3708 (Oral_B) Vitality Pro Black (комплект)",
@@ -2772,14 +2802,14 @@
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-24T09:24:10+00:00",
-      "item_count": 2437,
+      "last_crawl": "2026-12-24T11:25:24+00:00",
+      "item_count": 2430,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10535,
-    "total_deals": 80,
+    "total_products": 10528,
+    "total_deals": 81,
     "avg_discount": 45.0
   }
 }
