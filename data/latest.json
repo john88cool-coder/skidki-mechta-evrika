@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:51:59.616004+00:00",
+  "updated_at": "2026-12-24T08:22:03.645753+00:00",
   "deals": [
     {
       "product": {
@@ -3786,6 +3786,40 @@
     {
       "product": {
         "shop": "evrika",
+        "sku": "45436",
+        "title": "Соковыжималка Nutribullet NBJ100G",
+        "price": 69990,
+        "old_price": 144990,
+        "url": "https://evrika.com/catalog/sokovyzhimalka-nutribullet-nbj100g/p45436",
+        "brand": null,
+        "category": "Соковыжималки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 52,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/SuJ1v1IPzGGIQFFvnjXs044489ISL9zvCP333p8V.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 0.0,
+      "base_price": 119990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
         "sku": "11200",
         "title": "Электрогриль Tefal Optigrill+ GC712D34",
         "price": 86990,
@@ -5017,40 +5051,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1728602",
-        "title": "Кофемолка Kitfort KT-1329, Black-Steel (SN:15fbb72d-2572-447b-b252-71c89bdb4f3d)",
-        "price": 10990,
-        "old_price": 21890,
-        "url": "https://shop.kz/offer/kofemolka-kitfort-kt-1329-black-steel-sn-15fbb72d-2572-447b-b252-71c89bdb4f3d/",
-        "brand": "Kitfort",
-        "category": "Кофеварки, кофемашины",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://static.shop.kz/upload/iblock/3b6/3dy2pn80z9in7d7q6r9qdpm2a9uksagn/138347o1.jpg",
-        "mpn": "KT-1329",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 110,
-        "installment_months": null,
-        "first_seen": "2026-10-24T16:19:30+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 10990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "274292",
         "title": "Кронштейн для ТВ 17\"-43\" наклонно -поворотный, ONKRON, макс 35, (M4S-B)",
@@ -5775,6 +5775,40 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.1
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "227047",
+        "title": "МФУ струйное Epson L15150 СНПЧ A3 Wi-FI",
+        "price": 799990,
+        "old_price": 999990,
+        "url": "https://www.technodom.kz/p/mfu-strujnoe-epson-l15150-snpch-a3-wi-fi-227047",
+        "brand": "Epson",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 20,
+        "image": "https://api.technodom.kz/f3/api/v1/images/227047_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 39999,
+        "installment_months": 24,
+        "first_seen": "2026-11-18T17:38:36+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 27.3,
+      "base_price": 1099990,
+      "pump_price": null,
+      "value_score": 71,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -7.3
     },
     {
       "product": {
@@ -6702,40 +6736,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "642308",
-        "title": "Смарт часы HUAWEI Watch GT 6 (41mm) Gold Konsu-B19M",
-        "price": 119990,
-        "old_price": 175890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-gt-6-41mm-gold-konsu-b19m",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 32,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2235_0_1_TGlUNs_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 35,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 19.9,
-      "base_price": 149890,
-      "pump_price": null,
-      "value_score": 37,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 20.9
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1743854",
         "title": "Стационарный блендер Moulinex LM871D10",
@@ -7045,6 +7045,41 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "38278",
+        "title": "Утюг Braun FI3194BK",
+        "price": 29990,
+        "old_price": 46990,
+        "url": "https://evrika.com/catalog/utyug-braun-fi3194bk/p38278",
+        "brand": "Braun",
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 36,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/qI3izbd1BGmWUdZ8W96FOmM28Fv4WO89NHf5kCp6.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 36,
+      "fair_discount": 18.9,
+      "base_price": 36990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 17.1
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "303199",
         "title": "Утюг Braun FI-3194BK-1",
@@ -7205,7 +7240,7 @@
       "signal": "drop",
       "drop_pct": 30,
       "fair_discount": 17.8,
-      "base_price": 119876,
+      "base_price": 119874,
       "pump_price": null,
       "value_score": 52,
       "is_pick": false,
@@ -7713,8 +7748,8 @@
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 14.1,
-      "base_price": 498377,
+      "fair_discount": 14.0,
+      "base_price": 498058,
       "pump_price": null,
       "value_score": 46,
       "is_pick": false,
@@ -8111,7 +8146,7 @@
       "signal": "drop",
       "drop_pct": 31,
       "fair_discount": 11.3,
-      "base_price": 124872,
+      "base_price": 124870,
       "pump_price": null,
       "value_score": 42,
       "is_pick": false,
@@ -8119,6 +8154,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 19.7
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1718201",
+        "title": "Ноутбук ASUS Vivobook 14 X1407QA (90NB1601-M00760)",
+        "price": 399990,
+        "old_price": 546990,
+        "url": "https://shop.kz/offer/noutbuk-asus-vivobook-14-x1407qa-90nb1601-m00760/",
+        "brand": "ASUS",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 27,
+        "image": "https://static.shop.kz/upload/iblock/68a/bh1xccrosogk7qn1ye93blpres2nv1j3/195187o1.jpg",
+        "mpn": "90NB1601-M00760",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 4000,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 27,
+      "fair_discount": 11.1,
+      "base_price": 449990,
+      "pump_price": null,
+      "value_score": 53,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 15.9
     },
     {
       "product": {
@@ -8185,40 +8255,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 31.3
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "39463",
-        "title": "Соковыжималка Moulinex JU660D30",
-        "price": 113990,
-        "old_price": 155990,
-        "url": "https://evrika.com/catalog/sokovyzhimalka-moulinex-ju660d30/p39463",
-        "brand": null,
-        "category": "Соковыжималки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 27,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/w2p9drQRkH7ErK0hW1G08r6VDZbvuuVWeOls98Dc.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 27,
-      "fair_discount": 10.9,
-      "base_price": 127990,
-      "pump_price": null,
-      "value_score": 43,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 16.1
     },
     {
       "product": {
@@ -8664,8 +8700,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-24T05:51:50+00:00",
-      "item_count": 2647,
+      "last_crawl": "2026-12-24T08:21:54+00:00",
+      "item_count": 2686,
       "status": "ok"
     },
     {
@@ -8685,8 +8721,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-24T05:51:50+00:00",
-      "item_count": 10504,
+      "last_crawl": "2026-12-24T08:21:54+00:00",
+      "item_count": 10528,
       "status": "ok"
     },
     {
@@ -8698,8 +8734,8 @@
     }
   ],
   "stats": {
-    "total_products": 32268,
-    "total_deals": 256,
-    "avg_discount": 21.4
+    "total_products": 32331,
+    "total_deals": 257,
+    "avg_discount": 21.6
   }
 }
