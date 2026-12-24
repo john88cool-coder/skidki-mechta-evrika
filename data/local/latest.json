@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-24T07:23:32.514462+00:00",
+  "updated_at": "2026-12-24T09:24:43.184660+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200003815",
-        "title": "Робот-пылесос TEFAL RG 8597 WH",
-        "price": 79990,
-        "old_price": 414990,
-        "url": "https://www.mechta.kz/product/robot-pylesos-tefal-rg-8597-wh/",
-        "brand": "Tefal",
-        "category": "Роботы-пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 81,
-        "image": "https://pi.mdev.kz/96fa9650-7a99-11ed-a250-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-24T07:23:08+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 81,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
     {
       "product": {
         "shop": "mechta",
@@ -129,6 +97,38 @@
       "base_price": null,
       "pump_price": null,
       "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200006986",
+        "title": "Вертикальный пылесос WADE SV-01 синий",
+        "price": 14990,
+        "old_price": 53990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-wade-sv-01-siniy/",
+        "brand": "WADE",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 72,
+        "image": "https://pi.mdev.kz/8b0b0fd1-3a92-11ee-a25e-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 72,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 25,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -1789,6 +1789,40 @@
     },
     {
       "product": {
+        "shop": "alser",
+        "sku": "1459355",
+        "title": "Смарт часы HUAWEI WATCH GT 6 (41mm), White",
+        "price": 119890,
+        "old_price": 143581,
+        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-6-41mm-white",
+        "brand": "Huawei",
+        "category": "Все Smart часы",
+        "group": "other",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/x8Z95TAow/smart-casy-huawei-watch-gt-6-41mm-white-w160.webp",
+        "mpn": null,
+        "rating": 4.94,
+        "reviews_count": 17,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 17,
+      "fair_discount": 0.0,
+      "base_price": 118016,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 17.0
+    },
+    {
+      "product": {
         "shop": "mechta",
         "sku": "17200024428",
         "title": "Электрическая зубная щетка BRAUN D103.423.3H тип 3708 (Oral_B) Vitality Pro Black (комплект)",
@@ -1926,41 +1960,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 16.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200027161",
-        "title": "Кухонный комбайн KENWOOD FDP23.140GR",
-        "price": 29990,
-        "old_price": 56990,
-        "url": "https://www.mechta.kz/product/kuhonnyy-kombayn-kenwood-fdp23dot140gr/",
-        "brand": "Kenwood",
-        "category": "Кухонные комбайны",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://pi.mdev.kz/6cce174b-3bc5-4549-aeac-0a4396aa28ac?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-11T07:22:22+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 47,
-      "fair_discount": 40.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 30.7
     },
     {
       "product": {
@@ -2766,20 +2765,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-24T07:23:08+00:00",
-      "item_count": 8101,
+      "last_crawl": "2026-12-24T09:24:10+00:00",
+      "item_count": 8098,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-24T07:23:08+00:00",
-      "item_count": 2438,
+      "last_crawl": "2026-12-24T09:24:10+00:00",
+      "item_count": 2437,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10539,
+    "total_products": 10535,
     "total_deals": 80,
     "avg_discount": 45.0
   }
