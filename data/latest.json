@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:27:08.598593+00:00",
+  "updated_at": "2026-12-24T23:54:59.458630+00:00",
   "deals": [
     {
       "product": {
@@ -5752,40 +5752,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "220299",
-        "title": "Внутренний SSD 2.5\" 7мм 256GB Patriot SATA-III 3D TLC (P210S256G25)",
-        "price": 19990,
-        "old_price": 24990,
-        "url": "https://www.technodom.kz/p/vnutrennij-ssd-25-7mm-p210s256g25-220299",
-        "brand": "Patriot",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://api.technodom.kz/f3/api/v1/images/220299_1.webp",
-        "mpn": "P210S256G25",
-        "rating": 4.95,
-        "reviews_count": 27,
-        "bonus": 999,
-        "installment_months": null,
-        "first_seen": "2026-12-18T04:54:43+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 31.0,
-      "base_price": 28990,
-      "pump_price": null,
-      "value_score": 79,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -11.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "279243",
         "title": "Стиральная машина Samsung Bespoke WW11CGP44CSBLD",
         "price": 299990,
@@ -5887,41 +5853,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "225128",
-        "title": "Внутренний SSD 2.5\" 7мм 512GB Patriot SATA-III TLC (P210S512G25)",
-        "price": 34990,
-        "old_price": 43990,
-        "url": "https://www.technodom.kz/p/vnutrennij-ssd-25-patriot-p210s512g25-225128",
-        "brand": "Patriot",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://api.technodom.kz/f3/api/v1/images/225128_1.webp",
-        "mpn": "P210S512G25",
-        "rating": 4.85,
-        "reviews_count": 38,
-        "bonus": 1749,
-        "installment_months": 24,
-        "first_seen": "2026-12-18T04:54:43+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 30.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 78,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -10.0
     },
     {
       "product": {
@@ -6398,40 +6329,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "652063",
-        "title": "Смарт- часы HUAWEI WATCH FIT 5 Purple Niki-B19F",
-        "price": 74890,
-        "old_price": 89890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-fit-5-purple-niki-b19f",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 17,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6256_0_6_oCY2vR_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 3,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 26.4,
-      "base_price": 101709,
-      "pump_price": null,
-      "value_score": 57,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -2.5
     },
     {
       "product": {
@@ -7809,6 +7706,41 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "622005",
+        "title": "QLED телевизор Haier 65 S6",
+        "price": 359990,
+        "old_price": 579990,
+        "url": "https://www.sulpak.kz/g/televizoriy-haier-65-s6",
+        "brand": "Haier",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 38,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_3115_0_1_t6ZvG4_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 8,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 38,
+      "fair_discount": 18.2,
+      "base_price": 439990,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.8
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1743851",
         "title": "Стационарный блендер Moulinex LM420110",
@@ -8079,38 +8011,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "270863",
-        "title": "Внутренний SSD 2.5\" 7мм 1TB Patriot P210 SATA-III 3D V-NAND (P210S1TB25)",
-        "price": 69990,
-        "old_price": 87990,
-        "url": "https://www.technodom.kz/p/vnutrennij-ssd-25-7mm-1tb-patriot-p210-sata-iii-3d-v-nand-p210s1tb25-270863",
-        "brand": "Patriot",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://api.technodom.kz/f3/api/v1/images/vnutrennij_ssd_25_7mm_1tb_patriot_p210_sata_iii_3d_v_nand_p210s1tb25_270863_1.webp",
-        "mpn": "P210S1TB25",
-        "rating": 4.85,
-        "reviews_count": 19,
-        "bonus": 3499,
-        "installment_months": 24,
-        "first_seen": "2026-12-18T04:54:43+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 14.6,
-      "base_price": 81990,
-      "pump_price": null,
-      "value_score": 49,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 5.4
     },
     {
       "product": {
@@ -8913,6 +8813,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "287692",
+        "title": "Клавиатура беспроводная Apple Magic Keyboard с Touch ID и цифровой панелью Black (MXK83RS/A)",
+        "price": 139990,
+        "old_price": 167990,
+        "url": "https://www.technodom.kz/p/klaviatura-besprovodnaya-apple-magic-keyboard-s-touch-id-i-tsifrovoi-panelyu-black-mxk83rsa-287692",
+        "brand": "Apple",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://api.technodom.kz/f3/api/v1/images/287692_1.webp",
+        "mpn": "MXK83RS/A",
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 9.1,
+      "base_price": 153990,
+      "pump_price": null,
+      "value_score": 51,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 7.9
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "44298",
         "title": "Утюг Tefal FV2846E0",
@@ -8944,6 +8878,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 46.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "287687",
+        "title": "Клавиатура беспроводная Apple Magic Keyboard с Touch ID (MXCK3RS/A)",
+        "price": 104990,
+        "old_price": 110990,
+        "url": "https://www.technodom.kz/p/klaviatura-besprovodnaya-apple-magic-keyboard-s-touch-id-mxck3rsa-287687",
+        "brand": "Apple",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 5,
+        "image": "https://api.technodom.kz/f3/api/v1/images/287687_1.webp",
+        "mpn": "MXCK3RS/A",
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-20T13:16:38+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 5,
+      "fair_discount": 8.7,
+      "base_price": 114990,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -3.7
     },
     {
       "product": {
@@ -8989,8 +8957,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-24T22:26:56+00:00",
-      "item_count": 2704,
+      "last_crawl": "2026-12-24T23:54:48+00:00",
+      "item_count": 2665,
       "status": "ok"
     },
     {
@@ -9010,7 +8978,7 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-24T22:26:56+00:00",
+      "last_crawl": "2026-12-24T23:54:48+00:00",
       "item_count": 10507,
       "status": "ok"
     },
@@ -9023,8 +8991,8 @@
     }
   ],
   "stats": {
-    "total_products": 32340,
-    "total_deals": 265,
-    "avg_discount": 25.6
+    "total_products": 32301,
+    "total_deals": 264,
+    "avg_discount": 23.8
   }
 }
