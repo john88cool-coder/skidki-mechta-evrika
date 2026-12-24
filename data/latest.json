@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:22:03.645753+00:00",
+  "updated_at": "2026-12-24T09:51:03.647109+00:00",
   "deals": [
     {
       "product": {
@@ -6042,7 +6042,7 @@
       "fair_discount": 26.2,
       "base_price": 202900,
       "pump_price": null,
-      "value_score": 71,
+      "value_score": 67,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6761,7 +6761,7 @@
       "fair_discount": 19.8,
       "base_price": 90900,
       "pump_price": null,
-      "value_score": 53,
+      "value_score": 50,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7240,7 +7240,7 @@
       "signal": "drop",
       "drop_pct": 30,
       "fair_discount": 17.8,
-      "base_price": 119874,
+      "base_price": 119872,
       "pump_price": null,
       "value_score": 52,
       "is_pick": false,
@@ -7276,7 +7276,7 @@
       "fair_discount": 17.5,
       "base_price": 22900,
       "pump_price": null,
-      "value_score": 49,
+      "value_score": 45,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -8683,7 +8683,7 @@
       "fair_discount": 7.9,
       "base_price": 37900,
       "pump_price": null,
-      "value_score": 41,
+      "value_score": 37,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -8700,8 +8700,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-24T08:21:54+00:00",
-      "item_count": 2686,
+      "last_crawl": "2026-12-24T09:50:55+00:00",
+      "item_count": 2677,
       "status": "ok"
     },
     {
@@ -8721,8 +8721,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-24T08:21:54+00:00",
-      "item_count": 10528,
+      "last_crawl": "2026-12-24T09:50:55+00:00",
+      "item_count": 10524,
       "status": "ok"
     },
     {
@@ -8734,7 +8734,7 @@
     }
   ],
   "stats": {
-    "total_products": 32331,
+    "total_products": 32318,
     "total_deals": 257,
     "avg_discount": 21.6
   }
