@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-24T05:23:31.739314+00:00",
+  "updated_at": "2026-12-24T07:23:32.514462+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200003815",
+        "title": "Робот-пылесос TEFAL RG 8597 WH",
+        "price": 79990,
+        "old_price": 414990,
+        "url": "https://www.mechta.kz/product/robot-pylesos-tefal-rg-8597-wh/",
+        "brand": "Tefal",
+        "category": "Роботы-пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 81,
+        "image": "https://pi.mdev.kz/96fa9650-7a99-11ed-a250-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-24T07:23:08+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 81,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
     {
       "product": {
         "shop": "mechta",
@@ -68,6 +100,38 @@
         "Честная скидка"
       ],
       "inflated_gap": 8.6
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200003743",
+        "title": "Робот-пылесос TEFAL RG 8577 WH",
+        "price": 69990,
+        "old_price": 310990,
+        "url": "https://www.mechta.kz/product/robot-pylesos-tefal-rg-8577-wh/",
+        "brand": "Tefal",
+        "category": "Роботы-пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 77,
+        "image": "https://pi.mdev.kz/96fa9660-7a99-11ed-a250-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-24T07:23:08+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 77,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -1691,76 +1755,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "17000001146",
-        "title": "Электрическая зубная щетка PHILIPS HX 6352/42",
-        "price": 19990,
-        "old_price": 52990,
-        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-philips-hx-635242/",
-        "brand": "Philips",
-        "category": "Электрические зубные щетки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/15646c06-3545-11ec-a23f-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 39.4,
-      "base_price": 32990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 22.6
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17000001716",
-        "title": "Электрическая зубная щетка PHILIPS HX 6322/04",
-        "price": 19990,
-        "old_price": 52990,
-        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-philips-hx-632204/",
-        "brand": "Philips",
-        "category": "Электрические зубные щетки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/181f3486-48e7-11ec-a240-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 39.4,
-      "base_price": 32990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 22.6
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1153879",
         "title": "Наушники Logitech Corded USB Headset H390 (L981-000406)",
@@ -1792,40 +1786,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 35.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1459355",
-        "title": "Смарт часы HUAWEI WATCH GT 6 (41mm), White",
-        "price": 119890,
-        "old_price": 143581,
-        "url": "https://alser.kz/p/smart-casy-huawei-watch-gt-6-41mm-white",
-        "brand": "Huawei",
-        "category": "Все Smart часы",
-        "group": "other",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://s3s.alser.kz/uploads/products/huawei-smart-sagaty/x8Z95TAow/smart-casy-huawei-watch-gt-6-41mm-white-w160.webp",
-        "mpn": null,
-        "rating": 4.94,
-        "reviews_count": 17,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 17,
-      "fair_discount": 0.0,
-      "base_price": 115958,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 17.0
     },
     {
       "product": {
@@ -2001,6 +1961,76 @@
         "Рисованная?"
       ],
       "inflated_gap": 30.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17000001146",
+        "title": "Электрическая зубная щетка PHILIPS HX 6352/42",
+        "price": 19990,
+        "old_price": 52990,
+        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-philips-hx-635242/",
+        "brand": "Philips",
+        "category": "Электрические зубные щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/15646c06-3545-11ec-a23f-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 62,
+      "fair_discount": 39.4,
+      "base_price": 32990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.6
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17000001716",
+        "title": "Электрическая зубная щетка PHILIPS HX 6322/04",
+        "price": 19990,
+        "old_price": 52990,
+        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-philips-hx-632204/",
+        "brand": "Philips",
+        "category": "Электрические зубные щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/181f3486-48e7-11ec-a240-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 62,
+      "fair_discount": 39.4,
+      "base_price": 32990,
+      "pump_price": null,
+      "value_score": 94,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.6
     },
     {
       "product": {
@@ -2736,21 +2766,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-24T05:23:05+00:00",
-      "item_count": 8099,
+      "last_crawl": "2026-12-24T07:23:08+00:00",
+      "item_count": 8101,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-24T05:23:05+00:00",
+      "last_crawl": "2026-12-24T07:23:08+00:00",
       "item_count": 2438,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10537,
-    "total_deals": 79,
+    "total_products": 10539,
+    "total_deals": 80,
     "avg_discount": 45.0
   }
 }
