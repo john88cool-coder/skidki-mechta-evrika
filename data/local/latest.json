@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:20:29.703912+00:00",
+  "updated_at": "2026-12-24T04:47:49.063765+00:00",
   "deals": [
     {
       "product": {
@@ -2072,6 +2072,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200022253",
+        "title": "Электрическая зубная щетка TROUVER Fresh 20 Vision Black",
+        "price": 19990,
+        "old_price": 39990,
+        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-trouver-fresh-20-vision-black/",
+        "brand": "Trouver",
+        "category": "Электрические зубные щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://pi.mdev.kz/bd1c23df-8b14-4705-a29f-1ebde5d4c437?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 50,
+      "fair_discount": 39.4,
+      "base_price": 32990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200005036",
         "title": "Триммер для бороды PHILIPS MG 3730/15",
         "price": 14990,
@@ -2383,6 +2418,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 27.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200019809",
+        "title": "Эпилятор PHILIPS BRE 227/00",
+        "price": 19990,
+        "old_price": 34990,
+        "url": "https://www.mechta.kz/product/epilyator-philips-bre-22700/",
+        "brand": "Philips",
+        "category": "Эпиляторы",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 43,
+        "image": "https://pi.mdev.kz/71c8c1c4-57f0-4b56-897d-211fdd9667be?w=400",
+        "mpn": null,
+        "rating": 4.9,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 20.0,
+      "base_price": 24990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.0
     },
     {
       "product": {
@@ -2747,7 +2817,7 @@
   ],
   "stats": {
     "total_products": 10531,
-    "total_deals": 79,
+    "total_deals": 81,
     "avg_discount": 46.7
   }
 }
