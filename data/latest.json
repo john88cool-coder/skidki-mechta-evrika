@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:22:32.251193+00:00",
+  "updated_at": "2026-12-25T14:24:35.132424+00:00",
   "deals": [
     {
       "product": {
@@ -6597,6 +6597,41 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "286824",
+        "title": "Внутренний SSD M.2 2280 500G Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/500G]",
+        "price": 52990,
+        "old_price": 83990,
+        "url": "https://www.technodom.kz/p/vnutrennij-ssd-m2-2280-500g-kingston-nv3-pcie-40-x4-nvme-3d-tlc-snv3s500g-286824",
+        "brand": "Kingston",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 37,
+        "image": "https://api.technodom.kz/f3/api/v1/images/vnutrennij_ssd_m2_2280_500g_kingston_nv3_pcie_40_x4_nvme_3d_tlc_snv3s500g_286824_01.webp",
+        "mpn": "SNV3S/500G",
+        "rating": 4.95,
+        "reviews_count": 395,
+        "bonus": 2649,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 37,
+      "fair_discount": 20.9,
+      "base_price": 66990,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 16.1
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "656111",
         "title": "Ноутбук Acer Nitro Lite Intel Core i5-210H 16 GB / SSD 512GB / GeForce RTX 3050 4GB / NO OS / NH.X3NER.001",
@@ -7725,40 +7760,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "286824",
-        "title": "Внутренний SSD M.2 2280 500G Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/500G]",
-        "price": 58090,
-        "old_price": 83990,
-        "url": "https://www.technodom.kz/p/vnutrennij-ssd-m2-2280-500g-kingston-nv3-pcie-40-x4-nvme-3d-tlc-snv3s500g-286824",
-        "brand": "Kingston",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 31,
-        "image": "https://api.technodom.kz/f3/api/v1/images/vnutrennij_ssd_m2_2280_500g_kingston_nv3_pcie_40_x4_nvme_3d_tlc_snv3s500g_286824_01.webp",
-        "mpn": "SNV3S/500G",
-        "rating": 4.95,
-        "reviews_count": 395,
-        "bonus": 2904,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 13.3,
-      "base_price": 66990,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 17.7
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "303185",
         "title": "Аэрогриль Braun TD-5030IBK-1",
         "price": 109990,
@@ -7990,6 +7991,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 16.1
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "57712",
+        "title": "Внутренний SSD 2.5\" 7мм 480GB Kingston A400, SATA-III TLC (SA400S37/480G)",
+        "price": 48990,
+        "old_price": 68990,
+        "url": "https://www.technodom.kz/p/vnutrennij-ssd-gb-kingston-a-sata-iii-57712",
+        "brand": "Kingston",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://api.technodom.kz/f3/api/v1/images/57712_1v.webp",
+        "mpn": "SA400S37/480G",
+        "rating": 4.9,
+        "reviews_count": 285,
+        "bonus": 2449,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 10.9,
+      "base_price": 54990,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.1
     },
     {
       "product": {
@@ -8571,8 +8606,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-25T12:22:25+00:00",
-      "item_count": 2697,
+      "last_crawl": "2026-12-25T14:24:22+00:00",
+      "item_count": 2700,
       "status": "ok"
     },
     {
@@ -8592,8 +8627,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-25T12:22:25+00:00",
-      "item_count": 10582,
+      "last_crawl": "2026-12-25T14:24:22+00:00",
+      "item_count": 10590,
       "status": "ok"
     },
     {
@@ -8605,8 +8640,8 @@
     }
   ],
   "stats": {
-    "total_products": 32452,
-    "total_deals": 253,
+    "total_products": 32463,
+    "total_deals": 254,
     "avg_discount": 22.9
   }
 }
