@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:19:48.011447+00:00",
+  "updated_at": "2026-12-25T07:16:17.474387+00:00",
   "deals": [
     {
       "product": {
@@ -8399,6 +8399,38 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "286147",
+        "title": "Блендер погружной Zigmund&Shtain BH-348M",
+        "price": 54990,
+        "old_price": 59990,
+        "url": "https://www.technodom.kz/p/blender-pogruzhnoy-zigmund-shtain-bh-348m-286147",
+        "brand": "Zigmund&Shtain",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 8,
+        "image": "https://api.technodom.kz/f3/api/v1/images/286147_1a.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 2749,
+        "installment_months": 24,
+        "first_seen": "2026-09-20T11:51:12+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 8,
+      "fair_discount": 8.3,
+      "base_price": 59990,
+      "pump_price": null,
+      "value_score": 34,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": -0.3
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1750595",
         "title": "Чайник электрический Tefal BI520D10",
@@ -8441,8 +8473,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-25T06:19:36+00:00",
-      "item_count": 2691,
+      "last_crawl": "2026-12-25T07:16:08+00:00",
+      "item_count": 2698,
       "status": "ok"
     },
     {
@@ -8462,8 +8494,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-25T06:19:36+00:00",
-      "item_count": 10564,
+      "last_crawl": "2026-12-25T07:16:08+00:00",
+      "item_count": 10558,
       "status": "ok"
     },
     {
@@ -8475,8 +8507,8 @@
     }
   ],
   "stats": {
-    "total_products": 32428,
-    "total_deals": 249,
-    "avg_discount": 23.1
+    "total_products": 32429,
+    "total_deals": 250,
+    "avg_discount": 23.0
   }
 }
