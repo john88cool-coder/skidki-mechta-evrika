@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:39:01.695125+00:00",
+  "updated_at": "2026-12-25T11:26:19.719156+00:00",
   "deals": [
     {
       "product": {
@@ -271,40 +271,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 78.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200003898",
-        "title": "Коврик для мышки STEELSERIES QCK Prism Cloth - 3XL 1220x590x4 мм",
-        "price": 12990,
-        "old_price": 55900,
-        "url": "https://www.mechta.kz/product/kovrik-dlya-myshki-steelseries-qck-prism-cloth---3xl-1220x590x4-mm/",
-        "brand": "SteelSeries",
-        "category": "Коврики для мыши",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 77,
-        "image": "https://pi.mdev.kz/94497824-8019-11ed-a250-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 77,
-      "fair_discount": 0.0,
-      "base_price": 12990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 77.0
     },
     {
       "product": {
@@ -1814,6 +1780,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200013422",
+        "title": "Кухонная машина TEFAL QB 951DF0",
+        "price": 259990,
+        "old_price": 682990,
+        "url": "https://www.mechta.kz/product/kuhonnaya-mashina-tefal-qb-951df0/",
+        "brand": "Tefal",
+        "category": "Кухонные машины",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/3147ae45-8d3d-4bee-b0f7-4c98def35d4f?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200024428",
         "title": "Электрическая зубная щетка BRAUN D103.423.3H тип 3708 (Oral_B) Vitality Pro Black (комплект)",
         "price": 37990,
@@ -2198,41 +2198,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "12000071686",
-        "title": "Плойка PHILIPS BHB 876/00",
-        "price": 59990,
-        "old_price": 135990,
-        "url": "https://www.mechta.kz/product/ployka-philips-bhb-87600/",
-        "brand": "Philips",
-        "category": "Плойки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 56,
-        "image": "https://pi.mdev.kz/beccbb5c-bd4e-11e7-80c1-1866daf08915?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 56,
-      "fair_discount": 25.0,
-      "base_price": 79990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 31.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200006229",
         "title": "Фен PHILIPS BHD 360/20",
         "price": 18990,
@@ -2583,6 +2548,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "12000071686",
+        "title": "Плойка PHILIPS BHB 876/00",
+        "price": 59990,
+        "old_price": 135990,
+        "url": "https://www.mechta.kz/product/ployka-philips-bhb-87600/",
+        "brand": "Philips",
+        "category": "Плойки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 56,
+        "image": "https://pi.mdev.kz/beccbb5c-bd4e-11e7-80c1-1866daf08915?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 56,
+      "fair_discount": 14.3,
+      "base_price": 69990,
+      "pump_price": 79990,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 41.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200011244",
         "title": "Электробритва PHILIPS S 7885/50",
         "price": 89990,
@@ -2789,20 +2788,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-25T09:33:20+00:00",
-      "item_count": 8085,
+      "last_crawl": "2026-12-25T11:21:24+00:00",
+      "item_count": 8089,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-25T09:33:20+00:00",
+      "last_crawl": "2026-12-25T11:21:24+00:00",
       "item_count": 2465,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10550,
+    "total_products": 10554,
     "total_deals": 81,
     "avg_discount": 44.4
   }
