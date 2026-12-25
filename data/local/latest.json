@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:20:50.482891+00:00",
+  "updated_at": "2026-12-25T03:21:42.789868+00:00",
   "deals": [
     {
       "product": {
@@ -189,16 +189,16 @@
       },
       "signal": "deal",
       "drop_pct": 17,
-      "fair_discount": 17.1,
-      "base_price": 843990,
+      "fair_discount": 16.3,
+      "base_price": 836390,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 61,
       "is_pick": false,
       "badges": [
         "Честная скидка",
         "Топ-Бренд"
       ],
-      "inflated_gap": -0.1
+      "inflated_gap": 0.7
     },
     {
       "product": {
@@ -2794,20 +2794,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-25T01:20:40+00:00",
-      "item_count": 8081,
+      "last_crawl": "2026-12-25T03:21:07+00:00",
+      "item_count": 8083,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-25T01:20:40+00:00",
-      "item_count": 2458,
+      "last_crawl": "2026-12-25T03:21:07+00:00",
+      "item_count": 2462,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10539,
+    "total_products": 10545,
     "total_deals": 81,
     "avg_discount": 44.4
   }
