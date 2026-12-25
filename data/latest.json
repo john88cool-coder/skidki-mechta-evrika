@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:35:54.998655+00:00",
+  "updated_at": "2026-12-25T12:22:32.251193+00:00",
   "deals": [
     {
       "product": {
@@ -8395,6 +8395,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "261853",
+        "title": "Принтер лазерный цветной HP Color Laser 150a (4ZB94A)",
+        "price": 136390,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/printer-lazernyj-czvetnoj-hp-color-laser-150a-4zb94a-261853",
+        "brand": "HP",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/261853_1.webp",
+        "mpn": "4ZB94A",
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": 6819,
+        "installment_months": 24,
+        "first_seen": "2026-11-02T16:29:23+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 9.1,
+      "base_price": 149990,
+      "pump_price": null,
+      "value_score": 51,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "44298",
         "title": "Утюг Tefal FV2846E0",
@@ -8537,8 +8571,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-25T10:35:46+00:00",
-      "item_count": 2699,
+      "last_crawl": "2026-12-25T12:22:25+00:00",
+      "item_count": 2697,
       "status": "ok"
     },
     {
@@ -8558,8 +8592,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-25T10:35:46+00:00",
-      "item_count": 10574,
+      "last_crawl": "2026-12-25T12:22:25+00:00",
+      "item_count": 10582,
       "status": "ok"
     },
     {
@@ -8571,8 +8605,8 @@
     }
   ],
   "stats": {
-    "total_products": 32446,
-    "total_deals": 252,
-    "avg_discount": 23.0
+    "total_products": 32452,
+    "total_deals": 253,
+    "avg_discount": 22.9
   }
 }
