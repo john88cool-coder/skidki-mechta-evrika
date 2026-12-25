@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:25:47.329974+00:00",
+  "updated_at": "2026-12-25T19:25:35.841240+00:00",
   "deals": [
     {
       "product": {
@@ -97,70 +97,6 @@
       "base_price": null,
       "pump_price": null,
       "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1456435",
-        "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
-        "price": 119990,
-        "old_price": 148990,
-        "url": "https://alser.kz/p/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima",
-        "brand": "Dreame",
-        "category": "Стайлеры, электрощипцы и плойки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 19,
-        "image": "https://s3s.alser.kz/uploads/products/stajlery/bxOAjCXNM/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima-w160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 3,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-22T17:21:12+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 19,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1470376",
-        "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
-        "price": 199990,
-        "old_price": 243990,
-        "url": "https://alser.kz/p/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj",
-        "brand": "Dreame",
-        "category": "Фены и фен-щетки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 18,
-        "image": "https://s3s.alser.kz/uploads/products/feny/VXbPghxk7/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-22T17:21:12+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 18,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 41,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -1814,6 +1750,74 @@
     },
     {
       "product": {
+        "shop": "alser",
+        "sku": "1456435",
+        "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
+        "price": 119990,
+        "old_price": 148990,
+        "url": "https://alser.kz/p/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima",
+        "brand": "Dreame",
+        "category": "Стайлеры, электрощипцы и плойки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 19,
+        "image": "https://s3s.alser.kz/uploads/products/stajlery/bxOAjCXNM/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-22T17:21:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 19,
+      "fair_discount": 0.0,
+      "base_price": 119990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.0
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1470376",
+        "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
+        "price": 199990,
+        "old_price": 243990,
+        "url": "https://alser.kz/p/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj",
+        "brand": "Dreame",
+        "category": "Фены и фен-щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 18,
+        "image": "https://s3s.alser.kz/uploads/products/feny/VXbPghxk7/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj-w160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-22T17:21:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 18,
+      "fair_discount": 0.0,
+      "base_price": 205990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.0
+    },
+    {
+      "product": {
         "shop": "mechta",
         "sku": "17200024428",
         "title": "Электрическая зубная щетка BRAUN D103.423.3H тип 3708 (Oral_B) Vitality Pro Black (комплект)",
@@ -1955,37 +1959,38 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200023703",
-        "title": "Кухонный комбайн KENWOOD FDP23.140RD",
-        "price": 29990,
-        "old_price": 56990,
-        "url": "https://www.mechta.kz/product/kuhonnyy-kombayn-kenwood-fdp23dot140rd/",
-        "brand": "Kenwood",
-        "category": "Кухонные комбайны",
-        "group": "kitchen",
+        "sku": "17200009274",
+        "title": "Вертикальный пылесос Samsung JET 75B Complete (VS20B75ACR5/EV)",
+        "price": 159990,
+        "old_price": 259990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-samsung-jet-75b-complete-vs20b75acr5ev/",
+        "brand": "Samsung",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
         "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 47,
-        "image": "https://pi.mdev.kz/8c398d90-fe90-4453-89ef-b5ed51389c3d?w=400",
-        "mpn": null,
+        "stock_note": null,
+        "discount_pct": 38,
+        "image": "https://pi.mdev.kz/083bb645-9a34-11ee-a264-005056b6dbd7?w=400",
+        "mpn": "VS20B75ACR5/EV",
         "rating": null,
         "reviews_count": 0,
         "bonus": null,
-        "installment_months": null,
+        "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "drop",
-      "drop_pct": 47,
-      "fair_discount": 40.0,
-      "base_price": 49990,
+      "drop_pct": 38,
+      "fair_discount": 38.5,
+      "base_price": 259990,
       "pump_price": null,
-      "value_score": 61,
-      "is_pick": false,
+      "value_score": 97,
+      "is_pick": true,
       "badges": [
+        "Выбор ИС",
         "Честная скидка",
-        "Рисованная?"
+        "Топ-Бренд"
       ],
-      "inflated_gap": 21.9
+      "inflated_gap": -0.5
     },
     {
       "product": {
@@ -2583,6 +2588,40 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200027200",
+        "title": "Смарт-часы HUAWEI GT 6 (41mm) цвет коричневый, (KSU-B19)",
+        "price": 86990,
+        "old_price": 154990,
+        "url": "https://www.mechta.kz/product/smart-chasy-huawei-gt-6-41mm-cvet-korichnevyy-ksu-b19/",
+        "brand": "Huawei",
+        "category": "Смарт-часы",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 44,
+        "image": "https://pi.mdev.kz/141f1eb6-4ca6-47f4-a493-87d864789750?w=400",
+        "mpn": "KSU-B19",
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-08T07:22:31+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 44,
+      "fair_discount": 13.0,
+      "base_price": 99990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 31.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200011244",
         "title": "Электробритва PHILIPS S 7885/50",
         "price": 89990,
@@ -2681,6 +2720,70 @@
         "Рисованная?"
       ],
       "inflated_gap": 41.0
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1387520",
+        "title": "Мышь беспроводная Logitech Signature M650 Wireless Mouse - GRAPHITE - BT - N/A - EMEA - M650 (M/N: MR0091 / CU0021)",
+        "price": 25090,
+        "old_price": 27790,
+        "url": "https://alser.kz/p/mys-besprovodnaa-logitech-signature-m650-wireless-mouse-graphite-bt-na-emea-m650-mn-mr0091-cu0021",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 10,
+        "image": "https://s3s.alser.kz/uploads/products/YWGpPcaWX/mys-besprovodnaa-logitech-signature-m650-wireless-mouse-graphite-bt-na-emea-m650-mn-mr0091-cu0021-w160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 10,
+      "fair_discount": 9.7,
+      "base_price": 27790,
+      "pump_price": null,
+      "value_score": 42,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1385983",
+        "title": "Мышь беспроводная Logitech M650 Signature Graphite (910-006253)",
+        "price": 24490,
+        "old_price": 26990,
+        "url": "https://alser.kz/p/myska-besprovodnaa-logitech-m650-signature-graphite-910-006253",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 9,
+        "image": "https://s3s.alser.kz/uploads/products/myshi/ZJvwlhJ15/myska-besprovodnaa-logitech-m650-signature-graphite-910-006253-w160.webp",
+        "mpn": null,
+        "rating": 4.97,
+        "reviews_count": 62,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 9,
+      "fair_discount": 9.3,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 46,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": -0.3
     },
     {
       "product": {
@@ -2789,21 +2892,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-25T13:24:04+00:00",
-      "item_count": 8103,
+      "last_crawl": "2026-12-25T19:25:14+00:00",
+      "item_count": 8094,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-25T13:24:04+00:00",
-      "item_count": 2460,
+      "last_crawl": "2026-12-25T19:25:14+00:00",
+      "item_count": 2484,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10563,
-    "total_deals": 81,
-    "avg_discount": 44.4
+    "total_products": 10578,
+    "total_deals": 84,
+    "avg_discount": 41.1
   }
 }
