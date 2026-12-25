@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:18:32.248311+00:00",
+  "updated_at": "2026-12-25T23:00:32.222776+00:00",
   "deals": [
     {
       "product": {
@@ -6017,74 +6017,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1694546",
-        "title": "Микроволновая печь Gorenje MO17E1W, White-Black",
-        "price": 24990,
-        "old_price": null,
-        "url": "https://shop.kz/offer/mikrovolnovaya-pech-gorenje-mo17e1w-white-black/",
-        "brand": "Gorenje",
-        "category": "Микроволновые печи",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/4c5/pq7lnptixr2mhby3oknz48n13y6wv5hj/186455e1.jpg",
-        "mpn": "MO17E1W",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 250,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 26.5,
-      "base_price": 33990,
-      "pump_price": null,
-      "value_score": 70,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1701371",
-        "title": "Микроволновая печь Gorenje MO17E1BH, Black",
-        "price": 24990,
-        "old_price": null,
-        "url": "https://shop.kz/offer/mikrovolnovaya-pech-gorenje-mo17e1bh-black/",
-        "brand": "Gorenje",
-        "category": "Микроволновые печи",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://static.shop.kz/upload/iblock/bc3/inroxy1a197vwtjr9gd9ol3ul1rkzlgh/188720o200.jpg",
-        "mpn": "MO17E1BH",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 250,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 26.5,
-      "base_price": 33990,
-      "pump_price": null,
-      "value_score": 70,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "1734632",
         "title": "Планшет Huawei MatePad SE AGS6-W09 8GB RAM 128GB ROM Nebula Gray",
         "price": 149800,
@@ -7182,40 +7114,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 23.6
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1709753",
-        "title": "Тостер Gorenje T1100CLI, Silver-Beige",
-        "price": 22990,
-        "old_price": 29990,
-        "url": "https://shop.kz/offer/toster-gorenje-t1100cli-silver-beige/",
-        "brand": "Gorenje",
-        "category": "Тостеры, гриль",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://static.shop.kz/upload/iblock/f81/fudq9dpwjsbxj47bfjn54rtomyw9g9id/192182o2.jpg",
-        "mpn": "T1100CLI",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 230,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 19.3,
-      "base_price": 28490,
-      "pump_price": null,
-      "value_score": 57,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.7
     },
     {
       "product": {
@@ -8606,7 +8504,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-25T21:18:27+00:00",
+      "last_crawl": "2026-12-25T23:00:24+00:00",
       "item_count": 2707,
       "status": "ok"
     },
@@ -8627,8 +8525,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-25T21:18:27+00:00",
-      "item_count": 10589,
+      "last_crawl": "2026-12-25T23:00:24+00:00",
+      "item_count": 10590,
       "status": "ok"
     },
     {
@@ -8640,8 +8538,8 @@
     }
   ],
   "stats": {
-    "total_products": 32469,
-    "total_deals": 254,
-    "avg_discount": 22.9
+    "total_products": 32470,
+    "total_deals": 251,
+    "avg_discount": 22.7
   }
 }
