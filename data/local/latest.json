@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:22:07.475761+00:00",
+  "updated_at": "2026-12-26T19:21:51.924220+00:00",
   "deals": [
     {
       "product": {
@@ -138,7 +138,7 @@
         "shop": "alser",
         "sku": "1412320",
         "title": "Мышка беспроводная Logitech M240 Bluetooth Silent Off White (910-007120)",
-        "price": 12890,
+        "price": 12290,
         "old_price": 16290,
         "url": "https://alser.kz/p/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119",
         "brand": "Logitech",
@@ -146,7 +146,7 @@
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 21,
+        "discount_pct": 25,
         "image": "https://s3s.alser.kz/uploads/products/ymoeofWbp/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119-w160.webp",
         "mpn": null,
         "rating": 5.0,
@@ -156,51 +156,16 @@
         "first_seen": "2026-11-27T21:54:44+00:00"
       },
       "signal": "deal",
-      "drop_pct": 21,
-      "fair_discount": 20.9,
+      "drop_pct": 25,
+      "fair_discount": 24.6,
       "base_price": 16290,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 66,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": 0.1
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1468920",
-        "title": "Ноутбук Apple 13-inch MacBook Air MDHH4RU/A: Apple M5 chip with 10‑core CPU and 8‑core GPU, 16GB, 512GB SSD - Sky Blue",
-        "price": 699990,
-        "old_price": 843990,
-        "url": "https://alser.kz/p/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue",
-        "brand": "Apple",
-        "category": "Ноутбуки для учебы, офиса и работы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://s3s.alser.kz/uploads/products/applemacbook/NZgXQSr1G/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 17,
-      "fair_discount": 16.3,
-      "base_price": 836390,
-      "pump_price": null,
-      "value_score": 61,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 0.7
+      "inflated_gap": 0.4
     },
     {
       "product": {
@@ -749,40 +714,6 @@
       "base_price": 19690,
       "pump_price": null,
       "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 67.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200012007",
-        "title": "Утюг PHILIPS DST 5040/80",
-        "price": 19970,
-        "old_price": 59990,
-        "url": "https://www.mechta.kz/product/utyug-philips-dst-504080/",
-        "brand": "Philips",
-        "category": "Утюги",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 67,
-        "image": "https://pi.mdev.kz/32065cd0-1c03-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 4.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 67,
-      "fair_discount": 0.0,
-      "base_price": 19970,
-      "pump_price": null,
-      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1786,6 +1717,41 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200018129",
+        "title": "Телевизор Samsung OLED QE83S90FAEXCE",
+        "price": 1599990,
+        "old_price": 4239990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe83s90faexce/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/9d1d0dc9-1333-4f02-888d-68f24b5ca6d6?w=400",
+        "mpn": null,
+        "rating": 4.9,
+        "reviews_count": 14,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 20.0,
+      "base_price": 1999990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1456435",
         "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
@@ -1851,6 +1817,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 18.0
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1468920",
+        "title": "Ноутбук Apple 13-inch MacBook Air MDHH4RU/A: Apple M5 chip with 10‑core CPU and 8‑core GPU, 16GB, 512GB SSD - Sky Blue",
+        "price": 699990,
+        "old_price": 843990,
+        "url": "https://alser.kz/p/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue",
+        "brand": "Apple",
+        "category": "Ноутбуки для учебы, офиса и работы",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://s3s.alser.kz/uploads/products/applemacbook/NZgXQSr1G/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue-w160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 17,
+      "fair_discount": 0.0,
+      "base_price": 699990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 17.0
     },
     {
       "product": {
@@ -2927,21 +2928,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-26T17:21:47+00:00",
-      "item_count": 8071,
+      "last_crawl": "2026-12-26T19:21:29+00:00",
+      "item_count": 8070,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-26T17:21:47+00:00",
-      "item_count": 2479,
+      "last_crawl": "2026-12-26T19:21:29+00:00",
+      "item_count": 2478,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10550,
+    "total_products": 10548,
     "total_deals": 85,
-    "avg_discount": 43.7
+    "avg_discount": 44.0
   }
 }
