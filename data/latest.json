@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:17:06.871693+00:00",
+  "updated_at": "2026-12-26T06:42:22.376983+00:00",
   "deals": [
     {
       "product": {
@@ -3272,6 +3272,40 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1729841",
+        "title": "Самовар Centek CT-0092 A, White-Gold (SN:G020092000459)",
+        "price": 18990,
+        "old_price": 41690,
+        "url": "https://shop.kz/offer/samovar-centek-ct-0092-a-white-gold-sn-g020092000459/",
+        "brand": "Centek",
+        "category": "Чайники, термопоты",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 54,
+        "image": "https://static.shop.kz/upload/iblock/fbe/jn1bk7dca7p5iit1v3skgqp0f52drhn9/174027o200.jpg",
+        "mpn": "CT-0092 A",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 190,
+        "installment_months": null,
+        "first_seen": "2026-11-03T16:39:06+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 54,
+      "fair_discount": 0.0,
+      "base_price": 18990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 54.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "1728590",
         "title": "Кофеварка Scarlett SC-CM33017, Black-Red (SN:2c48508a-1e1e-44d8-a19a-58aa9edfa329)",
         "price": 30990,
@@ -3538,40 +3572,6 @@
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 53.0
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1729841",
-        "title": "Самовар Centek CT-0092 A, White-Gold (SN:G020092000459)",
-        "price": 18990,
-        "old_price": 39990,
-        "url": "https://shop.kz/offer/samovar-centek-ct-0092-a-white-gold-sn-g020092000459/",
-        "brand": "Centek",
-        "category": "Чайники, термопоты",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 53,
-        "image": "https://static.shop.kz/upload/iblock/fbe/jn1bk7dca7p5iit1v3skgqp0f52drhn9/174027o200.jpg",
-        "mpn": "CT-0092 A",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 190,
-        "installment_months": null,
-        "first_seen": "2026-11-03T16:39:06+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 53,
-      "fair_discount": 0.0,
-      "base_price": 18990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 53.0
@@ -8469,8 +8469,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-26T04:16:57+00:00",
-      "item_count": 2702,
+      "last_crawl": "2026-12-26T06:42:17+00:00",
+      "item_count": 2699,
       "status": "ok"
     },
     {
@@ -8490,8 +8490,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-26T04:16:57+00:00",
-      "item_count": 10594,
+      "last_crawl": "2026-12-26T06:42:17+00:00",
+      "item_count": 10589,
       "status": "ok"
     },
     {
@@ -8503,7 +8503,7 @@
     }
   ],
   "stats": {
-    "total_products": 32469,
+    "total_products": 32461,
     "total_deals": 250,
     "avg_discount": 22.7
   }
