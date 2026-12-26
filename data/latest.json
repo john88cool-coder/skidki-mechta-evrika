@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:38:40.377934+00:00",
+  "updated_at": "2026-12-26T10:19:53.241052+00:00",
   "deals": [
     {
       "product": {
@@ -2144,40 +2144,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 30.9
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "284018",
-        "title": "Блендер погружной Rondell RDE-1303",
-        "price": 30590,
-        "old_price": 73490,
-        "url": "https://www.technodom.kz/p/blender-pogruzhnoj-rondell-rde-1303-284018",
-        "brand": "Rondell",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 58,
-        "image": "https://api.technodom.kz/f3/api/v1/images/284018_1.webp",
-        "mpn": null,
-        "rating": 4.3,
-        "reviews_count": 3,
-        "bonus": 1529,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 58,
-      "fair_discount": 0.0,
-      "base_price": 30590,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 58.0
     },
     {
       "product": {
@@ -5049,6 +5015,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1728641",
+        "title": "Обогреватель Scarlett SC 21.1507 S4 (SN:TE-00129002891)",
+        "price": 11990,
+        "old_price": 23990,
+        "url": "https://shop.kz/offer/obogrevatel-scarlett-sc-21-1507-s4-sn-te-00129002891/",
+        "brand": "Scarlett",
+        "category": "Обогреватели",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://static.shop.kz/upload/iblock/c50/v542zdzt8q0xr16tt22jjqrt9dw80y74/158736o1.JPG",
+        "mpn": "SC 21.1507 S4",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 120,
+        "installment_months": null,
+        "first_seen": "2026-10-25T11:57:16+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 11990,
+      "pump_price": null,
+      "value_score": 27,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "274301",
         "title": "Кронштейн для ТВ 37\"-70\" наклонно -поворотный, ONKRON, макс 36, (M5-B)",
@@ -5501,6 +5501,42 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "47408",
+        "title": "Телевизор LG 85\" LED 4K UHD 85NU900B6LA",
+        "price": 625788,
+        "old_price": 1129990,
+        "url": "https://evrika.com/catalog/televizor-lg-85nu900b6la-led-4k-uhd/p47408",
+        "brand": "LG",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 45,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/z25VE41zqXC0w4PADAAzplbO1BB3qHQEzCXNtyL9.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 45,
+      "fair_discount": 34.1,
+      "base_price": 949990,
+      "pump_price": null,
+      "value_score": 92,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 10.9
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "3000025213",
         "title": "Ручной моющий пылесос Kitfort КТ-5195",
@@ -5708,6 +5744,42 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "47419",
+        "title": "Телевизор LG 65\" OLED 4K UHD OLED65B6RLA",
+        "price": 793419,
+        "old_price": 1334990,
+        "url": "https://evrika.com/catalog/televizor-65-lg-oled65b6rla-oled-4k-uhd-smart/p47419",
+        "brand": "LG",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 41,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/GCCUiD3xnlymf5z1PKbFB66ScNJiMUqGVrVX4K7h.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 31.0,
+      "base_price": 1149990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 25.5
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "3000014321",
         "title": "Моющий пылесос Kitfort КТ-5162-1 черно-малиновый",
@@ -5842,6 +5914,42 @@
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "48301",
+        "title": "Телевизор Samsung 85\" Crystal UHD UE85U8000HUXCE",
+        "price": 641090,
+        "old_price": 999990,
+        "url": "https://evrika.com/catalog/televizor-85-samsung-ue85u8000huxce/p48301",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 36,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/X92qRWcsEUiDA5CVMrIpgCkE4Miuu6IdIaeOFDQr.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-16T13:37:24+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 36,
+      "fair_discount": 28.8,
+      "base_price": 899990,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 7.2
     },
     {
       "product": {
@@ -6015,6 +6123,42 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "48159",
+        "title": "Телевизор LG 75\" LED 4K UHD Smart 75NU800B6LA",
+        "price": 383790,
+        "old_price": 644990,
+        "url": "https://evrika.com/catalog/televizor-75-lg-75nu800b6la-led-4k-uhd-smart/p48159",
+        "brand": "LG",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 40,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/cQseY7TvzHdCMNKsonnLihmk7jthhnVObS90y5Xj.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 40,
+      "fair_discount": 26.9,
+      "base_price": 524990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 13.1
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1734632",
         "title": "Планшет Huawei MatePad SE AGS6-W09 8GB RAM 128GB ROM Nebula Gray",
@@ -6183,6 +6327,40 @@
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "302206",
+        "title": "Гладильная система Braun IS-7286BK-1",
+        "price": 219990,
+        "old_price": 289990,
+        "url": "https://www.technodom.kz/p/gladilnaya-sistema-braun-is-7286bk-1-302206",
+        "brand": "Braun",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 24,
+        "image": "https://api.technodom.kz/f3/api/v1/images/302206_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 10999,
+        "installment_months": 24,
+        "first_seen": "2026-11-04T16:42:51+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 24,
+      "fair_discount": 24.1,
+      "base_price": 289990,
+      "pump_price": null,
+      "value_score": 71,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -8090,40 +8268,6 @@
     {
       "product": {
         "shop": "evrika",
-        "sku": "47012",
-        "title": "Электрический чайник Tefal KO330830",
-        "price": 27990,
-        "old_price": 37990,
-        "url": "https://evrika.com/catalog/chaynik-tefal-ko330830/p47012",
-        "brand": "Tefal",
-        "category": "Электрические чайники",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/s69hOh0wq1xCliNQQg3MyLfsL70Bjo9veCL9xYJW.webp.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 9.7,
-      "base_price": 30990,
-      "pump_price": null,
-      "value_score": 48,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 16.3
-    },
-    {
-      "product": {
-        "shop": "evrika",
         "sku": "33899",
         "title": "Чайник Tefal KO260830",
         "price": 37990,
@@ -8469,8 +8613,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-26T07:38:32+00:00",
-      "item_count": 2693,
+      "last_crawl": "2026-12-26T10:19:43+00:00",
+      "item_count": 2692,
       "status": "ok"
     },
     {
@@ -8490,8 +8634,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-26T07:38:32+00:00",
-      "item_count": 10587,
+      "last_crawl": "2026-12-26T10:19:43+00:00",
+      "item_count": 10572,
       "status": "ok"
     },
     {
@@ -8503,8 +8647,8 @@
     }
   ],
   "stats": {
-    "total_products": 32453,
-    "total_deals": 250,
-    "avg_discount": 22.7
+    "total_products": 32437,
+    "total_deals": 254,
+    "avg_discount": 23.1
   }
 }
