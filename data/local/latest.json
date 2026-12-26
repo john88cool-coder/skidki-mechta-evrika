@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:21:51.850108+00:00",
+  "updated_at": "2026-12-26T01:21:00.713654+00:00",
   "deals": [
     {
       "product": {
@@ -138,7 +138,7 @@
         "shop": "alser",
         "sku": "1412320",
         "title": "Мышка беспроводная Logitech M240 Bluetooth Silent Off White (910-007120)",
-        "price": 13290,
+        "price": 12690,
         "old_price": 16290,
         "url": "https://alser.kz/p/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119",
         "brand": "Logitech",
@@ -146,7 +146,7 @@
         "group": "computers",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 18,
+        "discount_pct": 22,
         "image": "https://s3s.alser.kz/uploads/products/ymoeofWbp/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119-w160.webp",
         "mpn": null,
         "rating": 5.0,
@@ -156,16 +156,16 @@
         "first_seen": "2026-11-27T21:54:44+00:00"
       },
       "signal": "deal",
-      "drop_pct": 18,
-      "fair_discount": 18.4,
+      "drop_pct": 22,
+      "fair_discount": 22.1,
       "base_price": 16290,
       "pump_price": null,
-      "value_score": 55,
+      "value_score": 62,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": -0.4
+      "inflated_gap": -0.1
     },
     {
       "product": {
@@ -2612,7 +2612,7 @@
       "drop_pct": 56,
       "fair_discount": 14.3,
       "base_price": 69990,
-      "pump_price": 79990,
+      "pump_price": null,
       "value_score": 54,
       "is_pick": false,
       "badges": [
@@ -2927,20 +2927,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-25T23:21:18+00:00",
+      "last_crawl": "2026-12-26T01:20:43+00:00",
       "item_count": 8097,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-25T23:21:18+00:00",
-      "item_count": 2482,
+      "last_crawl": "2026-12-26T01:20:43+00:00",
+      "item_count": 2481,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10579,
+    "total_products": 10578,
     "total_deals": 85,
     "avg_discount": 38.5
   }
