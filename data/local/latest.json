@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:22:22.884973+00:00",
+  "updated_at": "2026-12-26T13:22:27.915447+00:00",
   "deals": [
     {
       "product": {
@@ -341,41 +341,6 @@
       "value_score": 35,
       "is_pick": false,
       "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 71.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018112",
-        "title": "Телевизор Samsung Neo QLED QE75QN900FUXCE 8K SMART",
-        "price": 999990,
-        "old_price": 3399990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe75qn900fuxce-8k-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 71,
-        "image": "https://pi.mdev.kz/815afce4-8c78-49a3-9025-ec5e40767121?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 71,
-      "fair_discount": 28.6,
-      "base_price": 1399990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 71.0
@@ -1751,6 +1716,41 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200018129",
+        "title": "Телевизор Samsung OLED QE83S90FAEXCE",
+        "price": 1599990,
+        "old_price": 4239990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe83s90faexce/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/9d1d0dc9-1333-4f02-888d-68f24b5ca6d6?w=400",
+        "mpn": null,
+        "rating": 4.9,
+        "reviews_count": 14,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 20.0,
+      "base_price": 1999990,
+      "pump_price": null,
+      "value_score": 39,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1456435",
         "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
@@ -1851,6 +1851,41 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000003972",
+        "title": "WEB камера LOGITECH Webcam C922 Pro Stream Webcam EMEA L960-001088",
+        "price": 42990,
+        "old_price": 78490,
+        "url": "https://www.mechta.kz/product/web-kamera-logitech-webcam-c922-pro-stream-webcam-emea-l960-001088/",
+        "brand": "Logitech",
+        "category": "Веб-камеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 45,
+        "image": "https://pi.mdev.kz/121dca75-82fd-11eb-a23a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 45,
+      "fair_discount": 45.2,
+      "base_price": 78490,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.2
     },
     {
       "product": {
@@ -2484,6 +2519,38 @@
     },
     {
       "product": {
+        "shop": "alser",
+        "sku": "1412320",
+        "title": "Мышка беспроводная Logitech M240 Bluetooth Silent Off White (910-007120)",
+        "price": 13890,
+        "old_price": 16290,
+        "url": "https://alser.kz/p/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 15,
+        "image": "https://s3s.alser.kz/uploads/products/ymoeofWbp/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 15,
+      "fair_discount": 14.7,
+      "base_price": 16290,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
         "shop": "mechta",
         "sku": "12000071686",
         "title": "Плойка PHILIPS BHB 876/00",
@@ -2857,21 +2924,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-26T11:22:02+00:00",
-      "item_count": 8083,
+      "last_crawl": "2026-12-26T13:21:59+00:00",
+      "item_count": 8074,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-26T11:22:02+00:00",
-      "item_count": 2481,
+      "last_crawl": "2026-12-26T13:21:59+00:00",
+      "item_count": 2480,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10564,
-    "total_deals": 83,
+    "total_products": 10554,
+    "total_deals": 85,
     "avg_discount": 43.7
   }
 }
