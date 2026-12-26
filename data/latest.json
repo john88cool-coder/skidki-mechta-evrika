@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:18:14.619692+00:00",
+  "updated_at": "2026-12-26T19:49:34.656430+00:00",
   "deals": [
     {
       "product": {
@@ -6122,6 +6122,40 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1516323",
+        "title": "Электрощипцы для завивки Rowenta Curling Tong CF3227F0, Gray-Brown",
+        "price": 19800,
+        "old_price": 26990,
+        "url": "https://shop.kz/offer/elektroshchiptsy-dlya-zavivki-rowenta-curling-tong-cf3227f0-gray-brown/",
+        "brand": "Rowenta",
+        "category": "Фены, электрощипцы",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 27,
+        "image": "https://static.shop.kz/upload/iblock/fd6/cik5abd6hx0c3vrmw0yazs5q8kyb6ic6/166525x1.JPG",
+        "mpn": "CF3227F0",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 198,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 27,
+      "fair_discount": 26.6,
+      "base_price": 26990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "1734632",
         "title": "Планшет Huawei MatePad SE AGS6-W09 8GB RAM 128GB ROM Nebula Gray",
         "price": 149800,
@@ -6561,6 +6595,40 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.5
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "484064",
+        "title": "Фен Panasonic EH-NA65-K865",
+        "price": 81690,
+        "old_price": 104990,
+        "url": "https://shop.kz/offer/fen-panasonic-eh-na65-k865/",
+        "brand": "Panasonic",
+        "category": "Фены, электрощипцы",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://static.shop.kz/upload/iblock/232/130659_01.jpg",
+        "mpn": "EH-NA65-K865",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 817,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 22.2,
+      "base_price": 104990,
+      "pump_price": null,
+      "value_score": 68,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.2
     },
     {
       "product": {
@@ -8744,8 +8812,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-26T18:18:10+00:00",
-      "item_count": 2686,
+      "last_crawl": "2026-12-26T19:49:28+00:00",
+      "item_count": 2683,
       "status": "ok"
     },
     {
@@ -8765,8 +8833,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-26T18:18:10+00:00",
-      "item_count": 10544,
+      "last_crawl": "2026-12-26T19:49:28+00:00",
+      "item_count": 10540,
       "status": "ok"
     },
     {
@@ -8778,8 +8846,8 @@
     }
   ],
   "stats": {
-    "total_products": 32403,
-    "total_deals": 258,
+    "total_products": 32396,
+    "total_deals": 260,
     "avg_discount": 23.1
   }
 }
