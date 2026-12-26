@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:49:34.656430+00:00",
+  "updated_at": "2026-12-26T22:17:25.002975+00:00",
   "deals": [
     {
       "product": {
@@ -6565,40 +6565,6 @@
     {
       "product": {
         "shop": "shopkz",
-        "sku": "1694360",
-        "title": "Чайник Gorenje K17BKS, Black",
-        "price": 12400,
-        "old_price": 15990,
-        "url": "https://shop.kz/offer/chaynik-gorenje-k17bks-black/",
-        "brand": "Gorenje",
-        "category": "Чайники, термопоты",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 22,
-        "image": "https://static.shop.kz/upload/iblock/73f/qne7vbu3qs7iilpryrxrqi2pv2qiaij5/186418o200.jpg",
-        "mpn": "K17BKS",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 124,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 22,
-      "fair_discount": 22.5,
-      "base_price": 15990,
-      "pump_price": null,
-      "value_score": 62,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.5
-    },
-    {
-      "product": {
-        "shop": "shopkz",
         "sku": "484064",
         "title": "Фен Panasonic EH-NA65-K865",
         "price": 81690,
@@ -7699,74 +7665,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1696682",
-        "title": "Тостер Gorenje T850DPB, Black",
-        "price": 15990,
-        "old_price": 19990,
-        "url": "https://shop.kz/offer/toster-gorenje-t850dpb-black/",
-        "brand": "Gorenje",
-        "category": "Тостеры, гриль",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://static.shop.kz/upload/iblock/528/hcsbs7zfegcdx788kj6gduglzgl247pn/187146S200.jpg",
-        "mpn": "T850DPB",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 160,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 15.8,
-      "base_price": 18990,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 4.2
-    },
-    {
-      "product": {
-        "shop": "shopkz",
-        "sku": "1709768",
-        "title": "Тостер Gorenje T850DPW, White",
-        "price": 15990,
-        "old_price": 19990,
-        "url": "https://shop.kz/offer/toster-gorenje-t850dpw-white/",
-        "brand": "Gorenje",
-        "category": "Тостеры, гриль",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 20,
-        "image": "https://static.shop.kz/upload/iblock/09e/2k5snd6gyykslixj4ivpmtt236kxun6c/192180o1.jpg",
-        "mpn": "T850DPW",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 160,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 15.8,
-      "base_price": 18990,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 4.2
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "303170",
         "title": "Кофемашина Delonghi ECAM-220.50.BG-1",
@@ -8812,8 +8710,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-26T19:49:28+00:00",
-      "item_count": 2683,
+      "last_crawl": "2026-12-26T22:17:18+00:00",
+      "item_count": 2688,
       "status": "ok"
     },
     {
@@ -8833,8 +8731,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-26T19:49:28+00:00",
-      "item_count": 10540,
+      "last_crawl": "2026-12-26T22:17:18+00:00",
+      "item_count": 10542,
       "status": "ok"
     },
     {
@@ -8846,8 +8744,8 @@
     }
   ],
   "stats": {
-    "total_products": 32396,
-    "total_deals": 260,
-    "avg_discount": 23.1
+    "total_products": 32403,
+    "total_deals": 257,
+    "avg_discount": 23.6
   }
 }
