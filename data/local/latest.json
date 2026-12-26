@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:23:26.599399+00:00",
+  "updated_at": "2026-12-26T11:22:22.884973+00:00",
   "deals": [
     {
       "product": {
@@ -618,6 +618,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 70.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200000770",
+        "title": "Вертикальный пылесос Tefal X-Force Flex 15.60 Pro TY99F1WO",
+        "price": 159990,
+        "old_price": 524990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-tefal-x-force-flex-15dot60-pro-ty99f1wo/",
+        "brand": "Tefal",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 70,
+        "image": "https://pi.mdev.kz/24fab8b6-6e78-468c-b036-c16a1a38d280?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 70,
+      "fair_discount": 27.3,
+      "base_price": 219990,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 42.7
     },
     {
       "product": {
@@ -1716,41 +1751,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "17200018129",
-        "title": "Телевизор Samsung OLED QE83S90FAEXCE",
-        "price": 1599990,
-        "old_price": 4239990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe83s90faexce/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/9d1d0dc9-1333-4f02-888d-68f24b5ca6d6?w=400",
-        "mpn": null,
-        "rating": 4.9,
-        "reviews_count": 14,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 20.0,
-      "base_price": 1999990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1456435",
         "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
@@ -2654,6 +2654,40 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200023702",
+        "title": "Кухонный комбайн KENWOOD FDP23.140GY",
+        "price": 27090,
+        "old_price": 56990,
+        "url": "https://www.mechta.kz/product/kuhonnyy-kombayn-kenwood-fdp23dot140gy/",
+        "brand": "Kenwood",
+        "category": "Кухонные комбайны",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 52,
+        "image": "https://pi.mdev.kz/b18f5daf-d846-42ab-bb29-e5c1bd109b07?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 52,
+      "fair_discount": 9.7,
+      "base_price": 29990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1387520",
         "title": "Мышь беспроводная Logitech Signature M650 Wireless Mouse - GRAPHITE - BT - N/A - EMEA - M650 (M/N: MR0091 / CU0021)",
@@ -2823,21 +2857,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-26T09:22:47+00:00",
-      "item_count": 8086,
+      "last_crawl": "2026-12-26T11:22:02+00:00",
+      "item_count": 8083,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-26T09:22:47+00:00",
+      "last_crawl": "2026-12-26T11:22:02+00:00",
       "item_count": 2481,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10567,
-    "total_deals": 82,
+    "total_products": 10564,
+    "total_deals": 83,
     "avg_discount": 43.7
   }
 }
