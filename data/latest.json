@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:00:32.222776+00:00",
+  "updated_at": "2026-12-26T01:02:24.362128+00:00",
   "deals": [
     {
       "product": {
@@ -6495,40 +6495,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1694354",
-        "title": "Чайник Gorenje K15DWW, White",
-        "price": 13290,
-        "old_price": 16990,
-        "url": "https://shop.kz/offer/chaynik-gorenje-k15dww-white/",
-        "brand": "Gorenje",
-        "category": "Чайники, термопоты",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 22,
-        "image": "https://static.shop.kz/upload/iblock/38f/xor6d0l6iofe71pn2npu3j2o2plsnvki/186420o200.jpg",
-        "mpn": "K15DWW",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 133,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 22,
-      "fair_discount": 21.4,
-      "base_price": 16900,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.6
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "286824",
         "title": "Внутренний SSD M.2 2280 500G Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/500G]",
@@ -8504,8 +8470,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-25T23:00:24+00:00",
-      "item_count": 2707,
+      "last_crawl": "2026-12-26T01:02:18+00:00",
+      "item_count": 2706,
       "status": "ok"
     },
     {
@@ -8525,8 +8491,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-25T23:00:24+00:00",
-      "item_count": 10590,
+      "last_crawl": "2026-12-26T01:02:18+00:00",
+      "item_count": 10589,
       "status": "ok"
     },
     {
@@ -8538,8 +8504,8 @@
     }
   ],
   "stats": {
-    "total_products": 32470,
-    "total_deals": 251,
-    "avg_discount": 22.7
+    "total_products": 32468,
+    "total_deals": 250,
+    "avg_discount": 22.9
   }
 }
