@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:19:57.141000+00:00",
+  "updated_at": "2026-12-27T14:19:57.594697+00:00",
   "deals": [
     {
       "product": {
@@ -4402,40 +4402,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "137622",
-        "title": "Графический планшет Huion Inspiroy H430P",
-        "price": 17990,
-        "old_price": 36990,
-        "url": "https://www.technodom.kz/p/graficheskiy-planshet-huion-inspiroy-h430p-137622",
-        "brand": "Huion",
-        "category": "Смартфоны и гаджеты",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 51,
-        "image": "https://api.technodom.kz/f3/api/v1/images/12494515175454.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": 899,
-        "installment_months": null,
-        "first_seen": "2026-11-15T17:32:16+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 51,
-      "fair_discount": 0.0,
-      "base_price": 17990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 51.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "251123",
         "title": "Тепловая пушка BALLU BHP-P2-5 Prorab2",
         "price": 36990,
@@ -5049,6 +5015,40 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "1728533",
+        "title": "Сэндвичница Moulinex SM154135, Silver (SN:5a0fb250-abe0-4f50-8dad-95272900d013)",
+        "price": 13990,
+        "old_price": 27990,
+        "url": "https://shop.kz/offer/sendvichnitsa-moulinex-sm154135-silver-sn-5a0fb250-abe0-4f50-8dad-95272900d013/",
+        "brand": "Moulinex",
+        "category": "Тостеры, гриль",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://static.shop.kz/upload/iblock/07a/0uzqmvyk0fahze57ax2vbdsrotj723i2/110954d1.jpg",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 140,
+        "installment_months": null,
+        "first_seen": "2026-10-23T13:49:06+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": 0.0,
+      "base_price": 13990,
+      "pump_price": null,
+      "value_score": 30,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 50.0
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "274301",
         "title": "Кронштейн для ТВ 37\"-70\" наклонно -поворотный, ONKRON, макс 36, (M5-B)",
@@ -5287,41 +5287,6 @@
         "Честная скидка"
       ],
       "inflated_gap": -37.8
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "48035",
-        "title": "Триммер для бороды Braun BT5560 BLKMAT",
-        "price": 37990,
-        "old_price": 66290,
-        "url": "https://evrika.com/catalog/trimmer-braun-bt5560-blkmat/p48035",
-        "brand": "Braun",
-        "category": "Машинки для стрижки и триммеры",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 43,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/YvbInz26dMXA4uqISkMN0v1H7wFlJTqwEEqiB0KW.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-03T20:14:33+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 43,
-      "fair_discount": 42.7,
-      "base_price": 66290,
-      "pump_price": null,
-      "value_score": 96,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -8456,8 +8421,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-27T12:19:49+00:00",
-      "item_count": 2668,
+      "last_crawl": "2026-12-27T14:19:50+00:00",
+      "item_count": 2662,
       "status": "ok"
     },
     {
@@ -8477,8 +8442,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-27T12:19:49+00:00",
-      "item_count": 10511,
+      "last_crawl": "2026-12-27T14:19:50+00:00",
+      "item_count": 10508,
       "status": "ok"
     },
     {
@@ -8490,8 +8455,8 @@
     }
   ],
   "stats": {
-    "total_products": 32352,
-    "total_deals": 250,
-    "avg_discount": 21.2
+    "total_products": 32343,
+    "total_deals": 249,
+    "avg_discount": 20.8
   }
 }
