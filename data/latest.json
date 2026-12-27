@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:32:04.983278+00:00",
+  "updated_at": "2026-12-27T07:29:00.117465+00:00",
   "deals": [
     {
       "product": {
@@ -6284,6 +6284,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "302208",
+        "title": "Набор насадок Kenwood MAX-980 3 Шт-1",
+        "price": 104990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/nabor-nasadok-kenwood-max-980-3-sht-1-302208",
+        "brand": "Kenwood",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/302208_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 5249,
+        "installment_months": 24,
+        "first_seen": "2026-11-11T09:48:28+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 22.2,
+      "base_price": 134990,
+      "pump_price": null,
+      "value_score": 62,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "655611",
         "title": "Ноутбук Asus Vivobook 15 / 90NB1AT1-M008P0 / R582SUW11P",
@@ -8360,8 +8394,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-27T06:31:56+00:00",
-      "item_count": 2680,
+      "last_crawl": "2026-12-27T07:28:55+00:00",
+      "item_count": 2677,
       "status": "ok"
     },
     {
@@ -8381,8 +8415,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-27T06:31:56+00:00",
-      "item_count": 10539,
+      "last_crawl": "2026-12-27T07:28:55+00:00",
+      "item_count": 10535,
       "status": "ok"
     },
     {
@@ -8394,8 +8428,8 @@
     }
   ],
   "stats": {
-    "total_products": 32392,
-    "total_deals": 247,
+    "total_products": 32385,
+    "total_deals": 248,
     "avg_discount": 22.1
   }
 }
