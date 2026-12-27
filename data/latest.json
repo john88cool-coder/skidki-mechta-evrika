@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:45:55.950952+00:00",
+  "updated_at": "2026-12-27T22:17:04.560846+00:00",
   "deals": [
     {
       "product": {
@@ -4442,6 +4442,40 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "296620",
+        "title": "Компьютер NEO Game A10 (Ci5-13400F/RTX 5060 8GB/32 GB/SSD 1TB/H610M/MSI MAG FORGE M100A)",
+        "price": 635990,
+        "old_price": 1319990,
+        "url": "https://www.technodom.kz/p/kompyuter-neo-game-a10-ci5-13400frtx-5060-8gb32-gbssd-1tbh610mmsi-mag-forge-m100a-296620",
+        "brand": "Neo",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 52,
+        "image": "https://api.technodom.kz/f3/api/v1/images/296620_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": 31799,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 0.0,
+      "base_price": 635990,
+      "pump_price": null,
+      "value_score": 25,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "233330",
         "title": "Насадка овощерезка WMF 416960771",
         "price": 45990,
@@ -5022,38 +5056,39 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "45067",
-        "title": "Смартфон Samsung Galaxy A17 128GB Black (SM-A175FZKCSKZ)",
-        "price": 69990,
-        "old_price": 139990,
-        "url": "https://evrika.com/catalog/smartfon-samsung-galaxy-a17-128gb-black-sm-a175fzkcskz/p45067",
-        "brand": "Samsung",
-        "category": "Смартфоны",
-        "group": "phones",
+        "shop": "sulpak",
+        "sku": "658543",
+        "title": "Стиральная машина LG F4X7EB5W",
+        "price": 499990,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/stiralniye-mashiniy-lg-f4x7eb5w",
+        "brand": "LG",
+        "category": "stiralniye_mashiniy",
+        "group": "home",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/4JA8TscCxqjeoeJ2TVUx3o9fENRc7yRpVZPIT5Ru.jpg.webp",
-        "mpn": "SM-A175FZKCSKZ",
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_8_1943_0_1_hrDHiP_160.webp",
+        "mpn": null,
         "rating": null,
-        "reviews_count": null,
+        "reviews_count": 0,
         "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-11-25T15:24:01+00:00"
+        "first_seen": "2026-12-03T07:50:54+00:00"
       },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 69990,
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 50.0,
+      "base_price": 999990,
       "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
+      "value_score": 100,
+      "is_pick": true,
       "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
       ],
-      "inflated_gap": 50.0
+      "inflated_gap": null
     },
     {
       "product": {
@@ -6054,7 +6089,7 @@
       "fair_discount": 26.6,
       "base_price": 26990,
       "pump_price": null,
-      "value_score": 65,
+      "value_score": 62,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6444,6 +6479,41 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "651377",
+        "title": "Смартфон Huawei Nova 15 Pro 12GB/256GB Purple",
+        "price": 199390,
+        "old_price": 329890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-15-pro-12gb256gb-purple",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 40,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_12157_0_1_AHydRm_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 9,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 40,
+      "fair_discount": 23.3,
+      "base_price": 259881,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 16.7
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "652381",
         "title": "Утюг Braun FI7215VI",
         "price": 39990,
@@ -6570,7 +6640,7 @@
       "fair_discount": 22.2,
       "base_price": 104990,
       "pump_price": null,
-      "value_score": 63,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6852,74 +6922,6 @@
         "Честная скидка"
       ],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "654985",
-        "title": "Смартфон Huawei Nova 16s 12/512GB Breathing Crystal",
-        "price": 202690,
-        "old_price": 399890,
-        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-16s-12512gb-breathing-crystal",
-        "brand": "HUAWEI",
-        "category": "smartfoniy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 49,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_13027_0_1_YUSAqk_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 6,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-28T14:22:21+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 49,
-      "fair_discount": 20.5,
-      "base_price": 254890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.3
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "654987",
-        "title": "Смартфон Huawei Nova 16s 12/512GB Starry Black",
-        "price": 202690,
-        "old_price": 399890,
-        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-16s-12512gb-starry-black",
-        "brand": "HUAWEI",
-        "category": "smartfoniy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 49,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_13029_0_1_W7d32Z_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 5,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-28T14:22:21+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 49,
-      "fair_discount": 20.5,
-      "base_price": 254890,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 48.3
     },
     {
       "product": {
@@ -7593,6 +7595,38 @@
         "Рисованная?"
       ],
       "inflated_gap": 24.2
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "22029",
+        "title": "Соковыжималка Moulinex ZU600110 шнековая",
+        "price": 149990,
+        "old_price": 202990,
+        "url": "https://evrika.com/catalog/sokovyzhimalka-moulinex-zu600110-shnekovaya/p22029",
+        "brand": null,
+        "category": "Соковыжималки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 26,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/mFjxsgBAyU0IFSmeKzFhRt11qkWuUlKBive65qLW.jpeg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 26,
+      "fair_discount": 11.8,
+      "base_price": 169990,
+      "pump_price": null,
+      "value_score": 44,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 14.2
     },
     {
       "product": {
@@ -8441,7 +8475,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-27T19:45:48+00:00",
+      "last_crawl": "2026-12-27T22:16:54+00:00",
       "item_count": 2668,
       "status": "ok"
     },
@@ -8462,8 +8496,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-27T19:45:48+00:00",
-      "item_count": 10494,
+      "last_crawl": "2026-12-27T22:16:54+00:00",
+      "item_count": 10499,
       "status": "ok"
     },
     {
@@ -8475,8 +8509,8 @@
     }
   ],
   "stats": {
-    "total_products": 32283,
-    "total_deals": 249,
+    "total_products": 32288,
+    "total_deals": 250,
     "avg_discount": 22.7
   }
 }
