@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:18:01.456031+00:00",
+  "updated_at": "2026-12-27T18:18:25.334011+00:00",
   "deals": [
     {
       "product": {
@@ -7579,38 +7579,6 @@
     {
       "product": {
         "shop": "evrika",
-        "sku": "22029",
-        "title": "Соковыжималка Moulinex ZU600110 шнековая",
-        "price": 149990,
-        "old_price": 202990,
-        "url": "https://evrika.com/catalog/sokovyzhimalka-moulinex-zu600110-shnekovaya/p22029",
-        "brand": null,
-        "category": "Соковыжималки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 26,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/mFjxsgBAyU0IFSmeKzFhRt11qkWuUlKBive65qLW.jpeg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 26,
-      "fair_discount": 11.8,
-      "base_price": 169990,
-      "pump_price": null,
-      "value_score": 44,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 14.2
-    },
-    {
-      "product": {
-        "shop": "evrika",
         "sku": "22013",
         "title": "Соковыжималка Moulinex ZU420E10 шнековая",
         "price": 120990,
@@ -7676,6 +7644,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 15.9
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "25145",
+        "title": "Мультиварка-скороварка Tefal Turbo Cuisine CY753832",
+        "price": 122990,
+        "old_price": 182990,
+        "url": "https://evrika.com/catalog/multivarka-tefal-cy753832/p25145",
+        "brand": "Tefal",
+        "category": "Мультиварки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 33,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/ZqO6NqZ2cDZQUnErHSL7UZKgQ5Uq2uBdSO5e5QqK.png.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 33,
+      "fair_discount": 10.9,
+      "base_price": 137990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 31.3
     },
     {
       "product": {
@@ -8421,8 +8423,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-27T16:17:54+00:00",
-      "item_count": 2662,
+      "last_crawl": "2026-12-27T18:18:16+00:00",
+      "item_count": 2671,
       "status": "ok"
     },
     {
@@ -8442,8 +8444,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-27T16:17:54+00:00",
-      "item_count": 10501,
+      "last_crawl": "2026-12-27T18:18:16+00:00",
+      "item_count": 10494,
       "status": "ok"
     },
     {
@@ -8455,8 +8457,8 @@
     }
   ],
   "stats": {
-    "total_products": 32336,
+    "total_products": 32338,
     "total_deals": 249,
-    "avg_discount": 20.8
+    "avg_discount": 21.2
   }
 }
