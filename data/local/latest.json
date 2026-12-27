@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:33:49.245761+00:00",
+  "updated_at": "2026-12-27T03:30:07.458033+00:00",
   "deals": [
     {
       "product": {
@@ -2521,6 +2521,38 @@
     },
     {
       "product": {
+        "shop": "alser",
+        "sku": "1412320",
+        "title": "Мышка беспроводная Logitech M240 Bluetooth Silent Off White (910-007120)",
+        "price": 13890,
+        "old_price": 16290,
+        "url": "https://alser.kz/p/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 15,
+        "image": "https://s3s.alser.kz/uploads/products/ymoeofWbp/myska-besprovodnaa-logitech-m240-bluetooth-silent-off-white-910-007119-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 15,
+      "fair_discount": 14.7,
+      "base_price": 16290,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 0.3
+    },
+    {
+      "product": {
         "shop": "mechta",
         "sku": "12000071686",
         "title": "Плойка PHILIPS BHB 876/00",
@@ -2894,21 +2926,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-26T21:20:41+00:00",
-      "item_count": 8071,
+      "last_crawl": "2026-12-27T03:29:26+00:00",
+      "item_count": 8077,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-26T21:20:41+00:00",
-      "item_count": 2478,
+      "last_crawl": "2026-12-27T03:29:26+00:00",
+      "item_count": 2477,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10549,
-    "total_deals": 84,
-    "avg_discount": 44.4
+    "total_products": 10554,
+    "total_deals": 85,
+    "avg_discount": 44.0
   }
 }
