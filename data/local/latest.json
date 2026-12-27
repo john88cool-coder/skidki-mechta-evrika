@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:21:49.841463+00:00",
+  "updated_at": "2026-12-27T17:21:59.282735+00:00",
   "deals": [
     {
       "product": {
@@ -1754,6 +1754,40 @@
     {
       "product": {
         "shop": "alser",
+        "sku": "1456435",
+        "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
+        "price": 119990,
+        "old_price": 148990,
+        "url": "https://alser.kz/p/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima",
+        "brand": "Dreame",
+        "category": "Стайлеры, электрощипцы и плойки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 19,
+        "image": "https://s3s.alser.kz/uploads/products/stajlery/bxOAjCXNM/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-22T17:21:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 19,
+      "fair_discount": 0.0,
+      "base_price": 119990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.0
+    },
+    {
+      "product": {
+        "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
         "price": 199990,
@@ -2147,7 +2181,7 @@
         "category": "Электрические зубные щетки",
         "group": "beauty",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": null,
         "discount_pct": 57,
         "image": "https://pi.mdev.kz/51b98f8b-7c97-11eb-a23a-005056b6dbd7?w=400",
         "mpn": null,
@@ -2162,7 +2196,7 @@
       "fair_discount": 25.0,
       "base_price": 199990,
       "pump_price": null,
-      "value_score": 67,
+      "value_score": 73,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -2897,21 +2931,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-27T15:21:30+00:00",
-      "item_count": 8042,
+      "last_crawl": "2026-12-27T17:21:24+00:00",
+      "item_count": 8039,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-27T15:21:30+00:00",
+      "last_crawl": "2026-12-27T17:21:24+00:00",
       "item_count": 2477,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10519,
-    "total_deals": 84,
+    "total_products": 10516,
+    "total_deals": 85,
     "avg_discount": 43.7
   }
 }
