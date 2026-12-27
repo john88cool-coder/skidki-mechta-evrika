@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:21:02.807835+00:00",
+  "updated_at": "2026-12-27T12:19:57.141000+00:00",
   "deals": [
     {
       "product": {
@@ -7547,6 +7547,38 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "303164",
+        "title": "Кофемашина Delonghi EXAM-440.55.W-1",
+        "price": 419290,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/kofemashina-delonghi-exam-440-55-w-1-303164",
+        "brand": "Delonghi",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/304954_1r.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 20964,
+        "installment_months": 24,
+        "first_seen": "2026-11-10T13:01:06+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 12.6,
+      "base_price": 479990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "evrika",
         "sku": "26559",
         "title": "Мультиварка Tefal RK812832",
@@ -7851,6 +7883,38 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "303172",
+        "title": "Кофемашина Delonghi ECAM-320.70.TB-1",
+        "price": 336790,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-320-70-tb-1-303172",
+        "brand": "Delonghi",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/303172_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 16839,
+        "installment_months": 24,
+        "first_seen": "2026-11-10T13:01:06+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 10.2,
+      "base_price": 374990,
+      "pump_price": null,
+      "value_score": 48,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "301146",
         "title": "Кронштейн настольный для 1 монитора North Bayou F5 32\"-60\" 5-20кг VESA 100 Black [F5 Black]",
         "price": 52990,
@@ -7981,28 +8045,28 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "303164",
-        "title": "Кофемашина Delonghi EXAM-440.55.W-1",
-        "price": 433190,
+        "sku": "303166",
+        "title": "Кофемашина Delonghi EXAM-440.55.G-1",
+        "price": 432390,
         "old_price": null,
-        "url": "https://www.technodom.kz/p/kofemashina-delonghi-exam-440-55-w-1-303164",
+        "url": "https://www.technodom.kz/p/kofemashina-delonghi-exam-440-55-g-1-303166",
         "brand": "Delonghi",
         "category": "Техника для кухни",
         "group": "kitchen",
         "in_stock": true,
         "stock_note": null,
         "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/304954_1r.webp",
+        "image": "https://api.technodom.kz/f3/api/v1/images/303166_1.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "bonus": 21659,
+        "bonus": 21619,
         "installment_months": 24,
         "first_seen": "2026-11-10T13:01:06+00:00"
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 9.8,
+      "fair_discount": 9.9,
       "base_price": 479990,
       "pump_price": null,
       "value_score": 48,
@@ -8392,8 +8456,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-27T10:20:52+00:00",
-      "item_count": 2670,
+      "last_crawl": "2026-12-27T12:19:49+00:00",
+      "item_count": 2668,
       "status": "ok"
     },
     {
@@ -8413,8 +8477,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-27T10:20:52+00:00",
-      "item_count": 10524,
+      "last_crawl": "2026-12-27T12:19:49+00:00",
+      "item_count": 10511,
       "status": "ok"
     },
     {
@@ -8426,8 +8490,8 @@
     }
   ],
   "stats": {
-    "total_products": 32367,
-    "total_deals": 248,
-    "avg_discount": 21.9
+    "total_products": 32352,
+    "total_deals": 250,
+    "avg_discount": 21.2
   }
 }
