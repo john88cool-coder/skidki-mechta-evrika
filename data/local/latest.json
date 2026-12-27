@@ -1,74 +1,6 @@
 {
-  "updated_at": "2026-12-27T19:22:58.953988+00:00",
+  "updated_at": "2026-12-27T21:20:34.330114+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018269",
-        "title": "Насадка TEFAL Набор аксессуаров XF652038",
-        "price": 17990,
-        "old_price": 89990,
-        "url": "https://www.mechta.kz/product/nasadka-tefal-nabor-aksessuarov-xf652038/",
-        "brand": "Tefal",
-        "category": "Насадки для кухонных машин",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 80,
-        "image": "https://pi.mdev.kz/a09a79ca-5035-43b2-a483-e5ac14726d9b?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-06T09:22:48+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 80,
-      "fair_discount": 71.0,
-      "base_price": 61990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 9.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018268",
-        "title": "Насадка TEFAL Набор аксессуаров XF651038",
-        "price": 15990,
-        "old_price": 78990,
-        "url": "https://www.mechta.kz/product/nasadka-tefal-nabor-aksessuarov-xf651038/",
-        "brand": "Tefal",
-        "category": "Насадки для кухонных машин",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 80,
-        "image": "https://pi.mdev.kz/1e13e968-e895-4281-a833-b570751384cf?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-06T09:22:48+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 80,
-      "fair_discount": 71.4,
-      "base_price": 55990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 8.6
-    },
     {
       "product": {
         "shop": "alser",
@@ -140,6 +72,74 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200018269",
+        "title": "Насадка TEFAL Набор аксессуаров XF652038",
+        "price": 17990,
+        "old_price": 89990,
+        "url": "https://www.mechta.kz/product/nasadka-tefal-nabor-aksessuarov-xf652038/",
+        "brand": "Tefal",
+        "category": "Насадки для кухонных машин",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 80,
+        "image": "https://pi.mdev.kz/a09a79ca-5035-43b2-a483-e5ac14726d9b?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-06T09:22:48+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 80,
+      "fair_discount": 0.0,
+      "base_price": 17990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 80.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200018268",
+        "title": "Насадка TEFAL Набор аксессуаров XF651038",
+        "price": 15990,
+        "old_price": 78990,
+        "url": "https://www.mechta.kz/product/nasadka-tefal-nabor-aksessuarov-xf651038/",
+        "brand": "Tefal",
+        "category": "Насадки для кухонных машин",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 80,
+        "image": "https://pi.mdev.kz/1e13e968-e895-4281-a833-b570751384cf?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-06T09:22:48+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 80,
+      "fair_discount": 0.0,
+      "base_price": 15990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 80.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200011819",
         "title": "Телевизор Samsung QLED QE65QN900DUXCE 8K SMART",
         "price": 599990,
@@ -161,18 +161,16 @@
       },
       "signal": "deal",
       "drop_pct": 80,
-      "fair_discount": 40.0,
-      "base_price": 999990,
+      "fair_discount": 0.0,
+      "base_price": 599990,
       "pump_price": null,
-      "value_score": 92,
-      "is_pick": true,
+      "value_score": 39,
+      "is_pick": false,
       "badges": [
-        "Выбор ИС",
-        "Честная скидка",
         "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 40.0
+      "inflated_gap": 80.0
     },
     {
       "product": {
@@ -198,8 +196,8 @@
       },
       "signal": "deal",
       "drop_pct": 78,
-      "fair_discount": 35.3,
-      "base_price": 1699990,
+      "fair_discount": 0.0,
+      "base_price": 1099990,
       "pump_price": null,
       "value_score": 39,
       "is_pick": false,
@@ -549,41 +547,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 70.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200000770",
-        "title": "Вертикальный пылесос Tefal X-Force Flex 15.60 Pro TY99F1WO",
-        "price": 159990,
-        "old_price": 524990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-tefal-x-force-flex-15dot60-pro-ty99f1wo/",
-        "brand": "Tefal",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 70,
-        "image": "https://pi.mdev.kz/24fab8b6-6e78-468c-b036-c16a1a38d280?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": 27.3,
-      "base_price": 219990,
-      "pump_price": null,
-      "value_score": 77,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 42.7
     },
     {
       "product": {
@@ -1753,6 +1716,40 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200001281",
+        "title": "Настольный гриль POLARIS PGP 3002DP Optimal Temp",
+        "price": 72290,
+        "old_price": 189990,
+        "url": "https://www.mechta.kz/product/nastolnyy-gril-polaris-pgp-3002dp-optimal-temp/",
+        "brand": "Polaris",
+        "category": "Электрогрили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/7957a1fc-185f-11ed-a24a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 72290,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1456435",
         "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
@@ -1927,42 +1924,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011794",
-        "title": "Телевизор LG OLED97G4RLA",
-        "price": 9999990,
-        "old_price": 17999990,
-        "url": "https://www.mechta.kz/product/televizor-lg-oled97g4rla/",
-        "brand": "LG",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 44,
-        "image": "https://pi.mdev.kz/df8ebfec-4975-11ef-a267-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 44.4,
-      "base_price": 17999990,
-      "pump_price": null,
-      "value_score": 94,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000004636",
         "title": "Фен PHILIPS BHD 308/10",
         "price": 11990,
@@ -2028,42 +1989,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 16.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200009274",
-        "title": "Вертикальный пылесос Samsung JET 75B Complete (VS20B75ACR5/EV)",
-        "price": 159990,
-        "old_price": 259990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-samsung-jet-75b-complete-vs20b75acr5ev/",
-        "brand": "Samsung",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 38,
-        "image": "https://pi.mdev.kz/083bb645-9a34-11ee-a264-005056b6dbd7?w=400",
-        "mpn": "VS20B75ACR5/EV",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 38.5,
-      "base_price": 259990,
-      "pump_price": null,
-      "value_score": 97,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": -0.5
     },
     {
       "product": {
@@ -2627,40 +2552,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200027200",
-        "title": "Смарт-часы HUAWEI GT 6 (41mm) цвет коричневый, (KSU-B19)",
-        "price": 86990,
-        "old_price": 154990,
-        "url": "https://www.mechta.kz/product/smart-chasy-huawei-gt-6-41mm-cvet-korichnevyy-ksu-b19/",
-        "brand": "Huawei",
-        "category": "Смарт-часы",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 44,
-        "image": "https://pi.mdev.kz/141f1eb6-4ca6-47f4-a493-87d864789750?w=400",
-        "mpn": "KSU-B19",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-08T07:22:31+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 13.0,
-      "base_price": 99990,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 31.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200014517",
         "title": "Электрическая зубная щетка PHILIPS HX 9992/11",
         "price": 179990,
@@ -2931,21 +2822,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-27T19:22:28+00:00",
-      "item_count": 8039,
+      "last_crawl": "2026-12-27T21:20:22+00:00",
+      "item_count": 8043,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-27T19:22:28+00:00",
+      "last_crawl": "2026-12-27T21:20:22+00:00",
       "item_count": 2477,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10516,
-    "total_deals": 85,
-    "avg_discount": 43.7
+    "total_products": 10520,
+    "total_deals": 82,
+    "avg_discount": 27.3
   }
 }
