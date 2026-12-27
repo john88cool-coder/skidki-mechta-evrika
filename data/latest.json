@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:29:00.117465+00:00",
+  "updated_at": "2026-12-27T10:21:02.807835+00:00",
   "deals": [
     {
       "product": {
@@ -6182,40 +6182,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "922938",
-        "title": "Обогреватель SVC OH-2500-11",
-        "price": 28499,
-        "old_price": 33990,
-        "url": "https://shop.kz/offer/obogrevatel-svc-oh-2500-11/",
-        "brand": "SVC",
-        "category": "Обогреватели",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 16,
-        "image": "https://static.shop.kz/upload/iblock/f60/149042_1.jpg",
-        "mpn": "OH-2500-11",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 285,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 16,
-      "fair_discount": 23.0,
-      "base_price": 36990,
-      "pump_price": null,
-      "value_score": 37,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 1.0
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "625862",
         "title": "Машинка для стрижки волос Wahl Baldfader 20107.0460",
@@ -6363,7 +6329,7 @@
         "category": "Техника для кухни",
         "group": "kitchen",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "на витрине",
         "discount_pct": null,
         "image": "https://api.technodom.kz/f3/api/v1/images/305057_1.webp",
         "mpn": null,
@@ -6378,7 +6344,7 @@
       "fair_discount": 21.7,
       "base_price": 114990,
       "pump_price": null,
-      "value_score": 67,
+      "value_score": 61,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7750,6 +7716,38 @@
     },
     {
       "product": {
+        "shop": "shopkz",
+        "sku": "922938",
+        "title": "Обогреватель SVC OH-2500-11",
+        "price": 28499,
+        "old_price": 33990,
+        "url": "https://shop.kz/offer/obogrevatel-svc-oh-2500-11/",
+        "brand": "SVC",
+        "category": "Обогреватели",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 16,
+        "image": "https://static.shop.kz/upload/iblock/f60/149042_1.jpg",
+        "mpn": "OH-2500-11",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 285,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 16,
+      "fair_discount": 10.9,
+      "base_price": 31990,
+      "pump_price": null,
+      "value_score": 24,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 13.1
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "57712",
         "title": "Внутренний SSD 2.5\" 7мм 480GB Kingston A400, SATA-III TLC (SA400S37/480G)",
@@ -8394,8 +8392,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-27T07:28:55+00:00",
-      "item_count": 2677,
+      "last_crawl": "2026-12-27T10:20:52+00:00",
+      "item_count": 2670,
       "status": "ok"
     },
     {
@@ -8415,8 +8413,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-27T07:28:55+00:00",
-      "item_count": 10535,
+      "last_crawl": "2026-12-27T10:20:52+00:00",
+      "item_count": 10524,
       "status": "ok"
     },
     {
@@ -8428,8 +8426,8 @@
     }
   ],
   "stats": {
-    "total_products": 32385,
+    "total_products": 32367,
     "total_deals": 248,
-    "avg_discount": 22.1
+    "avg_discount": 21.9
   }
 }
