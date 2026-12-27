@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:20:34.330114+00:00",
+  "updated_at": "2026-12-27T23:20:43.403827+00:00",
   "deals": [
     {
       "product": {
@@ -547,6 +547,42 @@
         "Рисованная?"
       ],
       "inflated_gap": 70.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011818",
+        "title": "Телевизор Samsung OLED QE55S95DAUXCE",
+        "price": 399990,
+        "old_price": 1299990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe55s95dauxce/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 69,
+        "image": "https://pi.mdev.kz/873ad8e2-133a-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 69,
+      "fair_discount": 27.3,
+      "base_price": 549990,
+      "pump_price": null,
+      "value_score": 75,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 41.7
     },
     {
       "product": {
@@ -1716,40 +1752,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "17200001281",
-        "title": "Настольный гриль POLARIS PGP 3002DP Optimal Temp",
-        "price": 72290,
-        "old_price": 189990,
-        "url": "https://www.mechta.kz/product/nastolnyy-gril-polaris-pgp-3002dp-optimal-temp/",
-        "brand": "Polaris",
-        "category": "Электрогрили",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 62,
-        "image": "https://pi.mdev.kz/7957a1fc-185f-11ed-a24a-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 62,
-      "fair_discount": 0.0,
-      "base_price": 72290,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 62.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1456435",
         "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
@@ -2822,20 +2824,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-27T21:20:22+00:00",
-      "item_count": 8043,
+      "last_crawl": "2026-12-27T23:20:13+00:00",
+      "item_count": 8046,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-27T21:20:22+00:00",
+      "last_crawl": "2026-12-27T23:20:13+00:00",
       "item_count": 2477,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10520,
+    "total_products": 10523,
     "total_deals": 82,
     "avg_discount": 27.3
   }
