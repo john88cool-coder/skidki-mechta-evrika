@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-28T14:20:28.243458+00:00",
+  "updated_at": "2026-12-28T17:19:39.764026+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "281025",
+        "title": "Кухонная машина Tefal Bake Partner QB-525838",
+        "price": 99990,
+        "old_price": 321990,
+        "url": "https://www.technodom.kz/p/kuhonnaya-mashina-tefal-bake-partner-qb-525838",
+        "brand": "Tefal",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 69,
+        "image": "https://api.technodom.kz/f3/api/v1/images/281025_1a.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 4999,
+        "installment_months": null,
+        "first_seen": "2026-11-02T16:29:23+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 69,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
     {
       "product": {
         "shop": "sulpak",
@@ -70,6 +102,38 @@
         "Честная скидка"
       ],
       "inflated_gap": 7.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "62081",
+        "title": "Хлебопечь Moulinex Pain&Delices OW-240E30",
+        "price": 75990,
+        "old_price": 152990,
+        "url": "https://www.technodom.kz/p/hlebopec-moulinex-ow-e-62081",
+        "brand": "Moulinex",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://api.technodom.kz/f3/api/v1/images/62081_1a.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": 3799,
+        "installment_months": null,
+        "first_seen": "2026-12-28T17:19:32+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -2125,7 +2189,7 @@
         "category": "Техника для кухни",
         "group": "kitchen",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 58,
         "image": "https://api.technodom.kz/f3/api/v1/images/mikser_moulinex_hm_464110_260969_01.webp",
         "mpn": null,
@@ -2140,7 +2204,7 @@
       "fair_discount": 0.0,
       "base_price": 29990,
       "pump_price": null,
-      "value_score": 29,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4978,75 +5042,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "42883",
-        "title": "Пылесос с контейнером Tefal Swift Power Cyclonic TW2922EA",
-        "price": 45990,
-        "old_price": 91990,
-        "url": "https://evrika.com/catalog/pylesos-tefal-tw2922ea/p42883",
-        "brand": "Tefal",
-        "category": "Пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/kQWn71e9UbLRFrJvcXnPxGk1BSc369oefGGNKDcf.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 45990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "45067",
-        "title": "Смартфон Samsung Galaxy A17 128GB Black (SM-A175FZKCSKZ)",
-        "price": 69990,
-        "old_price": 139990,
-        "url": "https://evrika.com/catalog/smartfon-samsung-galaxy-a17-128gb-black-sm-a175fzkcskz/p45067",
-        "brand": "Samsung",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/4JA8TscCxqjeoeJ2TVUx3o9fENRc7yRpVZPIT5Ru.jpg.webp",
-        "mpn": "SM-A175FZKCSKZ",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-25T15:24:01+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "658543",
         "title": "Стиральная машина LG F4X7EB5W",
@@ -5145,41 +5140,6 @@
       "value_score": 90,
       "is_pick": false,
       "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000051906",
-        "title": "Гарнитура Thermaltake Argent H5 Stereo",
-        "price": 30117,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-83-4820",
-        "brand": "Thermaltake",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4820_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-12T01:38:55+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 45.2,
-      "base_price": 54990,
-      "pump_price": null,
-      "value_score": 86,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
         "Честная скидка"
       ],
       "inflated_gap": null
@@ -6947,6 +6907,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000025214",
+        "title": "Ручной пылесос Kitfort КТ-5274",
+        "price": 25590,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/piylesosiy-kitfort-24-1240",
+        "brand": "Kitfort",
+        "category": "piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_24_1240_0_2_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.6,
+      "base_price": 32235,
+      "pump_price": null,
+      "value_score": 55,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "289567",
         "title": "Планшет iPad Air 11 Wi-Fi 128GB Space Grey (MC9W4QA/A)",
@@ -7893,8 +7887,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-28T14:20:21+00:00",
-      "item_count": 2687,
+      "last_crawl": "2026-12-28T17:19:32+00:00",
+      "item_count": 2686,
       "status": "ok"
     },
     {
@@ -7914,8 +7908,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-28T14:20:21+00:00",
-      "item_count": 10494,
+      "last_crawl": "2026-12-28T17:19:32+00:00",
+      "item_count": 10501,
       "status": "ok"
     },
     {
@@ -7927,8 +7921,8 @@
     }
   ],
   "stats": {
-    "total_products": 32302,
+    "total_products": 32308,
     "total_deals": 233,
-    "avg_discount": 25.5
+    "avg_discount": 25.2
   }
 }
