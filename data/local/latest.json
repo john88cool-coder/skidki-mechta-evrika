@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:47:34.608873+00:00",
+  "updated_at": "2026-12-28T21:20:54.226290+00:00",
   "deals": [
     {
       "product": {
@@ -1960,41 +1960,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200024428",
-        "title": "Электрическая зубная щетка BRAUN D103.423.3H тип 3708 (Oral_B) Vitality Pro Black (комплект)",
-        "price": 37990,
-        "old_price": 69990,
-        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-braun-d103dot423dot3h-tip-3708-oral_b-vitality-pro-black-komplekt/",
-        "brand": "Braun",
-        "category": "Электрические зубные щетки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 46,
-        "image": "https://pi.mdev.kz/0752a900-2193-4a27-8dce-2b6f5dbe468e?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 46,
-      "fair_discount": 45.7,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 96,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000004636",
         "title": "Фен PHILIPS BHD 308/10",
         "price": 11990,
@@ -2134,19 +2099,19 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "30000003972",
-        "title": "WEB камера LOGITECH Webcam C922 Pro Stream Webcam EMEA L960-001088",
-        "price": 42990,
-        "old_price": 78490,
-        "url": "https://www.mechta.kz/product/web-kamera-logitech-webcam-c922-pro-stream-webcam-emea-l960-001088/",
-        "brand": "Logitech",
-        "category": "Веб-камеры",
-        "group": "computers",
+        "sku": "17200009274",
+        "title": "Вертикальный пылесос Samsung JET 75B Complete (VS20B75ACR5/EV)",
+        "price": 159990,
+        "old_price": 259990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-samsung-jet-75b-complete-vs20b75acr5ev/",
+        "brand": "Samsung",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 45,
-        "image": "https://pi.mdev.kz/121dca75-82fd-11eb-a23a-005056b6dbd7?w=400",
-        "mpn": null,
+        "discount_pct": 38,
+        "image": "https://pi.mdev.kz/083bb645-9a34-11ee-a264-005056b6dbd7?w=400",
+        "mpn": "VS20B75ACR5/EV",
         "rating": null,
         "reviews_count": 0,
         "bonus": null,
@@ -2154,17 +2119,18 @@
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "drop",
-      "drop_pct": 45,
-      "fair_discount": 39.4,
-      "base_price": 70990,
+      "drop_pct": 38,
+      "fair_discount": 38.5,
+      "base_price": 259990,
       "pump_price": null,
-      "value_score": 88,
+      "value_score": 97,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
-        "Честная скидка"
+        "Честная скидка",
+        "Топ-Бренд"
       ],
-      "inflated_gap": 5.6
+      "inflated_gap": -0.5
     },
     {
       "product": {
@@ -2374,41 +2340,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 28.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200025935",
-        "title": "Фен плойка PHILIPS BHA 530/00",
-        "price": 32990,
-        "old_price": 69990,
-        "url": "https://www.mechta.kz/product/fen-ployka-philips-bha-53000/",
-        "brand": "Philips",
-        "category": "Фены-щетки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 53,
-        "image": "https://pi.mdev.kz/6480c80f-c6b2-431c-aba2-1caa7e91c344?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-10-08T04:55:15+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 53,
-      "fair_discount": 23.3,
-      "base_price": 42990,
-      "pump_price": null,
-      "value_score": 70,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 29.7
     },
     {
       "product": {
@@ -3033,21 +2964,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-28T19:41:10+00:00",
-      "item_count": 8020,
+      "last_crawl": "2026-12-28T21:20:38+00:00",
+      "item_count": 8028,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-28T19:41:10+00:00",
-      "item_count": 2482,
+      "last_crawl": "2026-12-28T21:20:38+00:00",
+      "item_count": 2481,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10502,
-    "total_deals": 88,
-    "avg_discount": 44.7
+    "total_products": 10509,
+    "total_deals": 86,
+    "avg_discount": 43.7
   }
 }
