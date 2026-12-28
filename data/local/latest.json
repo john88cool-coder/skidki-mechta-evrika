@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:25:49.934479+00:00",
+  "updated_at": "2026-12-28T11:23:15.592609+00:00",
   "deals": [
     {
       "product": {
@@ -244,40 +244,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200004096",
-        "title": "Посудомоечная машина BEKO BDFS 15020 W",
-        "price": 74990,
-        "old_price": 254990,
-        "url": "https://www.mechta.kz/product/posudomoechnaya-mashina-beko-bdfs-15020-w/",
-        "brand": "Beko",
-        "category": "Посудомоечные машины",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 71,
-        "image": "https://pi.mdev.kz/4521f53e-cfdb-464a-8b10-a5469e958e9d?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-16T14:03:42+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 71,
-      "fair_discount": 0.0,
-      "base_price": 74990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 71.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200011001",
         "title": "Клавиатура Varmilo VEM108 Dreams On Board EC V2 Violet",
         "price": 25990,
@@ -513,6 +479,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 70.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200000770",
+        "title": "Вертикальный пылесос Tefal X-Force Flex 15.60 Pro TY99F1WO",
+        "price": 159990,
+        "old_price": 524990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-tefal-x-force-flex-15dot60-pro-ty99f1wo/",
+        "brand": "Tefal",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 70,
+        "image": "https://pi.mdev.kz/24fab8b6-6e78-468c-b036-c16a1a38d280?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 70,
+      "fair_discount": 27.3,
+      "base_price": 219990,
+      "pump_price": null,
+      "value_score": 77,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 42.7
     },
     {
       "product": {
@@ -1623,7 +1624,7 @@
         "category": "Телевизоры",
         "group": "tv",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": 62,
         "image": "https://pi.mdev.kz/9d1d0dc9-1333-4f02-888d-68f24b5ca6d6?w=400",
         "mpn": null,
@@ -1638,7 +1639,7 @@
       "fair_discount": 0.0,
       "base_price": 1649990,
       "pump_price": null,
-      "value_score": 39,
+      "value_score": 45,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -1717,43 +1718,9 @@
     {
       "product": {
         "shop": "alser",
-        "sku": "1456435",
-        "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
-        "price": 119990,
-        "old_price": 148990,
-        "url": "https://alser.kz/p/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima",
-        "brand": "Dreame",
-        "category": "Стайлеры, электрощипцы и плойки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 19,
-        "image": "https://s3s.alser.kz/uploads/products/stajlery/bxOAjCXNM/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima-w160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 3,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-22T17:21:12+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 19,
-      "fair_discount": 0.0,
-      "base_price": 119990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 19.0
-    },
-    {
-      "product": {
-        "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
-        "price": 199990,
+        "price": 184990,
         "old_price": 243990,
         "url": "https://alser.kz/p/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj",
         "brand": "Dreame",
@@ -1761,7 +1728,7 @@
         "group": "beauty",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 18,
+        "discount_pct": 24,
         "image": "https://s3s.alser.kz/uploads/products/feny/VXbPghxk7/fen-dreame-styler-airstyleprohi-pink-ams01a-rozovyj-w160.webp",
         "mpn": null,
         "rating": null,
@@ -1771,16 +1738,50 @@
         "first_seen": "2026-12-22T17:21:12+00:00"
       },
       "signal": "deal",
-      "drop_pct": 18,
-      "fair_discount": 0.0,
+      "drop_pct": 24,
+      "fair_discount": 7.5,
       "base_price": 199990,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 16.5
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1456435",
+        "title": "Мультистайлер Dreame Dazzle, Gold, 1400 Вт, 5 насадок, 3 режима",
+        "price": 113890,
+        "old_price": 148990,
+        "url": "https://alser.kz/p/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima",
+        "brand": "Dreame",
+        "category": "Стайлеры, электрощипцы и плойки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 24,
+        "image": "https://s3s.alser.kz/uploads/products/stajlery/bxOAjCXNM/multistajler-dreame-dazzle-gold-1400-vt-5-nasadok-3-rezima-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-22T17:21:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 24,
+      "fair_discount": 0.0,
+      "base_price": 119990,
       "pump_price": null,
       "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 18.0
+      "inflated_gap": 24.0
     },
     {
       "product": {
@@ -1959,37 +1960,38 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200022253",
-        "title": "Электрическая зубная щетка TROUVER Fresh 20 Vision Black",
-        "price": 19990,
-        "old_price": 39990,
-        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-trouver-fresh-20-vision-black/",
-        "brand": "Trouver",
-        "category": "Электрические зубные щетки",
-        "group": "beauty",
+        "sku": "17200009274",
+        "title": "Вертикальный пылесос Samsung JET 75B Complete (VS20B75ACR5/EV)",
+        "price": 159990,
+        "old_price": 259990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-samsung-jet-75b-complete-vs20b75acr5ev/",
+        "brand": "Samsung",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://pi.mdev.kz/bd1c23df-8b14-4705-a29f-1ebde5d4c437?w=400",
-        "mpn": null,
+        "discount_pct": 38,
+        "image": "https://pi.mdev.kz/083bb645-9a34-11ee-a264-005056b6dbd7?w=400",
+        "mpn": "VS20B75ACR5/EV",
         "rating": null,
         "reviews_count": 0,
         "bonus": null,
-        "installment_months": null,
+        "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "drop",
-      "drop_pct": 50,
-      "fair_discount": 37.5,
-      "base_price": 31990,
+      "drop_pct": 38,
+      "fair_discount": 38.5,
+      "base_price": 259990,
       "pump_price": null,
-      "value_score": 67,
-      "is_pick": false,
+      "value_score": 97,
+      "is_pick": true,
       "badges": [
+        "Выбор ИС",
         "Честная скидка",
-        "Рисованная?"
+        "Топ-Бренд"
       ],
-      "inflated_gap": 25.0
+      "inflated_gap": -0.5
     },
     {
       "product": {
@@ -2788,21 +2790,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-28T07:21:37+00:00",
-      "item_count": 8039,
+      "last_crawl": "2026-12-28T11:23:04+00:00",
+      "item_count": 8040,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-28T07:21:37+00:00",
-      "item_count": 2480,
+      "last_crawl": "2026-12-28T11:23:04+00:00",
+      "item_count": 2484,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10519,
+    "total_products": 10524,
     "total_deals": 81,
-    "avg_discount": 35.5
+    "avg_discount": 38.5
   }
 }
