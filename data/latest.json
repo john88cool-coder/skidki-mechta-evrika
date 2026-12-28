@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:18:42.223253+00:00",
+  "updated_at": "2026-12-28T07:41:26.795380+00:00",
   "deals": [
     {
       "product": {
@@ -5635,6 +5635,41 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "276479",
+        "title": "Столовый набор 32пр Голубой Empire H2023-550",
+        "price": 36990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/stolovyj-nabor-32pr-goluboj-empire-h2023-550-276479",
+        "brand": "Empire",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/stolovyj_nabor_32pr_goluboj_empire_h2023_550_276479_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 5,
+        "bonus": 1849,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 31.5,
+      "base_price": 53990,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "3000014321",
         "title": "Моющий пылесос Kitfort КТ-5162-1 черно-малиновый",
@@ -7946,6 +7981,38 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "276804",
+        "title": "Вытяжка Hansa OTP9351BGH",
+        "price": 109990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/vytyazhka-hansa-otp9351bgh-276804",
+        "brand": "Hansa",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/vytyazhka_hansa_otp9351bgh_276804_1.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 4,
+        "bonus": 5499,
+        "installment_months": 24,
+        "first_seen": "2026-12-03T07:50:54+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 8.3,
+      "base_price": 119990,
+      "pump_price": null,
+      "value_score": 40,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1750595",
         "title": "Чайник электрический Tefal BI520D10",
@@ -7988,8 +8055,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-28T06:18:35+00:00",
-      "item_count": 2658,
+      "last_crawl": "2026-12-28T07:41:17+00:00",
+      "item_count": 2664,
       "status": "ok"
     },
     {
@@ -8009,8 +8076,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-28T06:18:35+00:00",
-      "item_count": 10480,
+      "last_crawl": "2026-12-28T07:41:17+00:00",
+      "item_count": 10512,
       "status": "ok"
     },
     {
@@ -8022,8 +8089,8 @@
     }
   ],
   "stats": {
-    "total_products": 32259,
-    "total_deals": 236,
+    "total_products": 32297,
+    "total_deals": 238,
     "avg_discount": 25.2
   }
 }
