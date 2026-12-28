@@ -1,41 +1,6 @@
 {
-  "updated_at": "2026-12-28T13:23:49.230965+00:00",
+  "updated_at": "2026-12-28T16:21:43.743220+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200009905",
-        "title": "Наушники HUAWEI FreeClip (Black) (Dove-T00) (T0017/MCHN06)",
-        "price": 29990,
-        "old_price": 103990,
-        "url": "https://www.mechta.kz/product/naushniki-huawei-freeclip-black-dove-t00-t0017mchn06/",
-        "brand": "Huawei",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 71,
-        "image": "https://pi.mdev.kz/d62530ca-cbb1-11ee-a265-005056b6e990?w=400",
-        "mpn": "DOVE-T00",
-        "rating": 5.0,
-        "reviews_count": 27,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 71,
-      "fair_discount": 57.1,
-      "base_price": 69890,
-      "pump_price": null,
-      "value_score": 92,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 13.9
-    },
     {
       "product": {
         "shop": "mechta",
@@ -275,42 +240,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 76.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018381",
-        "title": "Смарт-часы HUAWEI WATCH 5 (46mm), цвет титановый, титановый ремешок (RTS-AL00)",
-        "price": 89990,
-        "old_price": 341990,
-        "url": "https://www.mechta.kz/product/smart-chasy-huawei-watch-5-46mm-cvet-titanovyy-titanovyy-remeshok-rts-al00/",
-        "brand": "Huawei",
-        "category": "Смарт-часы",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 74,
-        "image": "https://pi.mdev.kz/c791cfe0-2ebc-4c7a-b734-ddfe97ec3f56?w=400",
-        "mpn": "RTS-AL00",
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 74,
-      "fair_discount": 44.1,
-      "base_price": 160990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 29.9
     },
     {
       "product": {
@@ -1721,6 +1650,75 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200019702",
+        "title": "Смартфон HUAWEI Pura 80 12/256 Black (HED-LX9)",
+        "price": 169955,
+        "old_price": 465990,
+        "url": "https://www.mechta.kz/product/smartfon-huawei-pura-80-12256-black-hed-lx9/",
+        "brand": "Huawei",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 64,
+        "image": "https://pi.mdev.kz/a89d2e51-0f64-4aa4-bfbe-188ac8a29659?w=400",
+        "mpn": "HED-LX9",
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 64,
+      "fair_discount": 15.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000071332",
+        "title": "Конвектор TEFAL CQ 3031 FO",
+        "price": 25990,
+        "old_price": 70990,
+        "url": "https://www.mechta.kz/product/konvektor-tefal-cq-3031-fo/",
+        "brand": "Tefal",
+        "category": "Конвекторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 63,
+        "image": "https://pi.mdev.kz/04c4afff-ca0e-11e7-80c2-1866daf08915?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
@@ -1821,41 +1819,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200017261",
-        "title": "Наушники HUAWEI FreeBuds Pro 4 (Белый)(MCHN05)(T0022)(Piano-T180)",
-        "price": 24990,
-        "old_price": 59990,
-        "url": "https://www.mechta.kz/product/naushniki-huawei-freebuds-pro-4-belyymchn05t0022piano-t180/",
-        "brand": "Huawei",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 58,
-        "image": "https://pi.mdev.kz/29d0b345-5899-46db-bf3e-8366dc0827ee?w=400",
-        "mpn": "MCHN05",
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 58,
-      "fair_discount": 58.3,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
     },
     {
       "product": {
@@ -2032,41 +1995,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "30000003972",
-        "title": "WEB камера LOGITECH Webcam C922 Pro Stream Webcam EMEA L960-001088",
-        "price": 42990,
-        "old_price": 78490,
-        "url": "https://www.mechta.kz/product/web-kamera-logitech-webcam-c922-pro-stream-webcam-emea-l960-001088/",
-        "brand": "Logitech",
-        "category": "Веб-камеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 45,
-        "image": "https://pi.mdev.kz/121dca75-82fd-11eb-a23a-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 45,
-      "fair_discount": 45.2,
-      "base_price": 78490,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000004636",
         "title": "Фен PHILIPS BHD 308/10",
         "price": 11990,
@@ -2202,6 +2130,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 22.6
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000003972",
+        "title": "WEB камера LOGITECH Webcam C922 Pro Stream Webcam EMEA L960-001088",
+        "price": 42990,
+        "old_price": 78490,
+        "url": "https://www.mechta.kz/product/web-kamera-logitech-webcam-c922-pro-stream-webcam-emea-l960-001088/",
+        "brand": "Logitech",
+        "category": "Веб-камеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 45,
+        "image": "https://pi.mdev.kz/121dca75-82fd-11eb-a23a-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 45,
+      "fair_discount": 39.4,
+      "base_price": 70990,
+      "pump_price": null,
+      "value_score": 88,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 5.6
     },
     {
       "product": {
@@ -2481,6 +2444,76 @@
         "Рисованная?"
       ],
       "inflated_gap": 27.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200020942",
+        "title": "Планшет HUAWEI MatePad 12X PaperMatte Edition WIFI 12GB/256GB/Keyboard (LRT-W09) White",
+        "price": 219990,
+        "old_price": 361990,
+        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-12x-papermatte-edition-wifi-12gb256gbkeyboard-lrt-w09-white/",
+        "brand": "Huawei",
+        "category": "Планшеты",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 39,
+        "image": "https://pi.mdev.kz/c73521f1-6b03-4c2c-b0b4-26cc80617e02?w=400",
+        "mpn": "LRT-W09",
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 39,
+      "fair_discount": 21.4,
+      "base_price": 279950,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 17.6
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200020943",
+        "title": "Планшет HUAWEI MatePad 12X PaperMatte Edition WIFI 12GB/256GB/Keyboard (LRT-W09) Green",
+        "price": 219990,
+        "old_price": 361990,
+        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-12x-papermatte-edition-wifi-12gb256gbkeyboard-lrt-w09-green/",
+        "brand": "Huawei",
+        "category": "Планшеты",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 39,
+        "image": "https://pi.mdev.kz/c49f32ed-f619-4df5-aeae-b20ec9024944?w=400",
+        "mpn": "LRT-W09",
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 39,
+      "fair_discount": 21.4,
+      "base_price": 279950,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 17.6
     },
     {
       "product": {
@@ -3000,21 +3033,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-28T13:23:23+00:00",
-      "item_count": 8037,
+      "last_crawl": "2026-12-28T16:20:55+00:00",
+      "item_count": 8023,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-28T13:23:23+00:00",
-      "item_count": 2489,
+      "last_crawl": "2026-12-28T16:20:55+00:00",
+      "item_count": 2481,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10526,
-    "total_deals": 87,
-    "avg_discount": 45.8
+    "total_products": 10504,
+    "total_deals": 88,
+    "avg_discount": 44.7
   }
 }
