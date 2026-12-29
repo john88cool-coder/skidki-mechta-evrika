@@ -1,76 +1,6 @@
 {
-  "updated_at": "2026-12-29T07:30:15.523045+00:00",
+  "updated_at": "2026-12-29T09:23:02.828799+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200003054",
-        "title": "Телевизор LOEWE OLED48Bild I dr+, SmartTV, 4K Ultra",
-        "price": 299990,
-        "old_price": 1539990,
-        "url": "https://www.mechta.kz/product/televizor-loewe-oled48bild-i-drplus-smarttv-4k-ultra/",
-        "brand": "Loewe",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 81,
-        "image": "https://pi.mdev.kz/cc2143c6-6a13-11ed-a24d-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 81,
-      "fair_discount": 70.0,
-      "base_price": 999990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 11.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200003055",
-        "title": "Телевизор LOEWE OLED55Bild I dr+, SmartTV, 4K Ultra",
-        "price": 399990,
-        "old_price": 1759990,
-        "url": "https://www.mechta.kz/product/televizor-loewe-oled55bild-i-drplus-smarttv-4k-ultra/",
-        "brand": "Loewe",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 77,
-        "image": "https://pi.mdev.kz/cc2143c9-6a13-11ed-a24d-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 77,
-      "fair_discount": 63.6,
-      "base_price": 1099990,
-      "pump_price": null,
-      "value_score": 84,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 13.4
-    },
     {
       "product": {
         "shop": "mechta",
@@ -359,7 +289,7 @@
         "category": "Смарт-часы",
         "group": "phones",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": "на витрине",
         "discount_pct": 74,
         "image": "https://pi.mdev.kz/e714e713-3576-41df-8606-a1f9d3593966?w=400",
         "mpn": "SOC-AL00",
@@ -1722,6 +1652,75 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200019702",
+        "title": "Смартфон HUAWEI Pura 80 12/256 Black (HED-LX9)",
+        "price": 169955,
+        "old_price": 465990,
+        "url": "https://www.mechta.kz/product/smartfon-huawei-pura-80-12256-black-hed-lx9/",
+        "brand": "Huawei",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 64,
+        "image": "https://pi.mdev.kz/a89d2e51-0f64-4aa4-bfbe-188ac8a29659?w=400",
+        "mpn": "HED-LX9",
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 64,
+      "fair_discount": 15.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 49,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 49.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "12000071332",
+        "title": "Конвектор TEFAL CQ 3031 FO",
+        "price": 25990,
+        "old_price": 70990,
+        "url": "https://www.mechta.kz/product/konvektor-tefal-cq-3031-fo/",
+        "brand": "Tefal",
+        "category": "Конвекторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 63,
+        "image": "https://pi.mdev.kz/04c4afff-ca0e-11e7-80c2-1866daf08915?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
@@ -1787,6 +1786,40 @@
         "Рисованная?"
       ],
       "inflated_gap": 24.0
+    },
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1469082",
+        "title": "Мышка игровая Logitech G PRO X Superlight 2 Белый (910-006638)",
+        "price": 70557,
+        "old_price": 89990,
+        "url": "https://alser.kz/p/myska-igrovaa-logitech-g-pro-x-superlight-2-belyj-910-006638",
+        "brand": "Logitech",
+        "category": "Мыши",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://s3s.alser.kz/uploads/products/igrovye-myshi/mjo7ktKya/myska-igrovaa-logitech-g-pro-x-superlight-2-belyj-910-006638-w160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 12,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 22,
+      "fair_discount": 0.0,
+      "base_price": 70557,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.0
     },
     {
       "product": {
@@ -2133,6 +2166,42 @@
         "Рисованная?"
       ],
       "inflated_gap": 22.6
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200009274",
+        "title": "Вертикальный пылесос Samsung JET 75B Complete (VS20B75ACR5/EV)",
+        "price": 159990,
+        "old_price": 259990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-samsung-jet-75b-complete-vs20b75acr5ev/",
+        "brand": "Samsung",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 38,
+        "image": "https://pi.mdev.kz/083bb645-9a34-11ee-a264-005056b6dbd7?w=400",
+        "mpn": "VS20B75ACR5/EV",
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 38,
+      "fair_discount": 38.5,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 97,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.5
     },
     {
       "product": {
@@ -3001,21 +3070,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-29T07:29:43+00:00",
-      "item_count": 8034,
+      "last_crawl": "2026-12-29T09:22:27+00:00",
+      "item_count": 8022,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-29T07:29:43+00:00",
-      "item_count": 2486,
+      "last_crawl": "2026-12-29T09:22:27+00:00",
+      "item_count": 2484,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10520,
-    "total_deals": 87,
-    "avg_discount": 45.8
+    "total_products": 10506,
+    "total_deals": 89,
+    "avg_discount": 44.7
   }
 }
