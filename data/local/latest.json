@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:22:06.001828+00:00",
+  "updated_at": "2026-12-29T19:22:16.118705+00:00",
   "deals": [
     {
       "product": {
@@ -2759,6 +2759,43 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200008674",
+        "title": "Вертикальный пылесос LG A9K PRO1",
+        "price": 149990,
+        "old_price": 339990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-lg-a9k-pro1/",
+        "brand": "LG",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 56,
+        "image": "https://pi.mdev.kz/5208dedd-7477-11ee-a263-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 56,
+      "fair_discount": 31.8,
+      "base_price": 219990,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 24.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200019808",
         "title": "Триммер для бороды PHILIPS OneBlade QP2724/10",
         "price": 14090,
@@ -3211,40 +3248,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "17200023990",
-        "title": "Выпрямитель для волос PHILIPS BHS 742/00",
-        "price": 54990,
-        "old_price": 80990,
-        "url": "https://www.mechta.kz/product/vypryamitel-dlya-volos-philips-bhs-74200/",
-        "brand": "Philips",
-        "category": "Выпрямители для волос",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 32,
-        "image": "https://pi.mdev.kz/6b3e4a83-1e32-4c30-9c4d-a77fb2ca33bf?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 21.4,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 10.6
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1459357",
         "title": "Смарт часы HUAWEI WATCH FIT 4 Pro, Black",
@@ -3344,21 +3347,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-29T17:21:33+00:00",
-      "item_count": 7998,
+      "last_crawl": "2026-12-29T19:21:50+00:00",
+      "item_count": 7995,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-29T17:21:33+00:00",
+      "last_crawl": "2026-12-29T19:21:50+00:00",
       "item_count": 2269,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10267,
+    "total_products": 10264,
     "total_deals": 97,
-    "avg_discount": 34.5
+    "avg_discount": 34.8
   }
 }
