@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:22:16.118705+00:00",
+  "updated_at": "2026-12-29T21:20:48.033913+00:00",
   "deals": [
     {
       "product": {
@@ -1558,7 +1558,7 @@
         "category": "Смартфоны",
         "group": "phones",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": "осталось мало",
         "discount_pct": 64,
         "image": "https://pi.mdev.kz/54895976-bced-4678-b3a1-dd3d9b10015b?w=400",
         "mpn": "HED-LX9",
@@ -2725,77 +2725,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200012855",
-        "title": "Блендер погружной POLARIS PHB 1283 Серый",
-        "price": 29990,
-        "old_price": 43990,
-        "url": "https://www.mechta.kz/product/blender-pogrujnoy-polaris-phb-1283-seryy/",
-        "brand": "Polaris",
-        "category": "Блендеры погружные",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "осталось мало",
-        "discount_pct": 32,
-        "image": "https://pi.mdev.kz/c848d4f4-4d98-11ef-a267-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 32,
-      "fair_discount": 31.8,
-      "base_price": 43990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200008674",
-        "title": "Вертикальный пылесос LG A9K PRO1",
-        "price": 149990,
-        "old_price": 339990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-lg-a9k-pro1/",
-        "brand": "LG",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 56,
-        "image": "https://pi.mdev.kz/5208dedd-7477-11ee-a263-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 56,
-      "fair_discount": 31.8,
-      "base_price": 219990,
-      "pump_price": null,
-      "value_score": 83,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 24.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200019808",
         "title": "Триммер для бороды PHILIPS OneBlade QP2724/10",
         "price": 14090,
@@ -3248,6 +3177,77 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "17200019809",
+        "title": "Эпилятор PHILIPS BRE 227/00",
+        "price": 19990,
+        "old_price": 34990,
+        "url": "https://www.mechta.kz/product/epilyator-philips-bre-22700/",
+        "brand": "Philips",
+        "category": "Эпиляторы",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 43,
+        "image": "https://pi.mdev.kz/71c8c1c4-57f0-4b56-897d-211fdd9667be?w=400",
+        "mpn": null,
+        "rating": 4.9,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 20.0,
+      "base_price": 24990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200007289",
+        "title": "Стиральная машина Samsung WW 80AGAS26AXLD",
+        "price": 171690,
+        "old_price": 289990,
+        "url": "https://www.mechta.kz/product/stiralnaya-mashina-samsung-ww-80agas26axld/",
+        "brand": "Samsung",
+        "category": "Стиральные машины",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 41,
+        "image": "https://pi.mdev.kz/b6aaa1e1-33c6-46ba-823b-6a23257f1f81?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 18.2,
+      "base_price": 209990,
+      "pump_price": null,
+      "value_score": 59,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.8
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1459357",
         "title": "Смарт часы HUAWEI WATCH FIT 4 Pro, Black",
@@ -3347,14 +3347,14 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-29T19:21:50+00:00",
+      "last_crawl": "2026-12-29T21:20:32+00:00",
       "item_count": 7995,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-29T19:21:50+00:00",
+      "last_crawl": "2026-12-29T21:20:32+00:00",
       "item_count": 2269,
       "status": "ok"
     }
