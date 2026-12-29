@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:11:21.037188+00:00",
+  "updated_at": "2026-12-29T05:38:06.901470+00:00",
   "deals": [
     {
       "product": {
@@ -998,40 +998,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200013888",
-        "title": "Вертикальный пылесос POLARIS PVCW 8090",
-        "price": 199990,
-        "old_price": 579990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-polaris-pvcw-8090/",
-        "brand": "Polaris",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 66,
-        "image": "https://pi.mdev.kz/7b185718-9b23-11ef-a26b-005056b6e990?w=400",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 66,
-      "fair_discount": 0.0,
-      "base_price": 199990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 66.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200018016",
         "title": "Вертикальный пылесос TINECO Floor One S9 Artist Pro",
         "price": 149990,
@@ -1719,6 +1685,40 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "12000071331",
+        "title": "Конвектор TEFAL CQ 3030 FO",
+        "price": 25990,
+        "old_price": 70990,
+        "url": "https://www.mechta.kz/product/konvektor-tefal-cq-3030-fo/",
+        "brand": "Tefal",
+        "category": "Конвекторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 63,
+        "image": "https://pi.mdev.kz/5aca6820-c9cb-11e7-80c2-1866daf08915?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
@@ -1956,6 +1956,41 @@
         "Честная скидка"
       ],
       "inflated_gap": 11.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200024428",
+        "title": "Электрическая зубная щетка BRAUN D103.423.3H тип 3708 (Oral_B) Vitality Pro Black (комплект)",
+        "price": 37990,
+        "old_price": 69990,
+        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-braun-d103dot423dot3h-tip-3708-oral_b-vitality-pro-black-komplekt/",
+        "brand": "Braun",
+        "category": "Электрические зубные щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 46,
+        "image": "https://pi.mdev.kz/0752a900-2193-4a27-8dce-2b6f5dbe468e?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 46,
+      "fair_discount": 45.7,
+      "base_price": 69990,
+      "pump_price": null,
+      "value_score": 96,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -2340,6 +2375,41 @@
         "Рисованная?"
       ],
       "inflated_gap": 28.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200025935",
+        "title": "Фен плойка PHILIPS BHA 530/00",
+        "price": 32990,
+        "old_price": 69990,
+        "url": "https://www.mechta.kz/product/fen-ployka-philips-bha-53000/",
+        "brand": "Philips",
+        "category": "Фены-щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 53,
+        "image": "https://pi.mdev.kz/6480c80f-c6b2-431c-aba2-1caa7e91c344?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-10-08T04:55:15+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 53,
+      "fair_discount": 23.3,
+      "base_price": 42990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 29.7
     },
     {
       "product": {
@@ -2998,21 +3068,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-29T04:10:44+00:00",
-      "item_count": 8030,
+      "last_crawl": "2026-12-29T05:37:00+00:00",
+      "item_count": 8028,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-29T04:10:44+00:00",
+      "last_crawl": "2026-12-29T05:37:00+00:00",
       "item_count": 2487,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10517,
-    "total_deals": 87,
-    "avg_discount": 43.7
+    "total_products": 10515,
+    "total_deals": 89,
+    "avg_discount": 44.7
   }
 }
