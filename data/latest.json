@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:19:03.836833+00:00",
+  "updated_at": "2026-12-29T20:23:10.205438+00:00",
   "deals": [
     {
       "product": {
@@ -4749,7 +4749,7 @@
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 1999990,
+      "base_price": 1999900,
       "pump_price": null,
       "value_score": 40,
       "is_pick": false,
@@ -6211,40 +6211,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "307728",
-        "title": "Чайник Braun WK-3100WH-1",
-        "price": 24690,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/chaynik-braun-wk-3100wh-1-307728",
-        "brand": "Braun",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/307728_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 1234,
-        "installment_months": 24,
-        "first_seen": "2026-12-23T08:31:30+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.2,
-      "base_price": 32990,
-      "pump_price": null,
-      "value_score": 73,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "274298",
         "title": "Кронштейн для ТВ 17\"-43\", ONKRON, Black (TM4-B)",
         "price": 11990,
@@ -6275,6 +6241,40 @@
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "654990",
+        "title": "Смартфон Huawei Nova 16s 12/256GB Sky white",
+        "price": 189790,
+        "old_price": 369890,
+        "url": "https://www.sulpak.kz/g/smartfoniy-huawei-nova-16s-12256gb-sky-white",
+        "brand": "HUAWEI",
+        "category": "smartfoniy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 49,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_77_13032_0_1_Nw8RO9_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 6,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-28T14:22:21+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 49,
+      "fair_discount": 24.4,
+      "base_price": 250890,
+      "pump_price": null,
+      "value_score": 38,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 44.8
     },
     {
       "product": {
@@ -6371,7 +6371,7 @@
       "signal": "drop",
       "drop_pct": 44,
       "fair_discount": 23.2,
-      "base_price": 299990,
+      "base_price": 299960,
       "pump_price": null,
       "value_score": 55,
       "is_pick": false,
@@ -6694,6 +6694,40 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "307728",
+        "title": "Чайник Braun WK-3100WH-1",
+        "price": 25990,
+        "old_price": null,
+        "url": "https://www.technodom.kz/p/chaynik-braun-wk-3100wh-1-307728",
+        "brand": "Braun",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://api.technodom.kz/f3/api/v1/images/307728_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 1299,
+        "installment_months": 24,
+        "first_seen": "2026-12-23T08:31:30+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 21.2,
+      "base_price": 32990,
+      "pump_price": null,
+      "value_score": 66,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "286824",
         "title": "Внутренний SSD M.2 2280 500G Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/500G]",
         "price": 52990,
@@ -6823,40 +6857,6 @@
       "base_price": 16790,
       "pump_price": null,
       "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000049829",
-        "title": "Наушники с микрофоном HyperX Cloud Earbuds III S Black",
-        "price": 32004,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-83-4552",
-        "brand": "HyperX",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4552_0_1_xJtQ0M_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 20.0,
-      "base_price": 39990,
-      "pump_price": null,
-      "value_score": 53,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7329,40 +7329,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "303172",
-        "title": "Кофемашина Delonghi ECAM-320.70.TB-1",
-        "price": 336790,
-        "old_price": 489990,
-        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-320-70-tb-1-303172",
-        "brand": "Delonghi",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 31,
-        "image": "https://api.technodom.kz/f3/api/v1/images/303172_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 16839,
-        "installment_months": 24,
-        "first_seen": "2026-11-10T13:01:06+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 10.2,
-      "base_price": 374990,
-      "pump_price": null,
-      "value_score": 48,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 20.8
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1746281",
         "title": "Машинка для стрижки Rowenta TN1300F0",
@@ -7767,8 +7733,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-29T18:18:50+00:00",
-      "item_count": 2655,
+      "last_crawl": "2026-12-29T20:23:03+00:00",
+      "item_count": 2654,
       "status": "ok"
     },
     {
@@ -7788,8 +7754,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-29T18:18:50+00:00",
-      "item_count": 10477,
+      "last_crawl": "2026-12-29T20:23:03+00:00",
+      "item_count": 10475,
       "status": "ok"
     },
     {
@@ -7801,8 +7767,8 @@
     }
   ],
   "stats": {
-    "total_products": 32308,
-    "total_deals": 230,
-    "avg_discount": 25.2
+    "total_products": 32305,
+    "total_deals": 229,
+    "avg_discount": 25.1
   }
 }
