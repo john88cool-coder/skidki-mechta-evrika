@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:26:26.668730+00:00",
+  "updated_at": "2026-12-30T12:27:06.707697+00:00",
   "deals": [
     {
       "product": {
@@ -103,6 +103,38 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1728653",
+        "title": "Обогреватель Timberk TOR 21.1005 BC, White (SN:TH00101001158)",
+        "price": 11990,
+        "old_price": 24790,
+        "url": "https://shop.kz/offer/obogrevatel-timberk-tor-21-1005-bc-white-sn-th00101001158/",
+        "brand": "Timberk",
+        "category": "Обогреватели",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 52,
+        "image": "https://static.shop.kz/upload/iblock/924/qsegjkwavsb13nruh2pa5t6papxx5fgt/174366o1.JPG",
+        "mpn": "TOR 21.1005 BC",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 120,
+        "installment_months": null,
+        "first_seen": "2026-10-25T11:57:16+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 27,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "1728641",
         "title": "Обогреватель Scarlett SC 21.1507 S4 (SN:TE-00129002891)",
         "price": 11990,
@@ -192,6 +224,38 @@
       "base_price": null,
       "pump_price": null,
       "value_score": 27,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1141686",
+        "title": "Колонка портативная 2E SoundXTube (2.0), Blue",
+        "price": 17990,
+        "old_price": 34990,
+        "url": "https://shop.kz/offer/kolonka-portativnaya-2e-soundxtube-2-0-blue/",
+        "brand": "2E",
+        "category": "Портативные колонки",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 49,
+        "image": "https://static.shop.kz/upload/iblock/2ce/155857_1.jpg",
+        "mpn": "2E-BSSXTWBL",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 180,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 49,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 23,
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
@@ -360,6 +424,41 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "653670",
+        "title": "Кухонный комбайн Kenwood FDP23.140RD",
+        "price": 29990,
+        "old_price": 56990,
+        "url": "https://www.sulpak.kz/g/kuhonniye-kombajniy-kenwood-fdp23140rd",
+        "brand": "Kenwood",
+        "category": "kuhonniye_kombajniy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_33_292_0_1_W0dCiX_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 47,
+      "fair_discount": 40.0,
+      "base_price": 49990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 7.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1617790",
         "title": "Отпариватель Tefal Pro Style One IT2460E0, White-Turquoise",
@@ -421,41 +520,6 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "653670",
-        "title": "Кухонный комбайн Kenwood FDP23.140RD",
-        "price": 29990,
-        "old_price": 56990,
-        "url": "https://www.sulpak.kz/g/kuhonniye-kombajniy-kenwood-fdp23140rd",
-        "brand": "Kenwood",
-        "category": "kuhonniye_kombajniy",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 47,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_33_292_0_1_W0dCiX_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 47,
-      "fair_discount": 40.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 80,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 7.0
     },
     {
       "product": {
@@ -4687,40 +4751,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1728653",
-        "title": "Обогреватель Timberk TOR 21.1005 BC, White (SN:TH00101001158)",
-        "price": 11990,
-        "old_price": 24790,
-        "url": "https://shop.kz/offer/obogrevatel-timberk-tor-21-1005-bc-white-sn-th00101001158/",
-        "brand": "Timberk",
-        "category": "Обогреватели",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 52,
-        "image": "https://static.shop.kz/upload/iblock/924/qsegjkwavsb13nruh2pa5t6papxx5fgt/174366o1.JPG",
-        "mpn": "TOR 21.1005 BC",
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 120,
-        "installment_months": null,
-        "first_seen": "2026-10-25T11:57:16+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
-      "fair_discount": 0.0,
-      "base_price": 11990,
-      "pump_price": null,
-      "value_score": 27,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 52.0
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "633300",
         "title": "Чайник Moulinex BY6R5130",
@@ -4994,40 +5024,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 52.0
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "31900",
-        "title": "Умный Гриль Tefal GC724D12 Optigrill с насадкой для запекания",
-        "price": 115990,
-        "old_price": 238990,
-        "url": "https://evrika.com/catalog/gril-tefal-gc724d12-nabor-optigrill-i-nasadka/p31900",
-        "brand": "Tefal",
-        "category": "Грили",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 51,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/N8OLvJlW7aHkcABJWT5glNip2r24zkMGzRLk2q8w.png.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 51,
-      "fair_discount": 0.0,
-      "base_price": 115990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 51.0
     },
     {
       "product": {
@@ -7247,6 +7243,38 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "230670",
+        "title": "Внутренний SSD 2.5\" 7мм 1TB Gigabyte SATA-III 3D TLC (GP-GSTFS31100TNTD)",
+        "price": 73990,
+        "old_price": 92990,
+        "url": "https://www.technodom.kz/p/vnutrennij-ssd-25-7mm-1tb-gigabyte-sata-iii-3d-tlc-230670",
+        "brand": "Gigabyte",
+        "category": "Ноутбуки и компьютеры",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 20,
+        "image": "https://api.technodom.kz/f3/api/v1/images/230670_1.webp",
+        "mpn": "GP-GSTFS31100TNTD",
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": 3699,
+        "installment_months": 24,
+        "first_seen": "2026-12-18T04:54:43+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 20,
+      "fair_discount": 9.8,
+      "base_price": 81990,
+      "pump_price": null,
+      "value_score": 36,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": 10.2
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "287688",
         "title": "Клавиатура Apple Magic Keyboard с русской раскладкой (MXCL3RS/A)",
         "price": 69990,
@@ -7520,8 +7548,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-30T10:26:20+00:00",
-      "item_count": 2660,
+      "last_crawl": "2026-12-30T12:27:00+00:00",
+      "item_count": 2666,
       "status": "ok"
     },
     {
@@ -7541,8 +7569,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-30T10:26:20+00:00",
-      "item_count": 10464,
+      "last_crawl": "2026-12-30T12:27:00+00:00",
+      "item_count": 10474,
       "status": "ok"
     },
     {
@@ -7554,8 +7582,8 @@
     }
   ],
   "stats": {
-    "total_products": 32300,
-    "total_deals": 223,
-    "avg_discount": 25.3
+    "total_products": 32316,
+    "total_deals": 224,
+    "avg_discount": 24.2
   }
 }
