@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:34:52.878648+00:00",
+  "updated_at": "2026-12-30T08:20:52.556904+00:00",
   "deals": [
     {
       "product": {
@@ -5657,6 +5657,41 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "281579",
+        "title": "Вертикальный пылесос Dreame R10 Pro Aqua",
+        "price": 150490,
+        "old_price": 211990,
+        "url": "https://www.technodom.kz/p/vertikalnyj-pylesos-dreame-r10-pro-aqua-281579",
+        "brand": "Dreame",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 29,
+        "image": "https://api.technodom.kz/f3/api/v1/images/281579_1.webp",
+        "mpn": null,
+        "rating": 3.65,
+        "reviews_count": 3,
+        "bonus": 7524,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 29,
+      "fair_discount": 29.0,
+      "base_price": 211990,
+      "pump_price": null,
+      "value_score": 80,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "624220",
         "title": "Бритва Wahl Mobile Shaver 3615-0471",
@@ -6622,6 +6657,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "291158",
+        "title": "Вертикальный пылесос Dreame Z20 AquaCycle Station",
+        "price": 383490,
+        "old_price": 482990,
+        "url": "https://www.technodom.kz/p/vertikalniy-pylesos-dreame-z20-aquacycle-station-291158",
+        "brand": null,
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://api.technodom.kz/f3/api/v1/images/291158_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 19174,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 20.6,
+      "base_price": 482990,
+      "pump_price": null,
+      "value_score": 59,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.4
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "617961",
         "title": "Гарнитура обычная Logitech H151 (981-000589)",
@@ -6828,6 +6897,38 @@
     {
       "product": {
         "shop": "technodom",
+        "sku": "300745",
+        "title": "Пылесос Dreame N20 Steam",
+        "price": 81490,
+        "old_price": 94990,
+        "url": "https://www.technodom.kz/p/Pylesos Dreame N20 Steam-300745",
+        "brand": "Dreame",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 14,
+        "image": "https://api.technodom.kz/f3/api/v1/images/300745_1.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 4074,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 14,
+      "fair_discount": 14.2,
+      "base_price": 94990,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": -0.2
+    },
+    {
+      "product": {
+        "shop": "technodom",
         "sku": "307704",
         "title": "Прибор для выпечки Braun SM-5038-1",
         "price": 55890,
@@ -6856,6 +6957,38 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": 9.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "289126",
+        "title": "Вертикальный пылесос Dreame Z30 AquaCycle",
+        "price": 366990,
+        "old_price": 423990,
+        "url": "https://www.technodom.kz/p/vertikalniy-pylesos-dreame-z30-aquacycle-289126",
+        "brand": "Dreame",
+        "category": "Бытовая техника",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 13,
+        "image": "https://api.technodom.kz/f3/api/v1/images/vertikalniy_pylesos_dreame_z30_aquacycle_289126_01.webp",
+        "mpn": null,
+        "rating": 4.75,
+        "reviews_count": 9,
+        "bonus": 18349,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 13,
+      "fair_discount": 13.4,
+      "base_price": 423990,
+      "pump_price": null,
+      "value_score": 53,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": -0.4
     },
     {
       "product": {
@@ -7391,8 +7524,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-30T05:34:46+00:00",
-      "item_count": 2657,
+      "last_crawl": "2026-12-30T08:20:46+00:00",
+      "item_count": 2659,
       "status": "ok"
     },
     {
@@ -7412,8 +7545,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-30T05:34:46+00:00",
-      "item_count": 10472,
+      "last_crawl": "2026-12-30T08:20:46+00:00",
+      "item_count": 10465,
       "status": "ok"
     },
     {
@@ -7425,8 +7558,8 @@
     }
   ],
   "stats": {
-    "total_products": 32305,
-    "total_deals": 219,
-    "avg_discount": 25.5
+    "total_products": 32300,
+    "total_deals": 223,
+    "avg_discount": 25.3
   }
 }
