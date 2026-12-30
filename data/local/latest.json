@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:20:45.664447+00:00",
+  "updated_at": "2026-12-30T04:38:27.845420+00:00",
   "deals": [
     {
       "product": {
@@ -930,41 +930,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200019694",
-        "title": "Смартфон HUAWEI Pura 80 Ultra 16/512GB Gold (LMU-LX9)",
-        "price": 279955,
-        "old_price": 828990,
-        "url": "https://www.mechta.kz/product/smartfon-huawei-pura-80-ultra-16512gb-gold-lmu-lx9/",
-        "brand": "Huawei",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 66,
-        "image": "https://pi.mdev.kz/3d255253-d303-46c4-ac87-75034b0fde30?w=400",
-        "mpn": "LMU-LX9",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 66,
-      "fair_discount": 30.0,
-      "base_price": 399990,
-      "pump_price": null,
-      "value_score": 76,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 36.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "12000080520",
         "title": "Массажер BORK D604 для рук",
         "price": 29990,
@@ -1709,6 +1674,40 @@
       "drop_pct": 63,
       "fair_discount": 0.0,
       "base_price": 25990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000007171",
+        "title": "Очиститель воздуха TEFAL QF5030F0 (2в1)",
+        "price": 81990,
+        "old_price": 218990,
+        "url": "https://www.mechta.kz/product/ochistitel-vozduha-tefal-qf5030f0-2v1/",
+        "brand": "Tefal",
+        "category": "Очистители воздуха",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 63,
+        "image": "https://pi.mdev.kz/5fa4966a-0baa-11ec-a23f-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 81990,
       "pump_price": null,
       "value_score": 35,
       "is_pick": false,
@@ -2963,20 +2962,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-30T01:20:24+00:00",
-      "item_count": 8002,
+      "last_crawl": "2026-12-30T04:35:42+00:00",
+      "item_count": 8004,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-30T01:20:24+00:00",
+      "last_crawl": "2026-12-30T04:35:42+00:00",
       "item_count": 2268,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10270,
+    "total_products": 10272,
     "total_deals": 86,
     "avg_discount": 34.8
   }
