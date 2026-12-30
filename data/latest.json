@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:39:47.381724+00:00",
+  "updated_at": "2026-12-30T05:34:52.878648+00:00",
   "deals": [
     {
       "product": {
@@ -60,6 +60,38 @@
       },
       "signal": "deal",
       "drop_pct": 57,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 27,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "shopkz",
+        "sku": "1728641",
+        "title": "Обогреватель Scarlett SC 21.1507 S4 (SN:TE-00129002891)",
+        "price": 11990,
+        "old_price": 23990,
+        "url": "https://shop.kz/offer/obogrevatel-scarlett-sc-21-1507-s4-sn-te-00129002891/",
+        "brand": "Scarlett",
+        "category": "Обогреватели",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 50,
+        "image": "https://static.shop.kz/upload/iblock/c50/v542zdzt8q0xr16tt22jjqrt9dw80y74/158736o1.JPG",
+        "mpn": "SC 21.1507 S4",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 120,
+        "installment_months": null,
+        "first_seen": "2026-10-25T11:57:16+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 50,
       "fair_discount": null,
       "base_price": null,
       "pump_price": null,
@@ -5001,40 +5033,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "260556",
-        "title": "Мясорубка Zelmer ZMM-4050B",
-        "price": 49990,
-        "old_price": 102890,
-        "url": "https://www.technodom.kz/p/myasorubka-zelmer-zmm-4050b-260556",
-        "brand": "Zelmer",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 51,
-        "image": "https://api.technodom.kz/f3/api/v1/images/260556_1z.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 2499,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 51,
-      "fair_discount": 0.0,
-      "base_price": 49990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 51.0
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "658543",
         "title": "Стиральная машина LG F4X7EB5W",
@@ -7393,8 +7391,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-30T03:39:39+00:00",
-      "item_count": 2640,
+      "last_crawl": "2026-12-30T05:34:46+00:00",
+      "item_count": 2657,
       "status": "ok"
     },
     {
@@ -7414,8 +7412,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-30T03:39:39+00:00",
-      "item_count": 10473,
+      "last_crawl": "2026-12-30T05:34:46+00:00",
+      "item_count": 10472,
       "status": "ok"
     },
     {
@@ -7427,7 +7425,7 @@
     }
   ],
   "stats": {
-    "total_products": 32289,
+    "total_products": 32305,
     "total_deals": 219,
     "avg_discount": 25.5
   }
