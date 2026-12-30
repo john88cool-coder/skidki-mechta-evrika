@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:20:36.375729+00:00",
+  "updated_at": "2026-12-30T01:20:45.664447+00:00",
   "deals": [
     {
       "product": {
@@ -895,6 +895,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200019695",
+        "title": "Смартфон HUAWEI Pura 80 Ultra 16/512GB Black (LMU-LX9)",
+        "price": 279955,
+        "old_price": 828990,
+        "url": "https://www.mechta.kz/product/smartfon-huawei-pura-80-ultra-16512gb-black-lmu-lx9/",
+        "brand": "Huawei",
+        "category": "Смартфоны",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 66,
+        "image": "https://pi.mdev.kz/d11c04a8-20fa-4129-a2b6-c8d8d21778a3?w=400",
+        "mpn": "LMU-LX9",
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 66,
+      "fair_discount": 30.0,
+      "base_price": 399990,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 36.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200019694",
         "title": "Смартфон HUAWEI Pura 80 Ultra 16/512GB Gold (LMU-LX9)",
         "price": 279955,
@@ -1684,40 +1719,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "30000007171",
-        "title": "Очиститель воздуха TEFAL QF5030F0 (2в1)",
-        "price": 81990,
-        "old_price": 218990,
-        "url": "https://www.mechta.kz/product/ochistitel-vozduha-tefal-qf5030f0-2v1/",
-        "brand": "Tefal",
-        "category": "Очистители воздуха",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 63,
-        "image": "https://pi.mdev.kz/5fa4966a-0baa-11ec-a23f-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 63,
-      "fair_discount": 0.0,
-      "base_price": 81990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 63.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
@@ -1856,6 +1857,41 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200017263",
+        "title": "Наушники HUAWEI FreeBuds Pro 4 (Зелёный)(MCHN04)(T0022)(Piano-T180)",
+        "price": 24990,
+        "old_price": 59990,
+        "url": "https://www.mechta.kz/product/naushniki-huawei-freebuds-pro-4-zelenyymchn04t0022piano-t180/",
+        "brand": "Huawei",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 58,
+        "image": "https://pi.mdev.kz/c88e25b5-eacd-425e-903b-bde24f8ce757?w=400",
+        "mpn": "MCHN04",
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 58,
+      "fair_discount": 58.3,
+      "base_price": 59990,
+      "pump_price": null,
+      "value_score": 90,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200012840",
         "title": "Наушники HUAWEI FreeBuds 6i (White) (T0019/MSC006) Orca-T100",
         "price": 19990,
@@ -1954,41 +1990,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 11.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200024428",
-        "title": "Электрическая зубная щетка BRAUN D103.423.3H тип 3708 (Oral_B) Vitality Pro Black (комплект)",
-        "price": 37990,
-        "old_price": 69990,
-        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-braun-d103dot423dot3h-tip-3708-oral_b-vitality-pro-black-komplekt/",
-        "brand": "Braun",
-        "category": "Электрические зубные щетки",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 46,
-        "image": "https://pi.mdev.kz/0752a900-2193-4a27-8dce-2b6f5dbe468e?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 46,
-      "fair_discount": 45.7,
-      "base_price": 69990,
-      "pump_price": null,
-      "value_score": 96,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -2962,20 +2963,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-29T23:20:24+00:00",
-      "item_count": 7996,
+      "last_crawl": "2026-12-30T01:20:24+00:00",
+      "item_count": 8002,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-29T23:20:24+00:00",
+      "last_crawl": "2026-12-30T01:20:24+00:00",
       "item_count": 2268,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10264,
+    "total_products": 10270,
     "total_deals": 86,
     "avg_discount": 34.8
   }
