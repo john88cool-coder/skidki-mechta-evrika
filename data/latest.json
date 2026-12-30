@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-30T14:25:25.134918+00:00",
+  "updated_at": "2026-12-30T16:19:09.818487+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "269760",
-        "title": "Процессор Intel Core i5-13400F (C10/16T, 20M Cache, 2.5 up to 4.6 GHz) LGA1700 OEM",
-        "price": 56990,
-        "old_price": 173990,
-        "url": "https://www.technodom.kz/p/processor-intel-core-i5-13400f-c1016t-20m-cache-25-46-ghz-lga1700-oem-269760",
-        "brand": "Intel",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 67,
-        "image": "https://api.technodom.kz/f3/api/v1/images/processor_intel_core_i5_13400f_c1016t_20m_cache_25_46_ghz_lga1700_oem_269760_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 6,
-        "bonus": 2849,
-        "installment_months": 24,
-        "first_seen": "2026-12-30T14:25:19+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 67,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
     {
       "product": {
         "shop": "sulpak",
@@ -5025,6 +4993,40 @@
     },
     {
       "product": {
+        "shop": "technodom",
+        "sku": "233330",
+        "title": "Насадка овощерезка WMF 416960771",
+        "price": 45990,
+        "old_price": 94990,
+        "url": "https://www.technodom.kz/p/nasadka-ovoshcherezka-wmf-416960771-233330",
+        "brand": "WMF",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 52,
+        "image": "https://api.technodom.kz/f3/api/v1/images/233330_1c.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 2299,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 52,
+      "fair_discount": 0.0,
+      "base_price": 45990,
+      "pump_price": null,
+      "value_score": 25,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 52.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "658543",
         "title": "Стиральная машина LG F4X7EB5W",
@@ -6716,6 +6718,40 @@
     {
       "product": {
         "shop": "shopkz",
+        "sku": "1666376",
+        "title": "Блендер Panasonic MX-MG5451, White",
+        "price": 49990,
+        "old_price": 64490,
+        "url": "https://shop.kz/offer/blender-panasonic-mx-mg5451-white/",
+        "brand": "Panasonic",
+        "category": "Блендеры",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 22,
+        "image": "https://static.shop.kz/upload/iblock/3d5/f2iy324rskk5rpmlqbhh5jhuh075jz6a/183054s200.jpg",
+        "mpn": "MX-MG5451WTQ",
+        "rating": null,
+        "reviews_count": null,
+        "bonus": 500,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 22,
+      "fair_discount": 20.0,
+      "base_price": 62490,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 2.0
+    },
+    {
+      "product": {
+        "shop": "shopkz",
         "sku": "1743854",
         "title": "Стационарный блендер Moulinex LM871D10",
         "price": 72900,
@@ -7546,8 +7582,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-30T14:25:19+00:00",
-      "item_count": 2688,
+      "last_crawl": "2026-12-30T16:19:01+00:00",
+      "item_count": 2696,
       "status": "ok"
     },
     {
@@ -7567,8 +7603,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-30T14:25:19+00:00",
-      "item_count": 10470,
+      "last_crawl": "2026-12-30T16:19:01+00:00",
+      "item_count": 10474,
       "status": "ok"
     },
     {
@@ -7580,8 +7616,8 @@
     }
   ],
   "stats": {
-    "total_products": 32334,
-    "total_deals": 224,
-    "avg_discount": 24.2
+    "total_products": 32346,
+    "total_deals": 225,
+    "avg_discount": 23.1
   }
 }
