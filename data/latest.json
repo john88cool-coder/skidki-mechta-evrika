@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:10:37.025017+00:00",
+  "updated_at": "2026-12-30T00:16:44.501220+00:00",
   "deals": [
     {
       "product": {
@@ -5174,41 +5174,6 @@
     },
     {
       "product": {
-        "shop": "shopkz",
-        "sku": "1749278",
-        "title": "Компьютер офисный WW-KZ (AMD Athlon PRO 300GE, 240 GB SSD, 8 GB DDR-4)",
-        "price": 147890,
-        "old_price": 155790,
-        "url": "https://shop.kz/offer/kompyuter-ofisnyy-ww-kz-amd-athlon-pro-300ge-240-gb-ssd-8-gb-ddr-4/",
-        "brand": "Белый Ветер",
-        "category": "Настольные компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 5,
-        "image": "https://static.shop.kz/upload/iblock/1cc/nga335azxc3afyzfvup4230bfe95ctod/199329o1.jpg",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": 1479,
-        "installment_months": null,
-        "first_seen": "2026-12-09T18:17:15+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 5,
-      "fair_discount": 42.8,
-      "base_price": 258690,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -37.8
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "653430",
         "title": "Ноутбук Lenovo IdeaPad Slim 3 15IWC11 / Intel Core 3 304 16 GB / SSD 256GB / Intel Graphics Xe3 / Win 11 / 83RR00HLRK",
@@ -6277,41 +6242,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 26.7
-    },
-    {
-      "product": {
-        "shop": "evrika",
-        "sku": "39334",
-        "title": "Саундбар LG SC9S",
-        "price": 230495,
-        "old_price": 409990,
-        "url": "https://evrika.com/catalog/saundbar-lg-sc9s/p39334",
-        "brand": "LG",
-        "category": "Саундбары",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 44,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/YKXgpOGFYOtOCxdETHmOsAHSONJEJ6PcErZECqhU.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 44,
-      "fair_discount": 23.2,
-      "base_price": 299960,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 31.7
     },
     {
       "product": {
@@ -7532,8 +7462,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-29T22:10:30+00:00",
-      "item_count": 2650,
+      "last_crawl": "2026-12-30T00:16:39+00:00",
+      "item_count": 2648,
       "status": "ok"
     },
     {
@@ -7553,8 +7483,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-29T22:10:30+00:00",
-      "item_count": 10476,
+      "last_crawl": "2026-12-30T00:16:39+00:00",
+      "item_count": 10475,
       "status": "ok"
     },
     {
@@ -7566,8 +7496,8 @@
     }
   ],
   "stats": {
-    "total_products": 32302,
-    "total_deals": 223,
-    "avg_discount": 25.5
+    "total_products": 32299,
+    "total_deals": 221,
+    "avg_discount": 25.4
   }
 }
