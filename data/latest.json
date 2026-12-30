@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:27:06.707697+00:00",
+  "updated_at": "2026-12-30T13:23:22.359308+00:00",
   "deals": [
     {
       "product": {
@@ -4160,7 +4160,7 @@
       "signal": "deal",
       "drop_pct": 53,
       "fair_discount": 0.0,
-      "base_price": 999990,
+      "base_price": 1299990,
       "pump_price": null,
       "value_score": 37,
       "is_pick": false,
@@ -6595,7 +6595,7 @@
         "image": "https://api.technodom.kz/f3/api/v1/images/vnutrennij_ssd_m2_2280_500g_kingston_nv3_pcie_40_x4_nvme_3d_tlc_snv3s500g_286824_01.webp",
         "mpn": "SNV3S/500G",
         "rating": 4.95,
-        "reviews_count": 395,
+        "reviews_count": 397,
         "bonus": 2649,
         "installment_months": 24,
         "first_seen": "2026-09-18T10:11:10+00:00"
@@ -7548,8 +7548,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-30T12:27:00+00:00",
-      "item_count": 2666,
+      "last_crawl": "2026-12-30T13:23:17+00:00",
+      "item_count": 2690,
       "status": "ok"
     },
     {
@@ -7569,8 +7569,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-30T12:27:00+00:00",
-      "item_count": 10474,
+      "last_crawl": "2026-12-30T13:23:17+00:00",
+      "item_count": 10472,
       "status": "ok"
     },
     {
@@ -7582,7 +7582,7 @@
     }
   ],
   "stats": {
-    "total_products": 32316,
+    "total_products": 32338,
     "total_deals": 224,
     "avg_discount": 24.2
   }
