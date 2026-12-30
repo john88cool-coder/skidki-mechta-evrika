@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-30T05:23:06.151139+00:00",
+  "updated_at": "2026-12-30T07:24:24.552727+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011550",
+        "title": "Вертикальный пылесос WADE SV-05 (белый)",
+        "price": 12990,
+        "old_price": 87990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-wade-sv-05-belyy/",
+        "brand": "WADE",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 85,
+        "image": "https://pi.mdev.kz/42a14e00-0b61-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-30T07:23:47+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 85,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 25,
+      "is_pick": false,
+      "badges": [],
+      "inflated_gap": null
+    },
     {
       "product": {
         "shop": "mechta",
@@ -1685,40 +1717,6 @@
     },
     {
       "product": {
-        "shop": "mechta",
-        "sku": "12000071331",
-        "title": "Конвектор TEFAL CQ 3030 FO",
-        "price": 25990,
-        "old_price": 70990,
-        "url": "https://www.mechta.kz/product/konvektor-tefal-cq-3030-fo/",
-        "brand": "Tefal",
-        "category": "Конвекторы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 63,
-        "image": "https://pi.mdev.kz/5aca6820-c9cb-11e7-80c2-1866daf08915?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 63,
-      "fair_discount": 0.0,
-      "base_price": 25990,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 63.0
-    },
-    {
-      "product": {
         "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
@@ -1857,41 +1855,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200017263",
-        "title": "Наушники HUAWEI FreeBuds Pro 4 (Зелёный)(MCHN04)(T0022)(Piano-T180)",
-        "price": 24990,
-        "old_price": 59990,
-        "url": "https://www.mechta.kz/product/naushniki-huawei-freebuds-pro-4-zelenyymchn04t0022piano-t180/",
-        "brand": "Huawei",
-        "category": "Наушники",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 58,
-        "image": "https://pi.mdev.kz/c88e25b5-eacd-425e-903b-bde24f8ce757?w=400",
-        "mpn": "MCHN04",
-        "rating": 5.0,
-        "reviews_count": 3,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 58,
-      "fair_discount": 58.3,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 90,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200012840",
         "title": "Наушники HUAWEI FreeBuds 6i (White) (T0019/MSC006) Orca-T100",
         "price": 19990,
@@ -2026,41 +1989,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": -0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200019569",
-        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014BUY)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD1TB/Dos Космический серый",
-        "price": 299970,
-        "old_price": 569990,
-        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53014buy16-fhdcore-i5-13420h-2dot1-ghz16ssd1tbdos-kosmicheskiy-seryy/",
-        "brand": "Huawei",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 47,
-        "image": "https://pi.mdev.kz/7ec0bc3c-bba1-4e5f-bf28-130aef3c7970?w=400",
-        "mpn": "53014BUY",
-        "rating": 5.0,
-        "reviews_count": 5,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 47,
-      "fair_discount": 37.5,
-      "base_price": 479930,
-      "pump_price": null,
-      "value_score": 86,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 9.5
     },
     {
       "product": {
@@ -2338,6 +2266,112 @@
         "Честная скидка"
       ],
       "inflated_gap": 10.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000005719",
+        "title": "Утюг Tefal Ultragliss Plus FV6813E0",
+        "price": 33990,
+        "old_price": 63990,
+        "url": "https://www.mechta.kz/product/utyug-tefal-ultragliss-plus-fv6813e0/",
+        "brand": "Tefal",
+        "category": "Утюги",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 47,
+        "image": "https://pi.mdev.kz/c491df22-9829-4542-a9b0-fe1f628257f0?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 47,
+      "fair_discount": 34.6,
+      "base_price": 51990,
+      "pump_price": null,
+      "value_score": 60,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 29.1
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200002140",
+        "title": "Парогенератор TEFAL Pro Express Ultimate II GV9721E0",
+        "price": 169990,
+        "old_price": 347990,
+        "url": "https://www.mechta.kz/product/parogenerator-tefal-pro-express-ultimate-ii-gv9721e0/",
+        "brand": "Tefal",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 51,
+        "image": "https://pi.mdev.kz/fb04fc5e-2a36-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 51,
+      "fair_discount": 34.6,
+      "base_price": 259990,
+      "pump_price": null,
+      "value_score": 68,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 29.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200025324",
+        "title": "Парогенератор TEFAL GV 9821 E0",
+        "price": 189990,
+        "old_price": 478990,
+        "url": "https://www.mechta.kz/product/parogenerator-tefal-gv-9821-e0/",
+        "brand": "Tefal",
+        "category": "Парогенераторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 60,
+        "image": "https://pi.mdev.kz/dade4d64-bea7-4291-8ac1-ed8957c61d88?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 60,
+      "fair_discount": 34.5,
+      "base_price": 289990,
+      "pump_price": null,
+      "value_score": 88,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 25.5
     },
     {
       "product": {
@@ -2964,21 +2998,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-30T05:22:49+00:00",
-      "item_count": 8006,
+      "last_crawl": "2026-12-30T07:23:47+00:00",
+      "item_count": 8004,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-30T05:22:49+00:00",
-      "item_count": 2268,
+      "last_crawl": "2026-12-30T07:23:47+00:00",
+      "item_count": 2260,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10274,
-    "total_deals": 86,
-    "avg_discount": 34.9
+    "total_products": 10264,
+    "total_deals": 87,
+    "avg_discount": 34.8
   }
 }
