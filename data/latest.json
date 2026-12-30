@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-30T20:33:28.050637+00:00",
+  "updated_at": "2026-12-30T22:18:12.677694+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "269760",
-        "title": "Процессор Intel Core i5-13400F (C10/16T, 20M Cache, 2.5 up to 4.6 GHz) LGA1700 OEM",
-        "price": 52990,
-        "old_price": 173990,
-        "url": "https://www.technodom.kz/p/processor-intel-core-i5-13400f-c1016t-20m-cache-25-46-ghz-lga1700-oem-269760",
-        "brand": "Intel",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 70,
-        "image": "https://api.technodom.kz/f3/api/v1/images/processor_intel_core_i5_13400f_c1016t_20m_cache_25_46_ghz_lga1700_oem_269760_1.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 6,
-        "bonus": 2649,
-        "installment_months": 24,
-        "first_seen": "2026-12-30T14:25:19+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 70,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 35,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
     {
       "product": {
         "shop": "sulpak",
@@ -5025,6 +4993,40 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "31900",
+        "title": "Умный Гриль Tefal GC724D12 Optigrill с насадкой для запекания",
+        "price": 115990,
+        "old_price": 238990,
+        "url": "https://evrika.com/catalog/gril-tefal-gc724d12-nabor-optigrill-i-nasadka/p31900",
+        "brand": "Tefal",
+        "category": "Грили",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 51,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/N8OLvJlW7aHkcABJWT5glNip2r24zkMGzRLk2q8w.png.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 51,
+      "fair_discount": 0.0,
+      "base_price": 115990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 51.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "658543",
         "title": "Стиральная машина LG F4X7EB5W",
@@ -7580,8 +7582,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-30T20:33:24+00:00",
-      "item_count": 2686,
+      "last_crawl": "2026-12-30T22:18:06+00:00",
+      "item_count": 2687,
       "status": "ok"
     },
     {
@@ -7601,8 +7603,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-30T20:33:24+00:00",
-      "item_count": 10456,
+      "last_crawl": "2026-12-30T22:18:06+00:00",
+      "item_count": 10460,
       "status": "ok"
     },
     {
@@ -7614,7 +7616,7 @@
     }
   ],
   "stats": {
-    "total_products": 32318,
+    "total_products": 32323,
     "total_deals": 225,
     "avg_discount": 23.1
   }
