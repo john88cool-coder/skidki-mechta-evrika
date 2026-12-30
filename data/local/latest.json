@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-12-30T07:24:24.552727+00:00",
+  "updated_at": "2026-12-30T09:28:31.457969+00:00",
   "deals": [
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200011550",
-        "title": "Вертикальный пылесос WADE SV-05 (белый)",
-        "price": 12990,
-        "old_price": 87990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-wade-sv-05-belyy/",
-        "brand": "WADE",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 85,
-        "image": "https://pi.mdev.kz/42a14e00-0b61-11ef-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-30T07:23:47+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 85,
-      "fair_discount": null,
-      "base_price": null,
-      "pump_price": null,
-      "value_score": 25,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": null
-    },
     {
       "product": {
         "shop": "mechta",
@@ -927,41 +895,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200019695",
-        "title": "Смартфон HUAWEI Pura 80 Ultra 16/512GB Black (LMU-LX9)",
-        "price": 279955,
-        "old_price": 828990,
-        "url": "https://www.mechta.kz/product/smartfon-huawei-pura-80-ultra-16512gb-black-lmu-lx9/",
-        "brand": "Huawei",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 66,
-        "image": "https://pi.mdev.kz/d11c04a8-20fa-4129-a2b6-c8d8d21778a3?w=400",
-        "mpn": "LMU-LX9",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 66,
-      "fair_discount": 30.0,
-      "base_price": 399990,
-      "pump_price": null,
-      "value_score": 76,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 36.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200019694",
         "title": "Смартфон HUAWEI Pura 80 Ultra 16/512GB Gold (LMU-LX9)",
         "price": 279955,
@@ -1056,6 +989,40 @@
       "base_price": 119990,
       "pump_price": null,
       "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 66.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200013888",
+        "title": "Вертикальный пылесос POLARIS PVCW 8090",
+        "price": 199990,
+        "old_price": 579990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-polaris-pvcw-8090/",
+        "brand": "Polaris",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 66,
+        "image": "https://pi.mdev.kz/7b185718-9b23-11ef-a26b-005056b6e990?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 66,
+      "fair_discount": 0.0,
+      "base_price": 199990,
+      "pump_price": null,
+      "value_score": 29,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -1717,6 +1684,40 @@
     },
     {
       "product": {
+        "shop": "mechta",
+        "sku": "12000071331",
+        "title": "Конвектор TEFAL CQ 3030 FO",
+        "price": 25990,
+        "old_price": 70990,
+        "url": "https://www.mechta.kz/product/konvektor-tefal-cq-3030-fo/",
+        "brand": "Tefal",
+        "category": "Конвекторы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 63,
+        "image": "https://pi.mdev.kz/5aca6820-c9cb-11e7-80c2-1866daf08915?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 25990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
         "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
@@ -1816,41 +1817,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 22.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1468920",
-        "title": "Ноутбук Apple 13-inch MacBook Air MDHH4RU/A: Apple M5 chip with 10‑core CPU and 8‑core GPU, 16GB, 512GB SSD - Sky Blue",
-        "price": 699990,
-        "old_price": 843990,
-        "url": "https://alser.kz/p/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue",
-        "brand": "Apple",
-        "category": "Ноутбуки для учебы, офиса и работы",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://s3s.alser.kz/uploads/products/applemacbook/NZgXQSr1G/13-inch-macbook-air-mdhh4rua-apple-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-512gb-ssd-sky-blue-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 17,
-      "fair_discount": 0.0,
-      "base_price": 699990,
-      "pump_price": null,
-      "value_score": 45,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 17.0
     },
     {
       "product": {
@@ -2998,21 +2964,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-30T07:23:47+00:00",
-      "item_count": 8004,
+      "last_crawl": "2026-12-30T09:26:58+00:00",
+      "item_count": 7996,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-30T07:23:47+00:00",
-      "item_count": 2260,
+      "last_crawl": "2026-12-30T09:26:58+00:00",
+      "item_count": 2416,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10264,
-    "total_deals": 87,
+    "total_products": 10412,
+    "total_deals": 86,
     "avg_discount": 34.8
   }
 }
