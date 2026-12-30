@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:16:44.501220+00:00",
+  "updated_at": "2026-12-30T02:16:57.725912+00:00",
   "deals": [
     {
       "product": {
@@ -4749,7 +4749,7 @@
       "signal": "deal",
       "drop_pct": 52,
       "fair_discount": 0.0,
-      "base_price": 1999900,
+      "base_price": 1999990,
       "pump_price": null,
       "value_score": 40,
       "is_pick": false,
@@ -6624,41 +6624,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "289567",
-        "title": "Планшет iPad Air 11 Wi-Fi 128GB Space Grey (MC9W4QA/A)",
-        "price": 349990,
-        "old_price": 439990,
-        "url": "https://www.technodom.kz/p/planshet-11-inch-ipad-air-wi-fi-128gb-space-grey-mc9w4qa-289567",
-        "brand": "Apple",
-        "category": "Смартфоны и гаджеты",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 20,
-        "image": "https://api.technodom.kz/f3/api/v1/images/planshet_11_inch_ipad_air_wi_fi_128gb_space_grey_mc9w4qa_289567_01_png.webp",
-        "mpn": "MC9W4QA/A",
-        "rating": 3.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 20,
-      "fair_discount": 20.5,
-      "base_price": 439990,
-      "pump_price": null,
-      "value_score": 63,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": -0.5
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "617961",
         "title": "Гарнитура обычная Logitech H151 (981-000589)",
@@ -7091,40 +7056,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "307095",
-        "title": "Мультипортовый адаптер Unitek 11-in-1 Space Grey (D1113BGY01)",
-        "price": 17990,
-        "old_price": 25990,
-        "url": "https://www.technodom.kz/p/multiportovyy-adapter-unitek-11-in-1-space-grey-d1113bgy01-307095",
-        "brand": "Unitek",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 31,
-        "image": "https://api.technodom.kz/f3/api/v1/images/307095_1.webp",
-        "mpn": "D1113BGY01",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 899,
-        "installment_months": null,
-        "first_seen": "2026-11-13T09:54:55+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 31,
-      "fair_discount": 10.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 21.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "298364",
         "title": "Блендер стационарный Zigmund&Shtain BS-488 D",
         "price": 53990,
@@ -7462,8 +7393,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-30T00:16:39+00:00",
-      "item_count": 2648,
+      "last_crawl": "2026-12-30T02:16:51+00:00",
+      "item_count": 2640,
       "status": "ok"
     },
     {
@@ -7483,8 +7414,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-30T00:16:39+00:00",
-      "item_count": 10475,
+      "last_crawl": "2026-12-30T02:16:51+00:00",
+      "item_count": 10474,
       "status": "ok"
     },
     {
@@ -7496,8 +7427,8 @@
     }
   ],
   "stats": {
-    "total_products": 32299,
-    "total_deals": 221,
-    "avg_discount": 25.4
+    "total_products": 32290,
+    "total_deals": 219,
+    "avg_discount": 25.5
   }
 }
