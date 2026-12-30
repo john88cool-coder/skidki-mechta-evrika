@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:30:47.013861+00:00",
+  "updated_at": "2026-12-30T13:28:06.144885+00:00",
   "deals": [
     {
       "product": {
@@ -895,41 +895,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200019694",
-        "title": "Смартфон HUAWEI Pura 80 Ultra 16/512GB Gold (LMU-LX9)",
-        "price": 279955,
-        "old_price": 828990,
-        "url": "https://www.mechta.kz/product/smartfon-huawei-pura-80-ultra-16512gb-gold-lmu-lx9/",
-        "brand": "Huawei",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 66,
-        "image": "https://pi.mdev.kz/3d255253-d303-46c4-ac87-75034b0fde30?w=400",
-        "mpn": "LMU-LX9",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 66,
-      "fair_discount": 30.0,
-      "base_price": 399990,
-      "pump_price": null,
-      "value_score": 76,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 36.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "12000080520",
         "title": "Массажер BORK D604 для рук",
         "price": 29990,
@@ -1616,41 +1581,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200019700",
-        "title": "Смартфон HUAWEI Pura 80 12/256 White (HED-LX9)",
-        "price": 169955,
-        "old_price": 465990,
-        "url": "https://www.mechta.kz/product/smartfon-huawei-pura-80-12256-white-hed-lx9/",
-        "brand": "Huawei",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 64,
-        "image": "https://pi.mdev.kz/54895976-bced-4678-b3a1-dd3d9b10015b?w=400",
-        "mpn": "HED-LX9",
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 64,
-      "fair_discount": 15.0,
-      "base_price": 199990,
-      "pump_price": null,
-      "value_score": 49,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 49.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "12000071332",
         "title": "Конвектор TEFAL CQ 3031 FO",
         "price": 25990,
@@ -1715,6 +1645,74 @@
         "Рисованная?"
       ],
       "inflated_gap": 63.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "30000007171",
+        "title": "Очиститель воздуха TEFAL QF5030F0 (2в1)",
+        "price": 81990,
+        "old_price": 218990,
+        "url": "https://www.mechta.kz/product/ochistitel-vozduha-tefal-qf5030f0-2v1/",
+        "brand": "Tefal",
+        "category": "Очистители воздуха",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 63,
+        "image": "https://pi.mdev.kz/5fa4966a-0baa-11ec-a23f-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 63,
+      "fair_discount": 0.0,
+      "base_price": 81990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 63.0
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17000001146",
+        "title": "Электрическая зубная щетка PHILIPS HX 6352/42",
+        "price": 19990,
+        "old_price": 52990,
+        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-philips-hx-635242/",
+        "brand": "Philips",
+        "category": "Электрические зубные щетки",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/15646c06-3545-11ec-a23f-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 62,
+      "fair_discount": 0.0,
+      "base_price": 19990,
+      "pump_price": null,
+      "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 62.0
     },
     {
       "product": {
@@ -2342,41 +2340,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200024480",
-        "title": "Ноутбук HUAWEI MateBook 14 FLMH-X (53014QLJ)/14,2 FHD OLED 120Hz/Core Ultra 5 125H 1.2 Ghz/32/SSD1TB/Dos/Космический серый",
-        "price": 499970,
-        "old_price": 759990,
-        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-14-flmh-x-53014qlj142-fhd-oled-120hzcore-ultra-5-125h-1dot2-ghz32ssd1tbdoskosmicheskiy-seryy/",
-        "brand": "Huawei",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 34,
-        "image": "https://pi.mdev.kz/abbc890b-a4d1-4b04-be5b-0f737c79c9ef?w=400",
-        "mpn": "53014QLJ",
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 34,
-      "fair_discount": 34.2,
-      "base_price": 759930,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "30000005299",
         "title": "Электрочайник POLARIS PWK 1899 CA",
         "price": 19990,
@@ -2964,21 +2927,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-30T11:30:09+00:00",
-      "item_count": 7980,
+      "last_crawl": "2026-12-30T13:26:36+00:00",
+      "item_count": 7976,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-30T11:30:09+00:00",
+      "last_crawl": "2026-12-30T13:26:36+00:00",
       "item_count": 2411,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10391,
-    "total_deals": 86,
+    "total_products": 10387,
+    "total_deals": 85,
     "avg_discount": 34.8
   }
 }
