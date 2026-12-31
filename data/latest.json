@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:17:45.744038+00:00",
+  "updated_at": "2026-12-31T10:25:36.488041+00:00",
   "deals": [
     {
       "product": {
@@ -4773,16 +4773,17 @@
       },
       "signal": "deal",
       "drop_pct": 52,
-      "fair_discount": 0.0,
+      "fair_discount": 22.7,
       "base_price": 1099990,
       "pump_price": null,
-      "value_score": 31,
+      "value_score": 59,
       "is_pick": false,
       "badges": [
+        "Честная скидка",
         "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 52.0
+      "inflated_gap": 29.3
     },
     {
       "product": {
@@ -4808,16 +4809,17 @@
       },
       "signal": "deal",
       "drop_pct": 52,
-      "fair_discount": 0.0,
+      "fair_discount": 20.0,
       "base_price": 1999990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
+        "Честная скидка",
         "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 52.0
+      "inflated_gap": 32.0
     },
     {
       "product": {
@@ -6554,7 +6556,7 @@
         "category": "Техника для кухни",
         "group": "kitchen",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "на витрине",
         "discount_pct": null,
         "image": "https://api.technodom.kz/f3/api/v1/images/302208_1.webp",
         "mpn": null,
@@ -6569,7 +6571,7 @@
       "fair_discount": 22.2,
       "base_price": 134990,
       "pump_price": null,
-      "value_score": 62,
+      "value_score": 56,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -7443,8 +7445,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-31T06:17:40+00:00",
-      "item_count": 2672,
+      "last_crawl": "2026-12-31T10:25:31+00:00",
+      "item_count": 2684,
       "status": "ok"
     },
     {
@@ -7464,8 +7466,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-31T06:17:40+00:00",
-      "item_count": 10456,
+      "last_crawl": "2026-12-31T10:25:31+00:00",
+      "item_count": 10445,
       "status": "ok"
     },
     {
@@ -7477,7 +7479,7 @@
     }
   ],
   "stats": {
-    "total_products": 32304,
+    "total_products": 32305,
     "total_deals": 221,
     "avg_discount": 25.6
   }
