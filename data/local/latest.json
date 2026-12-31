@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:21:34.636600+00:00",
+  "updated_at": "2026-12-31T09:36:54.515065+00:00",
   "deals": [
     {
       "product": {
@@ -597,7 +597,7 @@
         "category": "Вертикальные пылесосы",
         "group": "home",
         "in_stock": true,
-        "stock_note": "осталось мало",
+        "stock_note": null,
         "discount_pct": 70,
         "image": "https://pi.mdev.kz/24fab8b6-6e78-468c-b036-c16a1a38d280?w=400",
         "mpn": null,
@@ -612,7 +612,7 @@
       "fair_discount": 27.3,
       "base_price": 219990,
       "pump_price": null,
-      "value_score": 71,
+      "value_score": 77,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -1717,6 +1717,40 @@
     {
       "product": {
         "shop": "alser",
+        "sku": "1153879",
+        "title": "Наушники Logitech Corded USB Headset H390 (L981-000406)",
+        "price": 16490,
+        "old_price": 25490,
+        "url": "https://alser.kz/p/nausniki-logitech-corded-usb-headset-h390---emea-l981-000406",
+        "brand": "Logitech",
+        "category": "Наушники с микрофоном",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 35,
+        "image": "https://s3s.alser.kz/uploads/products/GaZe8clRQ/nausniki-logitech-corded-usb-headset-h390---emea-l981-000406-w160.webp",
+        "mpn": "L981-000406",
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-11-27T21:54:44+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 35,
+      "fair_discount": 0.0,
+      "base_price": 16490,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 35.0
+    },
+    {
+      "product": {
+        "shop": "alser",
         "sku": "1470376",
         "title": "Фен, Dreame, Styler AirStyleProHI Pink, AMS01A, Розовый",
         "price": 184990,
@@ -2027,41 +2061,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200024484",
-        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014HYK)/16 FHD/Core i7 13700H 2.4 Ghz/16/SSD1TB/Dos/Космический серый",
-        "price": 399970,
-        "old_price": 629990,
-        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53014hyk16-fhdcore-i7-13700h-2dot4-ghz16ssd1tbdoskosmicheskiy-seryy/",
-        "brand": "Huawei",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 37,
-        "image": "https://pi.mdev.kz/37fd3989-65b6-4598-8cc7-ce3b382b1cc2?w=400",
-        "mpn": "53014HYK",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 37,
-      "fair_discount": 36.5,
-      "base_price": 629930,
-      "pump_price": null,
-      "value_score": 91,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200024491",
         "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014QLC)/16 FHD/Core i9 13900H 2.2 Ghz/16/SSD1TB/Dos/Космический серый",
         "price": 399970,
@@ -2195,41 +2194,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.2
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200019568",
-        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53013YDL)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD512/Dos Космический серый",
-        "price": 299970,
-        "old_price": 549990,
-        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53013ydl16-fhdcore-i5-13420h-2dot1-ghz16ssd512dos-kosmicheskiy-seryy/",
-        "brand": "Huawei",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 45,
-        "image": "https://pi.mdev.kz/b1c33f48-8233-4f51-a305-b5edcb43596f?w=400",
-        "mpn": "53013YDL",
-        "rating": 5.0,
-        "reviews_count": 3,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 45,
-      "fair_discount": 34.8,
-      "base_price": 459930,
-      "pump_price": null,
-      "value_score": 83,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": 10.2
     },
     {
       "product": {
@@ -2408,76 +2372,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200024234",
-        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014QKW)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD1TB/Dos Космический серый",
-        "price": 379970,
-        "old_price": 569990,
-        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53014qkw16-fhdcore-i5-13420h-2dot1-ghz16ssd1tbdos-kosmicheskiy-seryy/",
-        "brand": "Huawei",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 33,
-        "image": "https://pi.mdev.kz/bdd68231-0ff9-42a8-bd81-a576d0b42234?w=400",
-        "mpn": "53014QKW",
-        "rating": 5.0,
-        "reviews_count": 2,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 33.3,
-      "base_price": 569930,
-      "pump_price": null,
-      "value_score": 87,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200024355",
-        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014QKV)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD1TB/Dos Мистический серебристый",
-        "price": 379970,
-        "old_price": 569990,
-        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53014qkv16-fhdcore-i5-13420h-2dot1-ghz16ssd1tbdos-misticheskiy-serebristyy/",
-        "brand": "Huawei",
-        "category": "Ноутбуки",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 33,
-        "image": "https://pi.mdev.kz/a26e2e68-db2e-4da5-a5dc-4a84066632e3?w=400",
-        "mpn": "53014QKV",
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 33.3,
-      "base_price": 569930,
-      "pump_price": null,
-      "value_score": 81,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200020474",
         "title": "Мышка LOGITECH MX Master 4 - PALE GREY",
         "price": 50090,
@@ -2509,6 +2403,250 @@
         "Честная скидка"
       ],
       "inflated_gap": -0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012855",
+        "title": "Блендер погружной POLARIS PHB 1283 Серый",
+        "price": 29990,
+        "old_price": 43990,
+        "url": "https://www.mechta.kz/product/blender-pogrujnoy-polaris-phb-1283-seryy/",
+        "brand": "Polaris",
+        "category": "Блендеры погружные",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "осталось мало",
+        "discount_pct": 32,
+        "image": "https://pi.mdev.kz/c848d4f4-4d98-11ef-a267-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 31.8,
+      "base_price": 43990,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200008674",
+        "title": "Вертикальный пылесос LG A9K PRO1",
+        "price": 149990,
+        "old_price": 339990,
+        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-lg-a9k-pro1/",
+        "brand": "LG",
+        "category": "Вертикальные пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 56,
+        "image": "https://pi.mdev.kz/5208dedd-7477-11ee-a263-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 56,
+      "fair_discount": 31.8,
+      "base_price": 219990,
+      "pump_price": null,
+      "value_score": 83,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 24.2
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200024484",
+        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014HYK)/16 FHD/Core i7 13700H 2.4 Ghz/16/SSD1TB/Dos/Космический серый",
+        "price": 399970,
+        "old_price": 629990,
+        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53014hyk16-fhdcore-i7-13700h-2dot4-ghz16ssd1tbdoskosmicheskiy-seryy/",
+        "brand": "Huawei",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 37,
+        "image": "https://pi.mdev.kz/37fd3989-65b6-4598-8cc7-ce3b382b1cc2?w=400",
+        "mpn": "53014HYK",
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 37,
+      "fair_discount": 31.7,
+      "base_price": 585930,
+      "pump_price": null,
+      "value_score": 84,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 5.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200012728",
+        "title": "Наушники Samsung Galaxy Buds3 (White) SM-R530NZWACIS",
+        "price": 60890,
+        "old_price": 88990,
+        "url": "https://www.mechta.kz/product/naushniki-samsung-galaxy-buds3-white-sm-r530nzwacis/",
+        "brand": "Samsung",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 32,
+        "image": "https://pi.mdev.kz/896a3cd0-4977-11ef-a267-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 31.6,
+      "base_price": 88990,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 9.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200019568",
+        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53013YDL)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD512/Dos Космический серый",
+        "price": 299970,
+        "old_price": 549990,
+        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53013ydl16-fhdcore-i5-13420h-2dot1-ghz16ssd512dos-kosmicheskiy-seryy/",
+        "brand": "Huawei",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 45,
+        "image": "https://pi.mdev.kz/b1c33f48-8233-4f51-a305-b5edcb43596f?w=400",
+        "mpn": "53013YDL",
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 45,
+      "fair_discount": 30.2,
+      "base_price": 429930,
+      "pump_price": null,
+      "value_score": 76,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 14.8
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200024234",
+        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014QKW)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD1TB/Dos Космический серый",
+        "price": 379970,
+        "old_price": 569990,
+        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53014qkw16-fhdcore-i5-13420h-2dot1-ghz16ssd1tbdos-kosmicheskiy-seryy/",
+        "brand": "Huawei",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 33,
+        "image": "https://pi.mdev.kz/bdd68231-0ff9-42a8-bd81-a576d0b42234?w=400",
+        "mpn": "53014QKW",
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 33,
+      "fair_discount": 28.4,
+      "base_price": 530930,
+      "pump_price": null,
+      "value_score": 79,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 4.6
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200024355",
+        "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014QKV)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD1TB/Dos Мистический серебристый",
+        "price": 379970,
+        "old_price": 569990,
+        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-d-16-mclg-x-53014qkv16-fhdcore-i5-13420h-2dot1-ghz16ssd1tbdos-misticheskiy-serebristyy/",
+        "brand": "Huawei",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 33,
+        "image": "https://pi.mdev.kz/a26e2e68-db2e-4da5-a5dc-4a84066632e3?w=400",
+        "mpn": "53014QKV",
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 33,
+      "fair_discount": 28.4,
+      "base_price": 530930,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 4.6
     },
     {
       "product": {
@@ -2649,76 +2787,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 29.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200020942",
-        "title": "Планшет HUAWEI MatePad 12X PaperMatte Edition WIFI 12GB/256GB/Keyboard (LRT-W09) White",
-        "price": 219990,
-        "old_price": 361990,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-12x-papermatte-edition-wifi-12gb256gbkeyboard-lrt-w09-white/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 39,
-        "image": "https://pi.mdev.kz/c73521f1-6b03-4c2c-b0b4-26cc80617e02?w=400",
-        "mpn": "LRT-W09",
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 39,
-      "fair_discount": 21.4,
-      "base_price": 279950,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 17.6
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200020943",
-        "title": "Планшет HUAWEI MatePad 12X PaperMatte Edition WIFI 12GB/256GB/Keyboard (LRT-W09) Green",
-        "price": 219990,
-        "old_price": 361990,
-        "url": "https://www.mechta.kz/product/planshet-huawei-matepad-12x-papermatte-edition-wifi-12gb256gbkeyboard-lrt-w09-green/",
-        "brand": "Huawei",
-        "category": "Планшеты",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 39,
-        "image": "https://pi.mdev.kz/c49f32ed-f619-4df5-aeae-b20ec9024944?w=400",
-        "mpn": "LRT-W09",
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 39,
-      "fair_discount": 21.4,
-      "base_price": 279950,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 17.6
     },
     {
       "product": {
@@ -2927,21 +2995,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-31T05:21:25+00:00",
-      "item_count": 7966,
+      "last_crawl": "2026-12-31T09:35:08+00:00",
+      "item_count": 7957,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-31T05:21:25+00:00",
-      "item_count": 2431,
+      "last_crawl": "2026-12-31T09:35:08+00:00",
+      "item_count": 2429,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10397,
-    "total_deals": 85,
-    "avg_discount": 34.8
+    "total_products": 10386,
+    "total_deals": 87,
+    "avg_discount": 33.3
   }
 }
