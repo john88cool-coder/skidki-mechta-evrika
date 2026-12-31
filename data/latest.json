@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:24:48.049248+00:00",
+  "updated_at": "2026-12-31T14:18:34.887582+00:00",
   "deals": [
     {
       "product": {
@@ -3955,8 +3955,8 @@
       },
       "signal": "deal",
       "drop_pct": 54,
-      "fair_discount": 8.3,
-      "base_price": 23990,
+      "fair_discount": 0.0,
+      "base_price": 21990,
       "pump_price": null,
       "value_score": 38,
       "is_pick": false,
@@ -4705,15 +4705,15 @@
       },
       "signal": "deal",
       "drop_pct": 52,
-      "fair_discount": 8.7,
-      "base_price": 22990,
+      "fair_discount": 0.0,
+      "base_price": 20990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 32,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 43.3
+      "inflated_gap": 52.0
     },
     {
       "product": {
@@ -5791,40 +5791,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000026827",
-        "title": "Холодильник для косметики Kitfort КТ-3135",
-        "price": 58290,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/holodilniki-kitfort-25-1694",
-        "brand": "Kitfort",
-        "category": "holodilniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1694_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-05T20:19:57+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 27.3,
-      "base_price": 80190,
-      "pump_price": null,
-      "value_score": 63,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "635716",
         "title": "Холодильник для косметики Kitfort КТ-3135",
         "price": 58290,
@@ -5960,40 +5926,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.2
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000015912",
-        "title": "Стационарный блендер Kitfort КТ-3032-1 фиолетовый",
-        "price": 20390,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-kitfort-kt-3032-1",
-        "brand": "Kitfort",
-        "category": "stacionarniye_blenderiy",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_339_0_2_2LUTzM_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-03T07:14:41+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.6,
-      "base_price": 27391,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -6546,37 +6478,72 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "302208",
-        "title": "Набор насадок Kenwood MAX-980 3 Шт-1",
-        "price": 104990,
+        "shop": "sulpak",
+        "sku": "3000041569",
+        "title": "Наушники soundcore C30i White",
+        "price": 28036,
         "old_price": null,
-        "url": "https://www.technodom.kz/p/nabor-nasadok-kenwood-max-980-3-sht-1-302208",
-        "brand": "Kenwood",
-        "category": "Техника для кухни",
-        "group": "kitchen",
+        "url": "https://www.sulpak.kz/g/naushniki-soundcore-83-4007",
+        "brand": "Soundcore",
+        "category": "naushniki",
+        "group": "phones",
         "in_stock": true,
-        "stock_note": "на витрине",
+        "stock_note": null,
         "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/302208_1.webp",
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4007_0_1_wf7jVV_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
-        "bonus": 5249,
-        "installment_months": 24,
-        "first_seen": "2026-11-11T09:48:28+00:00"
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
       "drop_pct": null,
-      "fair_discount": 22.2,
-      "base_price": 134990,
+      "fair_discount": 22.1,
+      "base_price": 35990,
       "pump_price": null,
-      "value_score": 56,
+      "value_score": 54,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "655611",
+        "title": "Ноутбук Asus Vivobook 15 / 90NB1AT1-M008P0 / R582SUW11P",
+        "price": 299990,
+        "old_price": 363990,
+        "url": "https://www.sulpak.kz/g/noutbuki-asus-vivobook-15-90nb1at1-m008p0-r582suw11p",
+        "brand": "Asus",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 18,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9936_0_6_ra1LiU_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-11-18T17:38:36+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 18,
+      "fair_discount": 22.1,
+      "base_price": 384990,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -4.1
     },
     {
       "product": {
@@ -7445,8 +7412,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-31T12:24:42+00:00",
-      "item_count": 2681,
+      "last_crawl": "2026-12-31T14:18:29+00:00",
+      "item_count": 2678,
       "status": "ok"
     },
     {
@@ -7466,8 +7433,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-31T12:24:42+00:00",
-      "item_count": 10440,
+      "last_crawl": "2026-12-31T14:18:29+00:00",
+      "item_count": 10435,
       "status": "ok"
     },
     {
@@ -7479,8 +7446,8 @@
     }
   ],
   "stats": {
-    "total_products": 32297,
-    "total_deals": 221,
-    "avg_discount": 25.6
+    "total_products": 32289,
+    "total_deals": 220,
+    "avg_discount": 25.5
   }
 }
