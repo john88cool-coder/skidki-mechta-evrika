@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-31T21:21:29.952617+00:00",
+  "updated_at": "2026-12-31T23:20:56.508992+00:00",
   "deals": [
+    {
+      "product": {
+        "shop": "alser",
+        "sku": "1456422",
+        "title": "Робот-пылесос Dreame D20 Plus, White (RLD35GD), 13 000 Па, Самоочистка, 200 мин",
+        "price": 139000,
+        "old_price": 163990,
+        "url": "https://alser.kz/p/robot-pylesos-dreame-d20-plus-white-rld35gd-13-000-pa-samoocistka-200-min",
+        "brand": "Dreame",
+        "category": "Все пылесосы",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 15,
+        "image": "https://s3s.alser.kz/uploads/products/dreame/e1G0ZfdEwJ/robot-pylesos-dreame-d20-plus-white-rld35gd-13-000-pa-samoocistka-200-min-w160.webp",
+        "mpn": "RLD35GD",
+        "rating": 5.0,
+        "reviews_count": 52,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-12-22T17:21:12+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 15,
+      "fair_discount": 15.2,
+      "base_price": 163990,
+      "pump_price": null,
+      "value_score": 61,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.2
+    },
     {
       "product": {
         "shop": "mechta",
@@ -415,6 +449,42 @@
         "Рисованная?"
       ],
       "inflated_gap": 42.7
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200011818",
+        "title": "Телевизор Samsung OLED QE55S95DAUXCE",
+        "price": 399990,
+        "old_price": 1299990,
+        "url": "https://www.mechta.kz/product/televizor-samsung-oled-qe55s95dauxce/",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 69,
+        "image": "https://pi.mdev.kz/873ad8e2-133a-11ef-a265-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 69,
+      "fair_discount": 27.3,
+      "base_price": 549990,
+      "pump_price": null,
+      "value_score": 75,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 41.7
     },
     {
       "product": {
@@ -1668,41 +1738,6 @@
         "mpn": "MILLA-L41RE",
         "rating": 5.0,
         "reviews_count": 1,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 61,
-      "fair_discount": 26.3,
-      "base_price": 189990,
-      "pump_price": null,
-      "value_score": 69,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 34.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200020960",
-        "title": "Смартфон HUAWEI Nova 14 Pro 12/512 Pink (Milla-L41RE)",
-        "price": 139955,
-        "old_price": 362990,
-        "url": "https://www.mechta.kz/product/smartfon-huawei-nova-14-pro-12512-pink-milla-l41re/",
-        "brand": "Huawei",
-        "category": "Смартфоны",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 61,
-        "image": "https://pi.mdev.kz/33173ff3-6265-4034-a366-bb2d7b344c51?w=400",
-        "mpn": "MILLA-L41RE",
-        "rating": null,
-        "reviews_count": 0,
         "bonus": null,
         "installment_months": 24,
         "first_seen": "2026-09-13T15:40:27+00:00"
@@ -3150,58 +3185,26 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": -0.4
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1456422",
-        "title": "Робот-пылесос Dreame D20 Plus, White (RLD35GD), 13 000 Па, Самоочистка, 200 мин",
-        "price": 145336,
-        "old_price": 163990,
-        "url": "https://alser.kz/p/robot-pylesos-dreame-d20-plus-white-rld35gd-13-000-pa-samoocistka-200-min",
-        "brand": "Dreame",
-        "category": "Все пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 11,
-        "image": "https://s3s.alser.kz/uploads/products/dreame/e1G0ZfdEwJ/robot-pylesos-dreame-d20-plus-white-rld35gd-13-000-pa-samoocistka-200-min-w160.webp",
-        "mpn": "RLD35GD",
-        "rating": 5.0,
-        "reviews_count": 52,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-12-22T17:21:12+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 11,
-      "fair_discount": 11.4,
-      "base_price": 163990,
-      "pump_price": null,
-      "value_score": 55,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": -0.4
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-31T21:20:57+00:00",
-      "item_count": 7940,
+      "last_crawl": "2026-12-31T23:20:27+00:00",
+      "item_count": 7943,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-31T21:20:57+00:00",
+      "last_crawl": "2026-12-31T23:20:27+00:00",
       "item_count": 2435,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10375,
+    "total_products": 10378,
     "total_deals": 92,
     "avg_discount": 35.0
   }
