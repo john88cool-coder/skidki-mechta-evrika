@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:27:21.069153+00:00",
+  "updated_at": "2026-12-31T13:22:30.755441+00:00",
   "deals": [
     {
       "product": {
@@ -65,41 +65,6 @@
       "value_score": 35,
       "is_pick": false,
       "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 80.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200018113",
-        "title": "Телевизор Samsung Neo QLED QE85QN900FUXCE 8K SMART",
-        "price": 999990,
-        "old_price": 4999990,
-        "url": "https://www.mechta.kz/product/televizor-samsung-neo-qled-qe85qn900fuxce-8k-smart/",
-        "brand": "Samsung",
-        "category": "Телевизоры",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 80,
-        "image": "https://pi.mdev.kz/01205f57-0579-4119-96de-564155fa1942?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 80,
-      "fair_discount": 9.1,
-      "base_price": 1099990,
-      "pump_price": null,
-      "value_score": 39,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд",
         "Рисованная?"
       ],
       "inflated_gap": 80.0
@@ -1716,37 +1681,37 @@
     },
     {
       "product": {
-        "shop": "alser",
-        "sku": "1153879",
-        "title": "Наушники Logitech Corded USB Headset H390 (L981-000406)",
-        "price": 16490,
-        "old_price": 25490,
-        "url": "https://alser.kz/p/nausniki-logitech-corded-usb-headset-h390---emea-l981-000406",
-        "brand": "Logitech",
-        "category": "Наушники с микрофоном",
-        "group": "phones",
+        "shop": "mechta",
+        "sku": "17000001716",
+        "title": "Электрическая зубная щетка PHILIPS HX 6322/04",
+        "price": 19990,
+        "old_price": 52990,
+        "url": "https://www.mechta.kz/product/elektricheskaya-zubnaya-shchetka-philips-hx-632204/",
+        "brand": "Philips",
+        "category": "Электрические зубные щетки",
+        "group": "beauty",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 35,
-        "image": "https://s3s.alser.kz/uploads/products/GaZe8clRQ/nausniki-logitech-corded-usb-headset-h390---emea-l981-000406-w160.webp",
-        "mpn": "L981-000406",
-        "rating": null,
-        "reviews_count": 0,
+        "discount_pct": 62,
+        "image": "https://pi.mdev.kz/181f3486-48e7-11ec-a240-005056b6dbd7?w=400",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 1,
         "bonus": null,
         "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
+        "first_seen": "2026-09-13T15:40:27+00:00"
       },
       "signal": "deal",
-      "drop_pct": 35,
+      "drop_pct": 62,
       "fair_discount": 0.0,
-      "base_price": 16490,
+      "base_price": 19990,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 41,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
-      "inflated_gap": 35.0
+      "inflated_gap": 62.0
     },
     {
       "product": {
@@ -2583,6 +2548,76 @@
     {
       "product": {
         "shop": "mechta",
+        "sku": "17200012728",
+        "title": "Наушники Samsung Galaxy Buds3 (White) SM-R530NZWACIS",
+        "price": 60890,
+        "old_price": 88990,
+        "url": "https://www.mechta.kz/product/naushniki-samsung-galaxy-buds3-white-sm-r530nzwacis/",
+        "brand": "Samsung",
+        "category": "Наушники",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 32,
+        "image": "https://pi.mdev.kz/896a3cd0-4977-11ef-a267-005056b6e990?w=400",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 31.6,
+      "base_price": 88990,
+      "pump_price": null,
+      "value_score": 73,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 9.4
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200023256",
+        "title": "Ноутбук HUAWEI MateBook GT 14 ENZH-X (53014NQC)/14.2 3K OLED/Core Ultra 5 125H 1.2 Ghz/32/SSD1TB/Dos/Космический серый",
+        "price": 499970,
+        "old_price": 729990,
+        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-gt-14-enzh-x-53014nqc14dot2-3k-oledcore-ultra-5-125h-1dot2-ghz32ssd1tbdoskosmicheskiy-seryy/",
+        "brand": "Huawei",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 32,
+        "image": "https://pi.mdev.kz/0c12abc1-267f-49b6-afeb-6e28b706429b?w=400",
+        "mpn": "53014NQC",
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 31.5,
+      "base_price": 729930,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
         "sku": "17200019568",
         "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53013YDL)/16 FHD/Core i5 13420H 2.1 Ghz/16/SSD512/Dos Космический серый",
         "price": 299970,
@@ -2995,91 +3030,27 @@
         "Рисованная?"
       ],
       "inflated_gap": 62.0
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1387520",
-        "title": "Мышь беспроводная Logitech Signature M650 Wireless Mouse - GRAPHITE - BT - N/A - EMEA - M650 (M/N: MR0091 / CU0021)",
-        "price": 25090,
-        "old_price": 27790,
-        "url": "https://alser.kz/p/mys-besprovodnaa-logitech-signature-m650-wireless-mouse-graphite-bt-na-emea-m650-mn-mr0091-cu0021",
-        "brand": "Logitech",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 10,
-        "image": "https://s3s.alser.kz/uploads/products/YWGpPcaWX/mys-besprovodnaa-logitech-signature-m650-wireless-mouse-graphite-bt-na-emea-m650-mn-mr0091-cu0021-w160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 10,
-      "fair_discount": 9.7,
-      "base_price": 27790,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "alser",
-        "sku": "1385983",
-        "title": "Мышь беспроводная Logitech M650 Signature Graphite (910-006253)",
-        "price": 24490,
-        "old_price": 26990,
-        "url": "https://alser.kz/p/myska-besprovodnaa-logitech-m650-signature-graphite-910-006253",
-        "brand": "Logitech",
-        "category": "Мыши",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 9,
-        "image": "https://s3s.alser.kz/uploads/products/myshi/ZJvwlhJ15/myska-besprovodnaa-logitech-m650-signature-graphite-910-006253-w160.webp",
-        "mpn": null,
-        "rating": 4.97,
-        "reviews_count": 62,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-11-27T21:54:44+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 9,
-      "fair_discount": 9.3,
-      "base_price": 26990,
-      "pump_price": null,
-      "value_score": 46,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": -0.3
     }
   ],
   "shops": [
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2026-12-31T11:22:55+00:00",
-      "item_count": 7942,
+      "last_crawl": "2026-12-31T13:22:13+00:00",
+      "item_count": 7931,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2026-12-31T11:22:55+00:00",
+      "last_crawl": "2026-12-31T13:22:13+00:00",
       "item_count": 2430,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10372,
-    "total_deals": 89,
+    "total_products": 10361,
+    "total_deals": 88,
     "avg_discount": 33.3
   }
 }
