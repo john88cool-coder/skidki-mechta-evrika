@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:24:03.649890+00:00",
+  "updated_at": "2026-12-31T18:15:56.465179+00:00",
   "deals": [
     {
       "product": {
@@ -28,7 +28,7 @@
       "fair_discount": 51.7,
       "base_price": 289990,
       "pump_price": null,
-      "value_score": 88,
+      "value_score": 96,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -287,7 +287,7 @@
       "fair_discount": 40.6,
       "base_price": 31990,
       "pump_price": null,
-      "value_score": 87,
+      "value_score": 95,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -449,7 +449,7 @@
       "fair_discount": 40.0,
       "base_price": 49990,
       "pump_price": null,
-      "value_score": 80,
+      "value_score": 88,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -1948,40 +1948,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "623239",
-        "title": "Гарнитура HyperX Cirro Buds Pro Blue 727A6AA",
-        "price": 19477,
-        "old_price": 51990,
-        "url": "https://www.sulpak.kz/g/naushniki-hyperx-83-2467",
-        "brand": "HyperX",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 63,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2467_3_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 63,
-      "fair_discount": 0.0,
-      "base_price": 19477,
-      "pump_price": null,
-      "value_score": 27,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 63.0
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1728503",
         "title": "Увлажнитель воздуха Scarlett SC-AH986E11 (SN:HE05317007560)",
@@ -2041,7 +2007,7 @@
       "fair_discount": 0.0,
       "base_price": 259990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2621,7 +2587,7 @@
       "fair_discount": 20.0,
       "base_price": 1999990,
       "pump_price": null,
-      "value_score": 54,
+      "value_score": 62,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -2657,7 +2623,7 @@
       "fair_discount": 27.1,
       "base_price": 69990,
       "pump_price": null,
-      "value_score": 59,
+      "value_score": 67,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -2868,7 +2834,7 @@
       "fair_discount": 0.0,
       "base_price": 899990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -2902,7 +2868,7 @@
       "fair_discount": 25.0,
       "base_price": 1999990,
       "pump_price": null,
-      "value_score": 45,
+      "value_score": 53,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -3209,12 +3175,47 @@
       "fair_discount": 0.0,
       "base_price": 36990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 56.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "633170",
+        "title": "Смарт-часы Huawei WATCH 5 42mm White",
+        "price": 109767,
+        "old_price": 248890,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-white",
+        "brand": "HUAWEI",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 56,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1663_0_1_o3RAVa_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 12,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 56,
+      "fair_discount": 15.2,
+      "base_price": 129390,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 40.8
     },
     {
       "product": {
@@ -3249,41 +3250,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 56.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "633170",
-        "title": "Смарт-часы Huawei WATCH 5 42mm White",
-        "price": 109768,
-        "old_price": 248890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-white",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 56,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1663_0_1_o3RAVa_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 12,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 56,
-      "fair_discount": 15.2,
-      "base_price": 129390,
-      "pump_price": null,
-      "value_score": 42,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 40.8
     },
     {
       "product": {
@@ -3958,7 +3924,7 @@
       "fair_discount": 0.0,
       "base_price": 10990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -3992,12 +3958,47 @@
       "fair_discount": 0.0,
       "base_price": 21990,
       "pump_price": null,
-      "value_score": 38,
+      "value_score": 46,
       "is_pick": false,
       "badges": [
         "Рисованная?"
       ],
       "inflated_gap": 54.0
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "623300",
+        "title": "Отпариватель вертикальный Philips STE1020/40",
+        "price": 36990,
+        "old_price": 79990,
+        "url": "https://www.sulpak.kz/g/otparivateli-dlya-odezhdiy-philips-ste102040",
+        "brand": "Philips",
+        "category": "otparivateli",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 54,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_1466_192_0_2_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 54,
+      "fair_discount": 21.3,
+      "base_price": 46990,
+      "pump_price": null,
+      "value_score": 66,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 32.7
     },
     {
       "product": {
@@ -4162,7 +4163,7 @@
       "fair_discount": 0.0,
       "base_price": 1299990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 45,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -4197,7 +4198,7 @@
       "fair_discount": 0.0,
       "base_price": 20990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4231,7 +4232,7 @@
       "fair_discount": 0.0,
       "base_price": 20990,
       "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4265,7 +4266,7 @@
       "fair_discount": 0.0,
       "base_price": 1749990,
       "pump_price": null,
-      "value_score": 37,
+      "value_score": 45,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -4742,7 +4743,7 @@
       "fair_discount": 0.0,
       "base_price": 20990,
       "pump_price": null,
-      "value_score": 32,
+      "value_score": 40,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -4776,7 +4777,7 @@
       "fair_discount": 22.7,
       "base_price": 1099990,
       "pump_price": null,
-      "value_score": 59,
+      "value_score": 67,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -4812,7 +4813,7 @@
       "fair_discount": 20.0,
       "base_price": 1999990,
       "pump_price": null,
-      "value_score": 60,
+      "value_score": 68,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -4820,42 +4821,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 32.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "623361",
-        "title": "Саундбар LG SG10TY",
-        "price": 210590,
-        "old_price": 439990,
-        "url": "https://www.sulpak.kz/g/saundbariy-lg-sg10ty",
-        "brand": "LG",
-        "category": "saundbariy",
-        "group": "tv",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 52,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_776_166_0_6_95Vr6D_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
-      "fair_discount": 29.8,
-      "base_price": 299990,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 35.2
     },
     {
       "product": {
@@ -4884,41 +4849,7 @@
       "fair_discount": 0.0,
       "base_price": 234990,
       "pump_price": null,
-      "value_score": 27,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 52.0
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "633168",
-        "title": "Смарт-часы Huawei WATCH 5 42mm Gold",
-        "price": 164729,
-        "old_price": 341890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-5-42mm-gold",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 52,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1661_0_1_HD2fgs_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 11,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 52,
-      "fair_discount": 0.0,
-      "base_price": 164736,
-      "pump_price": null,
-      "value_score": 27,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -5029,6 +4960,74 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "31615",
+        "title": "Мясорубка Moulinex ME301132",
+        "price": 37990,
+        "old_price": 76990,
+        "url": "https://evrika.com/catalog/myasorubka-moulinex-me301132/p31615",
+        "brand": null,
+        "category": "Мясорубки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 51,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/A9vlKJ0AKJt00RwY7D8VXWqSXPKeOlbLlLfbjCbo.png.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-05T23:00:21+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 51,
+      "fair_discount": 0.0,
+      "base_price": 37990,
+      "pump_price": null,
+      "value_score": 35,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 51.0
+    },
+    {
+      "product": {
+        "shop": "technodom",
+        "sku": "260556",
+        "title": "Мясорубка Zelmer ZMM-4050B",
+        "price": 49990,
+        "old_price": 102890,
+        "url": "https://www.technodom.kz/p/myasorubka-zelmer-zmm-4050b-260556",
+        "brand": "Zelmer",
+        "category": "Техника для кухни",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 51,
+        "image": "https://api.technodom.kz/f3/api/v1/images/260556_1z.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": 2499,
+        "installment_months": 24,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 51,
+      "fair_discount": 0.0,
+      "base_price": 49990,
+      "pump_price": null,
+      "value_score": 29,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 51.0
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "658543",
         "title": "Стиральная машина LG F4X7EB5W",
@@ -5054,115 +5053,12 @@
       "fair_discount": 50.0,
       "base_price": 999990,
       "pump_price": null,
-      "value_score": 92,
+      "value_score": 100,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
         "Честная скидка",
         "Топ-Бренд"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000027603",
-        "title": "Моющий пылесос Kitfort КТ-5270",
-        "price": 69090,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/piylesosiy-kitfort-24-1243",
-        "brand": "Kitfort",
-        "category": "piylesosiy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_24_1243_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 44.9,
-      "base_price": 125304,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000021592",
-        "title": "Чайник электрический Kitfort КТ-681",
-        "price": 18350,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-kitfort-35-938",
-        "brand": "Kitfort",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_938_0_2_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-05T20:19:57+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 44.5,
-      "base_price": 33083,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "639012",
-        "title": "Чайник электрический Kitfort КТ-681",
-        "price": 18350,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-kitfort-kt-681",
-        "brand": "Kitfort",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_1035_3_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-09T17:19:44+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 44.5,
-      "base_price": 33083,
-      "pump_price": null,
-      "value_score": 82,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
       ],
       "inflated_gap": null
     },
@@ -5193,7 +5089,7 @@
       "fair_discount": 37.5,
       "base_price": 479990,
       "pump_price": null,
-      "value_score": 88,
+      "value_score": 96,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -5201,74 +5097,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.5
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000016617",
-        "title": "Гарнитура Jabra BIZ 1500 USB-A Duo 1559-0159",
-        "price": 43103,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-jabra-83-2420",
-        "brand": "Jabra",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2420_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-17T16:08:58+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 36.6,
-      "base_price": 67949,
-      "pump_price": null,
-      "value_score": 77,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000007672",
-        "title": "Гарнитура Jabra BIZ 1500 Duo QD EMEA 1519-0154",
-        "price": 33299,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-jabra-83-2379",
-        "brand": "Jabra",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_2379_3_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-17T16:08:58+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 36.2,
-      "base_price": 52220,
-      "pump_price": null,
-      "value_score": 77,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -5297,7 +5125,7 @@
       "fair_discount": 34.7,
       "base_price": 573990,
       "pump_price": null,
-      "value_score": 85,
+      "value_score": 93,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -5305,108 +5133,6 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000025213",
-        "title": "Ручной моющий пылесос Kitfort КТ-5195",
-        "price": 38190,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/piylesosiy-kitfort-24-1239",
-        "brand": "Kitfort",
-        "category": "piylesosiy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_24_1239_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 34.1,
-      "base_price": 57966,
-      "pump_price": null,
-      "value_score": 74,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "652057",
-        "title": "Смарт- часы HUAWEI WATCH GT Runner 2 Midnight Black Chitu-B19FB",
-        "price": 133414,
-        "old_price": 189890,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-gt-runner-2-midnight-black-chitu-b19fb",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 30,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_6250_0_6_Qen8kb_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 30,
-      "fair_discount": 33.7,
-      "base_price": 201124,
-      "pump_price": null,
-      "value_score": 61,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 3.7
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "637482",
-        "title": "Чайник электрический Kitfort КТ-6611",
-        "price": 18056,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/chajniki-elektricheskie-kitfort-kt-6611",
-        "brand": "Kitfort",
-        "category": "elektrochajniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_35_1034_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-04T16:42:51+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 32.3,
-      "base_price": 26660,
-      "pump_price": null,
-      "value_score": 71,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -5435,46 +5161,13 @@
       "fair_discount": 32.3,
       "base_price": 61990,
       "pump_price": null,
-      "value_score": 71,
-      "is_pick": false,
+      "value_score": 79,
+      "is_pick": true,
       "badges": [
+        "Выбор ИС",
         "Честная скидка"
       ],
       "inflated_gap": -8.3
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000025625",
-        "title": "Массажер для ног Kitfort КТ-2972",
-        "price": 46561,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/priboriy-dlya-massazha-i-spa-kitfort-kt-2972",
-        "brand": "Kitfort",
-        "category": "masszh_i_spa",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_331_779_0_1_cASxeX_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-21T14:09:58+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 31.6,
-      "base_price": 68111,
-      "pump_price": null,
-      "value_score": 70,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -5503,7 +5196,7 @@
       "fair_discount": 31.5,
       "base_price": 539990,
       "pump_price": null,
-      "value_score": 80,
+      "value_score": 88,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
@@ -5550,104 +5243,74 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000014321",
-        "title": "Моющий пылесос Kitfort КТ-5162-1 черно-малиновый",
-        "price": 50990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/piylesosiy-kitfort-24-1233",
-        "brand": "Kitfort",
-        "category": "piylesosiy",
-        "group": "home",
+        "sku": "642224",
+        "title": "Смарт-часы Apple Watch SE 3 GPS 44mm Midnight Aluminium Case with Midnight Sport Band - M/L",
+        "price": 132990,
+        "old_price": 195990,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-apple-watch-se-3-gps-44mm-midnight-aluminium-case-with-midnight-sport-band-ml",
+        "brand": "Apple",
+        "category": "smart_chasiy",
+        "group": "phones",
         "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_24_1233_0_2_160.webp",
+        "stock_note": "на витрине",
+        "discount_pct": 32,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2254_0_1_nd3TO2_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
         "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-12-05T20:19:57+00:00"
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 30.6,
-      "base_price": 73489,
+      "drop_pct": 32,
+      "fair_discount": 30.1,
+      "base_price": 190190,
       "pump_price": null,
-      "value_score": 69,
-      "is_pick": false,
+      "value_score": 80,
+      "is_pick": true,
       "badges": [
-        "Честная скидка"
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
       ],
-      "inflated_gap": null
+      "inflated_gap": 1.9
     },
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000021593",
-        "title": "Кофеварка капельная Kitfort КТ-727",
-        "price": 18990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/kofevarki-kitfort-932-253",
-        "brand": "Kitfort",
-        "category": "kofevarki_espresso",
-        "group": "kitchen",
+        "sku": "642229",
+        "title": "Смарт часы Apple Watch SE 3 GPS 40mm Midnight Aluminium Case with Midnight Sport Band - S/M",
+        "price": 122990,
+        "old_price": 174990,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-apple-apple-watch-se-3gps-40mmmidnight-aluminium-case-with-midnight-sport-band-sm",
+        "brand": "Apple",
+        "category": "smart_chasiy",
+        "group": "phones",
         "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_932_253_0_2_160.webp",
+        "stock_note": "на витрине",
+        "discount_pct": 30,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2217_0_1_D9n6R2_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
         "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-12-17T09:52:52+00:00"
+        "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 29.1,
-      "base_price": 26790,
+      "drop_pct": 30,
+      "fair_discount": 29.7,
+      "base_price": 174990,
       "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
+      "value_score": 79,
+      "is_pick": true,
       "badges": [
-        "Честная скидка"
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
       ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "637515",
-        "title": "Кофеварка капельная Kitfort КТ-727",
-        "price": 18990,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/kofevarki-kitfort-kt-727",
-        "brand": "Kitfort",
-        "category": "kofevarki_espresso",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_932_271_3_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-17T09:52:52+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 29.1,
-      "base_price": 26790,
-      "pump_price": null,
-      "value_score": 66,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
+      "inflated_gap": 0.3
     },
     {
       "product": {
@@ -5711,7 +5374,7 @@
       "fair_discount": 28.2,
       "base_price": 16690,
       "pump_price": null,
-      "value_score": 66,
+      "value_score": 74,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -5721,106 +5384,37 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000014322",
-        "title": "Моющий пылесос Kitfort КТ-5162-2 черно-зеленый",
-        "price": 52811,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/piylesosiy-kitfort-24-1234",
-        "brand": "Kitfort",
-        "category": "piylesosiy",
-        "group": "home",
+        "sku": "630034",
+        "title": "Планшет Huawei MatePad SE Agassi6-W19DP Hazy Grey",
+        "price": 109950,
+        "old_price": 199890,
+        "url": "https://www.sulpak.kz/g/planshetiy-agassi6-w09dp-hazy-grey",
+        "brand": "HUAWEI",
+        "category": "planshetiy",
+        "group": "computers",
         "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_24_1234_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-05T20:19:57+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 28.1,
-      "base_price": 73489,
-      "pump_price": null,
-      "value_score": 65,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "623928",
-        "title": "Холодильник LG GC-B509FNPW",
-        "price": 332290,
-        "old_price": 514990,
-        "url": "https://www.sulpak.kz/g/holodilniki-lg-gc-b509fnpw",
-        "brand": "LG",
-        "category": "holodilniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 35,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1536_0_6_RJ2VKU_160.webp",
+        "stock_note": "на витрине",
+        "discount_pct": 45,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1318_0_6_uXn0lb_160.webp",
         "mpn": null,
         "rating": 5.0,
-        "reviews_count": 5,
+        "reviews_count": 8,
         "bonus": null,
         "installment_months": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 27.8,
-      "base_price": 459990,
+      "drop_pct": 45,
+      "fair_discount": 26.6,
+      "base_price": 149890,
       "pump_price": null,
-      "value_score": 53,
+      "value_score": 70,
       "is_pick": false,
       "badges": [
         "Честная скидка",
-        "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 18.7
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "635716",
-        "title": "Холодильник для косметики Kitfort КТ-3135",
-        "price": 58290,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/holodilniki-kitfort-25-5272",
-        "brand": "Kitfort",
-        "category": "holodilniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_5272_3_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 27.3,
-      "base_price": 80190,
-      "pump_price": null,
-      "value_score": 63,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
+      "inflated_gap": 18.4
     },
     {
       "product": {
@@ -5849,7 +5443,7 @@
       "fair_discount": 26.5,
       "base_price": 195990,
       "pump_price": null,
-      "value_score": 66,
+      "value_score": 74,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -5894,6 +5488,42 @@
     {
       "product": {
         "shop": "sulpak",
+        "sku": "624133",
+        "title": "Холодильник Samsung RB38C776DS9/WT",
+        "price": 335990,
+        "old_price": 509990,
+        "url": "https://www.sulpak.kz/g/holodilniki-samsung-rb38c776ds9wt",
+        "brand": "Samsung",
+        "category": "holodilniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 34,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1548_0_6_yMovwH_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 15,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 34,
+      "fair_discount": 26.2,
+      "base_price": 454990,
+      "pump_price": null,
+      "value_score": 79,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 7.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
         "sku": "625755",
         "title": "Смарт-часы Apple Watch Series 10 GPS 46mm Silver Al Case with Denim Sport Band - M/L",
         "price": 177990,
@@ -5918,7 +5548,7 @@
       "fair_discount": 25.8,
       "base_price": 239990,
       "pump_price": null,
-      "value_score": 65,
+      "value_score": 73,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -5926,75 +5556,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 17.2
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "630639",
-        "title": "Стационарный блендер Kitfort КТ-3032-1 фиолетовый",
-        "price": 20390,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/blenderiy-pogruzhniye-kitfort-36-549",
-        "brand": "Kitfort",
-        "category": "stacionarniye_blenderiy",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_256_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.6,
-      "base_price": 27391,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "624133",
-        "title": "Холодильник Samsung RB38C776DS9/WT",
-        "price": 339090,
-        "old_price": 509990,
-        "url": "https://www.sulpak.kz/g/holodilniki-samsung-rb38c776ds9wt",
-        "brand": "Samsung",
-        "category": "holodilniki",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 34,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1548_0_6_yMovwH_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 15,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 34,
-      "fair_discount": 25.5,
-      "base_price": 454990,
-      "pump_price": null,
-      "value_score": 70,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 8.5
     },
     {
       "product": {
@@ -6033,40 +5594,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000025626",
-        "title": "Массажер для ног Kitfort КТ-2973",
-        "price": 73479,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/priboriy-dlya-massazha-i-spa-kitfort-kt-2973",
-        "brand": "Kitfort",
-        "category": "masszh_i_spa",
-        "group": "beauty",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_331_780_0_1_DSp484_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-10-21T14:09:58+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 25.3,
-      "base_price": 98390,
-      "pump_price": null,
-      "value_score": 60,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "654988",
         "title": "Смартфон Huawei Nova 16s 12/256GB Isle Blue",
         "price": 189790,
@@ -6091,7 +5618,7 @@
       "fair_discount": 24.4,
       "base_price": 250890,
       "pump_price": null,
-      "value_score": 34,
+      "value_score": 42,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -6125,7 +5652,7 @@
       "fair_discount": 24.4,
       "base_price": 250890,
       "pump_price": null,
-      "value_score": 34,
+      "value_score": 42,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -6159,7 +5686,7 @@
       "fair_discount": 24.4,
       "base_price": 250890,
       "pump_price": null,
-      "value_score": 34,
+      "value_score": 42,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -6193,7 +5720,7 @@
       "fair_discount": 24.4,
       "base_price": 250890,
       "pump_price": null,
-      "value_score": 34,
+      "value_score": 42,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -6227,7 +5754,7 @@
       "fair_discount": 23.8,
       "base_price": 279890,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 43,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -6261,7 +5788,7 @@
       "fair_discount": 23.8,
       "base_price": 279890,
       "pump_price": null,
-      "value_score": 35,
+      "value_score": 43,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -6295,7 +5822,7 @@
       "fair_discount": 23.3,
       "base_price": 59990,
       "pump_price": null,
-      "value_score": 52,
+      "value_score": 60,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6330,7 +5857,7 @@
       "fair_discount": 23.3,
       "base_price": 42990,
       "pump_price": null,
-      "value_score": 56,
+      "value_score": 64,
       "is_pick": false,
       "badges": [
         "Честная скидка",
@@ -6365,7 +5892,7 @@
       "fair_discount": 23.1,
       "base_price": 51990,
       "pump_price": null,
-      "value_score": 62,
+      "value_score": 70,
       "is_pick": false,
       "badges": [
         "Честная скидка"
@@ -6399,46 +5926,12 @@
       "fair_discount": 22.7,
       "base_price": 43990,
       "pump_price": null,
-      "value_score": 51,
+      "value_score": 59,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
       "inflated_gap": 0.3
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "3000039346",
-        "title": "Наушники soundcore Sport X20 Black",
-        "price": 34118,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-soundcore-83-3906",
-        "brand": "Soundcore",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3906_0_2_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 22.4,
-      "base_price": 43990,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": null
     },
     {
       "product": {
@@ -6467,7 +5960,7 @@
       "fair_discount": 22.2,
       "base_price": 3599990,
       "pump_price": null,
-      "value_score": 46,
+      "value_score": 54,
       "is_pick": false,
       "badges": [
         "Топ-Бренд",
@@ -6478,18 +5971,18 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "3000041569",
-        "title": "Наушники soundcore C30i White",
-        "price": 28036,
-        "old_price": null,
-        "url": "https://www.sulpak.kz/g/naushniki-soundcore-83-4007",
-        "brand": "Soundcore",
-        "category": "naushniki",
-        "group": "phones",
+        "sku": "626138",
+        "title": "Холодильник Beko GNO43621XPN",
+        "price": 381674,
+        "old_price": 499990,
+        "url": "https://www.sulpak.kz/g/holodilniki-beko-gno43621xpn",
+        "brand": "Beko",
+        "category": "holodilniki",
+        "group": "kitchen",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": null,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4007_0_1_wf7jVV_160.webp",
+        "discount_pct": 24,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1606_0_1_7OG59n_160.webp",
         "mpn": null,
         "rating": null,
         "reviews_count": 0,
@@ -6498,16 +5991,16 @@
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": null,
+      "drop_pct": 24,
       "fair_discount": 22.1,
-      "base_price": 35990,
+      "base_price": 489990,
       "pump_price": null,
-      "value_score": 54,
+      "value_score": 56,
       "is_pick": false,
       "badges": [
         "Честная скидка"
       ],
-      "inflated_gap": null
+      "inflated_gap": 8.3
     },
     {
       "product": {
@@ -6536,13 +6029,82 @@
       "fair_discount": 22.1,
       "base_price": 384990,
       "pump_price": null,
-      "value_score": 64,
+      "value_score": 72,
       "is_pick": false,
       "badges": [
         "Честная скидка",
         "Топ-Бренд"
       ],
       "inflated_gap": -4.1
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "658833",
+        "title": "Ноутбук Acer Swift Air 14 SFA14-I31-57FC Core 5 320 8 GB / SSD 512GB / Windows 11 / NX.W2LER.001",
+        "price": 409990,
+        "old_price": 535990,
+        "url": "https://www.sulpak.kz/g/noutbuki-acer-acer-swift-air-14-sfa14-i31-57fc-nxw2ler001-i585suw11h",
+        "brand": "Acer",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 24,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_10233_0_1_eMeLZh_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-17T16:08:58+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 24,
+      "fair_discount": 22.1,
+      "base_price": 525990,
+      "pump_price": null,
+      "value_score": 68,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": 1.9
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "647520",
+        "title": "Планшет Samsung Galaxy Tab S11 11\" 12/128GB Gray",
+        "price": 429990,
+        "old_price": 611990,
+        "url": "https://www.sulpak.kz/g/planshetiy-samsung-galaxy-tab-s11-gray-sm-x736bzaaskz",
+        "brand": "Samsung",
+        "category": "planshetiy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 30,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1732_0_1_JWCrRY_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 5,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 30,
+      "fair_discount": 21.8,
+      "base_price": 549890,
+      "pump_price": null,
+      "value_score": 65,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 8.2
     },
     {
       "product": {
@@ -6580,6 +6142,112 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "656857",
+        "title": "Планшет Lenovo TB336FU keyboard + pen 6/128 Wi-Fi (ZAFR1187UZ)",
+        "price": 109955,
+        "old_price": 184990,
+        "url": "https://www.sulpak.kz/g/planshetiy-lenovo-tb336fu-keyboard-pen-6128-wi-fi-zafr1187uz",
+        "brand": "Lenovo",
+        "category": "planshetiy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 41,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1999_0_6_IvvdoW_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-19T20:21:56+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 21.5,
+      "base_price": 139990,
+      "pump_price": null,
+      "value_score": 71,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 19.5
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "632943",
+        "title": "Ноутбук Apple MacBook Air 2025 Apple M4 / 13\" / 16GB / SSD 512GB / MacOS / Midnight / MW133RU/A",
+        "price": 699990,
+        "old_price": 890990,
+        "url": "https://www.sulpak.kz/g/noutbuki-apple-mw133rua",
+        "brand": "Apple",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 21,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_3464_0_1_0bzcwU_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-28T17:02:47+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 21,
+      "fair_discount": 21.4,
+      "base_price": 890990,
+      "pump_price": null,
+      "value_score": 70,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": -0.4
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "654423",
+        "title": "Мультистайлер Rowenta AIR KERA STYLE 4-IN-1 UB9810F1",
+        "price": 47590,
+        "old_price": 79990,
+        "url": "https://www.sulpak.kz/g/fen-shchetki-rowenta-ub9810f1",
+        "brand": "Rowenta",
+        "category": "fen_shchetki",
+        "group": "beauty",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 41,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_851_210_0_6_M8Wdq9_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 12,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 41,
+      "fair_discount": 20.7,
+      "base_price": 59990,
+      "pump_price": null,
+      "value_score": 59,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 20.3
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "291158",
         "title": "Вертикальный пылесос Dreame Z20 AquaCycle Station",
@@ -6611,6 +6279,40 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.4
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "617961",
+        "title": "Гарнитура обычная Logitech H151 (981-000589)",
+        "price": 13390,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/naushniki-logitech-h151-981-000589",
+        "brand": "Logitech",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_4424_0_1_jz3FPY_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 20.3,
+      "base_price": 16790,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": null
     },
     {
       "product": {
@@ -6648,6 +6350,42 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "640225",
+        "title": "OLED телевизор Samsung QE77S90FAEXCE",
+        "price": 1399990,
+        "old_price": 2499990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe77s90faexce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 44,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20447_0_1_qi8LvF_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 22,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 44,
+      "fair_discount": 20.0,
+      "base_price": 1749990,
+      "pump_price": null,
+      "value_score": 64,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 24.0
+    },
+    {
+      "product": {
         "shop": "shopkz",
         "sku": "1743854",
         "title": "Стационарный блендер Moulinex LM871D10",
@@ -6682,6 +6420,181 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "630931",
+        "title": "Стационарный блендер Moulinex PerfectMix+ LM871A10",
+        "price": 72990,
+        "old_price": 124990,
+        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-moulinex-lm871a10",
+        "brand": "Moulinex",
+        "category": "stacionarniye_blenderiy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 42,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_214_0_1_JBqLom_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-12-10T15:40:24+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 42,
+      "fair_discount": 19.8,
+      "base_price": 90990,
+      "pump_price": null,
+      "value_score": 58,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.2
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "630932",
+        "title": "Стационарный блендер Moulinex PerfectMix+ LM871D10",
+        "price": 72990,
+        "old_price": 124990,
+        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-moulinex-lm871d10",
+        "brand": "Moulinex",
+        "category": "stacionarniye_blenderiy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 42,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_215_0_1_ajPwBr_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 10,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 42,
+      "fair_discount": 19.8,
+      "base_price": 90990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.2
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "630930",
+        "title": "Стационарный блендер Moulinex PerfectMix+ LM87G810",
+        "price": 74990,
+        "old_price": 130990,
+        "url": "https://www.sulpak.kz/g/blenderiy-stacionarniye-moulinex-lm87g810",
+        "brand": "Moulinex",
+        "category": "stacionarniye_blenderiy",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 43,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_838_213_0_1_lErP8D_160.webp",
+        "mpn": null,
+        "rating": 4.0,
+        "reviews_count": 5,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 19.4,
+      "base_price": 92990,
+      "pump_price": null,
+      "value_score": 57,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "623951",
+        "title": "Холодильник Haier C2F637CXRGU1",
+        "price": 249990,
+        "old_price": 439990,
+        "url": "https://www.sulpak.kz/g/holodilniki-haier-c2f637cxrgu1",
+        "brand": "Haier",
+        "category": "holodilniki",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 43,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_25_1538_0_6_fEstvU_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 25,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 43,
+      "fair_discount": 19.4,
+      "base_price": 309990,
+      "pump_price": null,
+      "value_score": 59,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.6
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "656856",
+        "title": "Планшет Lenovo TB336FU pen 6/128 Wi-Fi (ZAFR1186UZ)",
+        "price": 104990,
+        "old_price": 174990,
+        "url": "https://www.sulpak.kz/g/planshetiy-lenovo-tb336fu-pen-6128-wi-fi-zafr1186uz",
+        "brand": "Lenovo",
+        "category": "planshetiy",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 40,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_64_1998_0_6_D5oxXy_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 2,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-19T20:21:56+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 40,
+      "fair_discount": 19.2,
+      "base_price": 129990,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 31.5
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "275433",
         "title": "Кофемашина Delonghi ECAM-380.85.SB",
@@ -6713,6 +6626,110 @@
         "Честная скидка"
       ],
       "inflated_gap": 0.2
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "633173",
+        "title": "Смарт-часы Huawei Watch Fit 4 Pro Blue",
+        "price": 73348,
+        "old_price": 113990,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-fit-4-pro-blue",
+        "brand": "HUAWEI",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 36,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1666_0_1_AFQqAE_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 32,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 36,
+      "fair_discount": 18.4,
+      "base_price": 89890,
+      "pump_price": null,
+      "value_score": 47,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "640226",
+        "title": "OLED телевизор Samsung QE65S90FAEXCE",
+        "price": 899990,
+        "old_price": 1549990,
+        "url": "https://www.sulpak.kz/g/televizoriy-samsung-qe65s90faexce",
+        "brand": "Samsung",
+        "category": "led_oled_televizoriy",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 42,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_95_20448_0_1_zC8ry0_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 21,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 42,
+      "fair_discount": 18.2,
+      "base_price": 1099990,
+      "pump_price": null,
+      "value_score": 67,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка",
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 23.8
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "649838",
+        "title": "TWS Наушники HUAWEI FreeBuds 7i Pink Conch-T010",
+        "price": 32695,
+        "old_price": 49890,
+        "url": "https://www.sulpak.kz/g/naushniki-huawei-freebuds-7i-pink-conch-t010",
+        "brand": "HUAWEI",
+        "category": "naushniki",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 34,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3629_0_1_XgI2xa_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 27,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 34,
+      "fair_discount": 18.0,
+      "base_price": 39890,
+      "pump_price": null,
+      "value_score": 38,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 29.6
     },
     {
       "product": {
@@ -7411,8 +7428,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-31T16:24:00+00:00",
-      "item_count": 2673,
+      "last_crawl": "2026-12-31T18:15:50+00:00",
+      "item_count": 2682,
       "status": "ok"
     },
     {
@@ -7425,15 +7442,15 @@
     {
       "name": "sulpak",
       "label": "Сулпак",
-      "last_crawl": "2026-12-29T10:15:35+00:00",
-      "item_count": 3563,
-      "status": "warning"
+      "last_crawl": "2026-12-31T18:15:50+00:00",
+      "item_count": 3176,
+      "status": "ok"
     },
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-31T16:24:00+00:00",
-      "item_count": 10431,
+      "last_crawl": "2026-12-31T18:15:50+00:00",
+      "item_count": 10427,
       "status": "ok"
     },
     {
@@ -7445,8 +7462,8 @@
     }
   ],
   "stats": {
-    "total_products": 32280,
+    "total_products": 31898,
     "total_deals": 220,
-    "avg_discount": 25.5
+    "avg_discount": 21.5
   }
 }
