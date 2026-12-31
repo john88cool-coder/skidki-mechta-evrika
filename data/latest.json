@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:25:36.488041+00:00",
+  "updated_at": "2026-12-31T12:24:48.049248+00:00",
   "deals": [
     {
       "product": {
@@ -3627,40 +3627,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "63988",
-        "title": "Кофемашина Krups Evidence EA-891810",
-        "price": 299990,
-        "old_price": 660990,
-        "url": "https://www.technodom.kz/p/kofemasina-krups-ea-63988",
-        "brand": "Krups",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 55,
-        "image": "https://api.technodom.kz/f3/api/v1/images/kofemasina_krups_ea_63988_1b.webp",
-        "mpn": null,
-        "rating": 4.5,
-        "reviews_count": 2,
-        "bonus": 14999,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 55,
-      "fair_discount": 0.0,
-      "base_price": 299990,
-      "pump_price": null,
-      "value_score": 29,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 55.0
-    },
-    {
-      "product": {
         "shop": "evrika",
         "sku": "44854",
         "title": "Электрический чайник Tefal KI840830",
@@ -5021,6 +4987,40 @@
       "base_price": 115990,
       "pump_price": null,
       "value_score": 41,
+      "is_pick": false,
+      "badges": [
+        "Рисованная?"
+      ],
+      "inflated_gap": 51.0
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "31615",
+        "title": "Мясорубка Moulinex ME301132",
+        "price": 37990,
+        "old_price": 76990,
+        "url": "https://evrika.com/catalog/myasorubka-moulinex-me301132/p31615",
+        "brand": null,
+        "category": "Мясорубки",
+        "group": "kitchen",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 51,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/A9vlKJ0AKJt00RwY7D8VXWqSXPKeOlbLlLfbjCbo.png.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-05T23:00:21+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 51,
+      "fair_discount": 0.0,
+      "base_price": 37990,
+      "pump_price": null,
+      "value_score": 35,
       "is_pick": false,
       "badges": [
         "Рисованная?"
@@ -7445,8 +7445,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2026-12-31T10:25:31+00:00",
-      "item_count": 2684,
+      "last_crawl": "2026-12-31T12:24:42+00:00",
+      "item_count": 2681,
       "status": "ok"
     },
     {
@@ -7466,8 +7466,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2026-12-31T10:25:31+00:00",
-      "item_count": 10445,
+      "last_crawl": "2026-12-31T12:24:42+00:00",
+      "item_count": 10440,
       "status": "ok"
     },
     {
@@ -7479,7 +7479,7 @@
     }
   ],
   "stats": {
-    "total_products": 32305,
+    "total_products": 32297,
     "total_deals": 221,
     "avg_discount": 25.6
   }
