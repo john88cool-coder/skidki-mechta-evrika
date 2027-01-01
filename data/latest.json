@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:20:19.768529+00:00",
+  "updated_at": "2027-01-01T14:22:57.069055+00:00",
   "deals": [
     {
       "product": {
@@ -5252,7 +5252,7 @@
       "signal": "drop",
       "drop_pct": 45,
       "fair_discount": 26.6,
-      "base_price": 149890,
+      "base_price": 149800,
       "pump_price": null,
       "value_score": 65,
       "is_pick": false,
@@ -6232,6 +6232,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "650726",
+        "title": "Робот-пылесос Dreame X60 Ultra Complete Black",
+        "price": 563767,
+        "old_price": 649990,
+        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-dreame-x60-ultra-complete-black",
+        "brand": "Dreame",
+        "category": "robotiy_piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 13,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_271_0_1_rwEu22_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 13,
+      "fair_discount": 18.2,
+      "base_price": 688990,
+      "pump_price": null,
+      "value_score": 56,
+      "is_pick": false,
+      "badges": [
+        "Честная скидка"
+      ],
+      "inflated_gap": -5.2
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "303185",
         "title": "Аэрогриль Braun TD-5030IBK-1",
@@ -6924,40 +6958,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "651264",
-        "title": "Ноутбук Apple MacBook Air 2026 M5 / 13\" / 16GB / SSD 512GB / MacOS / Sky Blue / MDHH4RU/A",
-        "price": 699990,
-        "old_price": 843990,
-        "url": "https://www.sulpak.kz/g/noutbuki-apple-13-inch-macbook-air-apple-m5-16gb-512gb-ssd-sky-blue-mdhh4rua",
-        "brand": "Apple",
-        "category": "noutbuki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 17,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9613_0_1_ZQ1MiF_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 7,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 17,
-      "fair_discount": 14.8,
-      "base_price": 821990,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 2.2
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "300745",
         "title": "Пылесос Dreame N20 Steam",
@@ -7562,8 +7562,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2027-01-01T12:20:14+00:00",
-      "item_count": 2654,
+      "last_crawl": "2027-01-01T14:22:51+00:00",
+      "item_count": 2652,
       "status": "ok"
     },
     {
@@ -7583,8 +7583,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2027-01-01T12:20:14+00:00",
-      "item_count": 10416,
+      "last_crawl": "2027-01-01T14:22:51+00:00",
+      "item_count": 10413,
       "status": "ok"
     },
     {
@@ -7596,7 +7596,7 @@
     }
   ],
   "stats": {
-    "total_products": 31859,
+    "total_products": 31854,
     "total_deals": 224,
     "avg_discount": 18.8
   }
