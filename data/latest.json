@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:16:52.813596+00:00",
+  "updated_at": "2027-01-01T06:17:15.915449+00:00",
   "deals": [
     {
       "product": {
@@ -3980,7 +3980,7 @@
       "signal": "deal",
       "drop_pct": 53,
       "fair_discount": 0.0,
-      "base_price": 1299990,
+      "base_price": 999990,
       "pump_price": null,
       "value_score": 40,
       "is_pick": false,
@@ -5053,6 +5053,42 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "3000036525",
+        "title": "Робот-пылесос Xiaomi Robot Vacuum S40Pro",
+        "price": 181444,
+        "old_price": null,
+        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-xiaomi-robot-vacuum-s40pro",
+        "brand": "Xiaomi",
+        "category": "robotiy_piylesosiy",
+        "group": "home",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": null,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_319_0_1_lUeAZd_160.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": 0,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-21T14:09:58+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": null,
+      "fair_discount": 32.5,
+      "base_price": 268681,
+      "pump_price": null,
+      "value_score": 85,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка",
+        "Топ-Бренд"
+      ],
+      "inflated_gap": null
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "276479",
         "title": "Столовый набор 32пр Голубой Empire H2023-550",
@@ -6022,36 +6058,36 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "633173",
-        "title": "Смарт-часы Huawei Watch Fit 4 Pro Blue",
-        "price": 73348,
-        "old_price": 113990,
-        "url": "https://www.sulpak.kz/g/smart-chasiy-huawei-watch-fit-4-pro-blue",
-        "brand": "HUAWEI",
-        "category": "smart_chasiy",
-        "group": "phones",
+        "sku": "651317",
+        "title": "Робот-пылесос Dreame Robot Vacuum L50 UltraCE",
+        "price": 245323,
+        "old_price": 284990,
+        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-dreame-l50-ultrace",
+        "brand": "Dreame",
+        "category": "robotiy_piylesosiy",
+        "group": "home",
         "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 36,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_1666_0_1_AFQqAE_160.webp",
+        "stock_note": null,
+        "discount_pct": 14,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_277_0_1_CthY8n_160.webp",
         "mpn": null,
         "rating": 5.0,
-        "reviews_count": 32,
+        "reviews_count": 26,
         "bonus": null,
         "installment_months": null,
         "first_seen": "2026-09-18T10:11:10+00:00"
       },
       "signal": "drop",
-      "drop_pct": 36,
-      "fair_discount": 18.4,
-      "base_price": 89890,
+      "drop_pct": 14,
+      "fair_discount": 18.8,
+      "base_price": 301990,
       "pump_price": null,
-      "value_score": 42,
+      "value_score": 59,
       "is_pick": false,
       "badges": [
-        "Рисованная?"
+        "Честная скидка"
       ],
-      "inflated_gap": 23.8
+      "inflated_gap": -4.8
     },
     {
       "product": {
@@ -6296,6 +6332,41 @@
     },
     {
       "product": {
+        "shop": "evrika",
+        "sku": "49096",
+        "title": "Телевизор Samsung 100\" NeoQLED 4K UHD Smart QE100QN80HUXCE",
+        "price": 2499990,
+        "old_price": 3599990,
+        "url": "https://evrika.com/catalog/televizor-100-samsung-qe100qn80huxce-neoqled-4k-uhd-smart/p49096",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 31,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/IuxbTESRRMZugw7hQDqXuK3SgyIs2FJiKJU4ZRmw.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-10-21T14:09:58+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 16.7,
+      "base_price": 2999990,
+      "pump_price": null,
+      "value_score": 50,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 22.6
+    },
+    {
+      "product": {
         "shop": "sulpak",
         "sku": "654067",
         "title": "Холодильник Haier CFE5739CFM",
@@ -6327,40 +6398,6 @@
         "Честная скидка"
       ],
       "inflated_gap": 9.3
-    },
-    {
-      "product": {
-        "shop": "sulpak",
-        "sku": "656108",
-        "title": "Ноутбук Acer Nitro V 16 Core 5 205H / 16 GB / SSD 512GB / RTX 3050 4GB / NO OS / NH.U8PER.002 / I5165SG35N",
-        "price": 499990,
-        "old_price": 607990,
-        "url": "https://www.sulpak.kz/g/noutbuki-acer-nitro-v-16-nhu8per002-i5165sg35n",
-        "brand": "Acer",
-        "category": "noutbuki",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 18,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9990_0_1_SOJ0Z7_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-12-11T01:40:05+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 18,
-      "fair_discount": 16.7,
-      "base_price": 599990,
-      "pump_price": null,
-      "value_score": 54,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 1.3
     },
     {
       "product": {
@@ -6606,41 +6643,6 @@
     {
       "product": {
         "shop": "sulpak",
-        "sku": "656660",
-        "title": "Робот-пылесос Roborock QREVO CURV",
-        "price": 299990,
-        "old_price": 469990,
-        "url": "https://www.sulpak.kz/g/robotiy-piylesosiy-roborock-qrevo-curv",
-        "brand": "Roborock",
-        "category": "robotiy_piylesosiy",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 36,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_4125_306_0_6_QDp1y3_160.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-28T14:22:21+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 36,
-      "fair_discount": 15.5,
-      "base_price": 354891,
-      "pump_price": null,
-      "value_score": 52,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Рисованная?"
-      ],
-      "inflated_gap": 20.5
-    },
-    {
-      "product": {
-        "shop": "sulpak",
         "sku": "656857",
         "title": "Планшет Lenovo TB336FU keyboard + pen 6/128 Wi-Fi (ZAFR1187UZ)",
         "price": 109955,
@@ -6814,6 +6816,40 @@
         "Топ-Бренд"
       ],
       "inflated_gap": 0.1
+    },
+    {
+      "product": {
+        "shop": "sulpak",
+        "sku": "651264",
+        "title": "Ноутбук Apple MacBook Air 2026 M5 / 13\" / 16GB / SSD 512GB / MacOS / Sky Blue / MDHH4RU/A",
+        "price": 699990,
+        "old_price": 843990,
+        "url": "https://www.sulpak.kz/g/noutbuki-apple-13-inch-macbook-air-apple-m5-16gb-512gb-ssd-sky-blue-mdhh4rua",
+        "brand": "Apple",
+        "category": "noutbuki",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 17,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_62_9613_0_1_ZQ1MiF_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 7,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 17,
+      "fair_discount": 14.8,
+      "base_price": 821990,
+      "pump_price": null,
+      "value_score": 54,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 2.2
     },
     {
       "product": {
@@ -7041,40 +7077,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "57712",
-        "title": "Внутренний SSD 2.5\" 7мм 480GB Kingston A400, SATA-III TLC (SA400S37/480G)",
-        "price": 48990,
-        "old_price": 68990,
-        "url": "https://www.technodom.kz/p/vnutrennij-ssd-gb-kingston-a-sata-iii-57712",
-        "brand": "Kingston",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 29,
-        "image": "https://api.technodom.kz/f3/api/v1/images/57712_1v.webp",
-        "mpn": "SA400S37/480G",
-        "rating": 4.9,
-        "reviews_count": 285,
-        "bonus": 2449,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 29,
-      "fair_discount": 10.9,
-      "base_price": 54990,
-      "pump_price": null,
-      "value_score": 48,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 18.1
-    },
-    {
-      "product": {
         "shop": "shopkz",
         "sku": "1746281",
         "title": "Машинка для стрижки Rowenta TN1300F0",
@@ -7104,6 +7106,41 @@
       "is_pick": false,
       "badges": [],
       "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "47752",
+        "title": "Телевизор Samsung 75\" Micro RGB MRE75R95HXUXCE",
+        "price": 1799990,
+        "old_price": 2499990,
+        "url": "https://evrika.com/catalog/televizor-75-samsung-mre75r95hxuxce/p47752",
+        "brand": "Samsung",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 28,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/5ZG5blyg5jzap7Rfa3cHs5rdTjInaAQJTbSB6BTJ.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 28,
+      "fair_discount": 10.0,
+      "base_price": 1999990,
+      "pump_price": null,
+      "value_score": 52,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд",
+        "Рисованная?"
+      ],
+      "inflated_gap": 18.0
     },
     {
       "product": {
@@ -7172,70 +7209,37 @@
     {
       "product": {
         "shop": "evrika",
-        "sku": "47836",
-        "title": "Игровой монитор Samsung Odyssey G4 25 FHD 300 Гц (LS25HG400EIXCI)",
-        "price": 99990,
-        "old_price": 129990,
-        "url": "https://evrika.com/catalog/igrovoy-monitor-samsung-odyssey-g4-25-fhd-300-gc-ls25hg400eixci/p47836",
+        "sku": "48303",
+        "title": "Телевизор Samsung 77\" OLED UHD Smart QE77S90HAUXCE",
+        "price": 1999990,
+        "old_price": 2899990,
+        "url": "https://evrika.com/catalog/televizor-samsung-77-qe77s90hauxce-oled-uhd-smart-black/p48303",
         "brand": "Samsung",
-        "category": "Мониторы",
-        "group": "computers",
+        "category": "Телевизоры",
+        "group": "tv",
         "in_stock": true,
         "stock_note": null,
-        "discount_pct": 23,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/asnB8vgNPmUqOpN4y634VS1mKFLbNi4C9Unj7knv.jpg.webp",
-        "mpn": "LS25HG400EIXCI",
+        "discount_pct": 31,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/gxLCmUk4OeqqAZuCgUtrBEl6lcKXq9HOznKstpcp.jpg.webp",
+        "mpn": null,
         "rating": null,
         "reviews_count": null,
         "bonus": null,
         "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
+        "first_seen": "2026-10-28T08:58:00+00:00"
       },
       "signal": "drop",
-      "drop_pct": 23,
+      "drop_pct": 31,
       "fair_discount": 9.1,
-      "base_price": 109990,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": 13.9
-    },
-    {
-      "product": {
-        "shop": "technodom",
-        "sku": "286824",
-        "title": "Внутренний SSD M.2 2280 500G Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/500G]",
-        "price": 52990,
-        "old_price": 83990,
-        "url": "https://www.technodom.kz/p/vnutrennij-ssd-m2-2280-500g-kingston-nv3-pcie-40-x4-nvme-3d-tlc-snv3s500g-286824",
-        "brand": "Kingston",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 37,
-        "image": "https://api.technodom.kz/f3/api/v1/images/vnutrennij_ssd_m2_2280_500g_kingston_nv3_pcie_40_x4_nvme_3d_tlc_snv3s500g_286824_01.webp",
-        "mpn": "SNV3S/500G",
-        "rating": 4.95,
-        "reviews_count": 397,
-        "bonus": 2649,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 37,
-      "fair_discount": 8.8,
-      "base_price": 58090,
+      "base_price": 2199990,
       "pump_price": null,
       "value_score": 45,
       "is_pick": false,
       "badges": [
+        "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 28.2
+      "inflated_gap": 31.0
     },
     {
       "product": {
@@ -7345,8 +7349,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2027-01-01T04:16:47+00:00",
-      "item_count": 2658,
+      "last_crawl": "2027-01-01T06:17:08+00:00",
+      "item_count": 2660,
       "status": "ok"
     },
     {
@@ -7366,8 +7370,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2027-01-01T04:16:47+00:00",
-      "item_count": 10424,
+      "last_crawl": "2027-01-01T06:17:08+00:00",
+      "item_count": 10423,
       "status": "ok"
     },
     {
@@ -7379,8 +7383,8 @@
     }
   ],
   "stats": {
-    "total_products": 31871,
+    "total_products": 31872,
     "total_deals": 218,
-    "avg_discount": 17.5
+    "avg_discount": 17.7
   }
 }
