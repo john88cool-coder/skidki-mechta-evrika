@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:20:49.557471+00:00",
+  "updated_at": "2027-01-01T03:20:46.766101+00:00",
   "deals": [
     {
       "product": {
@@ -1849,7 +1849,7 @@
       "signal": "deal",
       "drop_pct": 24,
       "fair_discount": 0.0,
-      "base_price": 119990,
+      "base_price": 113890,
       "pump_price": null,
       "value_score": 41,
       "is_pick": false,
@@ -2460,74 +2460,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200011022",
-        "title": "Кофемолка POLARIS PCG 2015 Белый",
-        "price": 12990,
-        "old_price": 19990,
-        "url": "https://www.mechta.kz/product/kofemolka-polaris-pcg-2015-belyy/",
-        "brand": "Polaris",
-        "category": "Кофемолки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 35,
-        "image": "https://pi.mdev.kz/be1a688d-f0a7-11ee-a265-005056b6e990?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 35.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 83,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "17200017785",
-        "title": "Кофемолка POLARIS PCG 2015 чёрный",
-        "price": 12990,
-        "old_price": 19990,
-        "url": "https://www.mechta.kz/product/kofemolka-polaris-pcg-2015-chernyy/",
-        "brand": "Polaris",
-        "category": "Кофемолки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 35,
-        "image": "https://pi.mdev.kz/c8149e86-62e5-4626-97eb-4682d179cf61?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 35.0,
-      "base_price": 19990,
-      "pump_price": null,
-      "value_score": 83,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.0
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200015045",
         "title": "Ноутбук LENOVO Yoga Slim 7 14Q8X9 Copilot+ PC (83ED0049RK)/14.5 3K OLED 90Hz/Snapdragon X Elite X1E-78-100 3.4 Ghz/32/SSD1TB/Win11",
         "price": 549970,
@@ -2560,40 +2492,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 21.6
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "26000000497",
-        "title": "Электрочайник POLARIS PWK 1711 CGLD",
-        "price": 29990,
-        "old_price": 45990,
-        "url": "https://www.mechta.kz/product/elektrochaynik-polaris-pwk-1711-cgld/",
-        "brand": "Polaris",
-        "category": "Электрические чайники",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 35,
-        "image": "https://pi.mdev.kz/3d5d2447-1007-11ea-a22b-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 35,
-      "fair_discount": 34.8,
-      "base_price": 45990,
-      "pump_price": null,
-      "value_score": 77,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.2
     },
     {
       "product": {
@@ -2736,74 +2634,6 @@
         "Рисованная?"
       ],
       "inflated_gap": 16.7
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "30000005299",
-        "title": "Электрочайник POLARIS PWK 1899 CA",
-        "price": 19990,
-        "old_price": 29990,
-        "url": "https://www.mechta.kz/product/elektrochaynik-polaris-pwk-1899-ca/",
-        "brand": "Polaris",
-        "category": "Электрические чайники",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 33,
-        "image": "https://pi.mdev.kz/fd166a96-b202-11eb-a23d-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 33.3,
-      "base_price": 29990,
-      "pump_price": null,
-      "value_score": 81,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
-    },
-    {
-      "product": {
-        "shop": "mechta",
-        "sku": "12000084125",
-        "title": "Соковыжималка POLARIS PEA 0934 A",
-        "price": 39990,
-        "old_price": 59990,
-        "url": "https://www.mechta.kz/product/sokovyjimalka-polaris-pea-0934-a/",
-        "brand": "Polaris",
-        "category": "Соковыжималки",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 33,
-        "image": "https://pi.mdev.kz/f0bb9cfd-e00d-11e9-a227-005056b6dbd7?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 33,
-      "fair_discount": 33.3,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 75,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": -0.3
     },
     {
       "product": {
@@ -3191,21 +3021,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2027-01-01T01:20:27+00:00",
+      "last_crawl": "2027-01-01T03:20:27+00:00",
       "item_count": 7944,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2027-01-01T01:20:27+00:00",
+      "last_crawl": "2027-01-01T03:20:27+00:00",
       "item_count": 2435,
       "status": "ok"
     }
   ],
   "stats": {
     "total_products": 10379,
-    "total_deals": 92,
-    "avg_discount": 35.5
+    "total_deals": 87,
+    "avg_discount": 36.5
   }
 }
