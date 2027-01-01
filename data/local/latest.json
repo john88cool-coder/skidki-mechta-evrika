@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:22:34.829688+00:00",
+  "updated_at": "2027-01-01T11:23:57.612017+00:00",
   "deals": [
     {
       "product": {
@@ -2642,7 +2642,7 @@
         "category": "Ноутбуки",
         "group": "computers",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "осталось мало",
         "discount_pct": 33,
         "image": "https://pi.mdev.kz/bdd68231-0ff9-42a8-bd81-a576d0b42234?w=400",
         "mpn": "53014QKW",
@@ -2657,10 +2657,9 @@
       "fair_discount": 28.4,
       "base_price": 530930,
       "pump_price": null,
-      "value_score": 79,
-      "is_pick": true,
+      "value_score": 73,
+      "is_pick": false,
       "badges": [
-        "Выбор ИС",
         "Честная скидка"
       ],
       "inflated_gap": 4.6
@@ -2911,20 +2910,20 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2027-01-01T09:21:33+00:00",
-      "item_count": 7939,
+      "last_crawl": "2027-01-01T11:23:19+00:00",
+      "item_count": 7927,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2027-01-01T09:21:33+00:00",
+      "last_crawl": "2027-01-01T11:23:19+00:00",
       "item_count": 2434,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10373,
+    "total_products": 10361,
     "total_deals": 84,
     "avg_discount": 36.5
   }
