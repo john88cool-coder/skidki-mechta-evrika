@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:20:38.130064+00:00",
+  "updated_at": "2027-01-01T07:21:11.017053+00:00",
   "deals": [
     {
       "product": {
@@ -509,17 +509,16 @@
       },
       "signal": "deal",
       "drop_pct": 69,
-      "fair_discount": 27.3,
-      "base_price": 549990,
+      "fair_discount": 0.0,
+      "base_price": 399990,
       "pump_price": null,
-      "value_score": 75,
+      "value_score": 39,
       "is_pick": false,
       "badges": [
-        "Честная скидка",
         "Топ-Бренд",
         "Рисованная?"
       ],
-      "inflated_gap": 41.7
+      "inflated_gap": 69.0
     },
     {
       "product": {
@@ -2320,42 +2319,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200009274",
-        "title": "Вертикальный пылесос Samsung JET 75B Complete (VS20B75ACR5/EV)",
-        "price": 159990,
-        "old_price": 259990,
-        "url": "https://www.mechta.kz/product/vertikalnyy-pylesos-samsung-jet-75b-complete-vs20b75acr5ev/",
-        "brand": "Samsung",
-        "category": "Вертикальные пылесосы",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 38,
-        "image": "https://pi.mdev.kz/083bb645-9a34-11ee-a264-005056b6dbd7?w=400",
-        "mpn": "VS20B75ACR5/EV",
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 38,
-      "fair_discount": 38.5,
-      "base_price": 259990,
-      "pump_price": null,
-      "value_score": 97,
-      "is_pick": true,
-      "badges": [
-        "Выбор ИС",
-        "Честная скидка",
-        "Топ-Бренд"
-      ],
-      "inflated_gap": -0.5
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200022215",
         "title": "Ноутбук HUAWEI MateBook D 16 MCLG-X (53014HYG)/16 FHD/Core i9 13900H 2.2 Ghz/16/SSD1TB/Dos/Космический серый",
         "price": 399970,
@@ -2881,42 +2844,6 @@
     {
       "product": {
         "shop": "mechta",
-        "sku": "17200007289",
-        "title": "Стиральная машина Samsung WW 80AGAS26AXLD",
-        "price": 171690,
-        "old_price": 289990,
-        "url": "https://www.mechta.kz/product/stiralnaya-mashina-samsung-ww-80agas26axld/",
-        "brand": "Samsung",
-        "category": "Стиральные машины",
-        "group": "home",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 41,
-        "image": "https://pi.mdev.kz/b6aaa1e1-33c6-46ba-823b-6a23257f1f81?w=400",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": null,
-        "installment_months": 24,
-        "first_seen": "2026-09-13T15:40:27+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 41,
-      "fair_discount": 18.2,
-      "base_price": 209990,
-      "pump_price": null,
-      "value_score": 59,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка",
-        "Топ-Бренд",
-        "Рисованная?"
-      ],
-      "inflated_gap": 22.8
-    },
-    {
-      "product": {
-        "shop": "mechta",
         "sku": "17200016893",
         "title": "Триммер для бороды PHILIPS OneBlade Pro QP6542/15",
         "price": 40990,
@@ -3021,21 +2948,21 @@
     {
       "name": "mechta",
       "label": "Мечта",
-      "last_crawl": "2027-01-01T05:20:31+00:00",
-      "item_count": 7944,
+      "last_crawl": "2027-01-01T07:20:51+00:00",
+      "item_count": 7945,
       "status": "ok"
     },
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2027-01-01T05:20:31+00:00",
+      "last_crawl": "2027-01-01T07:20:51+00:00",
       "item_count": 2436,
       "status": "ok"
     }
   ],
   "stats": {
-    "total_products": 10380,
-    "total_deals": 87,
+    "total_products": 10381,
+    "total_deals": 85,
     "avg_discount": 36.5
   }
 }
