@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:15:11.879004+00:00",
+  "updated_at": "2027-01-01T02:17:07.842968+00:00",
   "deals": [
     {
       "product": {
@@ -6021,40 +6021,6 @@
     },
     {
       "product": {
-        "shop": "technodom",
-        "sku": "275433",
-        "title": "Кофемашина Delonghi ECAM-380.85.SB",
-        "price": 559990,
-        "old_price": 689990,
-        "url": "https://www.technodom.kz/p/kofemashina-delonghi-ecam-38085sb-275433",
-        "brand": "Delonghi",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 19,
-        "image": "https://api.technodom.kz/f3/api/v1/images/kofemashina_delonghi_ecam_38085sb_275433_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 27999,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 19,
-      "fair_discount": 18.8,
-      "base_price": 689990,
-      "pump_price": null,
-      "value_score": 62,
-      "is_pick": false,
-      "badges": [
-        "Честная скидка"
-      ],
-      "inflated_gap": 0.2
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "633173",
         "title": "Смарт-часы Huawei Watch Fit 4 Pro Blue",
@@ -7142,38 +7108,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "298364",
-        "title": "Блендер стационарный Zigmund&Shtain BS-488 D",
-        "price": 53990,
-        "old_price": 69990,
-        "url": "https://www.technodom.kz/p/blender-stacionarnyj-zigmundshtain-bs-488-d-298364",
-        "brand": "Zigmund&Shtain",
-        "category": "Техника для кухни",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 23,
-        "image": "https://api.technodom.kz/f3/api/v1/images/298364_1.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": 0,
-        "bonus": 2699,
-        "installment_months": 24,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 23,
-      "fair_discount": 10.0,
-      "base_price": 59990,
-      "pump_price": null,
-      "value_score": 36,
-      "is_pick": false,
-      "badges": [],
-      "inflated_gap": 13.0
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "303166",
         "title": "Кофемашина Delonghi EXAM-440.55.G-1",
         "price": 432390,
@@ -7445,8 +7379,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2027-01-01T01:15:05+00:00",
-      "item_count": 2678,
+      "last_crawl": "2027-01-01T02:17:02+00:00",
+      "item_count": 2658,
       "status": "ok"
     },
     {
@@ -7466,8 +7400,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2027-01-01T01:15:05+00:00",
-      "item_count": 10425,
+      "last_crawl": "2027-01-01T02:17:02+00:00",
+      "item_count": 10424,
       "status": "ok"
     },
     {
@@ -7479,8 +7413,8 @@
     }
   ],
   "stats": {
-    "total_products": 31892,
-    "total_deals": 221,
+    "total_products": 31871,
+    "total_deals": 219,
     "avg_discount": 17.5
   }
 }
