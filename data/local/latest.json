@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:23:57.612017+00:00",
+  "updated_at": "2027-01-01T13:26:43.956318+00:00",
   "deals": [
     {
       "product": {
@@ -2573,7 +2573,7 @@
         "category": "Ноутбуки",
         "group": "computers",
         "in_stock": true,
-        "stock_note": null,
+        "stock_note": "осталось мало",
         "discount_pct": 37,
         "image": "https://pi.mdev.kz/37fd3989-65b6-4598-8cc7-ce3b382b1cc2?w=400",
         "mpn": "53014HYK",
@@ -2588,13 +2588,83 @@
       "fair_discount": 31.7,
       "base_price": 585930,
       "pump_price": null,
-      "value_score": 84,
+      "value_score": 78,
       "is_pick": true,
       "badges": [
         "Выбор ИС",
         "Честная скидка"
       ],
       "inflated_gap": 5.3
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200023256",
+        "title": "Ноутбук HUAWEI MateBook GT 14 ENZH-X (53014NQC)/14.2 3K OLED/Core Ultra 5 125H 1.2 Ghz/32/SSD1TB/Dos/Космический серый",
+        "price": 499970,
+        "old_price": 729990,
+        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-gt-14-enzh-x-53014nqc14dot2-3k-oledcore-ultra-5-125h-1dot2-ghz32ssd1tbdoskosmicheskiy-seryy/",
+        "brand": "Huawei",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 32,
+        "image": "https://pi.mdev.kz/0c12abc1-267f-49b6-afeb-6e28b706429b?w=400",
+        "mpn": "53014NQC",
+        "rating": 5.0,
+        "reviews_count": 3,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 32,
+      "fair_discount": 31.5,
+      "base_price": 729930,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": 0.5
+    },
+    {
+      "product": {
+        "shop": "mechta",
+        "sku": "17200022334",
+        "title": "Ноутбук HUAWEI MateBook GT 14 ENZH-X (53014NQB)/14.2 3K OLED/Core Ultra 7 155H 1.4 Ghz/32/SSD1TB/Dos/Космический серый",
+        "price": 549970,
+        "old_price": 799990,
+        "url": "https://www.mechta.kz/product/noutbuk-huawei-matebook-gt-14-enzh-x-53014nqb14dot2-3k-oledcore-ultra-7-155h-1dot4-ghz32ssd1tbdoskosmicheskiy-seryy/",
+        "brand": "Huawei",
+        "category": "Ноутбуки",
+        "group": "computers",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 31,
+        "image": "https://pi.mdev.kz/ea0457b1-9bad-4d67-a46d-2c1ce7fe8a25?w=400",
+        "mpn": "53014NQB",
+        "rating": 5.0,
+        "reviews_count": 1,
+        "bonus": null,
+        "installment_months": 24,
+        "first_seen": "2026-09-13T15:40:27+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 31,
+      "fair_discount": 31.2,
+      "base_price": 799930,
+      "pump_price": null,
+      "value_score": 78,
+      "is_pick": true,
+      "badges": [
+        "Выбор ИС",
+        "Честная скидка"
+      ],
+      "inflated_gap": -0.2
     },
     {
       "product": {
@@ -2917,14 +2987,14 @@
     {
       "name": "alser",
       "label": "Алсер",
-      "last_crawl": "2027-01-01T11:23:19+00:00",
+      "last_crawl": "2027-01-01T13:26:07+00:00",
       "item_count": 2434,
       "status": "ok"
     }
   ],
   "stats": {
     "total_products": 10361,
-    "total_deals": 84,
-    "avg_discount": 36.5
+    "total_deals": 86,
+    "avg_discount": 36.3
   }
 }
