@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:17:07.842968+00:00",
+  "updated_at": "2027-01-01T04:16:52.813596+00:00",
   "deals": [
     {
       "product": {
@@ -6091,40 +6091,6 @@
     },
     {
       "product": {
-        "shop": "sulpak",
-        "sku": "649838",
-        "title": "TWS Наушники HUAWEI FreeBuds 7i Pink Conch-T010",
-        "price": 32695,
-        "old_price": 49890,
-        "url": "https://www.sulpak.kz/g/naushniki-huawei-freebuds-7i-pink-conch-t010",
-        "brand": "HUAWEI",
-        "category": "naushniki",
-        "group": "phones",
-        "in_stock": true,
-        "stock_note": "на витрине",
-        "discount_pct": 34,
-        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_83_3629_0_1_XgI2xa_160.webp",
-        "mpn": null,
-        "rating": 5.0,
-        "reviews_count": 27,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-09-18T10:11:10+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": 34,
-      "fair_discount": 18.0,
-      "base_price": 39890,
-      "pump_price": null,
-      "value_score": 34,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 29.6
-    },
-    {
-      "product": {
         "shop": "technodom",
         "sku": "303185",
         "title": "Аэрогриль Braun TD-5030IBK-1",
@@ -6817,6 +6783,40 @@
     },
     {
       "product": {
+        "shop": "sulpak",
+        "sku": "642226",
+        "title": "Смарт часы Apple Watch SE 3 GPS 40mm Starlight Aluminium Case with Starlight Sport Band - S/M",
+        "price": 148990,
+        "old_price": 174990,
+        "url": "https://www.sulpak.kz/g/smart-chasiy-apple-watch-se-3nbspgps-40mmnbspstarlight-aluminium-case-with-starlight-sport-band-sm",
+        "brand": "Apple",
+        "category": "smart_chasiy",
+        "group": "phones",
+        "in_stock": true,
+        "stock_note": "на витрине",
+        "discount_pct": 15,
+        "image": "https://object.pscloud.io/cms/cms/Photo/img_0_911_2221_0_1_5xxH36_160.webp",
+        "mpn": null,
+        "rating": 5.0,
+        "reviews_count": 22,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2026-09-18T10:11:10+00:00"
+      },
+      "signal": "drop",
+      "drop_pct": 15,
+      "fair_discount": 14.9,
+      "base_price": 174990,
+      "pump_price": null,
+      "value_score": 51,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
+      "inflated_gap": 0.1
+    },
+    {
+      "product": {
         "shop": "technodom",
         "sku": "300745",
         "title": "Пылесос Dreame N20 Steam",
@@ -7206,40 +7206,6 @@
     {
       "product": {
         "shop": "technodom",
-        "sku": "261853",
-        "title": "Принтер лазерный цветной HP Color Laser 150a (4ZB94A)",
-        "price": 136390,
-        "old_price": null,
-        "url": "https://www.technodom.kz/p/printer-lazernyj-czvetnoj-hp-color-laser-150a-4zb94a-261853",
-        "brand": "HP",
-        "category": "Ноутбуки и компьютеры",
-        "group": "computers",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": null,
-        "image": "https://api.technodom.kz/f3/api/v1/images/261853_1.webp",
-        "mpn": "4ZB94A",
-        "rating": 5.0,
-        "reviews_count": 1,
-        "bonus": 6819,
-        "installment_months": 24,
-        "first_seen": "2026-11-02T16:29:23+00:00"
-      },
-      "signal": "drop",
-      "drop_pct": null,
-      "fair_discount": 9.1,
-      "base_price": 149990,
-      "pump_price": null,
-      "value_score": 51,
-      "is_pick": false,
-      "badges": [
-        "Топ-Бренд"
-      ],
-      "inflated_gap": null
-    },
-    {
-      "product": {
-        "shop": "technodom",
         "sku": "286824",
         "title": "Внутренний SSD M.2 2280 500G Kingston NV3 PCIe 4.0 x4 NVMe 3D TLC [SNV3S/500G]",
         "price": 52990,
@@ -7379,7 +7345,7 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2027-01-01T02:17:02+00:00",
+      "last_crawl": "2027-01-01T04:16:47+00:00",
       "item_count": 2658,
       "status": "ok"
     },
@@ -7400,7 +7366,7 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2027-01-01T02:17:02+00:00",
+      "last_crawl": "2027-01-01T04:16:47+00:00",
       "item_count": 10424,
       "status": "ok"
     },
@@ -7414,7 +7380,7 @@
   ],
   "stats": {
     "total_products": 31871,
-    "total_deals": 219,
+    "total_deals": 218,
     "avg_discount": 17.5
   }
 }
