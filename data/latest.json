@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:41:19.021732+00:00",
+  "updated_at": "2027-01-02T07:28:04.747443+00:00",
   "deals": [
     {
       "product": {
@@ -447,6 +447,40 @@
       "value_score": 27,
       "is_pick": false,
       "badges": [],
+      "inflated_gap": null
+    },
+    {
+      "product": {
+        "shop": "evrika",
+        "sku": "29617",
+        "title": "Телевизор Sony LED UHD 4K Smart 65\" KD65X81JR",
+        "price": 277990,
+        "old_price": 499990,
+        "url": "https://evrika.com/catalog/televizor-65-sony-kd65x81jr-led-uhd-4k-smart/p29617",
+        "brand": "Sony",
+        "category": "Телевизоры",
+        "group": "tv",
+        "in_stock": true,
+        "stock_note": null,
+        "discount_pct": 44,
+        "image": "https://cdn.evrika.com/storage/products/images/medium/xzm741n8BAIBDoIFc5o5QxK299JhuxHoB22s3dAv.jpg.webp",
+        "mpn": null,
+        "rating": null,
+        "reviews_count": null,
+        "bonus": null,
+        "installment_months": null,
+        "first_seen": "2027-01-02T07:27:58+00:00"
+      },
+      "signal": "deal",
+      "drop_pct": 44,
+      "fair_discount": null,
+      "base_price": null,
+      "pump_price": null,
+      "value_score": 45,
+      "is_pick": false,
+      "badges": [
+        "Топ-Бренд"
+      ],
       "inflated_gap": null
     },
     {
@@ -4983,40 +5017,6 @@
     },
     {
       "product": {
-        "shop": "evrika",
-        "sku": "44449",
-        "title": "Тостер Tefal TT533811",
-        "price": 26990,
-        "old_price": 53990,
-        "url": "https://evrika.com/catalog/toster-tefal-tt533811/p44449",
-        "brand": "Tefal",
-        "category": "Тостеры",
-        "group": "kitchen",
-        "in_stock": true,
-        "stock_note": null,
-        "discount_pct": 50,
-        "image": "https://cdn.evrika.com/storage/products/images/medium/PwW9wPpOAgg3N6D3mSG0LI7Kj5DI4z8NwIw4LoWU.jpg.webp",
-        "mpn": null,
-        "rating": null,
-        "reviews_count": null,
-        "bonus": null,
-        "installment_months": null,
-        "first_seen": "2026-11-06T21:53:16+00:00"
-      },
-      "signal": "deal",
-      "drop_pct": 50,
-      "fair_discount": 0.0,
-      "base_price": 26990,
-      "pump_price": null,
-      "value_score": 41,
-      "is_pick": false,
-      "badges": [
-        "Рисованная?"
-      ],
-      "inflated_gap": 50.0
-    },
-    {
-      "product": {
         "shop": "sulpak",
         "sku": "658543",
         "title": "Стиральная машина LG F4X7EB5W",
@@ -7561,8 +7561,8 @@
     {
       "name": "evrika",
       "label": "Эврика",
-      "last_crawl": "2027-01-02T00:41:16+00:00",
-      "item_count": 2595,
+      "last_crawl": "2027-01-02T07:27:58+00:00",
+      "item_count": 2652,
       "status": "ok"
     },
     {
@@ -7582,8 +7582,8 @@
     {
       "name": "technodom",
       "label": "Технодом",
-      "last_crawl": "2027-01-02T00:41:16+00:00",
-      "item_count": 10400,
+      "last_crawl": "2027-01-02T07:27:58+00:00",
+      "item_count": 10396,
       "status": "ok"
     },
     {
@@ -7595,7 +7595,7 @@
     }
   ],
   "stats": {
-    "total_products": 31784,
+    "total_products": 31837,
     "total_deals": 224,
     "avg_discount": 18.2
   }
